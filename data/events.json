@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-29T11:07:15+00:00",
- "content_hash": "a2b2a6ab667a",
+ "updated_at": "2026-11-29T12:03:36+00:00",
+ "content_hash": "c46cf2fa2b66",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-11-29T11:07:15+00:00"
+   "news_at": "2026-11-29T12:03:36+00:00"
   },
   {
    "id": "wsl-wjc-2026",
@@ -60,16 +60,16 @@
    "status": "live",
    "headlines": [
     {
+     "title": "Photos from day 1 of the Surf City El Salvador WSL World Junior Championships",
+     "date": "2026-11-26",
+     "source": "dukesurf.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRllsVWZrSGxnbkpGemtYZXdpTVd0RlNoVVBzSENOSmRXQmNBZmRIVTRCcUN4Z2JxTHQ2VnJhSzRVdW1ja19SRkVrOUNxS01oVkdIclhraXp3ZWZ4WGNacHVlNGVYRHFjVk52SnZ6Rk8ybW5FeThESUowbzZabHhqaGRySlpfdGNrem9UY3Uyc1Y3S1BRTGN3c0RleFVCQ0U?oc=5"
+    },
+    {
      "title": "Highlights: Surf City El Salvador World Junior Championships 2026 - Day 1",
      "date": "2026-11-26",
      "source": "World Surf League",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDh4TF92ODBIUUpKdW13UnMtMWdPS2hVSXdKWkdlMGsxNWtSUDhNc1U0YkxSemR2ek8tVG5TQzJBeC1JYnFETFUxTDVxcWhSeEFXNnlHSVM0VEVoVDl2RnFiUWF2R3B6bkVaMkdnV09DTHI2OFY2VXliSjBraWR1V2xFdVZ3dVBIQVR5cHRUc2U0b1Y0bXlCWUxtMHpKR2lkLWpmTDV2akVzSmVmbUoyVjN6R2NPZw?oc=5"
-    },
-    {
-     "title": "Australians Face Elimination Battles at World Junior Surfing Championships",
-     "date": "2026-11-26",
-     "source": "Sportzhub",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTNqVGlyLUIyMkZkMnBYNFhJV2RqeHNqLWxBLVlmNWY1RUpacnpKMi1yOXkxLXJhM1JjbDRvdi1aeE56S1diSVlnMEFVR29GNkdlOXNHdG1wc1J4aExWQVJWbVpUNFZVckpjNElBZll2Y0puTnhOZG9GVUZSZHZtNEdqdk50Sng4d1VWN0QtWjJQMllzenRsZGRsenhiSThleHVBUmVTRTZaTnFkLW43LXl5OA?oc=5"
     },
     {
      "title": "DAY 4 RESULTS: High-Performance Battles Set Up Finals Day at Surf City El Salvador World Junior Championships",
@@ -84,7 +84,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXNqR1RqTlN4M3VYcFpENzJRN0NqdGhKbUZNdVBzQ0NMUmJHdTJjeTNqT1hkalY5Y0pMdTZjSWFYd2t1QVJoeEt1enJsc284R21Tb1JJV2RkWDd4M2NYbGtRRF9sQ2FQR0hzWWQwUzlUWkRDZkt2WWlDT25jOUE3NE51VTVHX0NsY2hjODg5Rlc5Y1NUV1ZlQW4yX1FaNVo4aEN4Qkt2c0w?oc=5"
     }
    ],
-   "news_at": "2026-11-29T11:07:15+00:00"
+   "news_at": "2026-11-29T12:03:36+00:00"
   },
   {
    "id": "wsl-lt-bells-2026",
@@ -129,7 +129,7 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTU5cXlHNUxlUmxZNkVIWG41Q0RJUlRmNUMzMjF5ZEZrZVJmbXVPaE80UVJaU2FNUEYzWndSRUpjMTdSdTd1YnNQOWtIUy1TbW02cGQ5UDBtM1NUelhXR1BXVldwMTU5QV8yTm9adWJKeUI0NGRXaTl0SkZJXzJOU19PU3NudFhUVTNtNGp0eHJFUkpNZ3N4NQ?oc=5"
     }
    ],
-   "news_at": "2026-11-29T11:07:15+00:00"
+   "news_at": "2026-11-29T12:03:36+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -1319,5 +1319,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-11-29T11:07:15+00:00"
+ "checked_at": "2026-11-29T12:03:36+00:00"
 }
