@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T17:14:44+00:00",
+ "updated_at": "2026-11-29T18:00:46+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6237,19 +6237,12 @@
       "rank": 1
      },
      {
-      "key": "ryan-kainalo",
-      "name": "Ryan Kainalo",
-      "country": "Brazil",
-      "wsl_id": "12789",
-      "rank": 2
-     },
-     {
       "key": "anuar-chiah",
       "name": "Anuar Chiah",
       "country": "Brazil",
       "wsl_id": "19871",
       "out": true,
-      "rank": 3
+      "rank": 2
      },
      {
       "key": "cannon-carr",
@@ -6257,7 +6250,7 @@
       "country": "United States",
       "wsl_id": "16046",
       "out": true,
-      "rank": 4
+      "rank": 3
      },
      {
       "key": "darcy-dwyer",
@@ -6265,7 +6258,7 @@
       "country": "Australia",
       "wsl_id": "17802",
       "out": true,
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "dylan-wilcoxen",
@@ -6273,7 +6266,7 @@
       "country": "Indonesia",
       "wsl_id": "16779",
       "out": true,
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "enzo-ackermann",
@@ -6281,7 +6274,7 @@
       "country": "Mexico",
       "wsl_id": "16553",
       "out": true,
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "hans-odriozola",
@@ -6289,7 +6282,7 @@
       "country": "Germany",
       "wsl_id": "13924",
       "out": true,
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "harley-walters",
@@ -6297,7 +6290,7 @@
       "country": "Australia",
       "wsl_id": "17905",
       "out": true,
-      "rank": 9
+      "rank": 8
      },
      {
       "key": "hugh-vaughan",
@@ -6305,7 +6298,7 @@
       "country": "Australia",
       "wsl_id": "15521",
       "out": true,
-      "rank": 10
+      "rank": 9
      },
      {
       "key": "ido-hagag",
@@ -6313,7 +6306,7 @@
       "country": "Israel",
       "wsl_id": "15391",
       "out": true,
-      "rank": 11
+      "rank": 10
      },
      {
       "key": "jaime-veselko",
@@ -6321,7 +6314,7 @@
       "country": "Portugal",
       "wsl_id": "16882",
       "out": true,
-      "rank": 12
+      "rank": 11
      },
      {
       "key": "joshua-karbus",
@@ -6329,7 +6322,7 @@
       "country": "Ireland",
       "wsl_id": "18519",
       "out": true,
-      "rank": 13
+      "rank": 12
      },
      {
       "key": "kaisei-adachi",
@@ -6337,7 +6330,7 @@
       "country": "Japan",
       "wsl_id": "14590",
       "out": true,
-      "rank": 14
+      "rank": 13
      },
      {
       "key": "levi-epenetos",
@@ -6345,7 +6338,7 @@
       "country": "South Africa",
       "wsl_id": "16399",
       "out": true,
-      "rank": 15
+      "rank": 14
      },
      {
       "key": "lukas-skinner",
@@ -6353,7 +6346,7 @@
       "country": "United Kingdom",
       "wsl_id": "13999",
       "out": true,
-      "rank": 16
+      "rank": 15
      },
      {
       "key": "luke-tema",
@@ -6361,7 +6354,7 @@
       "country": "Hawaii",
       "wsl_id": "12921",
       "out": true,
-      "rank": 17
+      "rank": 16
      },
      {
       "key": "manuel-castellanos",
@@ -6369,7 +6362,7 @@
       "country": "El Salvador",
       "wsl_id": "21754",
       "out": true,
-      "rank": 18
+      "rank": 17
      },
      {
       "key": "ocean-lancaster",
@@ -6377,13 +6370,21 @@
       "country": "Australia",
       "wsl_id": "18070",
       "out": true,
-      "rank": 19
+      "rank": 18
      },
      {
       "key": "rafael-barbosa",
       "name": "Rafael Barbosa",
       "country": "Brazil",
       "wsl_id": "19701",
+      "out": true,
+      "rank": 19
+     },
+     {
+      "key": "ryan-kainalo",
+      "name": "Ryan Kainalo",
+      "country": "Brazil",
+      "wsl_id": "12789",
       "out": true,
       "rank": 20
      },
@@ -6615,7 +6616,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (22 men, 23 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (23 men, 23 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "anuar-chiah": {
@@ -6690,6 +6691,10 @@
      "place": 17,
      "points": 1330
     },
+    "ryan-kainalo": {
+     "place": 2,
+     "points": 7800
+    },
     "rylan-beavers": {
      "place": 5,
      "points": 4745
@@ -6707,13 +6712,8 @@
      "points": 4745
     },
     "lucas-cassity": {
-     "place": 2,
-     "points": 7800,
-     "live": true
-    },
-    "ryan-kainalo": {
-     "place": 2,
-     "points": 7800,
+     "place": 1,
+     "points": 10000,
      "live": true
     },
     "anastasia-venter": {
