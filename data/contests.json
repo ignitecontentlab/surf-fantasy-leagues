@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T16:18:06+00:00",
+ "updated_at": "2026-11-29T17:06:45+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6429,19 +6429,12 @@
       "rank": 1
      },
      {
-      "key": "lucy-darragh",
-      "name": "Lucy Darragh",
-      "country": "Australia",
-      "wsl_id": "16897",
-      "rank": 2
-     },
-     {
       "key": "anastasia-venter",
       "name": "Anastasia Venter",
       "country": "South Africa",
       "wsl_id": "14695",
       "out": true,
-      "rank": 3
+      "rank": 2
      },
      {
       "key": "annette-gonzalez-etxabarri",
@@ -6449,7 +6442,7 @@
       "country": "Basque Country",
       "wsl_id": "15615",
       "out": true,
-      "rank": 4
+      "rank": 3
      },
      {
       "key": "bella-kenworthy",
@@ -6457,7 +6450,7 @@
       "country": "United States",
       "wsl_id": "12652",
       "out": true,
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "catalina-zariquiey",
@@ -6465,7 +6458,7 @@
       "country": "Peru",
       "wsl_id": "14150",
       "out": true,
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "charli-hately",
@@ -6473,7 +6466,7 @@
       "country": "Australia",
       "wsl_id": "16832",
       "out": true,
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "eden-walla",
@@ -6481,7 +6474,7 @@
       "country": "United States",
       "wsl_id": "16875",
       "out": true,
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "hinata-shimizu",
@@ -6489,7 +6482,7 @@
       "country": "Japan",
       "wsl_id": "16551",
       "out": true,
-      "rank": 9
+      "rank": 8
      },
      {
       "key": "isla-huppatz",
@@ -6497,7 +6490,7 @@
       "country": "Australia",
       "wsl_id": "17904",
       "out": true,
-      "rank": 10
+      "rank": 9
      },
      {
       "key": "laura-raupp",
@@ -6505,13 +6498,21 @@
       "country": "Brazil",
       "wsl_id": "15050",
       "out": true,
-      "rank": 11
+      "rank": 10
      },
      {
       "key": "louise-lepront",
       "name": "Louise Lepront",
       "country": "South Africa",
       "wsl_id": "16313",
+      "out": true,
+      "rank": 11
+     },
+     {
+      "key": "lucy-darragh",
+      "name": "Lucy Darragh",
+      "country": "Australia",
+      "wsl_id": "16897",
       "out": true,
       "rank": 12
      },
@@ -6614,7 +6615,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (22 men, 22 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (22 men, 23 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "anuar-chiah": {
@@ -6755,6 +6756,10 @@
      "place": 9,
      "points": 3320
     },
+    "lucy-darragh": {
+     "place": 2,
+     "points": 7800
+    },
     "milla-coco-brown": {
      "place": 9,
      "points": 3320
@@ -6804,13 +6809,8 @@
      "points": 4745
     },
     "alana-lopez": {
-     "place": 2,
-     "points": 7800,
-     "live": true
-    },
-    "lucy-darragh": {
-     "place": 2,
-     "points": 7800,
+     "place": 1,
+     "points": 10000,
      "live": true
     }
    },
