@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T14:27:07+00:00",
+ "updated_at": "2026-11-29T15:02:27+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6434,18 +6434,11 @@
       "rank": 2
      },
      {
-      "key": "catalina-zariquiey",
-      "name": "Catalina Zariquiey",
-      "country": "Peru",
-      "wsl_id": "14150",
-      "rank": 3
-     },
-     {
       "key": "lucy-darragh",
       "name": "Lucy Darragh",
       "country": "Australia",
       "wsl_id": "16897",
-      "rank": 4
+      "rank": 3
      },
      {
       "key": "anastasia-venter",
@@ -6453,13 +6446,21 @@
       "country": "South Africa",
       "wsl_id": "14695",
       "out": true,
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "annette-gonzalez-etxabarri",
       "name": "Annette Gonzalez Etxabarri",
       "country": "Basque Country",
       "wsl_id": "15615",
+      "out": true,
+      "rank": 5
+     },
+     {
+      "key": "catalina-zariquiey",
+      "name": "Catalina Zariquiey",
+      "country": "Peru",
+      "wsl_id": "14150",
       "out": true,
       "rank": 6
      },
@@ -6610,7 +6611,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (20 men, 20 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (20 men, 21 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "cannon-carr": {
@@ -6721,6 +6722,10 @@
      "place": 17,
      "points": 1330
     },
+    "catalina-zariquiey": {
+     "place": 4,
+     "points": 6085
+    },
     "charli-hately": {
      "place": 9,
      "points": 3320
@@ -6794,22 +6799,17 @@
      "points": 4745
     },
     "alana-lopez": {
-     "place": 4,
+     "place": 3,
      "points": 6085,
      "live": true
     },
     "bella-kenworthy": {
-     "place": 4,
-     "points": 6085,
-     "live": true
-    },
-    "catalina-zariquiey": {
-     "place": 4,
+     "place": 3,
      "points": 6085,
      "live": true
     },
     "lucy-darragh": {
-     "place": 4,
+     "place": 3,
      "points": 6085,
      "live": true
     }
