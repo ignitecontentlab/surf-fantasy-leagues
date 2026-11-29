@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T16:03:07+00:00",
+ "updated_at": "2026-11-29T16:18:06+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6230,24 +6230,25 @@
    "roster": {
     "men": [
      {
-      "key": "anuar-chiah",
-      "name": "Anuar Chiah",
-      "country": "Brazil",
-      "wsl_id": "19871",
-      "rank": 1
-     },
-     {
       "key": "lucas-cassity",
       "name": "Lucas Cassity",
       "country": "Mexico",
       "wsl_id": "18811",
-      "rank": 2
+      "rank": 1
      },
      {
       "key": "ryan-kainalo",
       "name": "Ryan Kainalo",
       "country": "Brazil",
       "wsl_id": "12789",
+      "rank": 2
+     },
+     {
+      "key": "anuar-chiah",
+      "name": "Anuar Chiah",
+      "country": "Brazil",
+      "wsl_id": "19871",
+      "out": true,
       "rank": 3
      },
      {
@@ -6613,9 +6614,13 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (21 men, 22 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (22 men, 22 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
+    "anuar-chiah": {
+     "place": 3,
+     "points": 6085
+    },
     "cannon-carr": {
      "place": 17,
      "points": 1330
@@ -6633,7 +6638,7 @@
      "points": 1330
     },
     "hans-odriozola": {
-     "place": 4,
+     "place": 3,
      "points": 6085
     },
     "harley-walters": {
@@ -6700,19 +6705,14 @@
      "place": 5,
      "points": 4745
     },
-    "anuar-chiah": {
-     "place": 3,
-     "points": 6085,
-     "live": true
-    },
     "lucas-cassity": {
-     "place": 3,
-     "points": 6085,
+     "place": 2,
+     "points": 7800,
      "live": true
     },
     "ryan-kainalo": {
-     "place": 3,
-     "points": 6085,
+     "place": 2,
+     "points": 7800,
      "live": true
     },
     "anastasia-venter": {
