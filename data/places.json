@@ -38,7 +38,7 @@
 "lat": -10,
 "lon": -52,
 "qid": "Q155",
-"summary": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America, the world's fifth-largest country by area, and the seventh-largest country by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language. Bounded by the Atlantic Ocean on the east, Brazil has a coastline of 7,491 kilometers (4,655 mi), among the longest in the world. Covering roughly half of South America's land area, it borders all other countries and territories on the continent except Ecuador and Chile. Brazil encompasses a wide range of tropical and subtropical landscapes, as well as wetlands, savannas, plateaus, and low mountains. It contains most of the Amazon basin, including the world's largest river system and most extensive virgin tropical forest.",
+"summary": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America, the world's fifth-largest country by area, and the seventh-largest country by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language. Bounded by the Atlantic Ocean on the east, Brazil has a coastline of 7,491 kilometers (4,655 mi), among the longest in the world. Covering roughly half of South America's land area, it borders all other countries and territories on the continent except Ecuador and Chile. Brazil encompasses a wide range of tropical and subtropical landscapes, as well as wetlands, savannas, plateaus, and mountains. It contains most of the Amazon basin, including the world's largest river system and most extensive virgin tropical forest.",
 "surfing": {
 "desc": "",
 "lat": null,
@@ -108,12 +108,17 @@
 },
 "New Zealand": {
 "desc": "Island country in the Pacific Ocean",
-"facts": {},
+"facts": {
+"capital": "Wellington",
+"currency": "New Zealand dollar",
+"languages": "English, Māori, New Zealand Sign Language",
+"population": 5307800
+},
 "history": "The first people to reach New Zealand were Polynesians in oceangoing waka, who are believed to have arrived in several waves between about 1280 and 1350. According to most Māori oral traditions, the islands were first discovered by the semi-legendary explorer Kupe while in pursuit of a giant octopus. These traditions hold that Kupe was followed by a great fleet of settlers, who set out from Hawaiki in eastern Polynesia around 1350. The existence of a single great fleet that settled New Zealand has since been superseded by the belief that the majority of settlement was a planned and deliberate event that occurred over several decades. The exact date of this settlement is unclear, with recent sources favouring settlement in the 14th century.",
 "lat": -42,
 "lon": 173,
 "qid": "Q664",
-"summary": "New Zealand (Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the southwestern Pacific Ocean. It comprises two main landmasses—the North Island (Te Ika-a-Māui) and the South Island (Te Waipounamu)—and over 700 smaller islands. It is the sixth-largest island country by area and lies east of Australia across the Tasman Sea and south of the islands of New Caledonia, Fiji, and Tonga. The country's varied topography and sharp mountain peaks, including the Southern Alps (Kā Tiritiri o te Moana), owe much to tectonic uplift and volcanic eruptions. New Zealand's capital city is Wellington, and its most populous city is Auckland. The islands of New Zealand were the last large habitable land to be settled by humans. Between about 1280 and 1350, Polynesians began to settle in the islands and subsequently developed a distinctive Māori culture. In 1642, the Dutch explorer Abel Tasman became the first European to sight and record New Zealand. In 1769, the British explorer Captain James Cook became the first European to set foot on and map New Zealand.",
+"summary": "New Zealand (Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ), (NZ), is an island country in the southwestern Pacific Ocean. It comprises two main landmasses—the North Island (Te Ika-a-Māui) and the South Island (Te Waipounamu)—and over 700 smaller islands. It is the sixth-largest island country by area and lies east of Australia across the Tasman Sea and south of the islands of New Caledonia, Fiji, and Tonga. The country's varied topography and sharp mountain peaks, including the Southern Alps (Kā Tiritiri o te Moana), owe much to tectonic uplift and volcanic eruptions. New Zealand's capital city is Wellington, and its most populous city is Auckland. The islands of New Zealand were the last large habitable land to be settled by humans. Between about 1280 and 1350, Polynesians began to settle in the islands and subsequently developed a distinctive Māori culture. In 1642, the Dutch explorer Abel Tasman became the first European to sight and record New Zealand. In 1769, the British explorer Captain James Cook became the first European to set foot on and map New Zealand.",
 "surfing": {
 "desc": "",
 "lat": null,
@@ -283,7 +288,7 @@
 },
 "places": {
 "bells-beach": {
-"checked_at": "2026-11-23T09:45:35+00:00",
+"checked_at": "2026-11-30T09:49:10+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -458,20 +463,20 @@
 "url": "https://en.wikipedia.org/wiki/Point_Addis_Marine_National_Park"
 },
 {
-"desc": "Beach in Torquay, Victoria, Australia",
-"km": 7.6,
-"summary": "Whites Beach is a long sandy beach located between Torquay and Breamlea on Victoria's Surf Coast, Australia. Extending for approximately 4.5 kilometres, it is one of the longer beaches in the Torquay area and is known for its natural setting, walking…",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Whites_Beach.jpg/330px-Whites_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-"title": "Whites Beach (Torquay)",
-"url": "https://en.wikipedia.org/wiki/Whites_Beach_(Torquay)"
-},
-{
 "desc": "Beach in Anglesea, Victoria, Australia",
 "km": 7.6,
 "summary": "Urquharts Bluff is a coastal headland and beach located on the Great Ocean Road between Aireys Inlet and Anglesea in Victoria, Australia.",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Urquhart_Bluff.jpg/330px-Urquhart_Bluff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Urquharts Bluff",
 "url": "https://en.wikipedia.org/wiki/Urquharts_Bluff"
+},
+{
+"desc": "Beach in Torquay, Victoria, Australia",
+"km": 7.6,
+"summary": "Whites Beach is a long sandy beach located between Torquay and Breamlea on Victoria's Surf Coast, Australia. Extending for approximately 4.5 kilometres, it is one of the longer beaches in the Torquay area and is known for its natural setting, walking…",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Whites_Beach.jpg/330px-Whites_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+"title": "Whites Beach (Torquay)",
+"url": "https://en.wikipedia.org/wiki/Whites_Beach_(Torquay)"
 }
 ],
 "region": null,
@@ -496,7 +501,7 @@
 }
 },
 "cloud-9": {
-"checked_at": "2026-11-23T09:45:36+00:00",
+"checked_at": "2026-11-30T09:49:11+00:00",
 "country_name": "Philippines",
 "guessed": false,
 "guide": {
@@ -607,7 +612,7 @@
 }
 },
 "cloudbreak": {
-"checked_at": "2026-11-23T09:45:37+00:00",
+"checked_at": "2026-11-30T09:49:13+00:00",
 "country_name": "Fiji",
 "guessed": false,
 "guide": {
@@ -723,7 +728,7 @@
 "town": null
 },
 "dsrt-surf": {
-"checked_at": "2026-11-23T09:45:38+00:00",
+"checked_at": "2026-11-30T09:49:15+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -960,7 +965,7 @@
 }
 },
 "el-salvador-expected": {
-"checked_at": "2026-11-23T09:45:41+00:00",
+"checked_at": "2026-11-30T09:49:17+00:00",
 "country_name": "El Salvador",
 "guessed": true,
 "guide": {
@@ -1201,7 +1206,7 @@
 }
 },
 "el-sunzal": {
-"checked_at": "2026-11-23T09:45:41+00:00",
+"checked_at": "2026-11-30T09:49:18+00:00",
 "country_name": "El Salvador",
 "guessed": false,
 "guide": {
@@ -1269,14 +1274,6 @@
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Sunset_Park_en_El_Salvador.jpg/330px-Sunset_Park_en_El_Salvador.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Sunset Park, La Libertad",
 "url": "https://en.wikipedia.org/wiki/Sunset_Park,_La_Libertad"
-},
-{
-"desc": "Municipality in La Libertad Department, El Salvador",
-"km": 0.7,
-"summary": "Coastal La Libertad (Spanish: La Libertad Costa) is a municipality occupying the entire Pacific littoral of La Libertad Department in central El Salvador.",
-"thumb": null,
-"title": "Coastal La Libertad",
-"url": "https://en.wikipedia.org/wiki/Coastal_La_Libertad"
 }
 ],
 "region": null,
@@ -1311,7 +1308,7 @@
 }
 },
 "hudayriat": {
-"checked_at": "2026-11-23T09:45:43+00:00",
+"checked_at": "2026-11-30T09:49:20+00:00",
 "country_name": "United Arab Emirates",
 "guessed": false,
 "guide": {
@@ -1321,7 +1318,7 @@
 "Swimming at the public beaches of 1 Abu Dhabi Beach and 2 Corniche beach.",
 "Private beaches: Nearly all hotels and private clubs in Abu Dhabi offer swimming facilities, usually in the form of private beaches. You can pay for a day's use, or for a year's. Another, notably cheaper, option is The club, an organization geared towards expatriates.",
 "Lessons. Some hotels also offer dance lessons, aerobics classes, and other physical entertainment.",
-"Cricket: Zayed Cricket Stadium, capacity 20,000, is in Khalifa City east of the centre.",
+"Cricket: Zayed Cricket Stadium , capacity 20,000, is in Khalifa City east of the centre.",
 "Desert safari. Trips are a tourist but fun experience. They must be booked ahead, but can often be booked as late as the day before, most hotel receptionists can arrange this for you. Trips start late afternoon and end at night. You will be collected from your hotel and driven to the desert in a 4x4 vehicle.",
 "Shopping. The official sport of the Emirates, and Abu Dhabi offers plenty of opportunity in this area.",
 "Helicopter Tour, abudhabirentals@gmail.com. Board a 6-seater Eurocopter EC130 B4 and Discover Abu Dhabi from a birds' eye view with Falcon Aviation Services. Tours operate daily from 9AM to 5PM the Marina Mall Terminal. Reservations recommended (tours can be booked on an individual or private basis).",
@@ -1629,7 +1626,7 @@
 }
 },
 "jinzun": {
-"checked_at": "2026-11-23T09:45:44+00:00",
+"checked_at": "2026-11-30T09:49:21+00:00",
 "country_name": "Taiwan",
 "guessed": false,
 "guide": {
@@ -1805,7 +1802,7 @@
 }
 },
 "margaret-river": {
-"checked_at": "2026-11-23T09:45:46+00:00",
+"checked_at": "2026-11-30T09:49:23+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -2004,7 +2001,7 @@
 "town": null
 },
 "nazare": {
-"checked_at": "2026-11-23T09:45:47+00:00",
+"checked_at": "2026-11-30T09:49:24+00:00",
 "country_name": "Portugal",
 "guessed": false,
 "guide": {
@@ -2210,13 +2207,13 @@
 "lat": 39.60111111,
 "lon": -9.07055556,
 "summary": "Nazaré (Portuguese pronunciation: [nɐzɐˈɾɛ] ) is a Portuguese resort town and municipality located in the Oeste region, in the historical province of Estremadura, and in the Leiria District. The municipality has a population of 14,889 in an area of 82.43 km2, while the town itself has around 10,000 inhabitants. Nazaré is one of the most popular seaside resorts in the Silver Coast (Costa de Prata). It is famous for its huge waves and surfing competitions. As of 2026, the record for the tallest wave ever surfed stands at a wave measured at 26.2 m (86 ft) at Nazaré in 2020, ridden by German surfer Sebastian Steudtner. The town of Nazaré consists of three neighbourhoods: Praia (along the beach), Sítio (an old village, on top of a cliff) and Pederneira (another old village, on a hilltop). Praia and Sítio are linked by the Nazaré Funicular, a funicular railway.",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Miradouro_do_Suberco_13.jpg/960px-Miradouro_do_Suberco_13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/La_grande_plage_de_Nazar%C3%A9_-_panoramio_%2820%29.jpg/960px-La_grande_plage_de_Nazar%C3%A9_-_panoramio_%2820%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Nazaré, Portugal",
 "url": "https://en.wikipedia.org/wiki/Nazaré,_Portugal"
 }
 },
 "newcastle": {
-"checked_at": "2026-11-23T09:45:49+00:00",
+"checked_at": "2026-11-30T09:49:28+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -2493,7 +2490,7 @@
 }
 },
 "north-shore-oahu": {
-"checked_at": "2026-11-23T09:45:52+00:00",
+"checked_at": "2026-11-30T09:49:29+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -2681,7 +2678,7 @@
 "desc": "U.S. state",
 "lat": 21.5,
 "lon": -158,
-"summary": "Hawaii ( hə-WY-ee; Hawaiian: Hawaiʻi [həˈʋɐjʔi, həˈwɐjʔi]) is an island state of the United States, in the Pacific Ocean about 2,000 miles (3,200 km) southwest of the U.S. mainland. One of the two non-contiguous U.S. states (along with Alaska), it is the only state in Oceania, the only state that is an archipelago, the only state south of the Tropic of Cancer, one of only two states, along with Florida, with regions that have a tropical climate, and one of the two U.S. states, along with Texas, that were internationally recognized sovereign countries before becoming U.S. states.",
+"summary": "Hawaii ( , hə-WY-ee; Hawaiian: Hawaiʻi [həˈʋɐjʔi, həˈwɐjʔi]) is an island state of the United States, in the Pacific Ocean about 2,000 miles (3,200 km) southwest of the U.S. mainland. One of the two non-contiguous U.S. states (along with Alaska), it is the only state in Oceania, the only state that is an archipelago, the only state south of the Tropic of Cancer, one of only two states, along with Florida, with regions that have a tropical climate, and one of the two U.S. states, along with Texas, that were internationally recognized sovereign countries before becoming U.S. states.",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Hawaii.svg/960px-Flag_of_Hawaii.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Hawaii",
 "url": "https://en.wikipedia.org/wiki/Hawaii"
@@ -2701,13 +2698,13 @@
 "lat": 21.6197,
 "lon": -158.0856,
 "summary": "The North Shore of Oʻahu is a coastal area between Kaʻena Point and Kahuku. Its largest town is Haleʻiwa. This area is best known for its massive waves, attracting big wave surfers from all around the world.",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/North_Shore_Hawaii_filmed_with_a_drone.webm/960px--North_Shore_Hawaii_filmed_with_a_drone.webm.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/North_Shore_Hawaii_filmed_with_a_drone.webm/960px-North_Shore_Hawaii_filmed_with_a_drone.webm.jpg",
 "title": "North Shore (Oʻahu)",
 "url": "https://en.wikipedia.org/wiki/North_Shore_(Oʻahu)"
 }
 },
 "punta-roca-sv": {
-"checked_at": "2026-11-23T09:45:52+00:00",
+"checked_at": "2026-11-30T09:49:30+00:00",
 "country_name": "El Salvador",
 "guessed": false,
 "guide": {
@@ -2775,14 +2772,6 @@
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Sunset_Park_en_El_Salvador.jpg/330px-Sunset_Park_en_El_Salvador.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Sunset Park, La Libertad",
 "url": "https://en.wikipedia.org/wiki/Sunset_Park,_La_Libertad"
-},
-{
-"desc": "Municipality in La Libertad Department, El Salvador",
-"km": 0.7,
-"summary": "Coastal La Libertad (Spanish: La Libertad Costa) is a municipality occupying the entire Pacific littoral of La Libertad Department in central El Salvador.",
-"thumb": null,
-"title": "Coastal La Libertad",
-"url": "https://en.wikipedia.org/wiki/Coastal_La_Libertad"
 }
 ],
 "region": null,
@@ -2821,7 +2810,7 @@
 }
 },
 "punta-rocas": {
-"checked_at": "2026-11-23T09:45:55+00:00",
+"checked_at": "2026-11-30T09:49:32+00:00",
 "country_name": "Peru",
 "guessed": false,
 "guide": {
@@ -3036,7 +3025,7 @@
 }
 },
 "raglan": {
-"checked_at": "2026-11-23T09:45:57+00:00",
+"checked_at": "2026-11-30T09:49:33+00:00",
 "country_name": "New Zealand",
 "guessed": false,
 "guide": null,
@@ -3123,7 +3112,7 @@
 "town": null
 },
 "saquarema": {
-"checked_at": "2026-11-23T09:45:58+00:00",
+"checked_at": "2026-11-30T09:49:34+00:00",
 "country_name": "Brazil",
 "guessed": false,
 "guide": {
@@ -3164,7 +3153,7 @@
 "nearby": [],
 "region": null,
 "spot": {
-"desc": "Municipality in Southeast, Brazil",
+"desc": "Municipality in Rio de Janeiro, Brazil",
 "lat": -22.92,
 "lon": -42.51,
 "summary": "Saquarema (Portuguese pronunciation: [sɐkwɐˈɾẽmɐ]) is a municipality located in the Brazilian state of Rio de Janeiro. Its population is 90,583 (2020) and its area is 357 km2. It is located almost 73 km east of Rio de Janeiro. It was known as Brazil's surfing capital. During the mid-19th century, the Conservative Party and its leaders were known as \"Saquarema\" because of their base of support here.",
@@ -3176,7 +3165,7 @@
 "town": null
 },
 "snapper-rocks": {
-"checked_at": "2026-11-23T09:46:00+00:00",
+"checked_at": "2026-11-30T09:49:36+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -3467,7 +3456,7 @@
 }
 },
 "supertubos": {
-"checked_at": "2026-11-23T09:46:01+00:00",
+"checked_at": "2026-11-30T09:49:37+00:00",
 "country_name": "Portugal",
 "guessed": false,
 "guide": {
@@ -3663,7 +3652,7 @@
 }
 },
 "teahupoo": {
-"checked_at": "2026-11-23T09:46:02+00:00",
+"checked_at": "2026-11-30T09:49:38+00:00",
 "country_name": "French Polynesia",
 "guessed": false,
 "guide": {
@@ -3824,7 +3813,7 @@
 "town": null
 },
 "trestles": {
-"checked_at": "2026-11-23T09:46:04+00:00",
+"checked_at": "2026-11-30T09:49:41+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -3888,7 +3877,7 @@
 },
 "lat": 33.432,
 "lon": -117.61,
-"summary": "San Clemente is a city by the beach in Orange County in Southern California. It is called the \"little Spanish village by the sea\" because many of the buildings have a rustic and antique Spanish look to them. People from San Clemente pride themselves on the laid-back and closely knit community traditions that are practiced in this small town. Not only does the culture have a great influence on all the people who live there, but anyone who visits is also sure to experience this feeling as well.",
+"summary": "For the town in the Philippines, see San Clemente (Tarlac). San Clemente is a city by the beach in Orange County in Southern California. It is called the \"little Spanish village by the sea\" because many of the buildings have a rustic and antique Spanish look to them. People from San Clemente pride themselves on the laid-back and closely knit community traditions that are practiced in this small town. Not only does the culture have a great influence on all the people who live there, but anyone who visits is also sure to experience this feeling as well.",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pacific_Surfliner.jpg/960px-Pacific_Surfliner.jpg?utm_source=en.wikivoyage.org&utm_campaign=api&utm_content=thumbnail",
 "title": "San Clemente",
 "url": "https://en.wikivoyage.org/wiki/San_Clemente"
@@ -4056,7 +4045,7 @@
 }
 },
 "waimea-bay": {
-"checked_at": "2026-11-23T09:46:06+00:00",
+"checked_at": "2026-11-30T09:49:42+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -4244,7 +4233,7 @@
 "desc": "U.S. state",
 "lat": 21.5,
 "lon": -158,
-"summary": "Hawaii ( hə-WY-ee; Hawaiian: Hawaiʻi [həˈʋɐjʔi, həˈwɐjʔi]) is an island state of the United States, in the Pacific Ocean about 2,000 miles (3,200 km) southwest of the U.S. mainland. One of the two non-contiguous U.S. states (along with Alaska), it is the only state in Oceania, the only state that is an archipelago, the only state south of the Tropic of Cancer, one of only two states, along with Florida, with regions that have a tropical climate, and one of the two U.S. states, along with Texas, that were internationally recognized sovereign countries before becoming U.S. states.",
+"summary": "Hawaii ( , hə-WY-ee; Hawaiian: Hawaiʻi [həˈʋɐjʔi, həˈwɐjʔi]) is an island state of the United States, in the Pacific Ocean about 2,000 miles (3,200 km) southwest of the U.S. mainland. One of the two non-contiguous U.S. states (along with Alaska), it is the only state in Oceania, the only state that is an archipelago, the only state south of the Tropic of Cancer, one of only two states, along with Florida, with regions that have a tropical climate, and one of the two U.S. states, along with Texas, that were internationally recognized sovereign countries before becoming U.S. states.",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Hawaii.svg/960px-Flag_of_Hawaii.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Hawaii",
 "url": "https://en.wikipedia.org/wiki/Hawaii"
@@ -4264,11 +4253,11 @@
 "lat": 21.6197,
 "lon": -158.0856,
 "summary": "The North Shore of Oʻahu is a coastal area between Kaʻena Point and Kahuku. Its largest town is Haleʻiwa. This area is best known for its massive waves, attracting big wave surfers from all around the world.",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/North_Shore_Hawaii_filmed_with_a_drone.webm/960px--North_Shore_Hawaii_filmed_with_a_drone.webm.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/North_Shore_Hawaii_filmed_with_a_drone.webm/960px-North_Shore_Hawaii_filmed_with_a_drone.webm.jpg",
 "title": "North Shore (Oʻahu)",
 "url": "https://en.wikipedia.org/wiki/North_Shore_(Oʻahu)"
 }
 }
 },
-"updated_at": "2026-11-30T09:45:13+00:00"
+"updated_at": "2026-11-30T09:49:55+00:00"
 }
