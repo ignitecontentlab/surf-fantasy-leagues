@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "base": "2026-11-15",
  "note": "Surf words glossary. Add new words with an 'added' date; words added in the last 60 days show as New. Words added after 'base' count as new; a word added today becomes the word of the day.",
  "words": [
@@ -1082,6 +1082,36 @@
    "d": "In WSL big wave contests, an early heads-up that a big swell may let the event run in the next few days. It can go out up to 72 hours ahead.",
    "cat": "Contest",
    "added": "2026-11-23"
+  },
+  {
+   "w": "Regular season",
+   "d": "The first nine Championship Tour events of the year, surfed by the full field of 36 men and 24 women. Results there decide who moves on to the postseason.",
+   "cat": "Contest",
+   "added": "2026-11-30"
+  },
+  {
+   "w": "Postseason",
+   "d": "The two Championship Tour events after the regular season, open only to the top 24 men and 16 women. They come right before the Pipe Masters finale.",
+   "cat": "Contest",
+   "added": "2026-11-30"
+  },
+  {
+   "w": "Trials",
+   "d": "A short contest held just before a main event where local or invited surfers race for a few open spots in the draw. The Pipe Masters Trials hands out three men's and two women's places.",
+   "cat": "Contest",
+   "added": "2026-11-30"
+  },
+  {
+   "w": "Pre-seeded",
+   "d": "A top-ranked surfer who skips the early rounds and starts deeper in the draw. At the 2026 Pipe Masters the top eight men start in Round 4 and the top eight women in Round 2.",
+   "cat": "Contest",
+   "added": "2026-11-30"
+  },
+  {
+   "w": "Throwaway result",
+   "d": "A low finish that gets dropped from a surfer's season total. On the 2026 tour only the best nine of twelve results count, so three results get thrown away.",
+   "cat": "Contest",
+   "added": "2026-11-30"
   }
  ]
 }
