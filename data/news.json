@@ -1,18 +1,63 @@
 {
-"updated_at": "2026-11-30T21:34:01+00:00",
+"updated_at": "2026-11-30T23:37:44+00:00",
 "sources": {
-"Surfer": 29,
+"Surfer": 28,
 "ISA": 0,
 "Stab": 20,
-"Surfline": 5,
+"Surfline": 3,
 "The Inertia": 29,
-"BeachGrit": 13,
+"BeachGrit": 14,
 "Tracks": 1,
-"World Surf League": 89,
+"World Surf League": "failed: HTTPError",
 "Surfertoday": 7,
 "In the news": 12
 },
 "items": [
+{
+"title": "\"Hang Yourself\": An Australian TV Star's First Nights Behind Bars. Part 2 Of 23",
+"link": "https://beachgrit.com/2026/12/hang-yourself-an-australian-tv-stars-first-nights-behind-bars-part-2-of-23/",
+"source": "BeachGrit",
+"at": "2026-11-30T23:13+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-10.10.21.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWkpwbXRMTWJhSGotU0VmRHNJVVpqbVY3OVNwNC1ieDF3MFNnSVVPR0FoOXlwOUlQVUlvd1pYVndsbGlfWGJoT3RKc3NaVmpyWXpDajVsVVhERHRsMmtES255LVF4ZEt4MnhzRzNJU3NQdzk3RHhfeHBtSkZ1WVZMTE92QUpqWGRqcnVXVG9kdXlRYlQ1OU92S1p2SXg5eFBEQmQwQmNyTEc?oc=5"
+},
+{
+"title": "Dominique Charrier Rode a Monster at Nazaré, Only for an AI Video To Go Viral Instead",
+"link": "https://www.theinertia.com/surf/dominique-charrier-rode-a-monster-at-nazare-only-for-an-ai-video-to-go-viral-instead/",
+"source": "The Inertia",
+"at": "2026-11-30T23:08+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV05FLWZ5OXJESVFBU000VFhmWUVlUndWLWJzVmFXTTVmY1U1VEZlOGJPUjNjS01kY1ZlRW16RWFJTDByVThkRjROQnhaWEZZRW9RQnBxcWRyNzBPU3h0V2NKNkctMTF0Y3g5SjY1NE5rYUFSN0RXbXQyMmNpUl9paDJWSnNxUGFrWmE3WDQyZGg5WDh2TndzYlQ4SG9SLW9yb01GT3JiWDlGbjVxSUxScHRXWGVEbG5J?oc=5"
+},
+{
+"title": "After Breaking His Leg, Morgan Cibilic Is Slated to Compete at Pipeline",
+"link": "https://www.theinertia.com/surf/after-breaking-leg-morgan-cibilic-is-slated-compete-pipeline/",
+"source": "The Inertia",
+"at": "2026-11-30T22:02+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"morgan-cibilic"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUFsaTIyVHFQaDVSY1dZTE5uYTRYZUpqcFVBbUQ4WFBWbjV6WHFjd2RQMHFuckZaMlotLVdYZVlGVDhaT1VpQWIxMkt3NlRXbmlWYjlpaUZDQzFnVHUzVEhGcXJPY3lObVd6QlNfVlRteW5kaWlBZjVPZkJnZmlqdzBYeTg1cHJqWlpHUHNqTEtEdW5jWWpJeg?oc=5"
+},
+{
+"title": "SURFER [The Bar] Returns to Turtle Bay for Nine Nights of Music and Surf Culture",
+"link": "https://www.surfer.com/news/surfer-the-bar-returns-ritz-carlton-turtle-bay-december",
+"source": "Surfer",
+"at": "2026-11-30T21:54+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczNzEx/surfer_the_bar_turtle_bay.png?profile=rss&x=50&y=64",
+"desc": "Running from December 4-12 at the Ritz-Carlton Turtle Bay on the North Shore, this year's lineup is stacked with some incredible talent.",
+"surfers": [],
+"kind": "outlet"
+},
 {
 "title": "Florence Brothers Partake In Thanksgiving Swell Bender (Photos)",
 "link": "https://www.surfer.com/news/florence-brothers-hawaii-thanksgiving-swell-bender-photos",
@@ -48,17 +93,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYndBUXFNb19saTdHQTJXNzNRMTFOeUp0cEUzVGllTFp6OW9tS01ic3FqYzR2VjBOMVluTzZ6ZDNfTkFtcjI1X3RKSXRPb0Y0Y2M3UDNaVlhKZlc3eWJuOGtLc1Y0OUlpTlhYWWhxWUlsdEZJREVaNnpJUHNiLVdQODBKdDlURkswTm12bEd3?oc=5"
-},
-{
-"title": "What’s New In Hawaiʻi This December: Park Reopenings, Whales And Big Wave Season",
-"link": "https://www.forbes.com/sites/willmcgough/2026/11/30/whats-new-in-hawaii-this-december-park-reopenings-whales-and-big-wave-season/",
-"source": "Forbes",
-"at": "2026-11-30T20:06+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1lYc2dUOFdULWRZWklHYzRqX0FfVmYtTWd6VzhuWWFFQWhrZzNpQms3ZTBzSFVsWkZKZ3hnRXgwcDU1UmVva0RwOWh5ZmdMSThtV0VwdC1hQjBya2I3NUtWM1BkUHFGdkM0QmVrMm51RXFUelhOU3JZOExTblBMMHh4NU1ncjNVZ2RTNklndW1QWVo1TnNDMTQ4andBTS1Nem00XzhuQUNTUTk0NzB0UTNuVzh4Y09Ha1N2VldPeDhpcmtPcjdmRw?oc=5"
 },
 {
 "title": "Nikki van Dijk's Women's Surf Retreats Are About More Than Waves (Photos)",
@@ -122,6 +156,17 @@
 "desc": "Chasing swells and border hoping gets more complicated depending on where you're from and where you're going.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "What’s New In Hawaiʻi This December: Park Reopenings, Whales And Big Wave Season",
+"link": "https://www.forbes.com/sites/willmcgough/2026/11/30/whats-new-in-hawaii-this-december-park-reopenings-whales-and-big-wave-season/",
+"source": "Forbes",
+"at": "2026-11-30T18:52+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1lYc2dUOFdULWRZWklHYzRqX0FfVmYtTWd6VzhuWWFFQWhrZzNpQms3ZTBzSFVsWkZKZ3hnRXgwcDU1UmVva0RwOWh5ZmdMSThtV0VwdC1hQjBya2I3NUtWM1BkUHFGdkM0QmVrMm51RXFUelhOU3JZOExTblBMMHh4NU1ncjNVZ2RTNklndW1QWVo1TnNDMTQ4andBTS1Nem00XzhuQUNTUTk0NzB0UTNuVzh4Y09Ha1N2VldPeDhpcmtPcjdmRw?oc=5"
 },
 {
 "title": "U.S. Auctions 31.5 Million Acres of Pacific Seafloor for 19 Cents an Acre",
@@ -197,17 +242,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Yk5menZRaHY1bEtwQzhveHotYUExSHNGanFERWJ3dHBCNUkwZndYNG9FcWlEai1PZXRDOExBVXBPWFFiWHZJejNfNHVhMmNENE11TFBXa2RoMGhKQ3NQTUliSElLdmstNlVkOEdNV0F5bHRSLV83Z0F3?oc=5"
-},
-{
-"title": "Rogue Waves Sweep Beachgoers Into Water in Oregon and California",
-"link": "https://www.suaralandak.co.id/en/rogue-waves-oregon-california",
-"source": "www.suaralandak.co.id",
-"at": "2026-11-30T10:04+00:00",
-"img": "https://cdn.suaralandak.co.id/media/images/2026/11/X5lOMmnkjw.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01SzRWMENUQ0JIYmRQNmZmbXJaZ1AwOHFLQTZoNHYxYllibVZBQlFpX1p2VU1jTFF6YUFMeTNtZFdSbmM5NGtFLUZfSmV0TkNfY192X0xOWVp2RzJuZHFsblZVWFRfSHlTa0U5dlBtNA?oc=5"
 },
 {
 "title": "Rogue Wave at La Jolla Cove Injures Jane on Thanksgiving Morning",
@@ -301,17 +335,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmc5NWNMVS1xSEZ4ZnRFUFJacm9DOGZTQUdsOGFfSkpKbENTcVlINmtUVlNCZlY2TnlDZVUyUnhvb0NxX19MLVVZM1d2R1J4OXh6WDg3Q19XM2NRTEFaM0tZV2c2WEdrQW5pZ29HYWE0NGYxY2J4UHlueTNKaWpqZ1NwTV9RakZTQ2w5aFB1YmhFb01ZNkljSWNDZmdCWE5jZGc?oc=5"
 },
 {
-"title": "After 40 Years of creating champions, surf coach launches free app",
-"link": "https://www.manningrivertimes.com.au/story/9391300/surf-coach-martin-dunn-launches-the-free-surf-reader-app/",
-"source": "Manning River Times",
-"at": "2026-11-29T23:04+00:00",
-"img": "https://www.manningrivertimes.com.au/images/transform/v1/crop/frm/124646596/b64e15eb-5557-4b93-b9a3-a9e27b90e74c.jpeg/r0_21_320_189_w1200_h630_fmax.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHhaMUhtN0Nhc0dJMEZENGRiby1LU3AtMmhlM3ZaSnVkWU93NXo2S3Q4Q3Y0ZmxxWFIzSGhQMWQzZVRBMU5kTC1HcnotS2JwM09aeTlzQVMwbHc5SVBKdnhyQnpMMlA4WXhyX2QtMWdnc0FfTDJubEFBU2kwUjRyQ3d2UkJhVXl5RVV5ZHFMektvUHlxaEFfTUFrT3dFWl9wdTZ5YlN6b0lyNzZD?oc=5"
-},
-{
 "title": "Surf Stats: How Pedro Mattos Is Bringing Data to Pro Surfing",
 "link": "https://tracksmag.com.au/the-surf-stats-how-pedro-mattos-is-bringing-data-to-pro-surfing",
 "source": "Tracks Magazine",
@@ -354,17 +377,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXZIdEpnTmVVQlFUWHJwTXZodWVhYzd5WFdiX1FyaWY1Snd1Z1lDNE1LRFlSdzhDYXhKTXpQc3RQc1pCWWkwRTYxQ3V3V0lLMy11Z3phQWpFOU1BcVBHWERPN0ZJdlN4bUp4WS15bjYxd0J0cXQ0cnhCaXpsZGpveHVWRUZvZmhMTy04blR0dndlMnF3QU1maEtFR3NRWk9iNUdmZmItSE04VVlSdzlBRWd4eDJRSktucDMwaWpwcE53UQ?oc=5"
-},
-{
-"title": "Highlights: Surf City El Salvador World Junior Championships 2026 - Finals Day",
-"link": "https://www.worldsurfleague.com/posts/563612/highlights-surf-city-el-salvador-world-junior-championships-2026-finals-day?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-29T19:47+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/25429305ee3738882e2c93ad06e89fe8.png?&x=1280&y=720&icq=74&sig=566763861fd2ce446c5918b4b01d578c",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV1lncEpZZXpBMjIyWW9XVnZCbzFrY2stdDI1dVNqMUdFQlVmLXctUEJDQWZEbElOVk56Y0RzdWtXcTRRRGl5S3NEa1lIOXNYWml1N3hCbUlXVUw5MG8xNWIzcnp0TnRYTVJVOFB4S1ZET1UwT0hmR3N5R0FNT2lsM0xZYnJmTXE5cUtWN09RUllDd1ViX055bDBPWWJTdU0wMFdRMUNUbW5zUkg1ZzZ5SE5xX0JrVGh1RS1BaDdFdWdYQU40VDV2ckNidm5WMFQ4NW5HZw?oc=5"
 },
 {
 "title": "Surf music historian recounts early surfer reaction to Beach Boys in wake of Mike Love’s death at 85",
@@ -410,28 +422,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wWEF3WDd1ZzgwYVN4ZUw3WURhU0F2MGplYlFJWVNjdHJNVDVfT1VWZ00tTXFkdHNEUEdvYndmeTU3OVFBRElEUHl4aGk1ckprUXlUMnBDeHR1Z2J6WHlSOXRpRWxlXzB2QlgtT3JQbGdicnZuc1lNam5B?oc=5"
 },
 {
-"title": "Lopez, Cassity make history at Surf City El Salvador World Junior Championships I Finals Day Post Show",
-"link": "https://www.worldsurfleague.com/posts/563609/lopez-cassity-victorious-at-surf-city-el-salvador-world-junior-championships-i-finals-day-post-show-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-29T19:11+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/01cb49af9c80a88692c0509c84319cbc.png?&x=1280&y=720&icq=74&sig=5c68e9ffad76a43e18da46327f0f9fb0",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSjJ4akRsYlpLOHVwak95dmhJMWI1ZHY4NFBMVE54Rk9CWDBRUzBlOVFNY2luVDlqUTAxdE93ejRRX3JkRVFTa1liWFlWbWhuMjhnTHV4ME9BWXg1aXdGOTQxQktpRG9GdGNBc2hSVjdnc3BTRWhJdi0tMjdCYmJUZktlY01telA5QXFpYjZ1NnRjazRnSUFCT21OSnA4Z2U5aUtubHJ4cjdlMlJZeFplRzdsTlI3d1RQeGwwUkdUenNiNTZrMkJZWVBfVmlqcTZ0WUJydGZuVWlIQ21vQWMyR3g0RWNOMURKMWZpWmZJSUFyeEtHNElROHV1c1BNVXlKR3lHMlh5ZTIyYUpuS0tBWU9GeXd2WVpJZG1ua1hn?oc=5"
-},
-{
-"title": "Final: Lucas Cassity brings Mexico it's first-ever World Junior Title in El Salvador",
-"link": "https://www.worldsurfleague.com/posts/563608/lucas-cassity-brings-mexico-its-first-ever-wsl-surf-city-el-salvador-world-junior-championships?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-29T19:05+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/09452f3811a76cabd51de5b9f8876da7.jpg?&x=1280&y=720&cx=1315&cy=102&cw=4522&ch=2544&icq=74&sig=38498562488400c509b2399bd2bb2e56",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTmxibjVuZklFa3ZrSG9TVy1maE1JQWRmMkVIVU9PdmR3YW01VXhzUUtta2hxbFdnMU5DVTFmamEzcU5WY2V6WXFrU1FZZ21WOHdiWkhROHZtLUx2dHo2V3BsZkkySlg2X0JhZ293dUtSSURmREdhREdmTmI2ejZlVUZZNU50NjdDNFotTDFsNEFNVkdMc3FySWpQakpNUUdVNUdvMzNMVXg1bWZySnVyQVk0ak8ycVJmT3JpM29mVEgyZEUwWTVlWFYyWGF3dUdFOG5UcDZmZ3lRbGhsMnNPLVFaamhNRURTN2lsbWwxUQ?oc=5"
-},
-{
 "title": "Local photographers capture Surf Coast life for annual calendar",
 "link": "https://timesnewsgroup.com.au/surfcoasttimes/news/local-photographers-capture-surf-coast-life-for-annual-calendar/",
 "source": "Times News Group",
@@ -443,30 +433,6 @@
 "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNFQ5LTI3WWZnbXQ0Wk9XREpDVEoycDlXS21Sb2U0SDNIV01neGpZTU5Lbk9vbnVsR090UE5Zcm9IVXRHcXpVTW9lTXZMRFFaMnRyWi1OV3JBelBYaGdyUFREazJfejVCazVyLS0zYm1UaEVLYzJXLWZiLWpQYzhVLXN0akhueFRKZy1MSGwzSEk3YkZMdVNLbWk1M185RV9BWDBlOXozTk51c3JYTU5JblNEUDI?oc=5"
 },
 {
-"title": "Final: Alana Lopez claims the Title in maiden World Junior Championships appearance at La Bocana",
-"link": "https://www.worldsurfleague.com/posts/563604/alana-lopez-claims-the-title-in-maiden-surf-city-el-salvador-world-junior-chamionships-appearance?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-29T17:20+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/914e1882489ad39d14d39ed379bdbae3.jpg?&x=1280&y=720&cx=0&cy=112&cw=6000&ch=3377&icq=74&sig=7122d9308617cae9b9d6ac0e2cd2a983",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMFBSanpVTFltYVBOVTdRSlRfNXZkekdSRFVPeWJ1SEItTHRTajl6LV9fMjh3VmNaVy14TWRoai1yaGx1Vm1SUWlISEwxSjhNMVgyT25QSjlULVlTejhTSmNELVFjNFRiSTJmU21EbXRaVUZvN0g4Q2pTT2JMNmhLcDFvamltdWFyTHVvVUpOSHAwTkFEMnFFZXptcnRfUXRKbGd2SlhCMDg4V0dZXzZVNkt3ZnZ0dXNWVDBkcGZ3MjhsNl9OTm9YVnZPS3o0ZHVrM2E3RTd6SmM5OUVTeGVzTlhuMktUOFJmUEFnQ3ZTUVhNZw?oc=5"
-},
-{
-"title": "Taj Lindblad is ready to rekindle SLO CAL Open Morro Bay success",
-"link": "https://www.worldsurfleague.com/posts/563509/taj-lindblad-is-ready-to-rekindle-slo-cal-open-morro-bay-success",
-"source": "World Surf League",
-"at": "2026-11-29T12:22+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/467827c1249224a8f8c9bedb1dbb29bd.jpg?&x=1280&y=720&icq=74&sig=36ab7331c590bccaab2ddcc5ca6cb0a2",
-"desc": "",
-"surfers": [
-"taj-lindblad"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVcxa3I5alBxNWhSc3lDY3JWMl9sWXA0SXRXQ21MejVUMlhYdkFUZjFMZHM2Ry1WTGstcHZWeEUyS0tSZkI3TG9rbk5scVJaX0JlTnJBMU1DZldkVXNVMnJLZXh0U2F5Y1FKYk94NmVfZTZHRzZ0M0JzWHkxbFhLQmxiX2pPMDV4VFUxNnFLMi0xd1hJek1pRDZGWGZsazhKTlZfR21WWTJoM1hkSlE?oc=5"
-},
-{
 "title": "Readers respond to 'exciting' proposal for new surf centre at lagoon site",
 "link": "https://www.theargus.co.uk/news/26765728.readers-react-plans-surf-centre-hove-lagoon/",
 "source": "The Argus",
@@ -476,61 +442,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcm52LU85NVVZYl9WX3NMRDFxWGpXelRIMW95SHJZc3k0dmpFRUZOX1lvTU9Del81dTV5bUxsRURHYmljVkNCQjhGMHZnT2dtMjBLYjFXdGk5UjRaSk1rOVVhWU1XaThVX1RKc3dsWUFsVDB0SW8zaTZvZ2dRc0M3a3lDM2kxd1JWOXNkR25R?oc=5"
-},
-{
-"title": "WSL World Junior Championships - Men's Round of 16 heat 5 - Condensed",
-"link": "https://www.worldsurfleague.com/posts/563519/wsl-world-junior-championships-mens-round-of-16-heat-5-condensed",
-"source": "World Surf League",
-"at": "2026-11-29T04:56+00:00",
-"img": "https://img.youtube.com/vi/eef1ab4d-66e3-4cd1-bf69-717adb552e04/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjBudHFIV2NXNWRVamlsSnp6OHBuckNKVjJjVmJCeF91WkxJVG84WVJiNWRMWjBHN0RpcjFaXzFIMmltRTJnQ05MQjRiRlZybTNFS1NfTkEzd0Vta1NOYThmWkZrWGVzdTVIZ05EZkkxNF9URTdFeVhKUDF5bkoyN0VhQUkzOEVoZkpaNFd0NGpzejdLWXJvSkUzbFFkOFBMRHBGQ21vaHR2RDhTSWc?oc=5"
-},
-{
-"title": "WSL World Junior Championships - Women's Round of 16 heat 4 - Full Heat Replay",
-"link": "https://www.worldsurfleague.com/posts/563542/wsl-world-junior-championships-womens-round-of-16-heat-4-full-heat-replay",
-"source": "World Surf League",
-"at": "2026-11-29T04:56+00:00",
-"img": "https://img.youtube.com/vi/6b9fa8da-9fb1-41a0-a52e-8894954243de/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjV1T1Z4Wk5rUXlYNGlSVFB4bXpURnhza2g4THV2TldpR2xpSGNvWTlCaUd2LWR1Q3NqemNQRlB3aDZYUzkxM1ZDeXBWNTZaS2VVNjl4LVlSTDFvY0JOWUVRNGRCS1U4VXVTZkhtNHpPZEsyVENIajZ0RlV2Mzc3eHY0Qjc3bnV2X1NrOGN5WlpGYmU5c1lKcHVzSU8wdFBQSFlac2tGb0tsN29mWGdQTlUtcWZ0b1JnbHc?oc=5"
-},
-{
-"title": "WSL World Junior Championships - Women's Round of 16 heat 2 - Condensed",
-"link": "https://www.worldsurfleague.com/posts/563534/wsl-world-junior-championships-womens-round-of-16-heat-2-condensed",
-"source": "World Surf League",
-"at": "2026-11-29T04:54+00:00",
-"img": "https://img.youtube.com/vi/6292bda1-0696-4c1d-99e7-27135c2c413d/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFV2eFRQLVZNTzdacFYyN2Y4TEo0dG0xT2ZMMTZHLVpWQ2c2QUNMNGtRRlNJaU8wRkVtWHdWTE53bUlLSVZmVFpYZEhrOVFQZzliUWg0eUhPczI3MUQ4ck95MzVTOGFnR2NzWk11aUY0MW9UX1VVd1o4S3R3MmZVd21JR1hQdlBFd1dFSnpVcDVobVdETnVvV3JCV1Ruay03UTdrR1liZThtTkMxRl9sMw?oc=5"
-},
-{
-"title": "WSL World Junior Championships - Men's Round of 16 heat 2 - Full Heat Replay",
-"link": "https://www.worldsurfleague.com/posts/563512/wsl-world-junior-championships-mens-round-of-16-heat-2-full-heat-replay",
-"source": "World Surf League",
-"at": "2026-11-29T04:54+00:00",
-"img": "https://img.youtube.com/vi/be274596-9184-455b-af25-804d0ca40784/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWE5TDZpQkF5UDVONFJOeEdnd05KMEVvOHVUeE42NHBsd2FIN3ljWXVRdWZ0OEJOZE5GZndoUU9nVkhPc0NnbVIwNHJzN2IyZk1sYVEyLU12RW44ZmJZeXlpbnV3VEZiS0lfbHJNRjR2SlBFM0xtRm1rX0hPcTNRVHRaQmRYTjlWd01WUDg1U1Rfb0pLUnl4aWVxUWNJM1JGa25Qd2kwbDhGLTRIenVSOS1iTkNuOW8?oc=5"
-},
-{
-"title": "Surf Life Saving issues warning after 15 people rescued within 24 hours",
-"link": "https://www.rnz.co.nz/news/community/2868049/surf-life-saving-issues-warning-after-15-people-rescued-within-24-hours",
-"source": "RNZ",
-"at": "2026-11-29T04:06+00:00",
-"img": "https://media.rnztools.nz/rnz/image/upload/s--PGep9gbv--/t_tohu-badge-facebook/f_auto/q_auto/4JEFZOP_Coastguard_jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFFzQVpWVEFFa210eThKMHAza1hTbWVwRHRNSjd4RWh6LXZPNjNHTUhnLXM0cm01UXhjWlpaLS1kbV9YcHg1alo1S0RQbUdCWDhzbXdKcVp6UzUwMkN5cUd0MmgyWlY5bEIyQ3ZJQW5WeWhibHdvWWN5NGd5Tmw5NGZ3OXdoZ1Y2eHY0R1g1bW5ScERLcW5VdEpGYlhETGZGNVMxRDM5NWw1YktqdHcycy16Q0dxTlE?oc=5"
 },
 {
 "title": "5.0 Earthquake Rattles Los Angeles Lineup as Surfers Feels the 'Whole Ocean Literally Shaking' (Video)",
@@ -617,120 +528,6 @@
 "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93U2ZfRW0zcFUwRF9DQnVsVmttZnYzUUlXVzBVRVV6UjlhTG9FZU81YThKc1NtYnRHXzNvd2FxNWZDbTNlaXFFNGc3elZBRjNRcEFhQnFIcUs3TTFfdXZVU0dJa3pDRGxVQVJZVElDRFlwb3Z1UXlYbEpCbw?oc=5"
 },
 {
-"title": "Highlights: Surf City El Salvador World Junior Championships 2026 - Day 4",
-"link": "https://www.worldsurfleague.com/posts/563592/highlights-surf-city-el-salvador-world-junior-championships-2026-day-4",
-"source": "World Surf League",
-"at": "2026-11-28T18:35+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/acf6c67054d89bb385a0b092eb247649.jpg?&x=1280&y=720&icq=74&sig=f5c0c4ec1108053c55b422ddccddb6b5",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmVOWUVzcTFmSHVENUJKVzVqaTRtWnFlSUlJTjQxOWlDOEswRWd5ckk0Q3pYMUdkUG5DUGlUdzRzUmN6dXNjbnFBQl9QZTc0aFRCYkMybnpTVk82ODdacFkzdUs4TlE1VFRkb3IxVUpLeG5yNlgtbGpKbzJiX0twcUk5RkVCaXNObFhKdldJc2hqd0FKZUhDRWlGdmd5Yy1qU0NBaTZRRUhSNXFaQlpiSVJlUkd3UQ?oc=5"
-},
-{
-"title": "Quarterfinals: Anuar Chiah ignites the scale to close down Quarterfinal action in El Salvador",
-"link": "https://www.worldsurfleague.com/posts/563588/anuar-chiah-ignites-the-scale-to-close-down-quarterfinal-action-surf-city-el-salvador-world-junior-championships?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-28T18:24+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/695260a06ecd7c8c88343b67cf0f5648.jpg?&x=1280&y=720&icq=74&sig=c5f9ce9f022cf9c569423f42881ba2ab",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQck9OYzJ2bUk2Vk43TS1DWEYyQmlVUFlObGlxQUVzQUtLNnVRTTJNbFhTZlFaODI2R01DckVjRTR4ZVNhWThaSURIcTRTaEZ1QlVYdmVBM3hCT2xHOFpzTzMzc29aUkJ2RzhTRzRyYnFTNDc0VThrWjlBaktLWFdwRWVlMXdrWkZlZmJ3VVBhZ1ZCQV8wNlFJamFRbDlzdUJLVDN1NlVtWEZVWGxJQkVYeXpkbkNfT29uMXJDX1pQc01uZHRNOWNfUGhiUnduWWQ5YXZBSDlZa0tsWFp0dzFSN1l3SEs0dWp5OExHRmVWOWdtNjIyUDBqeG9ZME0xRkdndnp0bXNn?oc=5"
-},
-{
-"title": "Finals Day or bust, World Junior Champions ready to be crowned at La Bocana I Day 4 Post Show",
-"link": "https://www.worldsurfleague.com/posts/563589/finals-day-or-bust-world-junior-champions-ready-to-be-crowned-at-la-bocana-i-day-4-post-show-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-28T18:02+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/5660550d62148fe03087574331e69f0a.jpg?&x=1280&y=720&icq=74&sig=1888c16fdfb853e86e05495a72c989ae",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZVNxWUZiU2pOWDBDcGE3aEFKTVl6SHVlei1NM2QyM24zYUFMcUx2NXc1Q04wZlpHNVp4NGlJZ2FhbnI3cENnenNYb2l6Z3d2OHkyNk9tcWUzb0xrVmZFOEdjXzlldnYxUFYyOTliMjBWTWdsd1BIR0NmZ2h1aTIyN2o1dDJCR2FkVXAzTFZOUTJobElMSDlPQWZQOEVjd0hXTFNPbGliNDU3S0xoVV9ndkQyMFlYWnJzUlExOVZEb1h4WFd5dVNyczExY21nTFZLdUVuTmlMNWE2d0pzbTdMSWhzQVBqVGZkU0ZTOGh0MDZ1TGc4SGNmMXZNN3NsQ1RiNTd6dl9qbktSM3pmVml5X2tFUGM?oc=5"
-},
-{
-"title": "WSL World Junior Championships - Men's Quarterfinals heat 2 - Full Heat Replay",
-"link": "https://www.worldsurfleague.com/posts/563581/wsl-world-junior-championships-mens-quarterfinals-heat-2-full-heat-replay?jointEventId=524&jointEventName=Surf+City+El+Salvador+World+Junior+Championships&jointEventPage=results",
-"source": "World Surf League",
-"at": "2026-11-28T17:30+00:00",
-"img": "https://img.youtube.com/vi/c07fe07d-a9da-4132-b5a4-92509a311508/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOUjBzaVZLbGVubFp1WTF2UWdCY0FiU0Y2VTMxaUVaTEMzRmhsaklsRHh0cWM5alpVVzQycUdBeHFDcU5kQ1RsMFJZeklkdi1EWFNkcUFMdDhQLWlVWmd5aG80VHVNYThsdGlDbGhDdVZaaE00dzFKakFrTFgxV0FFcXlVOGFaa255blVwdVJGS0dZQ1ZFb1M3bC1BU0pXakw5TlVkVWhFNE1lT2tiS2xETTJjQnY0X0JCUHNNM05BOG5LemowdlI0SFRwTEkyS2U2RDREZ1Z5UUM1LThuVFFmNEd0VUZ4SFVLUGdvMDEtamR3ZUJuTWczRUFyN1FhRF9DMi1MMFRvYmplY2dHek9ITGI1SEgtbjlTcFFNam03YVQzTWYxVkNqLTBRaGxuanJPZGk0NHdHZG94YVUwaHExQThNd24?oc=5"
-},
-{
-"title": "WSL World Junior Championships - Men's Quarterfinals heat 3 - Condensed",
-"link": "https://www.worldsurfleague.com/posts/563583/wsl-world-junior-championships-mens-quarterfinals-heat-3-condensed?jointEventId=524&jointEventName=Surf+City+El+Salvador+World+Junior+Championships&jointEventPage=results",
-"source": "World Surf League",
-"at": "2026-11-28T17:30+00:00",
-"img": "https://img.youtube.com/vi/3503b9e2-de69-4b08-9c4a-55303c43776f/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQdDVzMXBjLWZWNkNLNG03bmxaYnphZkk4Z25adklrc3BSWDZ4ekZTbGxkSkpwOEZvTDNYV1lOMG9kS0hQSFlLZlY5aTZicHdudlFjWm9YaDhBRWUwRERnTEdvblpPdWYydlVRbE9xcU8td29VS1RPeExWS1JPWEZTQzI2RFpTQkRZQnFpQkNsZXR0eTNlUEFyM3RFNGpVT1FSNXRjdzNfak5udTlxdUNMU1JEUVJheEY0WVJGV3g3UFJidWt4VWVRNlRQUGpjUmMtWWtGMC1tWk5RSlFYek16N3RvbzJxSmNkX2hRRmk3WHJDTWJpRUF2c0NTRjlpaldYSG54dWVxYkNxRm5JWUtkSDBiUTFKSlhteFAtVVpuRWx6QUQ0MjhNcXZBQkNtQjBhS25udmVfUWFoV2M?oc=5"
-},
-{
-"title": "Quarterfinals: Hans Odrizola's hammers take him to Semifinals in El Salvador",
-"link": "https://www.worldsurfleague.com/posts/563577/hans-odrizolas-hammers-take-him-to-semifinals-in-el-salvador?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-28T16:44+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/49e7a6115b46a2294b4346713aa459d6.jpg?&x=1280&y=720&cx=409&cy=304&cw=3364&ch=1893&icq=74&sig=013842a337087c59b9f509b345d0f7b8",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVRhOHNOcXJYMjlpYTBNTFBPSEhaZG4zcUdjalpqYk55NFBfWDhtMmY0NDFYSUExMFpMQXFFTEJDSThuZzkyWEp0SWlxR0wxRVEybnhQS0NBMDE5SHBhWmhhS01ZZm9ocjNVQ1RrQ2tjckRUOEJYcGhMRVI3RGk0SS1tcVQxR29QbXlTRURYSWFfMlJ3SUJvelJRMlhVZXhpZ05sMjJRRzhONTF0cllFdXVkTmlnVVZNNHR5U1I2a3U?oc=5"
-},
-{
-"title": "Quarterfinals: Pure brilliance from Bella Kenworthy posts 16.57 heat total at Surf City El Salvador World Junior Championships",
-"link": "https://www.worldsurfleague.com/posts/563571/pure-brilliance-from-bella-kenworthy-posts-1657-heat-total-surf-city-el-salvador-world-junior-championships?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-28T15:45+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/694bb757a62044c0048827b09c5cf1e3.jpg?&x=1280&y=720&icq=74&sig=3b0bea9ccd69c9a6d61414007ee4a7ac",
-"desc": "",
-"surfers": [
-"bella-kenworthy"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQejhNUFE1VlBreUxRWURSalFqTE9qUnNBcTUtMmtZZ3FqZHVfUXVkMEtNbjVsb19fUjRHdlh1ZlU1RzN2NndRRmtlT1pLVUJweS15Y3Vlc2tNdWRHYzFfOVJPRDZSVE45Q1lCczV1WUJJYVQ3OHdjOER1LTU1b1U3bVN6S1Rhakh5N2ZmVFd4QkVlcWF0cXg0Y1lqeU5KdnNJcHdMNS1UZUFkejUya2VlekczV0NHRE5oQkxpV29uajgyMEl2LTBqMmh4VDdkMFBvUklWenE3V0RnVDl6UjRrU3Q0MVNoLURYMi1fT05nWHAtVjJUaVBrOXc0RjdvS00?oc=5"
-},
-{
-"title": "Quarterfinals: Alana Lopez keeps providing late magic, drops a 7.67 for Finals Day showing at La Bocana",
-"link": "https://www.worldsurfleague.com/posts/563564/alana-lopez-keeps-providing-late-magic-surf-city-el-salvador-world-junior-championships?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-28T15:42+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/b0bdec853f63b824d010cfebe49f52f8.jpg?&x=1280&y=720&cx=0&cy=396&cw=4399&ch=2476&icq=74&sig=20863f913349db676f53fe96c098d65e",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbjJreF9FMWFYTEg3dGVLSW5EQXF6Q1ZINDVrU2txNU5ZRFpkcjllMkpVaFRrVjI1X0IzRmNSNVJJZS12Z1BwTjFjVVdSVzhUZDgwYXZjRGJaYWE2alVpODRrb1YyMmZJaTV6Y194Wkc5eVhjX2RVZ2djUXlkd0tfTVNhU05UTlRjcWxrUXlhckRyN1Q2bkdqNEl5eF9mQmRYU3VOWnRTY2wzWUxnMXhrUmMyZW50d2dNbFdOVWU4YXFKUndyWERjcC1GcFk1M1laX19pd1hIUUpldEp4Mk00TndYWUQ?oc=5"
-},
-{
-"title": "Quarterfinals: Catalina Zariquiey's buzzer-beater takes down South America clash in El Salvador",
-"link": "https://www.worldsurfleague.com/posts/563566/catalina-zariquieys-buzzer-takes-down-south-america-clash-in-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-28T15:04+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/367aab449b5db887d9e3efa921459f90.jpg?&x=1280&y=720&cx=485&cy=609&cw=5067&ch=2851&icq=74&sig=17f9406ffbfd8d168082d2a861935ecf",
-"desc": "",
-"surfers": [
-"catalina-zariquiey"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY0RleTN6Sk4wMmYydE9Ld2tJbVZWdGNDcVlOMUhzUFAtd1BYX19Zd1ItelBHQzFLSHhWbllZWG9qV2RRN3BUQUw1ZjVwQWprOXltTklGZFFxMnFyTDM1ems4cm5fNG16NGlTSUt4bk51YmlYSEMxLWVjbGFyZ0JUVXJuM2xvMDQxYUZpc2hNOVp3VG1UazRKenRzVEQ4Z0IzeDVEdW1RVWJ2UG95T0ZGWlIxbTVxZGNVbUxVUTktYlpIWURKMzNXLS1PWVhlZ2RKWkN5blJid0xnT3I2SVBsVXpwZFRFX0VxYUE?oc=5"
-},
-{
-"title": "- World Surf League",
-"link": "https://www.worldsurfleague.com/user/oauth-token",
-"source": "World Surf League",
-"at": "2026-11-28T08:14+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzSzFQT3JvdlZoaUFhUi15NWtOMlJuVzI0ZWNQZ0ptOFNkRTFTN3ZWeGJBRFpyMFphbk5NMjYtTEs2bjROZzY3Rm1jaHFtWlNWV2hVUUNsZzhKTFBX?oc=5"
-},
-{
 "title": "High surf sticks around as king tides subside",
 "link": "https://www.nbcsandiego.com/video/videos/high-surf-sticks-around-as-king-tides-subside/4107114/",
 "source": "NBC 7 San Diego",
@@ -775,17 +572,6 @@
 "gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX016Mm00WUhROURROUo3Y25pcVZkVDJPa3R3RE9FMlpfYUFSZTVWUWs5MnZVM2NwajNSMnFyNnlLZ0FXYjdmTTdnM0dUZ1FqZ05ubF94UEhmVVFqbWtZWXEtYkVZVUc5ZEFOM3VyaHJXbUg5TVY4QmR0dzMwb09FTkRMV0t0U1NLai1jcDVMN2gteHJVaWFJY21nREZPYklLU2pPbTlOVUNETlhjTEU3TUJncmZfWEo0cWNaUTBIQXJvdVVtbG1heTM5Ulg2eHZtZTdUSFpNNjhBczlRMl84Ug?oc=5"
 },
 {
-"title": "The SURFER Guide to Black Friday Deals and Holiday Gifts",
-"link": "https://www.surfer.com/gear/best-new-surf-gear",
-"source": "SURFER Magazine",
-"at": "2026-11-28T00:38+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5peFM2VUFFLXg5bDRCMlZYMmxweGxTa2RjYTBzTjhXbzBLdTZ5TjBXekdqMGdfN3Z4QzZ6X1d0dlNLLWpXeV9ranJBZWw4YnA2eTNSbXk5YTZVdw?oc=5"
-},
-{
 "title": "King Tide, high surf batter Ocean Beach Pier, leaving railing damaged",
 "link": "https://fox5sandiego.com/news/local-news/san-diego/ocean-beach-pier-damaged/",
 "source": "FOX 5 San Diego & KUSI News",
@@ -795,39 +581,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjExYktIZW1laDNTNnZmeTNKTlBoNFhJd2RLeW5lX0NCQjBfb1pQd0w1aDJlQXV1WVEzWWt6dGNSVGg0MUFoeGxfYzFVUmgybUlOOWg2bVlSV0VuaFFSWGZRZW43b0pINFFWTWJkWGQySkQwNWYyWE5kQmlkcnZ6N2p30gGHAUFVX3lxTE9BQkxodUtTTS14OTRNWkxpVU5Cc004bmNSeWtWVkNfYVYwN1AzQVE5aXl0cGhUcko3b3B5MkdwSTlXSlpGQzZJWC1mVXVySHh2SDR2dUx1WkJNdnotVFdUT3pXOTdlS1lnWU1MNDJDZEJDRU9zckxLbzYwTGtqSktjamFJTlJNTQ?oc=5"
-},
-{
-"title": "World-class bouts create upheavals and defining showings to lock Quarterfinal draws I Day 3 Post Show",
-"link": "https://www.worldsurfleague.com/posts/563556/world-class-bouts-create-upheavals-defining-showings-to-lock-quarterfinal-draws-i-day-3-post-show-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-27T22:11+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/577a14b23f9ef92620e324d04e981b89.png?&x=1280&y=720&icq=74&sig=c78caa170056dd1dad19cab5f3c166f7",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQY19vV3FSamxCRWRHSVVYMm0wekVMUWdxcWhtSnh2WVRNcGdNczdrcWNhbVRaNjZ4VDZDUXFYOFNaTWNrcmpud2t4d1ZSbDdtdVQ2OXVyTTFaZ05FT054Yk9ndG5XY0RmVnA2Sm5ZR0lZMWtFdHpuWUhaQTQ4bUI1NXZrendma2dsdXFmQkEwaVlmeEROVDRGd0d3ZkphVTVmUmlwbm9aZ21wYWEzWE1QOHR5blpCNktidHktUzJRS3lyR0Rrb1dxYXk4NUhTOERzUWdNNHk2U3ZJaWVmQ09aNDUxWWxJSXdOdXpWMGE0ZnhKZ2k2cHZkMTVkak5lcWxzOEZrOFdDLThaWUU1RVNZeXdFaWZCWDYtRmRZ?oc=5"
-},
-{
-"title": "Round of 16: Lucy Darragh delivers for the Aussies to shut down Round of 16 action",
-"link": "https://www.worldsurfleague.com/posts/563552/lucy-darragh-delivers-for-the-aussies-surf-city-world-junior-championships?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-27T22:03+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/10c519fb0641607e78bbe3f3b01096c1.jpg?&x=1280&y=720&cx=2432&cy=1097&cw=3342&ch=1878&icq=74&sig=2595b9f3a7124540ea5bfda83034e0b3",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTUlIOXBPNzdTS1Q2R3I0VFZmelJORERhRXhhdWlhUTBTMk9OaWlJZkpLbF9jOWZ6S01tVk82MU9TUkVMbVh2YjNsUlBNbnlzZnRhNXpQLU9GYkNJTUhDZGhoSlY3RDFJN3pwQWYwMkl5bldCczdSd3lkWTcxMHpkV3FWMzN3MnNMXzQ0RUo3SE1zWkJqbjdzTXhVejVQeGNjeGpJdXlyaXEtaWFubVI3TEFDbG1STzlLeU1FTkdWYzVJVFBlNWpKR0dXSC1kenUwaWRn?oc=5"
-},
-{
-"title": "No coach, no funding: Israeli surfers pay their own way to World Surfing Games",
-"link": "https://www.haaretz.com/israel-news/2026-11-27/ty-article-magazine/.premium/no-coach-no-funding-israeli-surfers-pay-their-own-way-to-world-surfing-games/000001a2-12d1-ddec-a7e6-f3fb6b6c0000",
-"source": "Haaretz",
-"at": "2026-11-27T21:44+00:00",
-"img": "https://img.haarets.co.il/bs/000001a2-12d1-ddec-a7e6-f3fb6b6c0000/18/62/a542a7634ad48de302670ea40aa3/67508480.JPG?precrop=3000,1743,x0,y59&width=1200&height=630&cmsprod",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOczVTOEdhTDlobHdrUi1KTmtKbm5pUXIxM1lEN3ZJRDNoMVFUYVB4TXlMbjdnR0U5V050aUxIbmtndE1tS3otQ2FHTENGd3Q5VG5mZ3NvelA2N2t2bWxReV9pVHh1am11R2FQYjNMRVVGSG91MDZKYUNDLUlDMG5tSnJDUHRsV25QMkVCRUFicDMwTDJBOGdPZENPSnhDRHU4RGdSODVUZEJWMlFaVnhUcUhiY2ZPc0xiaXhBSGFJSzZXdGNXelppdFoyM3BTX1oxNW9hQ1NORmVRRjRBLW94U1NWZjZDOWFNdDJyb3dUUjAtSXlNcDNTX21nTG5PcTBRMVozR244cDZ2OHV3cHM1QmRaeG5TRE9Y?oc=5"
 },
 {
 "title": "Shark Glides Through San Francisco Marsh Beneath Golden Gate During Historic King Tides (Video)",
@@ -873,17 +626,6 @@
 "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1QtdU93VS14cjktcmdqWl83U3N2cEQ0dkJ1ekhEbGhHWGhqajRITVZYUVA2WWxzTl9rRmR1Ym42QllKVy1vSTNfRGJwUjZBTm5CdjZWc0Z2aXJWUzdHakIxYVc1SVdmbXVtQXBFcWlySmUxVTFndlg4Vk9BeUlwdkt0VQ?oc=5"
 },
 {
-"title": "Round of 16: Alana Lopez's surging form takes her to World Junior Championships Quarterfinals at La Bocana",
-"link": "https://www.worldsurfleague.com/posts/563537/alana-lopezs-surfing-form-takes-her-to-surf-city-el-salvador-world-junior-championships-quarterfinals?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-27T19:22+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/36eab9e1e6b7f6501bdc1b29e6bc1279.jpg?&x=1280&y=720&cx=0&cy=600&cw=6000&ch=3377&icq=74&sig=ef5e9782b7ff21e9b3532fbdd7d1a929",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ1RzTjVTWDdVZ01RNmpBdVE0emQwckRxaklwVXNtNVI4dGstaEJJbDdtTDVxWU1LZ2xibld3Skg1SlNKak1OSTZCQ29TQUdXTUlzV19sYlRFb0FHN1N3dlpkSlZKV3c5WG94SUF6di1QX2RXa29GNkRWd2lpUW93dDJac0ZvdEY5WlBGQnFNMU1YSWg5OW1HZ21EV3R4Zmp5WXg1MEtreXdPemMyR3psX0pYLTI2YW0wYjhjUFJOR0U3UDFvT0hMREtINk5uWjNRRmpZbWRtbnBQN1lGSzVFeU01VjNfWVNkOVN2Ri1PdFRMcFM2SXlV?oc=5"
-},
-{
 "title": "Aerial Footage Shows Pacifica Pier Implode as 30-Foot El Niño Waves Smash California Coast (Video)",
 "link": "https://www.surfer.com/news/pacifica-pier-collapse-aerial-video",
 "source": "Surfer",
@@ -914,17 +656,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDU2VTFiM1l4S1dNUXNndnZOdlhzV0ZSVDVaM0pLeXpDS1kxRl9nYVlRdU53aWFuWjZPNlFoZW9TSDd5X1Awc1ZLaGlxWWIzVmluWncyN2g0N1p0azdHTjcxSURxeEtFTUNBTzBPcXFvdEV3cFBFbVRlYk0tenRUZ0ZQNzM3NkVodlJMRTJ6T3NRQ0lmRVFsa2Q3Ylo4aG5SY3dYZQ?oc=5"
-},
-{
-"title": "Round of 16: Darcy Dwyer's decimating backhand takes him to Surf City World Junior Championships Quarters",
-"link": "https://www.worldsurfleague.com/posts/563518/darcy-dwyers-decimating-backhand-takes-him-to-surf-city-el-salvador-world-junior-championships-quarters",
-"source": "World Surf League",
-"at": "2026-11-27T17:31+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/fe197547a86c289ccde98761f08d45d1.jpg?&x=1280&y=720&icq=74&sig=65bfc9abad152264ec1fe593827e93b0",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdF9ZUzZpcE9SczNsQ21ld2NjTUdZeEdjTll4R2lfMjM1YXBZclFibml0Y1Jqb2lQMkNlRlFEUW9ReW9UYUZfRWhFZ0Z6VHl0VjlYQ1BST2VUeWVZR1NtcXNsUzBIQm5xUllTTjNmY19PbVdTc3hmNmNDUUQzbFRmdGttLUJrRDQ1MGlVVFhkeFpoWEdUWC1OVlQtbDNOaDRMRnRQMW5JZGxvWXFuNFpJalVkS1ZVQUJUOFpRalAtZUxtOXVlV2ZfVlJvN1hFRUhhbmtvcVdUVHA2MUhnOHV5aWVR?oc=5"
 },
 {
 "title": "Man Bitten by Shark Remains Surprisingly Calm: ‘There’s No Point in Freaking Out’",
@@ -1015,41 +746,6 @@
 "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmlVTGFGYXBjTkUzazBpNDBhN2ZEenRwSHZHXzRSLUwtTTRFaFV0eFp6S3dJdDZSYUpzeVRTaHREZ21lcGpTcDl1REpPOTJ6UmJXWEVTRjd0WE1RSWcxQ0tPbDR4RWZMY0p4V3Q4eExHSUd0S245V2hWQWxWMHliN3lOdXdJUWRMcFdzMEkxUExLVUFKOUhvZ3Uza0k3UQ?oc=5"
 },
 {
-"title": "Wild Elimination Round drama provides fireworks at La Bocana from top-tier juniors I Day 2 Post Show",
-"link": "https://www.worldsurfleague.com/posts/563491/wild-elimination-round-drama-provides-fireworks-at-la-bocana-from-top-tier-juniors-i-day-2-post-show",
-"source": "World Surf League",
-"at": "2026-11-26T22:33+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/1561143e76a9997343fc32b631efc887.jpg?&x=1280&y=720&icq=74&sig=33eb707a090db7d0bc396c0963916346",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWHp2UWFBckNRdUFmZE9XcUdkdE8zaXlKRU9EX2pLV2ZYb2FrbEMwdFBQRnBGVks1dnJvZjhQNVZUVE1TeVB3WGhjNHdCejAzRG1BQ1g5LWNjcGt5SXpIT1lLdzVNbjNBUjAxQlBDcUJXTDV4VnE0MzZtdzhkVDlSNk92dFFRR0xuVFhMc2tVai1SOGx4Rkdqb00xZlRzM1hGZzF0MENBaGI1WUdYVEtxMkYzTl93Rk5uZ3d0TmtHN0o4bXAteHkxVkhsRUZpR1E2Wk5aR29rWWp0SzhPb1E?oc=5"
-},
-{
-"title": "Elimination Round: Teo Gale Grani goes 8.33 in a battle of North America's best at La Bocana",
-"link": "https://www.worldsurfleague.com/posts/563488/teo-gale-grani-goes-833-in-a-battle-of-north-americas-best-surf-city-el-salvador-world-junior-championships?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-26T22:16+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/44250c65d8c206f1326d731ea2bc3a88.jpg?&x=1280&y=720&icq=74&sig=a52bcf599ba6d8a291773f87d1da0d1e",
-"desc": "",
-"surfers": [
-"teo-gale-grani"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTWt3UklyTmNFODNZY1NkNHU4N2pEVXpTZGtoY0RGcVo1VXlzeG1XYXVoTExxT0pGd0E4dXM4VWlnVzNZZ1MyekU5UHlfOEVjQlMtUGliQ3IydEZPelFkeGo5OWV1alNlQ3ZuNWxIVVdrMFQ2NElNeWswd2RzWnVyaHF0OWdfUERJWFEyS2E5Z3owX0JoeVdhV3B0WGFscmdUTXBXTE5Vem9VSFk0NnVKV1l6MjJueTczRE5SWmhFNEFkMnRMTVZEcUxnVjVCeGNqQTlqanZXRDZLRHRKVXR2dlhWaDgxc1JhSlQ0dXJOUnpfbEpVRnlEdmtudmlrbjg?oc=5"
-},
-{
-"title": "Elimination Round: Ido Hagag overcomes El Salvador's wildcard to dodge elimination at La Bocana",
-"link": "https://www.worldsurfleague.com/posts/563463/ido-hagag-overcomes-el-salvadors-wildcard-surf-city-el-salvadors-surf-world-junior-championships?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-26T20:06+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/0939fd18146f7d23d366aa47fb1c6fac.jpg?&x=1280&y=720&cx=0&cy=470&cw=4531&ch=2550&icq=74&sig=2c385946a56f67e889addd9ce93b7e37",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRm4yZG5tamJMLTRDNXpSTVV2SzBtTmRLVUJ6U2NrbG9aeEw3UzJhcXNXTFM2VGlpazJxa19qWnlsbHRkOHFRNV9INi1ycTZleGN0WFpsY2VTM25ubkNPcTNoNmVQUTMzZTRoby1DYnc5ZW5DT0FjUlZCZHpMRUpDUlRZcXJXTjV2V3dDbm5oWG1yaHZLOG15OUI4NGJPbDBIS2dZUDhOOW1aNXlSZTBqMnZZR1cwdGF1OGRIa3o4MUt3VUptbFFrQXR1Q1F4V1JUdl9lY0xYc0FsQWZPM2hDd1FDQTcxZnRxRkFBR3FvM2E?oc=5"
-},
-{
 "title": "Stroop Test",
 "link": "https://www.surfertoday.com/games/stroop-test",
 "source": "Surfertoday",
@@ -1082,19 +778,6 @@
 "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMzgyTHdlWC14akRGOFlRSDdBZnBWRWtPdFBLaklrN080Ujl2QjNKZGtSWDJaU1pOZFJiUlNZSW5LZWo4RGNBanZ1V01oZWNlZXZsZXVWR0VibVNLSlpzdHFRdG9lekZuTVlCdjlnSW5xN0hoNkJ4LUpQR1NlSzZDdFBjWURMQWM?oc=5"
 },
 {
-"title": "Elimination Round: Defiant response from Eden Walla goes 8.50 for World Junior Championships Round of 16 appearance",
-"link": "https://www.worldsurfleague.com/posts/563454/defiant-response-from-eden-walla-goes-850-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-26T16:42+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/969be767efcce66aa00352171454dfcd.jpg?&x=1280&y=720&cx=600&cy=687&cw=4063&ch=2286&icq=74&sig=98021f25fd77fc2976c7a0582a241607",
-"desc": "",
-"surfers": [
-"eden-walla"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVl9kZVdLS0FmZ3NoZGIzZGdVQWhHak9EWGFxWWpQUHpkSXQ0QkVJc1VfZ2JwNGU0b1Zxc2VKdFlpVnBXcWltRFNLT3hrSDRrdlptSVhxczJXRnhvYkJOdEpvTjlTV25rSUt2NE9EbFMtVDNvSDN4RFRtU1UzWjhlYUREdHVRV2dVS3Y3N0hROHdPeGhUSGxRdEdQcnJfN3Jxc3FqRHJld3J4MnRjcWMwemxrTWdlbGU5MkkxaVNBVVZQZE1obWNNRE1YWVB5MU5h?oc=5"
-},
-{
 "title": "pier Archives",
 "link": "https://stabmag.com/tag/pier/",
 "source": "Stab",
@@ -1106,19 +789,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1PMGpTbzdGU0JBZl9XN1hBUnJ3cEQ5VGNYNG9JU1VPY2NfN3k2d1FnaXZKU3NyaEVTNnBvWWRFU2p3d28?oc=5"
 },
 {
-"title": "Elimination Round: Buzzer-beater drama provides last-minute magic for Laura Raupp in El Salvador",
-"link": "https://www.worldsurfleague.com/posts/563444/buzzer-beater-drama-provides-last-minute-magic-for-laura-raupp-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-26T15:18+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/ec1edaaefb07c46555cb70f745a774f7.jpg?&x=1280&y=720&cx=885&cy=879&cw=4181&ch=2354&icq=74&sig=6aaca6ff5b39f1ea2e5611d7fe10d1d4",
-"desc": "",
-"surfers": [
-"laura-raupp"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUUVqSEFfNG44MDNvTFR2Z3BBdHNVSG94WWFDWWt3d3BTVGNMMUhjNHZ2RWRvb1Z5MWs4dTBvYV9RNmJYU29VX3pBYzBUZmpRV2wxM3NMdGZkcFoxaVZ6OW9ja2F3NDk5S3N2V01YSy1xeFdUbDRaQmZlSEN6cm1DS0FpRl9zaG5XX0VLcjkwOXg5VzNDWjZCZ1ZxTnhmS0JjQUVNcEJiTjFTRElFVmJkejFQWFBsSEJvVE1nY05TQkktdDBTejB5dFlETmZfVHVydXhzd1kxTm1iMDZsV2tLcC0wU1pOeFRPTUxpZg?oc=5"
-},
-{
 "title": "Warm Hands Always Win: The Best Snowboard Mittens of 2027",
 "link": "https://www.theinertia.com/gear/best-snowboard-mittens/",
 "source": "The Inertia",
@@ -1128,19 +798,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rRm9FYmdhQmdNNm9ESTZMYkR6SGgtWnQzNG9pbmRRd0FCYjZ0QXlqXzFfS04zbUhtZGRoY3k2dm5ONjlPQ3RHSkhjbEhnV3lqdXJXUVV0VE5LWUVkSFFPTnZ5Sk5Udw?oc=5"
-},
-{
-"title": "Elimination Round: 2023 World Junior Champion Sierra Kerr fights back at La Bocana",
-"link": "https://www.worldsurfleague.com/posts/563439/2023-world-junior-champion-sierra-kerr-fights-back-at-la-bocana-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-26T14:37+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/de4ff6de72ae8919a0d5c1711dd66ae5.jpg?&x=1280&y=720&icq=74&sig=7615a5d380e48497f377fe819e3f8158",
-"desc": "",
-"surfers": [
-"sierra-kerr"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNX1RISzZnRUhic3VhQXM5UVZaN2RvZ1N6aFV1MGlUWEI1SXhJeXhnX01OMVpGa0xWODA3NklGNjRaU2ROT2NOa0RITlBoTTlLVDg0cVJtc1ZlYXl1QVdQMktHc3dRWUk4bmoyNzJSaG1DSHBiZ2VNeE04VW9jd2I2NFQxM2wwRlZFU2ZzbG1TX1U0dldRaS1iWERMNDNSLUhZTjhGYldRYktQMFNxSF9MZXVJSnlTR1RhMnhEa3NRWGhPTkNlNnEweXpCSUxVeWowR2QtS2JiVjcwSHJiZGxQSmFLbEZ2OVlHZmVMa2hR?oc=5"
 },
 {
 "title": "If Kelly Slater Never Existed, Who Would Be Male Surfing’s GOAT? (Part 1)",
@@ -1189,28 +846,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUlDVnhLOVc3TE80MlFsY1c1RS1jbWtZbm1pRDFpMmhEUS14UXZCekF0bUE4QW93N1loYnY5dFBRTUN4bEFMSU05SktISjgtZHk1MGxkWGdVSWpod3dYNDRBQnBTUGZJT2g4LXFNYnI3d01Ha3pmLW9QSC1fWEgyTGJ3VmgxbFc2NE5EeTFFS0xuaGFvZWpfVmoyb2VDa05JeHYxSFI2OUx6TG9DVGlLNjRfTlJtWVJP?oc=5"
 },
 {
-"title": "Izzi Gomez on her Teahupo'o Ride of the Year + Quitting Big Wave surfing | The Lineup",
-"link": "https://www.worldsurfleague.com/posts/563406/the-lineup-with-dave-prodan-280-izzi-gomez-dryrobe?playlistId=431187",
-"source": "World Surf League",
-"at": "2026-11-26T00:12+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/f8c98da672edc495a64966f4fcade8b5.png?&x=1280&y=720&icq=74&sig=6fc499ca59e9b39f850dee3678215799",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVpPRmdvYTV0YXRNU09jMmRGMWdBaFNkMXc0bnRpOURrZU16WnRmQU1oa3BiWnVZUjJPeEhtNE5nZVAzMG1RVjFIVzRhMXlSYTl6NTVsT1JrM1otVFI5VllYa25CRV8zMXEzVHNZc1V2N1I0bzVacWktNGZfbXdXTXRsdTZKMFZkdFhONmx3YkVMaHc4WThjeXZiN1g3V0FCVzRjZ05JLUdrZjNKRnZPLUVNOA?oc=5"
-},
-{
-"title": "World-class wildcards clash with certified World Junior Champ contenders I Day 1 Post Show",
-"link": "https://www.worldsurfleague.com/posts/563433/world-class-wildcards-clash-with-certified-world-junior-champ-contenders-i-day-1-post-show?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-25T23:49+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/bf2719b91041cad964b44d39642555b5.jpg?&x=1280&y=720&icq=74&sig=b7ddff7f7c8d1db9ba737074395f983e",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcklKZkJENHIwT1h3RWo2M3kyQkhJcmtfY1V4d1Qzbkp2eGE3VWJ4VG94SXYxeENzcEg5MFNRZ21pdU8zclJVVGNKb0RVdmphaF8tQ082WmtZQ3FzQmlUakVXWjVnbWhHZVRzMmttQkRiM0VOX0NJVkRSZW5XRG1DUU41aXA5ckh5eVo1eHh0RkJETTVNeWJJOWZpSzVBWUJPajBzeUNfbkpieWhFZWJacmRObmdOcXFVOHpOZ0VoeTU2c2RZQTRkNFhQQzB2bVlicE94bmlrX2JXYzBybGRwU0JfdUd1RWx6?oc=5"
-},
-{
 "title": "Sierra Kerr on CT Qualification and Overcoming a Disease That Could Have Ended Her Career",
 "link": "https://www.theinertia.com/features/sierra-kerr-on-ct-qualification-and-overcoming-a-disease-that-could-have-ended-her-career/",
 "source": "The Inertia",
@@ -1244,19 +879,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuUVBvVDRDOGlyYVpCWTZwNktTempMdThpYjZOVktHNUpnbzY5cE5YOE1jTjQ4RlV3dTg4dlFmS1FzV2g2RzdFNTd0TzFWNnFuQTQzdkoyMWpZUQ?oc=5"
-},
-{
-"title": "Opening Round: Bella Kenworthy blasts 15.33 heat total to flex CT power at World Junior Championships",
-"link": "https://www.worldsurfleague.com/posts/563414/bella-kenworthy-blasts-1533-heat-total-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-25T21:21+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/8609ac2dfa4a6ca82a208bdd150848b9.jpg?&x=1280&y=720&cx=214&cy=632&cw=3953&ch=2224&icq=74&sig=aa25848dbf366372e2fbf2954fbc6f63",
-"desc": "",
-"surfers": [
-"bella-kenworthy"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUJtZUN0RjgyeXFKV19OVWxKaEtGVmU1X242YTAyYWVyS0RJNnVtSHE0X2w1VFI4aXJoSHZEUy1tUGNTdThKZHAzQTZsa0VLMEhxcVBmRVFaYlZZemh6M0U4cXJmc0s0eEhTYnpwbUpncjdGME1qU0RxUjcwTVlUTzEyNUtFLU5MOV9Dcmt6NUVMRWg5WEtMOTRhRTBoeldhUXB2ZE0yMEtkMG1jZmpfeTE4OXJHX21VU3BqbzZkTHhaQTZTdVFRbk51bXQ?oc=5"
 },
 {
 "title": "Reaction Time",
@@ -1326,17 +948,6 @@
 "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONV9BRjBHT0JMVHFOLWk5aFhwcER5V2J2TENteDhVSWIxTEtBaGlDbkxTM2lCSHhMZXMyWk5lWUF3U3ZaSWo5ci1ySFhYb3FJOFJQdU80TW9fNjV4czdJS3FEVmV4a3J3cDdidzBhSXV3UXdxNFhNMW1Mem9xOEVoTkpYVkczaEU4bElMZ2MyZWtHZEJHUE00?oc=5"
 },
 {
-"title": "Opening Round: Alana Lopez's signature layback brings her back from the depths in Surf City El Salvador World Junior Champs start",
-"link": "https://www.worldsurfleague.com/posts/563402/alana-lopezs-signature-layback-brings-her-back-from-the-depths-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-25T19:31+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/d9a85696e1ad3a674c8811517dadb4e4.jpg?&x=1280&y=720&cx=244&cy=449&cw=3655&ch=2056&icq=74&sig=2dc312ec1876e0cb41d2232f95681416",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWXJnSDN2UllQdXFLZDZrbVNQQzM1Rlc5N3BzVEk1dXJRbDZ5QUFYYzJEdHBKMDZGTks0TEViN0ozY0U4VjdSMEQ5aHR1MkV5cFFLNmFDVzdaNTZNd29teTBEc3Nrd3MyNGVaQ2VBY3NVdm1YYm1lNm9yVURJN09tc2JFR01iY3dQS2ZaUVhBcWJYcEEwT3VQa1dVM0xfOTg1WDZRTjBXVWM2MEk0VkpVR3dTdFFXdUt3ZGszMzNHUzJGUUFOajN6OExUOF83N3hQeEVRd0Nvb2dZYVFoYXZBczRVNnNmd1BDZ0MydA?oc=5"
-},
-{
 "title": "Venomous Portuguese Man O’ War Have Infiltrated San Diego Waters",
 "link": "https://www.surfer.com/news/venomous-portuguese-man-o-war-san-diego-beaches",
 "source": "Surfer",
@@ -1345,6 +956,375 @@
 "desc": "El Niño may be helping push the venomous siphonophores farther north than usual, with sightings from La Jolla and Del Mar to Cabrillo National Monument.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "Jack Johnson’s New Film Drops Worldwide Dec. 1 — And Benefits Your Beach",
+"link": "https://www.surfer.com/news/jack-johnson-new-film-worldwide-release-giving-tuesday",
+"source": "Surfer",
+"at": "2026-11-25T19:03+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTM5MTM4/jackjohnsonbolex_photothemoonshineconspiracy.jpg?profile=rss",
+"desc": "The surfing troubadour’s new documentary, “SURFILMUSIC,” to donate 25% of global rental revenue to the Surfrider Foundation.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Swimmer’s Body Recovered, Surfer Unresponsive in Northern California",
+"link": "https://www.theinertia.com/surf/swimmers-body-recovered-surfer-unresponsive-northern-california-rescue/",
+"source": "The Inertia",
+"at": "2026-11-25T19:02+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeTBRc1JDSEtZVkdnMGM0ZVh6Qi1KZFY4Q1hjYWlvbXBnSkpmUHBDYVZuSzc2SkJPcFdwQU91NDdFUlMyc0gtQTg1aE5qVURqLTZqVkUxV0NQMzIwZHJ5THNDdEhMUzBWM0tCTXctNnBURkkyUzRSWl92V2g1U0lxLWNLOUNnYlFkTmwxMW5qd29SUG1Vdng4cXhVSFRZRHoza0ZxdUxn?oc=5"
+},
+{
+"title": "XL Swell Meets King Tides in Northern California",
+"link": "https://www.surfline.com/surf-news/xl-swell-meets-king-tides-in-northern-california/6yOkU4Druhv14ggX7zUUe",
+"source": "Surfline",
+"at": "2026-11-25T18:31+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVMxQlZxWXR6YW5iQ1JIeXJwN1g5NFM1UXJqS09sa0dDTmVvWXdMZS1lc0NaN0E3cXNDUVF1bUNya3FrSU9PUjd0Unpsam5IRE1jUkRNTXZ1ZG44YnYyZ2Q3bWtxOTFabDRvb0dGZVktWFJ2LVo0M3ktR3RvR0RNay1nMF9SOGl4OEdLLUpobG13dkVVa01FU3dabE9DTU4zNE5CRWFsOTg?oc=5"
+},
+{
+"title": "Nazaré Awoke From Her Slumber, and It Was a Sight to Behold",
+"link": "https://www.theinertia.com/surf/nazare-awoke-from-her-slumber-and-it-was-a-sight-to-behold/",
+"source": "The Inertia",
+"at": "2026-11-25T17:55+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdjJXU05Pc0wwWnFFRlJJX1ozWWUteEgwNk5xNHJFeThxSzBwUVd4VE13cWtZN0dFRVpUakN0YjdUR2czNDcwZDFJejV0NjR4TFp5MklycmtuRG1zeTBNa2ZPV2pvZ01ZZDJYazI2Nkt5bTRBZU1Hc3hsd1Zsbl9fRDVjekV5MHR5RUJBR3ZkQWxTREVxdHc?oc=5"
+},
+{
+"title": "Evacuation Notices Issued for Parts of Santa Cruz Due to Hazardous Surf",
+"link": "https://www.theinertia.com/surf/evacuation-notice-issued-for-parts-of-santa-cruz-due-to-hazardous-surf/",
+"source": "The Inertia",
+"at": "2026-11-25T17:48+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0tMT213Z0ZRdVIyaUk4TW9lM001NGxCRTRSUmdFeldwM2FLS09ocXp6LVh4R2tjU1hEVDc2VnZKdXJEQkxHamlhbzNMcFNDY2VuSmszYkF6V2tSRXo3LVdfUG5TbWFQX2JBS2xBeEY1bE1RaThMa2hyVFhTcjZmNFUzcTVTdXBha0w4NFdrenladk91TWY5RGE1UjBJNFowdVZRQWFR?oc=5"
+},
+{
+"title": "Video Shows Colorado Skier Triggering Multiple Avalanches",
+"link": "https://www.theinertia.com/mountain/video-shows-colorado-skier-triggering-multiple-avalanches/",
+"source": "The Inertia",
+"at": "2026-11-25T17:32+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXpMSUdVYXJEU1VlUDhVWmxHVjRiX3lwWEdCRnVqWEo3S1owZnNwSU9tdTZ6SXMtcGNFbHRnblRFU3RoRnozeVFvWEJkQXlkdHBPZXBCMFJpaGdFQWQxTTktVWlSSGRuTDdvV054NWw1UGczNnA5THpyazFUekNRYmtIZk53b3p2ZHlBa3JyUkpiaDVqSk9JNmhB?oc=5"
+},
+{
+"title": "12-Foot Great White Shark Locks Eyes With Kayak Fisherman in Terrifying NorCal Encounter (Video)",
+"link": "https://www.surfer.com/news/great-white-shark-kayak-norcal-video",
+"source": "Surfer",
+"at": "2026-11-25T17:20+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczNDEy/great-white-shark-kayaker.png?profile=rss&x=28&y=33",
+"desc": "Kayak angler David Slavich was fishing off Half Moon Bay when a massive great white rose from the depths, cruised inches from his boat, then vanished.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Sydney policeman found guilty of murdering ex-boyfriend, lover and stuffing bloodied belongings in surfboard bag",
+"link": "https://beachgrit.com/2026/11/sydney-policeman-found-guilty-of-murdering-ex-boyfriend-lover-and-stuffing-bloodied-belongings-in-surfboard-bag/",
+"source": "BeachGrit",
+"at": "2026-11-25T16:19+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-at-7.34.12-AM.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeENtd1RwdlVCb1FOejZzVm93WEVMMnFQT3p1NEp2TnVjZnNwd0V0b19VbTB6ZXdCLTZxQUE4MzRBWUc5eG91eXRtdzdicUVFRzVNMTlRaVROOEhmRDFzVmVSUWlKQzVIeENHM2tFdy1EaXBMU2V2MHJ5T1hwQzZqM0lMMU1hOXgwRjVGSTJOZVZhZkxick5tQ3UtWkktWXUwVnhQSEM2WGtMUlVqR3ZaLU00Y2h6WGFNenhmRjRSWGNFV2xLa2N6NTAyMV9kMW5CSjNlNFhTM0hSUQ?oc=5"
+},
+{
+"title": "Why do waves roar when they break?",
+"link": "https://www.surfertoday.com/surfing/why-do-waves-roar-when-they-break",
+"source": "Surfertoday",
+"at": "2026-11-25T12:03+00:00",
+"img": "https://www.surfertoday.com/images/stories/why-waves-roar.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiZWZGWEpmcGo0QVpaR3p6dnJqVHoxZjJkMHBDTGpCend6c2NJSTVBSUhYbkE5SkF4Y1FicW15U3FKTWtPS1F2Q3hObno3dTBleGVRV3J2Y2w0eXFvNlZYVlZSTXJ1NC1KQkdGM1NvZ0E4T0VvRm02eQ?oc=5"
+},
+{
+"title": "Surf City Breaks Archives",
+"link": "https://stabmag.com/tag/surf-city-breaks/",
+"source": "Stab",
+"at": "2026-11-25T10:50+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NX2pEMTdTcjhXRHliNVRybVB6bHI1eEF6S1MwZmhMZVVWRXRYLVIwTS11Q2RqdzdnZnp2ZVpPbGdnQnQ1Zk9UQzJxUWNIUmFFbGxr?oc=5"
+},
+{
+"title": "Scion Of \"malcontent\" World # 2 Surfer Emerges From Daddy's Shadow With Movie Of The Year!",
+"link": "https://beachgrit.com/2026/11/scion-of-malcontent-world-2-surfer-emerges-from-daddys-shadow-with-movie-of-the-year-demo/",
+"source": "BeachGrit",
+"at": "2026-11-25T10:48+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-at-21.25.13.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXF3bFZzTXFfbzBTSllOSHZMbzlwbFpZQWlvaTYxTHA0X0c5NGM4bjNVRnZvcHRKbTJqa19kbnNGZjBwWWRLZ1NzcXFqbjc5b1FWWGt3Q1hjalBkdDhWa0JROVRPdHpGOGpFd1FFa0V5NUp3M2RDbUhGQkxYLWxYZ1kzaHlQQzg3U01zM1ZralItbkRqZkZTdTl6aVV2WmtZVGlLLWlJOVVMMllVLVVrZU5Wb1BEa2ZCZERZeg?oc=5"
+},
+{
+"title": "North Pac Continues to Batter the West Coast, Hawaii; North ATL Stays Busy, Too",
+"link": "https://www.surfline.com/surf-news/wave-fax-north-pacific-tropics-november-americas-tropics/222708",
+"source": "Surfline",
+"at": "2026-11-25T08:00+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThVSnYtekpOQy1fOWFDTS1kTlZqR0xWSUZmek5Pa21yLVRlTkZtbXBHa05MSnVtdkl1aFpKU05ucFhmU05oQjlaQUtSUmtMLVM2SWxBZjFJRnMxZnB0M0lidzAzakhBRTBRRmNwd2JhcER5MFI3QjJBNVQwZllob2dnWGJMd0s4NDYwLU1UZW1Oc2xBdmNoZDJPMFFORnM?oc=5"
+},
+{
+"title": "Is Pascuales The Birthplace Of The Step-Off?",
+"link": "https://stabmag.com/stabcinema/is-pascuales-the-birthplace-of-the-step-off/",
+"source": "Stab",
+"at": "2026-11-24T22:47+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/11/Benjamin_Sanchis_2026-11-19-at-11.09.26.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPODlTUWE5YmpfaFlyUUtHNTRpUFloemg0LVV5VWtmTU5QR3VnWUVfTU80OGNVM2YtTkFhQVJicjBQMUl4N1h5eUFkcW9YZzY4UFROSEJOWmY1czl5WG9CbzFBdS1mdGJSZVJYcFU1STd4WmkyOGQ4dVBSUlo0ZnpUbA?oc=5"
+},
+{
+"title": "Inside Red Bull’s Nazaré Training Camp: How Big Wave Surfers Prepare for the Heaviest Waves on Earth",
+"link": "https://www.surfer.com/news/red-bull-waves-of-consequence-nazare-training-camp",
+"source": "Surfer",
+"at": "2026-11-24T22:44+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczMzc1/lucas-chianca.jpg?profile=rss&x=51&y=53",
+"desc": "From movement training to aerial awareness and intense breath-hold drills, here is how the world's best big wave chargers prepare for the heaviest surf on Earth.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Jamie O’Brien Walked Across His Backyard For This",
+"link": "https://stabmag.com/stabcinema/jamie-obrien-walked-across-his-backyard-for-this/",
+"source": "Stab",
+"at": "2026-11-24T22:12+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/11/Jamie_OBrien_Pipeline_2026-11-24-at-17.22.31-1024x512.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR05jajR5UkJ0QkR6M044eUtjX0ljVkNuNVlvZWF1QndtczVHcTd4czJvOWkyenZNTVhfbjRIenU5R1R6NFVfSEw4YU1pbWl3N3BfWGtGVjJCblV0UEU4TmVzUjhQOGdybEtWcTNDRGhYOVdSdk05VmpDUlpQU0hIME1PR1J5cW8?oc=5"
+},
+{
+"title": "Oregon King Tide Wave Swallows Man and Dog as Camera Rolls (Video)",
+"link": "https://www.surfer.com/news/oregon-king-tide-wave-man-dog-video",
+"source": "Surfer",
+"at": "2026-11-24T22:05+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczMzc4/sneaker-wave-man-and-dog.png?profile=rss&x=56&y=49",
+"desc": "A sneaker wave fueled by El Niño and king tides rushes up the Oregon shore, sweeping a man and his dog off beach stairs in a heart-stopping close call.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Kai Lenny on Whether the Recent Maverick’s Swell Was Overhyped",
+"link": "https://www.theinertia.com/surf/kai-lenny-on-whether-the-recent-mavericks-swell-was-overhyped/",
+"source": "The Inertia",
+"at": "2026-11-24T21:30+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"kai-lenny"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajcxY3ZuRFhwYjhQZWF5LUlVWU94MzJ5QmVjVWh2STlLQkk3YW5oVWVTZm55UmhtYXpsdUhKREZGN0M0Y1loOFhma1phcWtwWHdJVmsyMlFJdFFFRFN3dlVHQjBVYi1jV2NIWUtMTUtIMDhBUlJIdklkZ0VHTHVGSS1lVlZ2WnYtSG4wMDhJYjhIOVFRN09Ub2J3?oc=5"
+},
+{
+"title": "Grizzly Bear Shuts Down Canadian Ski Area",
+"link": "https://www.theinertia.com/mountain/grizzly-bear-shuts-down-canadian-ski-area/",
+"source": "The Inertia",
+"at": "2026-11-24T21:17+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXpiY2U0UGMyMmJVNnNiYkR5TGt6Uk0tY2pBR1BsTGlnd2FYMnFPMWREYUQ3emN0NTUtVFp5MWNESk1jem81bXV4QU5PSmlHbmhpUjd2UmpjRmhXdlJFS1dfRW91U2FydDBCX25WNXhsN1U5ZFF3UGFnYlRUYXJJcnZZZWY?oc=5"
+},
+{
+"title": "russ keaulana Archives",
+"link": "https://stabmag.com/tag/russ-keaulana/",
+"source": "Stab",
+"at": "2026-11-24T21:14+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CR25BT2prUlV3a0lYMnVHSFVYaWNXbTl2dHJ5QmZyQ0d5eDE2SUVfUkc0VERxMDYwSjJEMGVSTkRhaW1aYkhlR2tnS0oxakU?oc=5"
+},
+{
+"title": "NASA Satelite Images Show Sierra Nevada Range Before and After Mid-November Storm",
+"link": "https://www.theinertia.com/mountain/nasa-satelite-images-show-sierra-nevada-range-before-and-after-mid-november-storm/",
+"source": "The Inertia",
+"at": "2026-11-24T20:55+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkQxNFBBMndBQWJ4aTdHaUJwcjVyQWRDS3J5RlpCdEl6RzI2OUVqT3NwWFFxV3ZNRUphMmxwLXIyMWxEejVXaDNGUHVpMnEtQWJhelBEclVqY2NPcEE2UHcyb2pDcEFsbDRUQVl2cGR3NzFjWjBadmM4RE91cjdQQS1JY2x3NXdUTTE1NTMwSDJjb1ZIYlVVdC1pdkhiZjFuZmVzRGVOV3RKNkZlLW5mS1JZTkZCMHRlYUE?oc=5"
+},
+{
+"title": "John Mel Broke His Arm on a Big Maverick’s Wipeout",
+"link": "https://www.theinertia.com/surf/john-mel-broke-arm-big-mavericks-wipeout/",
+"source": "The Inertia",
+"at": "2026-11-24T19:52+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jNzBsWXB6bnkwNjVqXzY4dEYwT3FSajhNUWpWY1V0QjVtYmpHMU96THVFckNHVHpaTHk1TktvVTlSNlY2NXJBRnFWWlhnZzRmME40cnB3OUZJMzNWVG9EbFpseFNvUGVfeWQ0QnNNN3RRZjdnSHNPM3QzOHBCdw?oc=5"
+},
+{
+"title": "Pleasant Surprises",
+"link": "https://www.surfline.com/surf-news/pleasant-surprises/6pyaLHyaz4a3vy3Tl0AaeU",
+"source": "Surfline",
+"at": "2026-11-24T18:35+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDVHYVk4OHZNLTVpT3E1eUdILTk4czU3Umw5aGJzVlFiTUVEbE0zaTJpT2pXQ2lkX3dEWlVJaTh6NnBOU3ZqRTVhXzdIaUVkM3QydnhKUU9VZTduSjdVaFVyTDRMSVBGYWNMWEZoeHNpaTdvTkgzczdoNk02REZ4V2FB?oc=5"
+},
+{
+"title": "World's Dumbest And World's Most Core Surfers Share San Diego Super Session",
+"link": "https://beachgrit.com/2026/11/worlds-dumbest-and-worlds-most-core-surfers-share-san-diego-super-session/",
+"source": "BeachGrit",
+"at": "2026-11-24T18:30+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-9.00.49-AM.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0ZXTXdSM0doYkpZeTRiWE81OUtHRW82QmhmYUQ4R2ZEMmg2U1BWUXl0OVJ1QXBxbVcyUDZIMFRyZ3BITFF1TWYzZ0NFSDYxZy1sNnVQX3Q0NEtRSlgxNUlfeVp5UDlna2Q5Z0pBaWUwc295THJ2YkxJVVhqVDRvRGN4T2dHbHE4ZDBkeEpPRGg1N2xacGdvdFkySFZ6aC14SnFQQzkxOA?oc=5"
+},
+{
+"title": "‘Sea Smoke’ Boils Off Southern California as El Niño Superheats the Pacific (Video)",
+"link": "https://www.surfer.com/news/sea-smoke-california-el-nino-video",
+"source": "Surfer",
+"at": "2026-11-24T18:05+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczMzU5/sea-smoke.png?profile=rss&x=48&y=40",
+"desc": "An unusual meteorological phenomenon, fueled by an historic El Niño, transforms the Southern California coastline into a surreal scene.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Maverick’s Pioneer Jeff Clark on Just How Crazy the Recent Swell Was",
+"link": "https://www.theinertia.com/surf/mavericks-pioneer-jeff-clark-on-just-how-crazy-the-recent-swell-was/",
+"source": "The Inertia",
+"at": "2026-11-24T17:41+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOXoxRDR0aEN5RlZ1VDRMVUNIbExKakNQU2QxdnA4MkVaZmFmbVI3OERlTXZoalJySWFIQUtaU2s0V0xmREJWbVlLZzI0VDBKMVlzQ2poTFpYVEhpR3dkcEUtUDFOajB2ekQxZkdYbE1ocUltaFBrajNRbW5FYk1XRGdwcV9JaDR5c2ZBdWRuX01NNkl5YmlaM1hRODJmQ1lCS1E?oc=5"
+},
+{
+"title": "40-Foot Swell and King Tides Pummel California Coast for Thanksgiving Week (Video)",
+"link": "https://www.surfer.com/news/40-foot-king-tides-california-thanksgiving-video",
+"source": "Surfer",
+"at": "2026-11-24T17:17+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczMzQz/thanksgiving-swell.png?profile=rss&x=50&y=44",
+"desc": "Satellite measurements confirm extraordinary North Pacific wave energy as forecasters warn of dangerous surf, beach erosion, and record-breaking tides.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Surfer Gets Launched by ’15-20-Foot’ Shark, Back In the Water the Next Morning",
+"link": "https://www.theinertia.com/surf/surfer-gets-launched-by-15-20-foot-shark-back-in-the-water-the-next-morning/",
+"source": "The Inertia",
+"at": "2026-11-24T16:48+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX1RWcTRseHJjRTJPbVhuWERNRjZKZ2lpamtFSUMxc3I5R01JVjBvVzJGLTVkaFlwdzhBblhKOE4wM1BkdTJ3NnpvQ0dsS096STl6WXhscUdJSEZGNmdGUHk5YUNUZlE5eTlzQXUwZ2dOYUs2MjlybksyUHdMMm5ERkx5VUZ0bkZ4OWNIOEZMYU1YN1pIOUZPOG9GTVlyMkVLWkFwdU16cU0wRE54?oc=5"
+},
+{
+"title": "Ridden and Reviewed: The Best Snowboard Bindings of 2027",
+"link": "https://www.theinertia.com/gear/best-snowboard-bindings/",
+"source": "The Inertia",
+"at": "2026-11-24T15:21+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VVzU5NGtncll4Nkc4MERJdnJVYjdMeUhJaFlYalFoRHFGVFE5bWhRckwzdnlBTmxVY245bWFZOXZBOWpmT0RseEZzc3BzdjJIMnJ1R05BVXJXaDltRnpXT0xtbnY3Vnc?oc=5"
+},
+{
+"title": "PSA: Don’t Win The Pipe Trials",
+"link": "https://stabmag.com/news/psa-dont-win-the-pipe-trials/",
+"source": "Stab",
+"at": "2026-11-24T15:09+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/11/John-John-Florence22Sunset9349Bielmann-1024x683.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBybVNlRkpncG5fRXJBcnFlaUVCMmxFSGI4aVdvZVRNWnNTRVN5ajFSaTNpZ295ZGp3bVdmNmVzWTA0VUxLaTVaR1dtOTE0VFZ0TmtDTnBpZlNvUUNKYXNKak80eXI?oc=5"
+},
+{
+"title": "Man Leaves Idyllic Life In Hawaii For Surf Trip To Germany",
+"link": "https://stabmag.com/stabcinema/man-leaves-idyllic-life-in-hawaii-for-surf-trip-to-germany/",
+"source": "Stab",
+"at": "2026-11-24T15:09+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2020/11/MUC-5-1024x684.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUl8xMDZIWEhDVklKaHdRX2VROERtcWFOZzRxMXBDYVJxSi0xTUFtNDBsRk5mY042N21CLXBpMjhtR1VQYnhwUTVXbm1KUG1rdUxJeG5jell2VkZHZXp6SllkcVlVMEJZUkpxVGYzQ0xuODd6OEtGYlVSaFIwNzhDN01Dbk1kUGhWSmpwamh0bUlCd0Yz?oc=5"
+},
+{
+"title": "O’Neill Joins The ABG Collection",
+"link": "https://stabmag.com/news/oneill-joins-the-abg-collection/",
+"source": "Stab",
+"at": "2026-11-24T15:09+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/11/1980.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PYTRxUjBGVERQRUhUalVqNjd5RFVIeXhZdS1EYWFTYzF0bVcxMG9Gcmhfemozb2NxQkxNal9pSmlsSVJxUjJMZk5pVGRCYXBWblB3RUhrTkphWFhvYXhTS1F3TGNYZko5?oc=5"
+},
+{
+"title": "Authentic Brands Group acquires O'Neill and adds another surfing original to its empire",
+"link": "https://www.surfertoday.com/surfing/authentic-brands-group-acquires-oneill",
+"source": "Surfertoday",
+"at": "2026-11-24T12:53+00:00",
+"img": "https://www.surfertoday.com/images/stories/o",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hcV8yUVhzUTNwOGdfMlJOQ216czlHLUpUdEM3S0xMTmoxWUN0bzJCdWVtc0FMUkVmNDNRNnpJSkNSSF9wLWFKdkhWbW4zQl9VRS1RNVk3LVM4MVgzZVNWYUtUMndLdnRTNWVpTGhrUDZNMk9mWXF2UVFoV0RXdzQ?oc=5"
+},
+{
+"title": "El Niño Unwrapped: Four Truths and Two Myths Every Surfer Should Know",
+"link": "https://www.surfer.com/news/el-nino-myths-truths-surfers",
+"source": "Surfer",
+"at": "2026-11-24T11:13+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczMDgy/tornado-and-lightning.jpg?profile=rss",
+"desc": "As a powerful El Niño ramps up, we break down where it really sends giant surf, what it does not control and how long its fingerprints linger in the ocean.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Watch: Rocco’s Indonesian Summer",
+"link": "https://stabmag.com/stabcinema/watch-roccos-indonesian-summer/",
+"source": "Stab",
+"at": "2026-11-24T09:22+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/11/Rocco_Rigliaco_2026-11-11-at-15.46.29.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWDVYak5ZdmNKVU1xRXYtdEVJQk85a3g5bEg4TGVuN01TUnppU3J4VnhDblV5WFk0U0RJb2h0a1g4bDQ2aW12VGVhTFBFR2k5S3ZqX2VVd1lkN0J5UnYwZU9xMExDbVZPOUZ2enBnWQ?oc=5"
 }
 ]
 }
