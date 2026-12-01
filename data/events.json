@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T07:36:14+00:00",
- "content_hash": "7b218bb95e0e",
+ "updated_at": "2026-12-01T10:52:43+00:00",
+ "content_hash": "ff2164412d44",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -64,6 +64,12 @@
    "status": "window",
    "headlines": [
     {
+     "title": "Dominique Charrier Rode a Monster at Nazaré, Only for an AI Video To Go Viral Instead",
+     "date": "2026-11-30",
+     "source": "The Inertia",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV05FLWZ5OXJESVFBU000VFhmWUVlUndWLWJzVmFXTTVmY1U1VEZlOGJPUjNjS01kY1ZlRW16RWFJTDByVThkRjROQnhaWEZZRW9RQnBxcWRyNzBPU3h0V2NKNkctMTF0Y3g5SjY1NE5rYUFSN0RXbXQyMmNpUl9paDJWSnNxUGFrWmE3WDQyZGg5WDh2TndzYlQ4SG9SLW9yb01GT3JiWDlGbjVxSUxScHRXWGVEbG5J?oc=5"
+    },
+    {
      "title": "Chilean surfer conquers monster wave only to have fake AI footage of her ride go viral",
      "date": "2026-11-30",
      "source": "Fox News",
@@ -80,15 +86,9 @@
      "date": "2026-11-20",
      "source": "World Surf League",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEpPQk9zT1FRaWZ1eENMOHdBc2ZUa2NkVVNhbXY2WVl2eWRvQlZZd1MzanpfaDYxS3hJRDdCUkJDN0hoeXNiVl8wZlB3NFFucGxndUstN24tcjRETS1wb2hQTXRQbFhickFTVVNKZGVsQWFsRjZfQnVTd0hwbFBYRUU3bzVmY3BaU3VBRFphV3BKNEtqUkdMSkVsUWdFWnVoVVRRYXg0VFlNbHQ4VnpoeUJESHFHRG93bURic2VDNWRreU1abXgyYlNDaw?oc=5"
-    },
-    {
-     "title": "An XXL Swell Will Hit Nazaré This Week",
-     "date": "2026-11-17",
-     "source": "The Inertia",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ieU9UeU9DUVVoN3UtS3hpSEJKOGE3YUN5VWVJTGUtcE9RYko1RXFEckd1VEU1bnMzUmttNWdHQTViRG9rNHVESzFJdHFKR3MxWkZ1R0h3eFZ6OUU3ZUNucm9XVXhKU3QwS2JraWVyX1k?oc=5"
     }
    ],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -428,7 +428,7 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19STkJHc3dUczVpdXlrVDdIVEhLTTJ3emhia3hpaWI1YV9jMElVX2pYSWdJNzlvT1duX3ZmV3hoeGVyTEI3TnZ4YnQ3Ym1ldkVSRTNYbTdDNEZtZlV4X3JyeXFZMEptSUl0eTRLY3FoWWlocnQ4bV8tdmhidXM3emZFYjhSby0zTHFKUjVwa0lhUENFUElVUmFn?oc=5"
     }
    ],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "wsl-ct-2026-lexuspipemasters",
@@ -475,7 +475,7 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2Z1b3JxQ3FnVDZGWUJRYzlGVWFhVnRuYXNCVUlqMmxPM3oyU0RNSlVMNmVJeHQ5VGpCU1pibFk2TXJNYzRmRjEtWTlZVFFBb2owOG9CazZLME5jc2xvM21pbzNuazdzMmNaRVQtUVpraS1jdlZyS0FvQ2NMTUN1bmZXLXZJS180WFRaczdBUlJ6WFMwa0o4V3VKcS11c1J5ekYxdFk0WmQtNHZsNS14S3FKdmEzYWtsS0UxSFhZRExpQkxsdGZ4dA?oc=5"
     }
    ],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -494,7 +494,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -512,7 +512,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "la28-surfing",
@@ -532,7 +532,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1080,7 +1080,7 @@
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXFETTR3R1ZqLUJuXzRqZ1NxQ2tFc005R0dWbnp0a1JwM2ZjZWtrYmtITkNLeWhJdzV5N3Vsd21scUhhdFJyZDlMLWxISl96ekJQQ3l5Qkw2U2dHTnNycHo4enliQy1UWUlIV0FhaElTYVVwS1pBODRWV3c3YnJjWkhSRWNzd1JRWnJ4QWtpX0cyUXRmanZOb2k4VkNrd1dmcktFcC1jc3VwcXhObFNhUzdKOUxrbGZLRHhnSXVuQ3k0ZFV2aktBeDBaNlpuNE9XRHk0cFVsQTh0SmZxdGU5dlVYS0MtSGU2VUJ4N0RiQUxiZVU1Vnc?oc=5"
     }
    ],
-   "news_at": "2026-12-01T07:36:14+00:00"
+   "news_at": "2026-12-01T10:52:43+00:00"
   },
   {
    "id": "isa-wsg-2026",
@@ -1313,5 +1313,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-01T07:36:14+00:00"
+ "checked_at": "2026-12-01T10:52:43+00:00"
 }
