@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T02:29:07+00:00",
+ "updated_at": "2026-12-01T04:27:09+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6825,9 +6825,315 @@
    "end": "2026-11-29",
    "status": "finished",
    "official": "https://www.worldsurfleague.com/events/2026/lt/481/bioglan-bells-beach-longboard-classic/main",
-   "roster": null,
-   "roster_source": null,
-   "roster_note": "Roster not published yet. Drafts open here as soon as the entry list is posted or the admin adds it.",
+   "roster": {
+    "men": [
+     {
+      "key": "antonio-dantas",
+      "name": "António Dantas",
+      "country": "Portugal",
+      "wsl_id": "15642",
+      "rank": 1
+     },
+     {
+      "key": "ben-skinner",
+      "name": "Ben Skinner",
+      "country": "United Kingdom",
+      "wsl_id": "1243",
+      "rank": 2
+     },
+     {
+      "key": "chase-lieder",
+      "name": "Chase Lieder",
+      "country": "United States",
+      "wsl_id": "15056",
+      "rank": 3
+     },
+     {
+      "key": "cole-robbins",
+      "name": "Cole Robbins",
+      "country": "United States",
+      "wsl_id": "1246",
+      "rank": 4
+     },
+     {
+      "key": "declan-wyton",
+      "name": "Declan Wyton",
+      "country": "Australia",
+      "wsl_id": "10068",
+      "rank": 5
+     },
+     {
+      "key": "edouard-delpero",
+      "name": "Edouard Delpero",
+      "country": "France",
+      "wsl_id": "1344",
+      "rank": 6
+     },
+     {
+      "key": "jack-tyro",
+      "name": "Jack Tyro",
+      "country": "New Zealand",
+      "wsl_id": "17302",
+      "rank": 7
+     },
+     {
+      "key": "jack-van-wagoner",
+      "name": "Jack Van Wagoner",
+      "country": "United States",
+      "wsl_id": "17437",
+      "rank": 8
+     },
+     {
+      "key": "john-michael-van-hohenstein",
+      "name": "John Michael Van Hohenstein",
+      "country": "Hawaii",
+      "wsl_id": "12766",
+      "rank": 9
+     },
+     {
+      "key": "jomarie-ebueza",
+      "name": "Jomarie Ebueza",
+      "country": "Philippines",
+      "wsl_id": "17796",
+      "rank": 10
+     },
+     {
+      "key": "julian-schweizer",
+      "name": "Julian Schweizer",
+      "country": "Uruguay",
+      "wsl_id": "8754",
+      "rank": 11
+     },
+     {
+      "key": "kai-ellice-flint",
+      "name": "Kai Ellice-Flint",
+      "country": "Australia",
+      "wsl_id": "13116",
+      "rank": 12
+     },
+     {
+      "key": "kai-sallas",
+      "name": "Kai Sallas",
+      "country": "Hawaii",
+      "wsl_id": "1252",
+      "rank": 13
+     },
+     {
+      "key": "kaniela-stewart",
+      "name": "Kaniela Stewart",
+      "country": "Hawaii",
+      "wsl_id": "3916",
+      "rank": 14
+     },
+     {
+      "key": "kevin-skvarna",
+      "name": "Kevin Skvarna",
+      "country": "United States",
+      "wsl_id": "9590",
+      "rank": 15
+     },
+     {
+      "key": "max-weston",
+      "name": "Max Weston",
+      "country": "Australia",
+      "wsl_id": "6520",
+      "rank": 16
+     },
+     {
+      "key": "nicholas-brewer",
+      "name": "Nicholas Brewer",
+      "country": "Australia",
+      "wsl_id": "14427",
+      "rank": 17
+     },
+     {
+      "key": "oliver-packham",
+      "name": "Oliver Packham",
+      "country": "South Africa",
+      "wsl_id": "19270",
+      "rank": 18
+     },
+     {
+      "key": "rogelio-jr-esquievel",
+      "name": "Rogelio Jr Esquievel",
+      "country": "Philippines",
+      "wsl_id": "17809",
+      "rank": 19
+     },
+     {
+      "key": "taka-inoue",
+      "name": "Taka Inoue",
+      "country": "Japan",
+      "wsl_id": "10116",
+      "rank": 20
+     },
+     {
+      "key": "taylor-jensen",
+      "name": "Taylor Jensen",
+      "country": "United States",
+      "wsl_id": "1235",
+      "rank": 21
+     },
+     {
+      "key": "tony-silvagni",
+      "name": "Tony Silvagni",
+      "country": "United States",
+      "wsl_id": "1283",
+      "rank": 22
+     }
+    ],
+    "women": [
+     {
+      "key": "alice-lemoigne",
+      "name": "Alice Lemoigne",
+      "country": "France",
+      "wsl_id": "2900",
+      "rank": 1
+     },
+     {
+      "key": "avalon-gall",
+      "name": "Avalon Gall",
+      "country": "United States",
+      "wsl_id": "12861",
+      "rank": 2
+     },
+     {
+      "key": "beatrice-conroy",
+      "name": "Beatrice Conroy",
+      "country": "Australia",
+      "wsl_id": "17839",
+      "rank": 3
+     },
+     {
+      "key": "cash-hoover",
+      "name": "Cash Hoover",
+      "country": "United States",
+      "wsl_id": "18975",
+      "rank": 4
+     },
+     {
+      "key": "dhea-novitasari",
+      "name": "Dhea Novitasari",
+      "country": "Indonesia",
+      "wsl_id": "14599",
+      "rank": 5
+     },
+     {
+      "key": "ginger-caimi",
+      "name": "Ginger Caimi",
+      "country": "Italy",
+      "wsl_id": "18383",
+      "rank": 6
+     },
+     {
+      "key": "hiroka-yoshikawa",
+      "name": "Hiroka Yoshikawa",
+      "country": "Japan",
+      "wsl_id": "3372",
+      "rank": 7
+     },
+     {
+      "key": "honolua-blomfield",
+      "name": "Honolua Blomfield",
+      "country": "Hawaii",
+      "wsl_id": "3918",
+      "rank": 8
+     },
+     {
+      "key": "kelis-kaleopaa",
+      "name": "Kelis Kaleopaa",
+      "country": "Hawaii",
+      "wsl_id": "9442",
+      "rank": 9
+     },
+     {
+      "key": "lia-diaz",
+      "name": "Lia Diaz",
+      "country": "Costa Rica",
+      "wsl_id": "18759",
+      "rank": 10
+     },
+     {
+      "key": "luana-matthies",
+      "name": "Luana Matthies",
+      "country": "Australia",
+      "wsl_id": "19956",
+      "rank": 11
+     },
+     {
+      "key": "malia-ilagan",
+      "name": "Malia Ilagan",
+      "country": "United States",
+      "wsl_id": "17411",
+      "rank": 12
+     },
+     {
+      "key": "maria-fernanda-reyes",
+      "name": "Maria Fernanda Reyes",
+      "country": "Peru",
+      "wsl_id": "4389",
+      "rank": 13
+     },
+     {
+      "key": "mason-schremmer",
+      "name": "Mason Schremmer",
+      "country": "United States",
+      "wsl_id": "7448",
+      "rank": 14
+     },
+     {
+      "key": "natalia-wunderlich",
+      "name": "Natalia Wunderlich",
+      "country": "Hawaii",
+      "wsl_id": "18159",
+      "rank": 15
+     },
+     {
+      "key": "natsumi-taoka",
+      "name": "Natsumi Taoka",
+      "country": "Japan",
+      "wsl_id": "4052",
+      "rank": 16
+     },
+     {
+      "key": "rachael-tilly",
+      "name": "Rachael Tilly",
+      "country": "United States",
+      "wsl_id": "3866",
+      "rank": 17
+     },
+     {
+      "key": "rori-reyntjes",
+      "name": "Rori Reyntjes",
+      "country": "Australia",
+      "wsl_id": "19992",
+      "rank": 18
+     },
+     {
+      "key": "sive-jarrard",
+      "name": "Sive Jarrard",
+      "country": "American Samoa",
+      "wsl_id": "16097",
+      "rank": 19
+     },
+     {
+      "key": "sophia-culhane",
+      "name": "Sophia Culhane",
+      "country": "Hawaii",
+      "wsl_id": "15352",
+      "rank": 20
+     },
+     {
+      "key": "tully-white",
+      "name": "Tully White",
+      "country": "Australia",
+      "wsl_id": "10894",
+      "rank": 21
+     }
+    ]
+   },
+   "roster_source": "WSL event page (official heat draw)",
+   "roster_note": "Every surfer in the official WSL heat draw. Seeded surfers who enter in later rounds are included.",
    "conflicts": [],
    "results": null,
    "wsl_url": "https://www.worldsurfleague.com/events/2026/lt/481/bioglan-bells-beach-longboard-classic",
