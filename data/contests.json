@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T14:12:22+00:00",
+ "updated_at": "2026-12-01T16:21:32+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6968,25 +6968,32 @@
       "rank": 20
      },
      {
+      "key": "samuel-dunton",
+      "name": "Samuel Dunton",
+      "country": "Australia",
+      "wsl_id": "18496",
+      "rank": 21
+     },
+     {
       "key": "taka-inoue",
       "name": "Taka Inoue",
       "country": "Japan",
       "wsl_id": "10116",
-      "rank": 21
+      "rank": 22
      },
      {
       "key": "taylor-jensen",
       "name": "Taylor Jensen",
       "country": "United States",
       "wsl_id": "1235",
-      "rank": 22
+      "rank": 23
      },
      {
       "key": "tony-silvagni",
       "name": "Tony Silvagni",
       "country": "United States",
       "wsl_id": "1283",
-      "rank": 23
+      "rank": 24
      }
     ],
     "women": [
