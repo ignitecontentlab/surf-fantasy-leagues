@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T04:39:15+00:00",
+ "updated_at": "2026-12-01T06:57:26+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6933,53 +6933,60 @@
       "rank": 15
      },
      {
+      "key": "matt-chojnacki",
+      "name": "Matt Chojnacki",
+      "country": "Australia",
+      "wsl_id": "13260",
+      "rank": 16
+     },
+     {
       "key": "max-weston",
       "name": "Max Weston",
       "country": "Australia",
       "wsl_id": "6520",
-      "rank": 16
+      "rank": 17
      },
      {
       "key": "nicholas-brewer",
       "name": "Nicholas Brewer",
       "country": "Australia",
       "wsl_id": "14427",
-      "rank": 17
+      "rank": 18
      },
      {
       "key": "oliver-packham",
       "name": "Oliver Packham",
       "country": "South Africa",
       "wsl_id": "19270",
-      "rank": 18
+      "rank": 19
      },
      {
       "key": "rogelio-jr-esquievel",
       "name": "Rogelio Jr Esquievel",
       "country": "Philippines",
       "wsl_id": "17809",
-      "rank": 19
+      "rank": 20
      },
      {
       "key": "taka-inoue",
       "name": "Taka Inoue",
       "country": "Japan",
       "wsl_id": "10116",
-      "rank": 20
+      "rank": 21
      },
      {
       "key": "taylor-jensen",
       "name": "Taylor Jensen",
       "country": "United States",
       "wsl_id": "1235",
-      "rank": 21
+      "rank": 22
      },
      {
       "key": "tony-silvagni",
       "name": "Tony Silvagni",
       "country": "United States",
       "wsl_id": "1283",
-      "rank": 22
+      "rank": 23
      }
     ],
     "women": [
@@ -7012,31 +7019,31 @@
       "rank": 4
      },
      {
-      "key": "dhea-novitasari",
-      "name": "Dhea Novitasari",
-      "country": "Indonesia",
-      "wsl_id": "14599",
-      "rank": 5
-     },
-     {
       "key": "ginger-caimi",
       "name": "Ginger Caimi",
       "country": "Italy",
       "wsl_id": "18383",
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "hiroka-yoshikawa",
       "name": "Hiroka Yoshikawa",
       "country": "Japan",
       "wsl_id": "3372",
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "honolua-blomfield",
       "name": "Honolua Blomfield",
       "country": "Hawaii",
       "wsl_id": "3918",
+      "rank": 7
+     },
+     {
+      "key": "kaede-inoue",
+      "name": "Kaede Inoue",
+      "country": "Japan",
+      "wsl_id": "16763",
       "rank": 8
      },
      {
@@ -7110,25 +7117,32 @@
       "rank": 18
      },
      {
+      "key": "sakura-inoue",
+      "name": "Sakura Inoue",
+      "country": "Japan",
+      "wsl_id": "17824",
+      "rank": 19
+     },
+     {
       "key": "sive-jarrard",
       "name": "Sive Jarrard",
       "country": "American Samoa",
       "wsl_id": "16097",
-      "rank": 19
+      "rank": 20
      },
      {
       "key": "sophia-culhane",
       "name": "Sophia Culhane",
       "country": "Hawaii",
       "wsl_id": "15352",
-      "rank": 20
+      "rank": 21
      },
      {
       "key": "tully-white",
       "name": "Tully White",
       "country": "Australia",
       "wsl_id": "10894",
-      "rank": 21
+      "rank": 22
      }
     ]
    },
