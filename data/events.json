@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T04:26:09+00:00",
- "content_hash": "d1d7444fde74",
+ "updated_at": "2026-12-01T07:36:14+00:00",
+ "content_hash": "7b218bb95e0e",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-01T04:26:09+00:00"
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -88,7 +88,7 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ieU9UeU9DUVVoN3UtS3hpSEJKOGE3YUN5VWVJTGUtcE9RYko1RXFEckd1VEU1bnMzUmttNWdHQTViRG9rNHVESzFJdHFKR3MxWkZ1R0h3eFZ6OUU3ZUNucm9XVXhKU3QwS2JraWVyX1k?oc=5"
     }
    ],
-   "news_at": "2026-12-01T04:26:09+00:00"
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -420,8 +420,15 @@
    ],
    "watch_note": "",
    "status": "upcoming",
-   "headlines": [],
-   "news_at": "2026-12-01T04:26:09+00:00"
+   "headlines": [
+    {
+     "title": "Waimea Bay and The Eddie: Why Hawaii’s Big Wave Contest Waits",
+     "date": "2026-12-01",
+     "source": "deeparrival.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19STkJHc3dUczVpdXlrVDdIVEhLTTJ3emhia3hpaWI1YV9jMElVX2pYSWdJNzlvT1duX3ZmV3hoeGVyTEI3TnZ4YnQ3Ym1ldkVSRTNYbTdDNEZtZlV4X3JyeXFZMEptSUl0eTRLY3FoWWlocnQ4bV8tdmhidXM3emZFYjhSby0zTHFKUjVwa0lhUENFUElVUmFn?oc=5"
+    }
+   ],
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "wsl-ct-2026-lexuspipemasters",
@@ -444,16 +451,16 @@
    "status": "upcoming",
    "headlines": [
     {
-     "title": "PSA: Don’t Win The Pipe Trials",
-     "date": "2026-11-24",
-     "source": "STAB",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBybVNlRkpncG5fRXJBcnFlaUVCMmxFSGI4aVdvZVRNWnNTRVN5ajFSaTNpZ295ZGp3bVdmNmVzWTA0VUxLaTVaR1dtOTE0VFZ0TmtDTnBpZlNvUUNKYXNKak80eXI?oc=5"
-    },
-    {
      "title": "Heat Draws Set Ahead of Championship Tour Season Finale at Lexus Pipe Masters December 8–20",
      "date": "2026-11-24",
      "source": "Surf News Network",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXZfcVhhMmlRcXRBSmx5VFVEVEcwalFlRWFzSjNybEZoUzlXOEc4MHJud2dreHNSOWdFQ2hGMXpNT3NJWFB2N0p4a2k3N09Bdk9VdXhqQktLemtibHhyaG1lQUo4YXBvOW1sUWZnTi1keDVCaWtBdzZIUGNXdmNWbGJFdkN0NFhkakRrX05qVXV0LTRDUHVwS2RFeXIxdWk2cmxMZmhISzdBaE9XRkgw?oc=5"
+    },
+    {
+     "title": "PSA: Don’t Win The Pipe Trials",
+     "date": "2026-11-24",
+     "source": "STAB",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBybVNlRkpncG5fRXJBcnFlaUVCMmxFSGI4aVdvZVRNWnNTRVN5ajFSaTNpZ295ZGp3bVdmNmVzWTA0VUxLaTVaR1dtOTE0VFZ0TmtDTnBpZlNvUUNKYXNKak80eXI?oc=5"
     },
     {
      "title": "Who Will Win the 2026 World Championship at Pipeline? Every Lexus Pipe Masters Scenario Explained",
@@ -468,7 +475,7 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2Z1b3JxQ3FnVDZGWUJRYzlGVWFhVnRuYXNCVUlqMmxPM3oyU0RNSlVMNmVJeHQ5VGpCU1pibFk2TXJNYzRmRjEtWTlZVFFBb2owOG9CazZLME5jc2xvM21pbzNuazdzMmNaRVQtUVpraS1jdlZyS0FvQ2NMTUN1bmZXLXZJS180WFRaczdBUlJ6WFMwa0o4V3VKcS11c1J5ekYxdFk0WmQtNHZsNS14S3FKdmEzYWtsS0UxSFhZRExpQkxsdGZ4dA?oc=5"
     }
    ],
-   "news_at": "2026-12-01T04:26:09+00:00"
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -487,7 +494,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-01T04:26:09+00:00"
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -505,7 +512,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-01T00:07:36+00:00"
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "la28-surfing",
@@ -525,7 +532,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-01T04:26:09+00:00"
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1073,7 +1080,7 @@
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXFETTR3R1ZqLUJuXzRqZ1NxQ2tFc005R0dWbnp0a1JwM2ZjZWtrYmtITkNLeWhJdzV5N3Vsd21scUhhdFJyZDlMLWxISl96ekJQQ3l5Qkw2U2dHTnNycHo4enliQy1UWUlIV0FhaElTYVVwS1pBODRWV3c3YnJjWkhSRWNzd1JRWnJ4QWtpX0cyUXRmanZOb2k4VkNrd1dmcktFcC1jc3VwcXhObFNhUzdKOUxrbGZLRHhnSXVuQ3k0ZFV2aktBeDBaNlpuNE9XRHk0cFVsQTh0SmZxdGU5dlVYS0MtSGU2VUJ4N0RiQUxiZVU1Vnc?oc=5"
     }
    ],
-   "news_at": "2026-12-01T04:26:09+00:00"
+   "news_at": "2026-12-01T07:36:14+00:00"
   },
   {
    "id": "isa-wsg-2026",
@@ -1306,5 +1313,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-01T04:26:09+00:00"
+ "checked_at": "2026-12-01T07:36:14+00:00"
 }
