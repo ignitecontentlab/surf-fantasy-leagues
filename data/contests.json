@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-02T06:26:00+00:00",
+ "updated_at": "2026-12-02T07:08:09+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6954,32 +6954,25 @@
       "rank": 18
      },
      {
-      "key": "samuel-dunton",
-      "name": "Samuel Dunton",
-      "country": "Australia",
-      "wsl_id": "18496",
-      "rank": 19
-     },
-     {
       "key": "taka-inoue",
       "name": "Taka Inoue",
       "country": "Japan",
       "wsl_id": "10116",
-      "rank": 20
+      "rank": 19
      },
      {
       "key": "taylor-jensen",
       "name": "Taylor Jensen",
       "country": "United States",
       "wsl_id": "1235",
-      "rank": 21
+      "rank": 20
      },
      {
       "key": "tony-silvagni",
       "name": "Tony Silvagni",
       "country": "United States",
       "wsl_id": "1283",
-      "rank": 22
+      "rank": 21
      },
      {
       "key": "chase-lieder",
@@ -6987,13 +6980,21 @@
       "country": "United States",
       "wsl_id": "15056",
       "out": true,
-      "rank": 23
+      "rank": 22
      },
      {
       "key": "declan-wyton",
       "name": "Declan Wyton",
       "country": "Australia",
       "wsl_id": "10068",
+      "out": true,
+      "rank": 23
+     },
+     {
+      "key": "samuel-dunton",
+      "name": "Samuel Dunton",
+      "country": "Australia",
+      "wsl_id": "18496",
       "out": true,
       "rank": 24
      }
@@ -7170,124 +7171,123 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (2 men, 0 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (3 men, 0 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "chase-lieder": {
-     "place": 23,
+     "place": 22,
      "points": 1330
     },
     "declan-wyton": {
-     "place": 23,
+     "place": 22,
+     "points": 1330
+    },
+    "samuel-dunton": {
+     "place": 22,
      "points": 1330
     },
     "antonio-dantas": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "ben-skinner": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "cole-robbins": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "edouard-delpero": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "jack-tyro": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "jack-van-wagoner": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "john-michael-van-hohenstein": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "jomarie-ebueza": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "julian-schweizer": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "kai-ellice-flint": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "kai-sallas": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "kaniela-stewart": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "kevin-skvarna": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "matt-chojnacki": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "max-weston": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "nicholas-brewer": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "oliver-packham": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "rogelio-jr-esquievel": {
-     "place": 22,
-     "points": 1330,
-     "live": true
-    },
-    "samuel-dunton": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "taka-inoue": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "taylor-jensen": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     },
     "tony-silvagni": {
-     "place": 22,
+     "place": 21,
      "points": 1330,
      "live": true
     }
