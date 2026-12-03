@@ -11,7 +11,8 @@
    "note": "season page not published yet"
   },
   "news": {
-   "ok": true
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Vans+Triple+Crown+surfing+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
   },
   "eddie": {
    "ok": true
@@ -1313,5 +1314,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-03T01:12:41+00:00"
+ "checked_at": "2026-12-03T03:51:52+00:00"
 }
