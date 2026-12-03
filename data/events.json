@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T15:48:09+00:00",
- "content_hash": "8e18b6e92fc6",
+ "updated_at": "2026-12-03T18:15:14+00:00",
+ "content_hash": "3dca9bc75494",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-03T15:48:09+00:00"
+   "news_at": "2026-12-03T18:15:14+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -512,7 +512,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-03T09:59:45+00:00"
+   "news_at": "2026-12-03T18:15:14+00:00"
   },
   {
    "id": "la28-surfing",
@@ -1313,5 +1313,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-03T15:48:09+00:00"
+ "checked_at": "2026-12-03T18:15:14+00:00"
 }
