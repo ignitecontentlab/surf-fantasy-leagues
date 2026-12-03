@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-03T22:57:53+00:00",
+ "updated_at": "2026-12-03T23:26:22+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -7132,39 +7132,32 @@
       "rank": 18
      },
      {
-      "key": "rori-reyntjes",
-      "name": "Rori Reyntjes",
-      "country": "Australia",
-      "wsl_id": "19992",
-      "rank": 19
-     },
-     {
       "key": "sakura-inoue",
       "name": "Sakura Inoue",
       "country": "Japan",
       "wsl_id": "17824",
-      "rank": 20
+      "rank": 19
      },
      {
       "key": "sive-jarrard",
       "name": "Sive Jarrard",
       "country": "American Samoa",
       "wsl_id": "16097",
-      "rank": 21
+      "rank": 20
      },
      {
       "key": "sophia-culhane",
       "name": "Sophia Culhane",
       "country": "Hawaii",
       "wsl_id": "15352",
-      "rank": 22
+      "rank": 21
      },
      {
       "key": "tully-white",
       "name": "Tully White",
       "country": "Australia",
       "wsl_id": "10894",
-      "rank": 23
+      "rank": 22
      },
      {
       "key": "izaro-williamson-sasia",
@@ -7172,12 +7165,20 @@
       "country": "New Zealand",
       "wsl_id": "19976",
       "out": true,
+      "rank": 23
+     },
+     {
+      "key": "rori-reyntjes",
+      "name": "Rori Reyntjes",
+      "country": "Australia",
+      "wsl_id": "19992",
+      "out": true,
       "rank": 24
      }
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (8 men, 1 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (8 men, 2 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "antonio-dantas": {
@@ -7293,121 +7294,120 @@
      "live": true
     },
     "izaro-williamson-sasia": {
-     "place": 24,
+     "place": 23,
+     "points": 1330
+    },
+    "rori-reyntjes": {
+     "place": 23,
      "points": 1330
     },
     "alice-lemoigne": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "avalon-gall": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "beatrice-conroy": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "cash-hoover": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "eglantine-balland": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "ginger-caimi": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "hiroka-yoshikawa": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "honolua-blomfield": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "kaede-inoue": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "kelis-kaleopaa": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "lia-diaz": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "luana-matthies": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "malia-ilagan": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "maria-fernanda-reyes": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "mason-schremmer": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "natalia-wunderlich": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "natsumi-taoka": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "rachael-tilly": {
-     "place": 23,
-     "points": 1330,
-     "live": true
-    },
-    "rori-reyntjes": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "sakura-inoue": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "sive-jarrard": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "sophia-culhane": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     },
     "tully-white": {
-     "place": 23,
+     "place": 22,
      "points": 1330,
      "live": true
     }
