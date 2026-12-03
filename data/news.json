@@ -1,28 +1,50 @@
 {
-"updated_at": "2026-12-03T11:19:03+00:00",
+"updated_at": "2026-12-03T15:02:08+00:00",
 "sources": {
 "Surfer": 30,
 "ISA": 0,
-"Stab": 12,
-"Surfline": 3,
-"The Inertia": 27,
-"BeachGrit": 15,
-"Tracks": 2,
-"World Surf League": 78,
-"Surfertoday": 3,
-"In the news": 12
+"Stab": "failed: HTTPError",
+"Surfline": 4,
+"The Inertia": 25,
+"BeachGrit": 16,
+"Tracks": "failed: HTTPError",
+"World Surf League": 85,
+"Surfertoday": 2,
+"In the news": 28
 },
 "items": [
 {
-"title": "Bioglan Bells Beach Longboard Classic - Men's Opening Round heat 2 - Condensed",
-"link": "https://www.worldsurfleague.com/posts/563766/bioglan-bells-beach-longboard-classic-mens-opening-round-heat-2-condensed",
-"source": "World Surf League",
-"at": "2026-12-03T10:29+00:00",
-"img": "https://img.youtube.com/vi/3e0c5321-1deb-46a5-8c42-5160ec9adb35/hqdefault.jpg",
+"title": "European surfing championships take over Playa de las Américas",
+"link": "https://www.canarianweekly.com/posts/European-surfing-championships-take-over-Playa-de-las-Americas",
+"source": "Canarian Weekly",
+"at": "2026-12-03T14:26+00:00",
+"img": "https://www.canarianweekly.com/img/media/articles/33190/22d8ff4826d31d97.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHVCZDNwaEFIcjJZSks3RnIzVkVaS0FNUVRhSHdZcmRZNW9QT0FQSXNWdVBLWjdaak5PdDAzc1h0MlNMdzJvaGdXTGd2a29pNVd2REpqU0RZZDlHVWFFQ0tEaS01NDM2a1JraWNSeWpqc3pLQ09Od0NIektIbW1CbzVmeGlFYk1wcnlQMUNWUnJTLWRRemlmOW9tX0xXSVVN?oc=5"
+},
+{
+"title": "Surfing Articles: Latest Surf News, Videos, & Photos at Surfline",
+"link": "https://www.surfline.com/surf-news",
+"source": "Surfline",
+"at": "2026-12-03T12:37+00:00",
+"img": null,
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2JsRk5HbnNfYUNuLXJrTFV1b21OeE5sUVh3ZE5Yd3F1TFoyMk9leU1zNmF0MXR5YWJ1LXVueEFYNUJVVjE5LTlMalRESG9RS0ZPLVBobVVuczROVGI2amdrRWJHdHNpODZmc2NwSWlnYWpRbE9FZXBFc0dIZ0VEQXM1YWdhVEtzc0t6cFV2eFNtbkFuejRqSDB5MmRtOTZLQzBaV2JJSmR6UzNyRXRDeTBTZ28zenF1UEE?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zdUhZQWhyT3NLSTQzUW1LTlViZnViSkk4THRNUUxMcTNaVjFSaXFpQ0N5N3Y3VGhxWmRKLUxOaV84V1hJaUdCd19n?oc=5"
+},
+{
+"title": "Bioglan Bells Beach Longboard Classic - Women's Opening Round heat 2 - Full Heat Replay",
+"link": "https://www.worldsurfleague.com/posts/563817/bioglan-bells-beach-longboard-classic-womens-opening-round-heat-2-full-heat-replay",
+"source": "World Surf League",
+"at": "2026-12-03T10:31+00:00",
+"img": "https://img.youtube.com/vi/00a2e8a3-1030-4aec-a59b-d2f82134007a/hqdefault.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjZILUNRM2cwcGoyRmJDVmtBMkhhcUY2b245bVVUb2dmQngyY2RpU1V3b25NQldMVnBWOTBrZ0hkTm9ydms0YVB6cjZtcExoeEQwRklEVEYzVGxzRXV2dDItczR3bDI3c0hHVU4xU19pa003ekg5VEpxYlFzMVRXeVBrZ1plbFFrNnotNHRxTl9RRkNuSlg2dDJHU29KWk95eWJRaXRoaWxVWnYxR2RlZERDMEVuVTJoZTZERzZrcmtWSmk4RUE?oc=5"
 },
 {
 "title": "Bioglan Bells Beach Longboard Classic - Men's Opening Round heat 2 - Full Heat Replay",
@@ -36,15 +58,59 @@
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVU1ualYxSTRMRUZPaVdzR2xPLWlXV1RMeFU3dkJWNEFSOE45NXpLQVpEQTQydzJEUVd0V0VQb0czSm03R3ZmSUdQVVFNbDhWaXE1QnhGQW9FM3FyWGdkclpmdGVUWE9uR2xwZGRJcmthOEFrLVVDOVBKMlVlMUpRRzlOOTd6OHllcU9tYmROeUJzNk9jR29FVkNlWk9jejlEZXhMalNMOGJlTUd5VjFiRWQ5eHNNRXFVcE9XVjdYSHNTMGM?oc=5"
 },
 {
-"title": "Bioglan Bells Beach Longboard Classic - Women's Opening Round heat 4 - Full Heat Replay",
-"link": "https://www.worldsurfleague.com/posts/563825/bioglan-bells-beach-longboard-classic-womens-opening-round-heat-4-full-heat-replay",
+"title": "Bioglan Bells Beach Longboard Classic - Men's Opening Round heat 8 - Condensed",
+"link": "https://www.worldsurfleague.com/posts/563808/bioglan-bells-beach-longboard-classic-mens-opening-round-heat-8-condensed",
 "source": "World Surf League",
-"at": "2026-12-03T10:28+00:00",
-"img": "https://img.youtube.com/vi/1eb33e4c-9153-45a8-9fb8-2844e7060d83/hqdefault.jpg",
+"at": "2026-12-03T10:29+00:00",
+"img": "https://img.youtube.com/vi/f2998d73-46cc-4e93-9e82-ecc0bade9ff5/hqdefault.jpg",
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUlLSnQ4TkRXazVGRHdTZko1R3pJSGVZcGVRR1pqaWZtOWpPcmNvYjczdEROSXpVdkFISXhIZk0telJtcTRMOU9GNkFYVHZBdnFadVBvTWkyQ3RFdFZwRHRxV2ltZWRkMEZWeEE2azRISXZzamVFZG1xekREenJNNWRQV183aWx3dEdqbF90YXBodzRwaFF5YVFRWTRQN25zMFFJQVE0NG5tTFNDUWF6MWwyeWUxVGlJeUU2Q0ZWTkRuV0NTOFE?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFpURVRWbnJXQlVvWDdzWEpobDQ5bF9MVFJDOE41TWFkdzhSX1R6cnpnQnVHbXZXRGVCbm9KNXp1R3BkX0NWWFl6S0s4Q3RFZkt1MFpmVW1HbTlpdWN2N3M0bjRrNFpjOWVWSUZXX3BXaUZTQktTMkNSVXJNUU52Rll3QzN6LXpta2ViYmF2WVN4MWl0Q0tiSGwxWlpoNUFfdHNNbkZrNXhGUEpfVjd2NTcxNGpfQllNWUE?oc=5"
+},
+{
+"title": "Bioglan Bells Beach Longboard Classic - Men's Elimination Round heat 4 - Full Heat Replay",
+"link": "https://www.worldsurfleague.com/posts/563850/bioglan-bells-beach-longboard-classic-mens-elimination-round-heat-4-full-heat-replay",
+"source": "World Surf League",
+"at": "2026-12-03T10:29+00:00",
+"img": "https://img.youtube.com/vi/7ffbe567-8e9a-452b-9245-eafd5291e479/hqdefault.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV2hVM3VLNV9IajcyaXk1QU1DSzN5bHdGTi03ZUl1STVnZnJSUTFsNlA2aFdfWnpFNVNpTnVCeXMyWlprZ2pGUG1XWjZiOXZlb3hHbFYzT01fWHYyTkZmTUlfNXZ2X085emIxX1pkNDZVNEt4czVwMUhFQ09IQ3FBclhhVjdaWVBidGdYQjJRSl9OVWRnSmJWZFl4blNpQmNxZzA0ZTYyeWpBY3ozVXFaTTh0WjFZT1g3bWNTanF1SGlINmtNOU1rXw?oc=5"
+},
+{
+"title": "Bioglan Bells Beach Longboard Classic - Women's Opening Round heat 7 - Condensed",
+"link": "https://www.worldsurfleague.com/posts/563833/bioglan-bells-beach-longboard-classic-womens-opening-round-heat-7-condensed",
+"source": "World Surf League",
+"at": "2026-12-03T10:28+00:00",
+"img": "https://img.youtube.com/vi/070ea125-2289-43c5-a120-c7ad814fa3f0/hqdefault.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR0JCVkhiUXRlVHY1TDUtbm5MRV9sVDgyajNhSTNHRDNJYzJISFhHUXAzel92dWhVb0R6eHJ1bjFjbVA4WG9mNVk3SlRrLVp2VjVWeXRZbVZ0ZF84ZmlYSnNsdGxiTWZGQUVFMXZHTmZreDE3c1NleGNGY2k4UU9RdFVadWpwcFRaOG5kT3lQUXlZZTJPUjVhQUpla2hfODRZZ1JvVnBCTktvWHQ5M0djeWpHVnpVcjJFY3FYUA?oc=5"
+},
+{
+"title": "Skiing and Snowboarding: Surfing the Mountain",
+"link": "https://www.picketfencemedia.com/sanclementetimes/sc-surf/skiing-and-snowboarding-surfing-the-mountain/article_544c1a21-9512-43ec-8b77-4a3cd0fce605.html",
+"source": "picketfencemedia.com",
+"at": "2026-12-03T08:00+00:00",
+"img": "https://bloximages.chicago2.vip.townnews.com/picketfencemedia.com/content/tncms/assets/v3/editorial/9/14/9143fc36-2948-436d-804b-0b82cdadaa81/6b10adf319916.image.png?crop=1136%2C596%2C0%2C128",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaUJSYWhGZXRGUUF1NVNHcl9QRk16VlNhWU1jLXFUZ2sxeGJLS0pKbHh4cFhZQVRmTDJtTDdocG50VV91N0x2QUdrU3NHLXpRZ3lha3ZmSEYzZVpBbmlFaHpMSXI2clliZ2xkNWpMclVKRktuSXVfS1A1eXZmSnAwME9QSWRWdXBzaGVuSURZdTk1U2s0RTNUZlA5Mk55cDI2dnM1aW5OV2hYRDltU1dJanBCV1o2M01yS0NSSS1Ib1VCWWVHVjNueUJBVFljU2JIR0pDNnhmRnJheTFkSGpIdC1TNVNZck0?oc=5"
+},
+{
+"title": "Endless Surf Debuts First Waves at Brasil Surfe Clube, Unveils Flagship ES48 Lagoon",
+"link": "https://shop-eat-surf-outdoor.com/press-releases/endless-surf-debuts-first-waves-at-brasil-surfe-clube-unveils-flagship-es48-lagoon/625189/",
+"source": "Shop Eat Surf Outdoor",
+"at": "2026-12-03T06:18+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVhBcUI3dmpnbDl2QkVjRVY3V0Q3Y3Zid3JLeldWSGV6TDV2bU55Rld2d1ZXNlpHc244b1lGQnlvT0hUQmVSTkUtV2VpdkEzU2M5eUltc09YdG5VbEZQbjlnZUJlLUtmUDVOTHFrTFF6WXhGRkpvSmhRd3R4RlpLbEZ4MTAyUmpsYzBEOHl6Nm5RMFk3YVEtN2lhcnF5YS1qejNiaUVmSC1pX2F6R2txNXo2bnBLSzNmaHJrQkFMR1JXSnJTQkZZbnI2amlRTF82YTFqUW1R?oc=5"
 },
 {
 "title": "Results for Hayden Rodgers at SLO CAL Open at Morro Bay 2026",
@@ -69,6 +135,28 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWJuZTcwcU1UWlRMTzdlVzhqRk8tSFlFNlBWYkZNcnNlTzlySDROV3ZfNVd4TG1ZT0RGQkpjRkJuRFRWbFNHV3VGUmU0dXRsc2FvUkRmWFQ4ZkstbmpPVjdoTU5YN3hoR3MyRGRFbDlXdGJnMkZvVDlvdEtHWkFkZVg5RzhTZ1p5eVY4bklJZk9uUQ?oc=5"
+},
+{
+"title": "Results for Kyan Yang at SLO CAL Open at Morro Bay 2026",
+"link": "https://www.worldsurfleague.com/athletes/15529/kyan-yang/eventresults?eventId=5322",
+"source": "World Surf League",
+"at": "2026-12-03T05:17+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPenA2OVZBSXo4WURHZDZDYzVXR1llUTlMUkJDWm9HajZDdGhPaHFfaHBRS3BEWHV0ZkhET2trWWNtY1lZem9EU2ZYT1YtY0E1UzI3eko5VkhNZENabUgwUVhSUVlFRmRMRUlKa3EyUG1fWXNHdEpNRXVZQVZmWDlmenZDaU9GbVpDbXc?oc=5"
+},
+{
+"title": "North Pac Pattern Shift Tees up Big Surf for Start of the Pipe Pro",
+"link": "https://www.surfline.com/surf-news/wave-fax-north-pacific-tropics-december-americas-tropics/222708",
+"source": "Surfline",
+"at": "2026-12-03T04:39+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWxnV3YwTF8zNy10SG1yMEUtNE9BY19FTFZiaWdGWVpjZEhMWkFtUHNYQjkzMU10bE9ja3hGVDh0dmFUTXJBbC1aeEcxM0xBcW84OVNJM3ZaN1M2b2FHLWpLalI0ZDVrQWIzUFYzYXF0OV9kMFFjTW9xRnNpLWVMb0l5RVM2Y2s4RjVFMXRvOThmdFBaeHhOTjJaMURSSDA?oc=5"
 },
 {
 "title": "The Bob Hawke Surf Team: Two Perth Grommets, A Kombi And The Dole. Part 4 Of 23",
@@ -104,6 +192,19 @@
 "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkZGc08ydGhRRXQxTlNjdXByYldjNlppZU5fdTRTbTU1MFpEUDFVX1ZaNmlMUHNQaXNBMm9mQWR5eEhlRFRQTi1ub05sT19xbVVKMUdyVFhjNHVnbzB0RkhhUk5adldxdGtoSFhET3Y4ZDZzTkVOUFluT19XTEhuN2Z5V3NqcjU3OWZhdDBuZEU?oc=5"
 },
 {
+"title": "Results for Kirra Pinkerton at SLO CAL Open at Morro Bay Women's 2026",
+"link": "https://www.worldsurfleague.com/athletes/7276/kirra-pinkerton/eventresults?eventId=5323",
+"source": "World Surf League",
+"at": "2026-12-03T03:07+00:00",
+"img": "https://d3qf8nvav5av0u.cloudfront.net/image/c34025c5a8cdbf6b30092345df2432b3.jpg?&x=1280&y=720&icq=74&sig=d1e6a686929e82845645f5bd17f3a872",
+"desc": "",
+"surfers": [
+"kirra-pinkerton"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDA5eUJiY3pZb0J4ZG5DT3BLbE9RSzM3TG9jaWp2Wm4tU1ppT1VxRml0dWNtQm9RUFlXWDVucURNX0s2WkJSSEFpTHN0MHUxUW9FdHJ0V2k1aFFHMU1HSWZsRkEzXzY2bEFadldLcDc0WWllWjVkVERQR1ZoTjRsVHhTcE5ybFRGaldmeEYwTG0?oc=5"
+},
+{
 "title": "Men's Qualifying Series SLO CAL Open at Morro Bay (#42) 2026-12-03 to 2026-12-06 Round of 104 [ 1st, 2nd to Round of 96 ] [ 3rd=",
 "link": "https://www.worldsurfleague.com/events/2026/mqs/5322/slo-cal-open-at-morro-bay/heat-draw-pdf",
 "source": "World Surf League",
@@ -137,6 +238,19 @@
 "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnBjSFVOaHRCcDA0Q3dpUzhUc3laZ2F2eU54R3VvbjZSQnNqV1FWWUxEQm1VZHJGYUU5VE1TOWVVb0Q3aHhiZk1WbzZTNnVGTXVyZGt5eXVBUm1tX0ItVmhROFk2TXpmVE5veHZQNkczM213enJpVjg0VDB5c1diMXdhbG9DRTlJa1M4c0h0d2pDUXc?oc=5"
 },
 {
+"title": "Results for Taj Lindblad at SLO CAL Open at Morro Bay 2026",
+"link": "https://www.worldsurfleague.com/athletes/12595/taj-lindblad/eventresults?eventId=5322",
+"source": "World Surf League",
+"at": "2026-12-03T00:42+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"taj-lindblad"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeFl2RjE3bENpMVBUS3U2NGh6cC1aZzdOcmx5RzFENEpfZnBTeFl0Rl9jSTZuRVZrUU4xTndGNVQxUDZGQXZtZVNXbDkxNEFYNjZYS2FBM1RMb0xCMmdiZkFwSkhZRUpRQmlCa1J1MGljdWJlb01YM0F4aHJ3TUVBRjlnTzJmQ0NCUGdIYkNn?oc=5"
+},
+{
 "title": "World champion surfer fears pier works will force her away from Bournemouth",
 "link": "https://www.bournemouthecho.co.uk/news/26775280.world-champion-surfer-fears-bournemouth-pier-works/",
 "source": "Bournemouth Echo",
@@ -157,6 +271,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVUhQUHlJdGRPbjJxM2o3ZXp1M1dYVU5OVjR4bXA5Z0pLX1BLUEY3bEZaaTc1R1pQQm9qZmV5S2dpa3RyN2JXcTJScVd4dE1mVERYWnRDYVpxNGRMMG8tcnRRSnpmWVN1dXZXQlR3NUR4MVJFMUJBSkxRbE9TVXpTbTVMbUU0YThicGQ3RjRQY3M3QWh1dUE?oc=5"
+},
+{
+"title": "Results for Lanea Mons at SLO CAL Open at Morro Bay Women's 2026",
+"link": "https://www.worldsurfleague.com/athletes/16173/lanea-mons/eventresults?eventId=5323",
+"source": "World Surf League",
+"at": "2026-12-02T23:24+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNDltUHZJWVlvZDI5Y29scXJ5ZjVBYnZLdHRiMXhoZWJISE1iQ21kRFI0RTNDZEtrdTBmNVJ6b1lkMnFLbmtQRUstanFaUW1WV2FQRW1yWjlxcEhVZUlPQUZ6eWdnLWNxLVJia3c4SkYxM0ZYMVNQT1hKZE9zelNtQ1BVcTgySHNVLTBJ?oc=5"
 },
 {
 "title": "France’s 30-Minute ‘Jell-O Wave’ Looks Like Willy Wonka’s Chocolate River (Video)",
@@ -223,6 +348,17 @@
 "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3RDTXpSM1ExN1JVVWNxWjVXdHVCWE1YZC1OSUQ2aW1EOGlvTXVCNFctZEJWMDcwMkgwOXpzS2UyaUxrYUdudVhkWEFhcFlUOGhMdHgzYy1TTm1HTWctRjBjamJXa09zNlVPQ0N1OTlDZUF4RVprLU0xYmJLTlRMSW40TjQxd3E2WWg3M2NXMUhJa1BHQ1ZaY3V4Q0d1RHRja2NvWkF4b0U5ZzJj?oc=5"
 },
 {
+"title": "Giant Surf Slams California over Thanksgiving",
+"link": "https://www.surfline.com/surf-news/giant-surf-slams-california-over-thanksgiving/65vsPh2R3M93q97sIg9V4a",
+"source": "Surfline",
+"at": "2026-12-02T19:41+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWtnQTlYTXBiX2hfMDlCcGRxbko5YTFZRWhEUTZUSlVoM0J3aHpmSm51SWZuejZvenFacnUtTnJGUlVHMXh1MGwzMVFTT29MaHI1TlFWeTJiWTktT3F1VkVqeW5WRHFvS1k1aHJYQWtDQXpISDgxajRuc2RhWFdzeTRYcGxlUlpUSW9rcWVxMEFjZGhrUkdQU0tpX2xTcmhpRnpzTTNR?oc=5"
+},
+{
 "title": "Gabriel Medina Appeared at Pipeline Ahead of His Fourth World Title Bid",
 "link": "https://www.theinertia.com/surf/gabriel-medina-appeared-pipeline-fourth-world-title-bid/",
 "source": "The Inertia",
@@ -245,17 +381,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWI3SHNKUmZvQjVOOEFidWlVbE45eWlPbmFNNzhLVkJMT1cxZGx3b3N6bUtGS3BaWGZnRTloZlJJVld5ZGlHeHpHcE9taEFPQzZ2dm5nTWd6WWVRb29Pa3M5dkNzWGNQOXg2ZkE2eGF0MGJDdFRrWGoxVTRnUnduYkJMUWM5a2dhWnhlRnFOUlctVlhpUlZpdXd0SWlmclNUY1BKdURWUFpZbDlyLUFaM2EzNWhlclpPTnY2N1VQWlNKOGZ4ODlnRDN0OVpwUF9Qd1AwQmVMRzAxdmVObHVxak9R?oc=5"
-},
-{
-"title": "Surfers shred waves on flooded California golf course after heavy rain swamps greens",
-"link": "https://nypost.com/2026/12/02/us-news/socal-surfers-shred-waves-at-flooded-golf-course-after-monster-storm/",
-"source": "New York Post",
-"at": "2026-12-02T18:54+00:00",
-"img": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150717940.jpg?quality=75&strip=all&w=1024",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOXhVRWZ1UEViQjAxMVgzc1dmTjdYb3JnYXdyZEJrWjM2cXVRbHctbVRYOC1JOExadGZ0d3VYci1mc0czMjc3ZGxDVnVmb09DNnQwTFY0VDB2MXFKakJDYWVtbHdwUnZ1SUQySEZhNm5kRWtrekI2R3JCNGQ1UHVla3dNTTU5MW5mdUxzRVRLWTNEb3NQOFBLYkZReVpKczdqMHE2UnhmX002eEk?oc=5"
 },
 {
 "title": "Storm Forces 6-Month Closure at Mt. Baldy, Fines and Jail for Violators",
@@ -316,6 +441,17 @@
 "kind": "outlet"
 },
 {
+"title": "Watch: Surfers, sinkholes and rescue missions - California battered by storms",
+"link": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo",
+"source": "BBC",
+"at": "2026-12-02T17:14+00:00",
+"img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ed52/live/403834a0-ee6c-11f1-99b6-a35a62fa4264.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S25ia1ZsNGZYUzZRTGhIaVgxbG0ya0JwR1NtOFJWSXhqNE5rVzQ3bUVIQ3JuUWtkQkU0b3YxckIzMmFNREhoLWRCeDFwWVlWM1FWYXBhV0FrbWc?oc=5"
+},
+{
 "title": "Jakey Hillhouse Rafts a Flooded LA River in Historic Storm and Instantly Regrets It (Video)",
 "link": "https://www.surfer.com/news/jakey-hillhouse-rafts-flooded-la-river-video",
 "source": "Surfer",
@@ -327,14 +463,14 @@
 },
 {
 "title": "Arrow Escape",
-"link": "https://www.surfertoday.com/the_games/arrow-escape/",
+"link": "https://www.surfertoday.com/games/arrow-escape",
 "source": "Surfertoday",
-"at": "2026-12-02T15:49+00:00",
+"at": "2026-12-02T15:18+00:00",
 "img": null,
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Lc0Z2MHN0bEEwdnlzQjRHSGpwTFdUWmF5c3BkYUQ4aTlXdGpFMzZZUGdrTEx0Q2dLdjc3a1ZqbmxFdTJ5TkxNaUpReE95TUpLclhONnpNT2pBYXJubmhINQ?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RVGM3a2pWMjFiLU9xUHVJd2ZOcHp0dkh6d1RMZzFlSXE2b0ZYblNGMS1EQUhRaTRTejZiM1hteGFMQ003Q19PYTYzaG56UWp3UVY0LThDbkJYUQ?oc=5"
 },
 {
 "title": "Winter Swells Turn These 6 Oahu North Shore Lookouts Into Free Front-Row Seats",
@@ -348,15 +484,15 @@
 "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUUgyWHBva09vMTdRSjBXUTdMcDZvb1Q2em1vRDNrcm9neVhpLXYxVUNiMi1FcklRbVRiR0dNekNGT0hoWlJGQXZ3RkpEM1FxcVdpc2NhOF9HbEMzdnczWThjSjlSV1NhWlBNZ05mWW5OVmR2TGJObW9oSVhxNEU2SmtFQ2ZPVWstRDhBUW5GbHdOM29qcFptLW9vc0h0azF6NGV2QndEU2Nmdw?oc=5"
 },
 {
-"title": "South West surfers advance in local national titles",
-"link": "https://www.swtimes.com.au/news/south-western-times/south-west-surfers-advance-through-next-stages-after-opening-two-days-of-national-titles-in-margaret-river-c-23236610",
-"source": "South Western Times",
-"at": "2026-12-02T10:34+00:00",
-"img": "https://images.thewest.com.au/publication/C-23236610/93e25f9e6bb018a5f5a56594dc761c2e2c848a01-16x9-x0y63w2331h1311.jpg?imwidth=1200",
+"title": "Teen dead, 18-year-old critical after 'subway surfing' over NYC bridge: Police",
+"link": "https://abcnews.com/US/teen-dead-18-year-critical-after-subway-surfing/story?id=133250510",
+"source": "ABC News - Breaking News, Latest News and Videos",
+"at": "2026-12-02T12:51+00:00",
+"img": "https://i.abcnewsfe.com/a/db505dac-833c-4457-bb1f-b962dde84dde/subway-williamsburg-bridge-gty-jt-260523_1779550918031_hpMain_16x9.jpg?w=1600",
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV1lsVHNackpWb0t3aVZISkNCWHJMVG1iSUJaX0luLWNHUnlZZXhaSjBVTTh3MjQzLTY5TmNPLU9BX2o5NEdKaUVkVC1ZSGxKV1ZmX0JwY0FsOWhnWmI2aWY3SzV1cjdiTE9BUkdpRnB4SjBPVzlpTEUyRWxkWHZDTW14V09tZGJQN0ZTOHpsdFA0bm9QODMwYjQxWUVDd2xFSVV0LXhGZ2tGSkhDb2s5b240SVZUNl9XcTZUU1NTem5iX1B5NFhZaU1RUGJwblVUOXFTS1ZLU3JyTEJqRWhTckJ6bV9mZzY5OVF3R3FwSmtIdjcxOEdZRlZEX0x4QQ?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdTBHc1FQWmJrS0gwNk91MjdLU3I1d2NLUHFiN2M2VFp6WHBPUXdJajJhcXg5V3AzanYyc3o0WG9yOWdqVDVLUW8yU3JmMkJnamRJZmdqekU4bGNhSmtTdWJHdFRxR21GRDdjb0Jodk9WTU1ZVVozRThUQmozb1U2ZHdxT0NxVFNDZHZQRGlYZFE1QlXSAZgBQVVfeXFMT2kzY1J2SkMtWDY3VnVlTlFuMmtka3lyYVlaR1VUNi1hS0VtdnF4dmp2UWNXMXZxOGtHUDQtZUU2OVVZVC1XbFdPcUxHY0xTeTdxdjdiQUhHd1Bkd2tiQnBFekVOSU5QS0t1aGdwVUR0MTZaQ0JWYjQtTThLUFZUUjFQNURSTlMwUG02TGRpZ1J5TFB1SWpKeEU?oc=5"
 },
 {
 "title": "County surfers help Scotland secure best-ever finish at European competition",
@@ -392,6 +528,19 @@
 "gn": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZnZ5XzNxTTNRaVd1M1RFRXlVN0pMVTFJMEIybGRGc1lGZDNmVnRQTmQ5TlpzZE9CWTZiOXpieU1OTXJYS19YQmN3TUs3Z21nYTVPTlFvaWRjNEZtSGpDZExmM0lZam5LVndFMHJ5NG9MUnYxbEJsRkpjQWE3bW1Kd29sNFl6QVFSRTY1bTlDRmQ2d19Sa2puZDdINUJzaFQ2aW0zUFJPd1VCeWQwazdDY3BRSzgtcUVUdnNLNEU1RC1wUDlCNDk0TkJSVlI3VTEwRVVQaldleGllZWNENUo5ZjZidFh5Y2ZKUXBXTXVUQkdEUGx2eV9Ra1JVYmc3d1l0Q2VISXF3?oc=5"
 },
 {
+"title": "Elimination Round: Edouard Delpero digs in for 15.17 total in the face of Bells Beach elimination",
+"link": "https://www.worldsurfleague.com/posts/563846/edouard-delpero-digs-in-for-1517-total-bioglan-bells-beach-longboard-classic",
+"source": "World Surf League",
+"at": "2026-12-02T07:24+00:00",
+"img": "https://d3qf8nvav5av0u.cloudfront.net/image/fa7032e0694c0794a64f341ed443d747.jpg?&x=1280&y=720&icq=74&sig=b4f417e325b0ff4880e2edaf9da267a2",
+"desc": "",
+"surfers": [
+"edouard-delpero"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXpZWFNtTlp4bEJoZlc3WGJkcmQ2SllPWGZKd0ZJMWl2dmp1NzdObFVjMEgxQWppanZ0ckZfSzBQbTU2SHZXb0ZIVGdiaV9xTzNqYzBRZGRqMFdNS0h3S2FQWGxBMjVtTjBMbGVCaE1CTVRlMWNJdFF1OGQwTTdfNVZjYXBMenhWbWlUWUpLSUxfN0NPVk1QUmFQc2J0QW1Qd2h6WkEzemlzZ1FqUGNRd1JHR2I0MGNqa3FZaWlB?oc=5"
+},
+{
 "title": "Opening Round: Kelis Kaleopa'a finds a magic start at Bells Beach for breakout debut",
 "link": "https://www.worldsurfleague.com/posts/563832/kelis-kaleopaa-finds-a-magic-start-at-bioglan-bells-beach-longboard-classic",
 "source": "World Surf League",
@@ -401,6 +550,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb0JJQ0pGT0VuUTYyaGxsSV9vWlo5TlVsbW9XZDAxamQzT1dZMmNGRVNWVGNqdkc3NGd5RGRNdVRpSE4zWWI2RHdzWTRtbi0xT0lxTkgtUU9HcVlEYjdEdXo2YTZGb25jVHk5Rlp1bTRTRG5wbW9kOXVONU11bkcteUxGbTg2cDlKdGNrMFJ5Y2JZWkxybTFWU1RzYmNhTjZPc044SHptNjBNVm4wWjh5R2tHTGRfeWxIVHpoeQ?oc=5"
+},
+{
+"title": "Forecast: 2026 Pipeline Masters",
+"link": "https://www.swellnet.com/news/form-guide/2026/12/01/forecast-2026-pipeline-masters",
+"source": "Swellnet",
+"at": "2026-12-02T04:39+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOTVCcGpsdmtMX25XNFNhdlQ2Ui1WUjAzTTFqS1lMWFlub19naHNROGdlM1lRZi02bjFkRWFSTHJaSC16UlhXcDdlWFZmVjRtRFIwVFNmcmZFSHpPRVJuYUMtUlVKcmU1aTVndU5QYWladm9zS3owRHktVTVMLXNjaG9naDNnd0J5SWc?oc=5"
 },
 {
 "title": "Opening Round: Hiroka Yoshikawa opens Bioglan Bells Beach Longboard Classic redemption run in style",
@@ -449,66 +609,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhQ0ZMcklZWGREUkhHSmpuR3NTWlhPQzk3bUVpYnVQZnB4bE5RVHQ5aTc4NS0wWmU1WHRqZ2VIOGFRczF4ZXFzcFpvRUljNVRGU2lLUngzYnRWR2lZVkg1bWFsS1U2N0RXdmtIaTZEcjNsQmE2ZTQySGVLQUc5S28?oc=5"
-},
-{
-"title": "Kelly Slater & Quiksilver: ‘The Long Goodbye’",
-"link": "https://stabmag.com/stabcinema/kelly-slater-quiksilver-the-long-goodbye/",
-"source": "Stab",
-"at": "2026-12-02T01:05+00:00",
-"img": "https://stabmag.com/wp-content/uploads/2000/11/HSGPS3EP1-Feature-Image-scaled.jpg",
-"desc": "",
-"surfers": [
-"kelly-slater"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpaU9Pbjd1NndnUUZxZ0JlZlpIdEhnYzJFcUlZR1NmVE03aWdJMmRTNXVSdnZjTGRQdy15NFZEcmdfTWtnRWdyUDdUMWNaUjdzdzBING5kcVFvdl9xcHZHajc5bkxOby1Nb2ZUdlUyZ19zVG43R3BnOXB0V0Y?oc=5"
-},
-{
-"title": "Watch: John Florence, Jack Robinson And Italo Ferreira Trade Blows On The North Shore",
-"link": "https://stabmag.com/elsewhere/watch-john-florence-jack-robinson-and-italo-ferreira-trade-blows-on-the-north-shore/",
-"source": "Stab",
-"at": "2026-12-02T01:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-10.14.37-PM-1024x715.png",
-"desc": "",
-"surfers": [
-"italo-ferreira",
-"jack-robinson"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnFFQ2NoMDZQdUtEbEUwd0V0TmFCMXBva05PU0k0c090eTUxdWNjUWUtVkpDZjQ0UkhIcm5PMXNBczRENVQzclpmS1Q2QjRST3NEVHp4bzcza0dBQXQtM0RkcGViZnl6ZzBxam9acmg4X0p1Ul96dlVFaFVqaUR3MkpCczZKc0k1ODJMSHdVWGkybEdTZ3VoWkZXdGFJZEJSUE5VWTh0MWJUeE1qdVlPZURLYjc?oc=5"
-},
-{
-"title": "The Best Of Harry Bryant’s Stab High China Commentary",
-"link": "https://stabmag.com/elsewhere/the-best-of-harry-bryants-stab-high-china-hottakes/",
-"source": "Stab",
-"at": "2026-12-02T01:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-1.22.24-pm-1024x567.png",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1BTaHF2ZFNnNlIycWJRSHNBd0RSNzdwbHpEY1lodEdTQ3o4ZHlMckVUSVdwbS1PLWQtQ3R1TTdYVTdEWVg1dmJsVDY3bEwzazA0c05OMlNTXzF2UG45N05QRWtFUUFXYTU3anVYd3VvSkhBVjlDcDBIVTh1aWJjcG5TNHE2RWVY?oc=5"
-},
-{
-"title": "Does Thomas Debierre Really Surf Like The 2008 WCT Runner-Up?",
-"link": "https://stabmag.com/stabcinema/does-thomas-debierre-really-surf-like-the-2008-wct-runner-up/",
-"source": "Stab",
-"at": "2026-12-02T01:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/11/Thomas_Debierre_2026-11-30-at-12.14.45-scaled.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEhrZHhYX1VRQWctVkNNMjlTVkt4ZHB6dU01bFJKd0tnaVdmcUJtb1g3Z21VcHVRV0ZtY2dIaFAxNVgxLTZycTg4cVlhdHNRU1o1VzJZSF95anRGZHpZLUY3dzRYcFQ3aE5GSnE1NUZzTHNlRTN4bDdUcDVfTzZQdlZoaDVPX2FpV1FIT0UxUlQyZktUSVJV?oc=5"
-},
-{
-"title": "Decoding The Olympic Qualification Process By Way Of November’s COTM",
-"link": "https://stabmag.com/news/decoding-the-olympic-qualification-process-by-way-of-novembers-cotm/",
-"source": "Stab",
-"at": "2026-12-02T01:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/fernando.png",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcnFLUTAzaDEwdjgzT2EySmdWY0xTNWtIUHJfRmhfREtLa2VpM1N3d1k5SXY1YVRFQWh2RGFoeW9VZm9weE9KY3dVSkozMExlQWNRZGpJUzgyZnF5RVl0NG9JTUoyNnBuUGFBZ1BPbVVZRzdpcEJSUEMwTThZWGV1X3YyRnFDX3VoTkcwNGs0aGJ5ZEpqbHJfMg?oc=5"
 },
 {
 "title": "Sexual abuse, drugs and a culture of silence: the dark side of professional surfing",
@@ -625,15 +725,37 @@
 "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3VycVQxeTM3MU4yX1hVM1dIVjFYanVIMjFSTkVTX1FlekRjbTZybVdXMFYyV3hFQXdKMnZtdTlvTmFsUGdZRFNwWmd2Z0JrUWVOOW02cm54YnVDOHhTd3B6NXpUb0xlZmxjYTV4Q2NpZEc0ekJESTE3LWRUUWZ1V3oxcXJDdXVSZjNR?oc=5"
 },
 {
+"title": "Champions Shine, Leaders Stumble as Bioglan Bells Beach Longboard Classic Presented by Bonsoy Opens",
+"link": "https://www.surfnewsnetwork.com/opening-rounds-called-on-at-bioglan-bells-beach-longboard-classic-presented-by-bonsoy/",
+"source": "Surf News Network",
+"at": "2026-12-01T22:02+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUF0WjF3U0hDTl9JWFhoMnU4UTY1UkE0a0FMVUh4NVBHTXBrQ0lPVjdIdDNXMHJQU2pOWTB5ckozbGxKU2JwWl91ZGVwNkpGaUJiSEpfX2RGZjJyOVF4X0M4VUlHejJLWnJ6Q2dlQkJZWm5hSmZpangtLWdudkJ0a1NhMDFIUTRMWW5Jdlh3SmtWdHhyS00xSU03OFdOVC13ZDlXaU1mVjE3V0tGb2diNkpHejY5Mjk0S0E?oc=5"
+},
+{
 "title": "Chilean Dominic Charrier, and those unfamiliar with surfing, victims of the misuse of AI",
 "link": "https://dukesurf.com/en/Chilean-Dominic-Charrier-and-surfers-unfamiliar-with-the-sport-are-victims-of-AI-misuse/",
 "source": "dukesurf.com",
-"at": "2026-12-01T21:56+00:00",
+"at": "2026-12-01T22:00+00:00",
 "img": "https://dukesurf.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.09.16-AM.jpeg",
 "desc": "",
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWdOUEpKc2gyaEpsX01QbnRpWFRVTzh6RkFHcThSaDlCX2ZUd1hkN1pKeXlGYVI5ZVBfY0EwQlc0SkFlZkRTdjE0RENZSk41M3NueTJfT25fREJLZGFwbWRCREI0RUx3RnlfV3lFcEFfWm50UlU1S0tVTENQWmpoMjcwWHRIRmRRSVNHTXZ2b3pqLVRHYlcyNmNSVUZsQ3FhNldta0FJZnhjQmlzbnRVMUhB?oc=5"
+},
+{
+"title": "The first tickets to surf the wave pool in Madrid are now on sale.",
+"link": "https://dukesurf.com/en/The-first-tickets-to-surf-in-Madrid%27s-wave-pool-are-now-on-sale./",
+"source": "dukesurf.com",
+"at": "2026-12-01T22:00+00:00",
+"img": "https://dukesurf.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.46.05-AM.jpeg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjdDbDExcGRmeGl3VHdNYWJhS1AyTXdhRlFtY1o0Zl9yeVVxV0pDUFZYdFAzdVBibUtNZEhOcDNfazVCdEROektCajZOUEZkemhnMHNlai1ucWxESG5NNVczT0ZWSWstR2J0TGcwS1E2ZUhwUXZGam1UUGlhejVJMmlwUV9YNndwMWl3N2xZMkRxOXUxQmc?oc=5"
 },
 {
 "title": "Morgan Maassen and Daria Fuchs Find Deep Powder in Japan",
@@ -737,17 +859,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmgtMzF5UEtEY3hJWEU1UVNiQkF0dlFuM3JXdXljWktxRlRvaTFxMWZKT2EtTzRkT3hoOHhmQ0dFZ1RyWXVIUmN2T0NLNmFoUmozeXZ2UkMwWnNRVmd4WjJFMWl4S0ZzVFlMQklydVlEd29sOHk5eVAyMHFqVjdZMExibDdHdXEtWmc?oc=5"
 },
 {
-"title": "5.0 Earthquake Rattles Los Angeles Lineup as Surfers Feel the ‘Whole Ocean Literally Shaking’ (Video)",
-"link": "https://www.surfer.com/news/la-earthquake-shakes-el-porto-video",
-"source": "SURFER Magazine",
-"at": "2026-12-01T19:31+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wTm02WS1PQWRGUlBKSWRvZ0FwRU1CVF8yaGtKYTJoSnVNQXRYb25FRVJZRGlSR1JodVl5dk9wMDR1Qy1aLUJqS3JsWE1CZk1BeWhPeWlLUnFtWXZmVGRYekxoSFczZzN4bVdkTWtHWlA?oc=5"
-},
-{
 "title": "As Senegal hosts the Youth Olympics in Dakar, local surfers hope to promote the sport and showcase the country's waves and coastline.",
 "link": "https://www.facebook.com/abscbnNEWS/videos/as-senegal-hosts-the-youth-olympics-in-dakar-local-surfers-hope-to-promote-the-s/1470113948602007/",
 "source": "Facebook",
@@ -759,6 +870,28 @@
 "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaGFOOU9iWURvODhWeFI0dHZFWU5TWEtjaUJraFRvd3VMdzY1ZlBkNXIwalhObk1MREpTTzVKMXFscl8ybUFhUU9Kbmstd3VwNXJqR2VXUU1sUXFlTXd4Zl9GRnBXOF9OYk43RVYyaW9zNkk0dV9BWW92eklTekJXRThGa2dPRFJZY0FMLTlsbG5zSDRCQWlMckRoVlVOUE1vR2pzYUswTXRSa2ctR2otakNsdDYxTHVkZVdZYXdDZktwVDZWVGwxWDRtVVJ5cVZJakM5ZEV4SWI?oc=5"
 },
 {
+"title": "Honolulu in December: Trade Winds, Big Waves and Where to Stay Beyond Waikiki",
+"link": "https://stupiddope.com/2026/12/honolulu-in-december-where-to-stay-beyond-waikiki/",
+"source": "stupidDOPE",
+"at": "2026-12-01T19:01+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlNPeFcyU1ZzcDZuUmlSbENYWXJKZ1R3VUFkTFZneG01NlRBZWZQeGdTaGpkanRLNFY0NXNxQVQ1elVLSXdYQzBHRm1OSHpreEh3UjNibUNXMmlCUC05UkZSaHptUy1GU2dydUMwdW1YMVVNOTl0WHpJb0I2LTRJVG1IYnJzYTJq?oc=5"
+},
+{
+"title": "Coastal flooding, 20-foot waves threaten Monterey, Big Sur",
+"link": "https://www.fresnobee.com/news/california/article318341189.html",
+"source": "Fresno Bee",
+"at": "2026-12-01T18:49+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRUN6LXZGYlNDWlhKWFViSnRJWXVHbFZUekltT1ZzdnZJaC1ibTZRQUJ2RWRQQjF1b29HU1BoRUk4N1NNTDVJa293ZmFucVlIazBreWZFZFhNZU5ZUmt6LTdWWWRLaG9USzN4eUI5TVY?oc=5"
+},
+{
 "title": "Israel likely committed war crimes in Lebanon, according to U.N. report, further burnishing Metallica-inspired reputation",
 "link": "https://beachgrit.com/2026/12/israel-likely-committed-war-crimes-in-lebanon-according-to-u-n-report-further-burnishing-metallica-inspired-reputation/",
 "source": "BeachGrit",
@@ -768,6 +901,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQemg4MjVLc1E3Um9oSVVRZjdtejNfMy1nX1psbTFDeHJ0UlBsT3ZpWnJYdERJM3BSNUt6YzZoWV9zbWFQMHhsQm5QWXZyUzhRTVMzQ3JlM0YyMnV0eVhJUGdqQ2k0bE1HZmM3QkpNN1dnVkljYVhvZFgzN1VabjZkM1ZmYUZvdlFlRGE5TVhuNHhDYmpKQlEtTHB1Q1JST0w0bW5JdzlfdXdSR3Zsa3pQVmw5clRRc0VzRVljY1BROGZ4ZTgyNEF2dFByUTF4cWFmXzZmdXFmc1phaXpiS3ZmTVFEbw?oc=5"
+},
+{
+"title": "Fake AI surf video wrongly attributed to Dominique Charrier",
+"link": "https://karlobag.eu/en/entertainment/dominique-charrier-and-the-fake-ai-surf-video-from-nazare-the-real-ride-behind-t-r9z4e/",
+"source": "KarloBag.eu",
+"at": "2026-12-01T17:50+00:00",
+"img": "https://karlobag.eu/images/upload/8wyr3.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFhWZnNoSmplWi1IeEdRNklCQTJhU3F2anpnVkoydGtxRFhoSm10WDN4UmJCTkNLVGFJUEo2Tkpxd2JoRDZSTFVwdEx6RE8wcnRsZThObWNJTjdyTmtkR1lBTlJ6dHBnWlNheGdneE9HX3dTR3RYbmptaGNHekQtbVFCd1NXNFVGbHc1UXhMM082RXcwbHpkZ1ByVXJpc3JudlQ3M0oyc25LdXZYRlg3d2xDd0N4MDBrRkNUQ0UzQmtPdw?oc=5"
 },
 {
 "title": "Santa Monica Airport Shutdown Sparks Bold Wave Pool Power Play in LA",
@@ -789,17 +933,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObk1jRnlIT05oMDFmMnE1ZUVKSHJURWdyVVNUQW0tZVNQUEVfcHBpLVNrOENfX0JpWXV2M2hwajFrbXA0OGRzVEJVemdUalNEWm1wczBxYVlEXzhLclJZV1hjOWJLT05JeFVUVXFMUmZxTGFtSlBscmx4SE0tODNDZk1nbDlVWTRaQl8zOUxHNU5YN00?oc=5"
-},
-{
-"title": "That's A Nice, Bending Reef Pass You've Got There, Mind If I Park My Fat Oil Rig On It + Send The Profits Offshore?",
-"link": "https://stabmag.com/news/australian-oil-gas-co-wants-to-destroy-a-world-class-reef/",
-"source": "Stab",
-"at": "2026-12-01T17:28+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/07/lowres_SCOTTREEF_SURFACTION_03531-scaled.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVlR0M3VJbWZFT21nUW5kaTBSWmctdXdxX1lFaGZ0b0NYT2NTaXdSYzE4SlduM3l6ZFBjTTAzcktacGxtbDFlc3VHdDZMZ0lKalVKLWJOQ24yREJpOXFQVmZNMThKM2FaeU1VOHBPT3ByQTR1R0FHZE90Z2pFLTh0TlBQZFNmR3FOY3J3?oc=5"
 },
 {
 "title": "Los Angeles County’s Infamous Lunada Bay Was Pumping on Thanksgiving",
@@ -837,19 +970,6 @@
 "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2hSMXBFUDFOaUtkYWRzeV9BSEJlcV82aWhVRHN3OHNXY0FRdnh6enlNOFplNDVvMlAwTG5YZmFoNG5NNVM2dkp1MUM4M1E1QVFyLVl3SVM2SnJtX2tXMVRMOFhEY2wtQmV2cjk2NzNkRWtBWjJrV3VrREtlT1h2VDNObzRQTlFoTlRpTl9GSlRTdVgtT0lqXzBpQ3dNa29yTGowNnRCZm1CbGJY?oc=5"
 },
 {
-"title": "Results for Natsumi Taoka at Bioglan Bells Beach Longboard Classic Women's 2026",
-"link": "https://www.worldsurfleague.com/athletes/4052/natsumi-taoka/eventresults?eventId=5345",
-"source": "World Surf League",
-"at": "2026-12-01T10:05+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/fcae80b45dd84c1edf7ab64c59ebd26a.jpg?&x=1280&y=720&icq=74&sig=210e19b877075f7710778e976848dd86",
-"desc": "",
-"surfers": [
-"natsumi-taoka"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmtIOGphOHNVN1Vvc0hHRDEzXzl2STBHeTlOWkNPUXBBOVNjNVhXYWtpM2NROUZBZ0RRMU9scHVfS0pudkozOHBXRmg5MkF5c2Jfb0Z3YVBTRDRMTzJJV1ljVi1aYWRfLWxFaGNmNHdlMGJwUUhhb2p2elNyMnJpSkx2V3BnTlRFZlRTOHlB?oc=5"
-},
-{
 "title": "SLO CAL Open at Morro Bay World Surf League QS2,000 Men's Event Morro Bay,California - USA 3-6 December, 2026",
 "link": "https://www.worldsurfleague.com/asset/44080/2026evt132_SLOCALMorroBayQS_seedlist_104.pdf",
 "source": "World Surf League",
@@ -859,28 +979,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkJ3VGpaN3Y4eDFuU2djT1g0LWU1RHB6MzlWNlFxa2JUT3U1clNZajM5QVVLcHZGUDFfM2tNcklZS21ZSlhGRjhfX2xVS0NxZktGdUtUaVFKYUxNWTI5dVNsb0lHalJNSmV4SGZSbmx1c3U2M0labDdxQjdBazdxV3Nsd2RTWS1CSjhzME1sS2dVQQ?oc=5"
-},
-{
-"title": "Results for Taylor Jensen at Bioglan Bells Beach Longboard Classic 2026",
-"link": "https://www.worldsurfleague.com/athletes/1235/taylor-jensen/eventresults?eventId=5344",
-"source": "World Surf League",
-"at": "2026-12-01T09:19+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/0caf3a0b9e6f1bcdbff4df1d60bde399.jpg?&x=1280&y=720&icq=74&sig=df1a26764b4ec13338de0ee3877a0be7",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSDhKcVJMWFZWbDRSU0ZhWGg4ejdKaDVqYzJQUGFnaUdmOXJTZU4zQmRwbzVydkdNbjQ3Q1VWVlhqSzN0UWNUM0p5b1FVd2xjSVdMcEZsTVhRbzJ1UFZIQmdOR0xmTVBtcjJXZF92SUlVeURlLVpwWU8yZVR3ckxUS1pCLTQzeWQxZVBqWUpR?oc=5"
-},
-{
-"title": "Results for Sophia Culhane at Bioglan Bells Beach Longboard Classic Women's 2026",
-"link": "https://www.worldsurfleague.com/athletes/15352/sophia-culhane/eventresults?eventId=5345",
-"source": "World Surf League",
-"at": "2026-12-01T08:47+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeUZLVjdtTVdZMVJfOUdnb01mOGdLLWRpb2I1a1pEa2RRYWRIakhoX0syREJWR0RlczJpRHIxVHRuenhLSU9pdng4R29qYW52WkNxRWF1RGZ3WDk1YjdXLWR2V0NmdlB6QjJRSERNb0Uza0hDU3JJVlpXYks5OEJlRXpvWnE3QXBfcnVFd2Z2OXA?oc=5"
 },
 {
 "title": "Results - Bioglan Bells Beach Longboard Classic 2026",
@@ -902,30 +1000,6 @@
 "desc": "Given just 30 minutes to pack, residents were forced to flee after huge waves and record King Tides chewed through the cliffside beneath their homes.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "WSL World Junior Championships - Women's Final - Condensed",
-"link": "https://www.worldsurfleague.com/posts/563601/wsl-world-junior-championships-womens-final-condensed?statEventId=5386",
-"source": "World Surf League",
-"at": "2026-12-01T04:09+00:00",
-"img": "https://img.youtube.com/vi/812b8468-274e-49b6-aa18-93a95ba3ce64/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnFHcEVFeUNTYm1YLXhQclhhZ1JaOWVUYUFZY3Y2RXhWc2wtRS01ck43dU1pRC1yUmlHaDlnbnpfSWotSXE2cFZ0S3NkR2ZyNnpST2pWWDNqQVVrU0hlZTVaWGZUdEI2V0lMU2NnWnY5a3B4U19VMEdqa3FkTXZjV053SU14U0JBUEQySXNTc1FZcW9IV0J4WElqYXZRNFp0RUtvZ0pDTEdQX1JfVXNVM3NuWnJYUQ?oc=5"
-},
-{
-"title": "Results for Tony Silvagni at Bioglan Bells Beach Longboard Classic 2026",
-"link": "https://www.worldsurfleague.com/athletes/1283/tony-silvagni/eventresults?eventId=5344",
-"source": "World Surf League",
-"at": "2026-12-01T04:02+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/059e23fd1db49e98bddf4adc8c2aa237.jpg?&x=1280&y=720&icq=74&sig=9b2bd2ab779046b75516d91b3db80384",
-"desc": "",
-"surfers": [
-"tony-silvagni"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDlwZDRpakhlREhiQmhvY3pQVlZEUm1DRnR3NXprWkZ5SDNCQU1XTXlyWDFET3ZLRTY5d29SYXFndXYxamY4SHFoeVR1bUlhbGk5VS1Mb1c3UmNEbmh3U2V3M2dXVXhhdUpCOXYwODlJUEhjWkdUM1lXZVFyWUxPWV9sRk1UOWRfQ3ZyOFVR?oc=5"
 },
 {
 "title": "Waimea Bay and The Eddie: Why Hawaii’s Big Wave Contest Waits",
@@ -992,6 +1066,17 @@
 "kind": "outlet"
 },
 {
+"title": "Men's Qualifying Series Manokwari Pro QS2,000 (#41) 2026-12-02 to 2026-12-07 Round of 64 [ 1st, 2nd to Round of 48 ] [ 3rd=49th",
+"link": "https://www.worldsurfleague.com/events/2026/mqs/5314/manokwari-pro-qs2000/heat-draw-pdf",
+"source": "World Surf League",
+"at": "2026-12-01T01:45+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUh3OVlHdVVGNkZHc25NYnRDUFdBVFVHME1vWnVRdW5LTDVLS2dFeXNlVEQyV0xBbTFZSTRhYjFzM2pwSGZPenpYRE9laTNGSVNURHdSMUxpZ3ktNzJnRllvZGZEM0JETHl0dEdVMHBXOE9hNGdySlUydnN2Z3VDLXQtQkVxSk5nRGRMNHpmTzM?oc=5"
+},
+{
 "title": "\"Hang Yourself\": An Australian TV Star's First Nights Behind Bars. Part 2 Of 23",
 "link": "https://beachgrit.com/2026/12/hang-yourself-an-australian-tv-stars-first-nights-behind-bars-part-2-of-23/",
 "source": "BeachGrit",
@@ -1025,6 +1110,28 @@
 "gn": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EOV9vdUVBN2o4T2Z4b3JyUGJrRS1yVmh6bzRkVmlDWEZfc280eTVLWERqTkpxN0ljMVpkQXE4YmFsbmhUUXNWQVc0cm52dDFDYjhF?oc=5"
 },
 {
+"title": "Flooding, Big Rains And Brutal Surf To Hit Seal Beach As Powerful Storm Takes Shape",
+"link": "https://patch.com/california/losalamitos/flooding-big-rains-brutal-surf-hit-seal-beach-powerful-storm-takes-shape",
+"source": "Patch",
+"at": "2026-11-30T22:46+00:00",
+"img": "https://patch.com/img/cdn20/shutterstock/25354323/20261130/052135/styles/patch_image/public/shutterstock-1906917604___30172120792.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW96blBWa3Nxb3pTYkpxNFFUU2Z4bDZ6dEU0QzVVbnpueWotSkZ0eEtsc3o1U1JiaEtPNGxLbzBYMVgxNGVXMUNjYWROMHM5dFNKd1hnU3cxdDdRTERFckg2RmtMdnQ4OE5sdG1weHJaMU5JWkhPbU1aOWVIdnhWNmFOX1dDSmpvbGhKX1VXUHJVdFV2WkE5UE5ZMzBHRXF1ajNOR09xSmRucWdpd0ZlN2FaNNIB0gFBVV95cUxQYU1YMEFUODlYSkZucWhJUGVjY1BFRDI0VjBDR3FPSHdpclVyY1c2SFUtWDB6UTVlX0hwdTJxbUotUkNjbXk5ZmpRYVQwUG9hbkUySGVJYms5bkVwMVhzTHBuWEdtS0hfa2RxaHhRNU0xRjgyNTN5OGlCcGRpNlFESmdoRTJPX2dMYzF3SjNaM1VkRjZyak9LV3VzOF9YaG5LYXdTV3JjYXRlTHRHTUF1QkFoeXZMbnJDZExiNDZEM21MRHJXNjgwZkkybURRZXNtWEE?oc=5"
+},
+{
+"title": "Flooding, Big Rains And Brutal Surf To Hit Newport Beach As Powerful Storm Takes Shape",
+"link": "https://patch.com/california/newportbeach/amp/35293362/flooding-big-rains-and-brutal-surf-to-hit-newport-beach-as-powerful-storm-takes-shape",
+"source": "Patch",
+"at": "2026-11-30T22:46+00:00",
+"img": "https://patch.com/img/cdn20/users/25354323/20261130/053847/styles/patch_image/public/flash-flood-shutterstock-109293023___30173731398.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUVJkV0pwOW1VemRVX0xuMmJ6UkVDX3dUd0NoZE5qUE40RWZhNTljQ2Jma2lTWVRKREJBN1VUdjZWb1MtVWpVWHZPbm5ISW44Nk1DYUs0NHAtSXdyNWhfYmV5a2Z0MXF4Z2ZzLTJBZmtCLVhCUjhreDRTektVLUJDZ3k3YjBRVlRuTHhZTjZSZXU4dEFlRjAtdC1ubFJsNjV1T0VQTkpWQXV1RXJjTUxNZlY2NFFvbmg5NUtYaWJPOUsyRmxyM3RCSVJiRmRpbFh6amptQ2Zfc9IB1wFBVV95cUxOUVJkV0pwOW1VemRVX0xuMmJ6UkVDX3dUd0NoZE5qUE40RWZhNTljQ2Jma2lTWVRKREJBN1VUdjZWb1MtVWpVWHZPbm5ISW44Nk1DYUs0NHAtSXdyNWhfYmV5a2Z0MXF4Z2ZzLTJBZmtCLVhCUjhreDRTektVLUJDZ3k3YjBRVlRuTHhZTjZSZXU4dEFlRjAtdC1ubFJsNjV1T0VQTkpWQXV1RXJjTUxNZlY2NFFvbmg5NUtYaWJPOUsyRmxyM3RCSVJiRmRpbFh6amptQ2Zfcw?oc=5"
+},
+{
 "title": "SURFER [The Bar] Returns to Turtle Bay for Nine Nights of Music and Surf Culture",
 "link": "https://www.surfer.com/news/surfer-the-bar-returns-ritz-carlton-turtle-bay-december",
 "source": "Surfer",
@@ -1033,6 +1140,17 @@
 "desc": "Running from December 4-12 at the Ritz-Carlton Turtle Bay on the North Shore, this year's lineup is stacked with some incredible talent.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "The Tide Is High -- Record High",
+"link": "https://www.surfline.com/surf-news/the-tide-is-high-record-high-king-tides-el-nino/3uJdX1IRmpmm1gVWDEGqvl",
+"source": "Surfline",
+"at": "2026-11-30T21:43+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTTByN2o5a2RnTi14dWktRVJ4YThtMlR0eDF2enpienR2N2pNMlFLOUthanJ0Mlh4QkY0VzNvaTdkU0Rwa01ud3kyTE54cTRzU3VabDFwaGpITUpRNjU4LVJNZ1ZuWXZWU3NfQ3c4VzZFZUg3QW9zOG5uSVN4b1NtM0lFM1M4SlZubjFLYVJxUzZMTUNBN1ZueG5BWWduNWVHTVhicnJYNWc?oc=5"
 },
 {
 "title": "Florence Brothers Partake In Thanksgiving Swell Bender (Photos)",
@@ -1071,15 +1189,15 @@
 "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYndBUXFNb19saTdHQTJXNzNRMTFOeUp0cEUzVGllTFp6OW9tS01ic3FqYzR2VjBOMVluTzZ6ZDNfTkFtcjI1X3RKSXRPb0Y0Y2M3UDNaVlhKZlc3eWJuOGtLc1Y0OUlpTlhYWWhxWUlsdEZJREVaNnpJUHNiLVdQODBKdDlURkswTm12bEd3?oc=5"
 },
 {
-"title": "Results for Jayden Wilcoxen at Taiwan Open of Surfing 2026",
-"link": "https://www.worldsurfleague.com/athletes/18342/jayden-wilcoxen/eventresults?eventId=5298",
-"source": "World Surf League",
-"at": "2026-11-30T20:37+00:00",
-"img": null,
+"title": "California Is Getting Clobbered by Waves and Weather",
+"link": "https://hotair.com/john-s-2/2026/11/30/california-is-getting-clobbered-by-waves-and-weather-n3821468",
+"source": "HotAir",
+"at": "2026-11-30T20:30+00:00",
+"img": "https://media.townhall.com/cdn/hodl/2014/344/bb0456b2-3434-4fdf-8a64-770303c4ed75-1200x630.jpg",
 "desc": "",
 "surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVE82TGVMdFlDTWdiYi1OM0U1ejJMaWFBOTkzeWtFbEVBaUNVMmJMVm03eVdWSHdPcFRVbDlVOXA2dU9WYVIzcWJUZzlld0otVWFOamx5QlQwbW5JSTRfaS1MZFBFaFBlRk5TYnMtaTRQZ01XX2NObjAtUDVPUDIxd0d0N1UyZzZETmZLWFFxOVU2QQ?oc=5"
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMy1OaGlELXJ0elNETGgxUWhGQkpLM0ZJMzA1NDlFQ3R3emc4WmNQYzBEdFh6Q3BOazI1bWpTRzRGa3NkOWE1c1o5TUlYTWhuYlhDUE45ZHFDTFhuSUJrV3hKb0IyLTB0RnI5eXVTTE9aalBPbkpLY2Y1MkJvWDE4aUtkVjhYVGFWY3RGU2phM1I5eUhGZnNEcE5TMUlYOUE0alE?oc=5"
 },
 {
 "title": "Nikki van Dijk's Women's Surf Retreats Are About More Than Waves (Photos)",
@@ -1145,15 +1263,15 @@
 "kind": "outlet"
 },
 {
-"title": "What’s New In Hawaiʻi This December: Park Reopenings, Whales, And Big Wave Season",
-"link": "https://sg.style.yahoo.com/hawai-december-park-reopenings-whales-185228090.html",
-"source": "Yahoo Lifestyle Singapore",
+"title": "What’s New In Hawaiʻi This December: Park Reopenings, Whales And Big Wave Season",
+"link": "https://www.forbes.com/sites/willmcgough/2026/11/30/whats-new-in-hawaii-this-december-park-reopenings-whales-and-big-wave-season/",
+"source": "Forbes",
 "at": "2026-11-30T18:52+00:00",
-"img": "https://s.yimg.com/lo/mysterio/api/e0973cf770e2d16c74e19325b436f51385e50c0fd495d5a0d7cb89991935d8e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F1ddb7325f1baeb4838ac6776f629478e.jpg_up.jpg",
+"img": null,
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGVIX01pTDl1Rm5PcFEwSFlGTGFkRTJ4OFRRemVjSXRnM0Frdlc0Uko3REI5akN0dnlSa2M2b3E1Nm11R0p0am9ZaVZGV3lnQ3BCRmlGaWFpUERKZ1RQREdTd1NQREFhdzNVT05TN1pJekM5NWRrMzZ2SnFYQmdrRHp3SlhZZw?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1lYc2dUOFdULWRZWklHYzRqX0FfVmYtTWd6VzhuWWFFQWhrZzNpQms3ZTBzSFVsWkZKZ3hnRXgwcDU1UmVva0RwOWh5ZmdMSThtV0VwdC1hQjBya2I3NUtWM1BkUHFGdkM0QmVrMm51RXFUelhOU3JZOExTblBMMHh4NU1ncjNVZ2RTNklndW1QWVo1TnNDMTQ4andBTS1Nem00XzhuQUNTUTk0NzB0UTNuVzh4Y09Ha1N2VldPeDhpcmtPcjdmRw?oc=5"
 },
 {
 "title": "U.S. Auctions 31.5 Million Acres of Pacific Seafloor for 19 Cents an Acre",
@@ -1164,6 +1282,17 @@
 "desc": "The Trump administration's first-ever offshore critical minerals lease sale opens puts protected Pacific waters and endangered marine life potentially in the crosshairs.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "AI-generated surfing videos falsely identified Chilean surfer Dominique Charrier",
+"link": "https://mezha.net/eng/news/mezha-9429e734f9898f7e16f62bb7_ai-generated_surfing_videos/",
+"source": "Mezha.net",
+"at": "2026-11-30T18:27+00:00",
+"img": "https://mezha.net/eng/wp-content/mezha-og-r205/kd_image_generate/eng/3758317-f2314fb4540c.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVVGM0c5SmNEY1liMlZmTTF4dkRvazRTZk16MzhtTEZfbWtFVUZLcVRhRTlyRHIwMGNrRUVNY2Z5U3dYVXdFYWc4cUd3anhGRkloWlVNNTRaMUhSLURTTEVCZndpRGRmQWRCRzVBOHVtTEYzUHJrckQ1anZHSUZYTUd0QW5CYm1pWnYtb2pfbw?oc=5"
 },
 {
 "title": "WATCH: 23-Year-Old Chilean Surfer Domi Charrier Conquers Towering Monster Wave In Nazaré After ‘Scariest’ Session Of Her Career",
@@ -1188,17 +1317,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjhQWm5hQTVDOUVibFVPUm00NERaeEdXYkJfeVFNY21nVGZKRWFHbFFTaEhGZjlxVTFqNnVPXzhzWTRZX2FnRVAzTzhTOEdLWTBFdkk3WDdNd016SDBPRTdUQlZYTTNET1c3QTd2NUdjRGhsbDRlclFVOWNvTFllcWRvbFRsdE5RRDFXQzBERGNKZGV2YnB3bzVrMTNLQUhYVzR0dXNSUWk?oc=5"
 },
 {
-"title": "Preservation Bay Wave Height Forecast Chart",
-"link": "https://www.surfline.com/surf-report/preservation-bay/6ae8bb97ddf50562218f471c/surf-charts/@-41.09966,146.04821,7z?type=wave-height&pinnedLocation=146.04821%2C-41.09966",
-"source": "Surfline",
-"at": "2026-11-30T18:00+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa1I5RnB6RThXTW5aM1M4V1hNN0xTcERaN0ozaGQzck5IdHctN2ZkRVF6ZHNKZ08zZUx5d3ZGTXhDbHVXejJtak1JUnFtRkgxTWNKZGM2WW55ZnVNS1FISnpEdjh5cDFoYmtkRGpueHQ2VlRKLW9sYUFEZGIxcDZ0ZU9ldWVhU0t5alI2dExnZlpKcHNTQ3JOYW01UnA3eWdmNHVJbXlaREJSOTcxUy1RY2haaGxhZXZvWG9MRDNYSWhIQnpGOTdqOFFHUGZXTVJScVBfTVlvZklBb1l0OWVXMXNQZUgyVVN3LTRwTUpQQzVDZ1pvTmprMHpJQjM?oc=5"
-},
-{
 "title": "Ring of Fire Erupts with Earthquakes in California, Alaska, and Mexico, Sparking Tsunami Scare and Fears of 'The Big One'",
 "link": "https://www.surfer.com/news/earthquake-california-alaska-mexico-tsunami-video",
 "source": "Surfer",
@@ -1207,17 +1325,6 @@
 "desc": "A magnitude-5.0 quake near Los Angeles, a 7.4 in Alaska, and a 6.8 in Mexico have raised questions about the recent burst of seismic activity.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "Did Parenthood Kill the Great Australian Surf Road TRip?",
-"link": "https://tracksmag.com.au/did-parenthood-kill-the-great-australian-surf-road-trip",
-"source": "Tracks",
-"at": "2026-11-30T17:04+00:00",
-"img": "https://tracksmag.com.au/wp-content/uploads/2026/11/Car-.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDBickhHNmZQazhiWlZtbTFiRGtncHItemhhWl9sMHU0cnQ3Y3lwSE5HcEJRYmp6SWo5cFNIdXp0amNxWmsxdFJtd19RUGhheHgyamNGWDRLSnhNaE9kM0RMSUhlOUVNWHBGeDJmTXZENjJJNy1xemhsMWFEM2g1YWtqN0p3eTQ?oc=5"
 },
 {
 "title": "Will Soleil Errico's unprecedented Bioglan Bells Beach Longboard Classic trifecta ever be matched?",
@@ -1240,116 +1347,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Yk5menZRaHY1bEtwQzhveHotYUExSHNGanFERWJ3dHBCNUkwZndYNG9FcWlEai1PZXRDOExBVXBPWFFiWHZJejNfNHVhMmNENE11TFBXa2RoMGhKQ3NQTUliSElLdmstNlVkOEdNV0F5bHRSLV83Z0F3?oc=5"
-},
-{
-"title": "Southern California Braces for Heavy Rain and High-Risk Flash Flooding",
-"link": "https://www.surfer.com/news/southern-california-winter-storm-dec-1-high-risk-flooding",
-"source": "Surfer",
-"at": "2026-11-30T05:56+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczNjM1/socalfloodwatch.jpg?profile=rss&x=51&y=95",
-"desc": "NWS warns of life-threatening flooding as powerful is forecast to drop historic rainfall triggering a Level 4 “High Risk” warning from Los Angeles to Santa Barbara.",
-"surfers": [],
-"kind": "outlet"
-},
-{
-"title": "Kelly Slater, 54, Lights Up Tiny Cocoa Beach in Nostalgic Florida Homecoming (Video)",
-"link": "https://www.surfer.com/news/kelly-slater-surfing-florida-video",
-"source": "Surfer",
-"at": "2026-11-30T03:47+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczNjIw/kelly-slater-florida.png?profile=rss&x=53&y=31",
-"desc": "Fresh footage shows Kelly Slater back in Brevard County, turning small Florida surf into a nostalgic clinic and proving the GOAT still has plenty of spark.",
-"surfers": [
-"kelly-slater"
-],
-"kind": "outlet"
-},
-{
-"title": "84-Foot Rogue Wave Shatters Everything Scientists Thought They Knew About the Ocean (Video)",
-"link": "https://www.surfer.com/news/84-foot-rogue-wave-draupner-video",
-"source": "Surfer",
-"at": "2026-11-30T03:20+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczNjA3/draupner-wave.png?profile=rss&x=52&y=41",
-"desc": "A towering 84-foot wall of water hit a North Sea platform in 1995 and forced scientists to rewrite what they thought was possible at sea.",
-"surfers": [],
-"kind": "outlet"
-},
-{
-"title": "the long goodbye Archives",
-"link": "https://stabmag.com/tag/the-long-goodbye/",
-"source": "Stab",
-"at": "2026-11-30T03:02+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mcmRSRFlnb1dFQ3BuREJrT3RpRE10WE0yRmFja2U3djFsZEtyb1dkVHFTYVl4dnVHRDBMSXJIQ29YVTFRVEt2Mmk4QVhkUGxmY3hB?oc=5"
-},
-{
-"title": "Italy’s First World Title Contender | StabMic Ep. 40 | Leonardo Fioravanti",
-"link": "https://stabmag.com/stabcinema/italys-first-world-title-contender-stabmic-ep-40-leonardo-fioravanti/",
-"source": "Stab",
-"at": "2026-11-30T01:34+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2029/11/StabMIC_40_ft.jpg",
-"desc": "",
-"surfers": [
-"leonardo-fioravanti"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmc5NWNMVS1xSEZ4ZnRFUFJacm9DOGZTQUdsOGFfSkpKbENTcVlINmtUVlNCZlY2TnlDZVUyUnhvb0NxX19MLVVZM1d2R1J4OXh6WDg3Q19XM2NRTEFaM0tZV2c2WEdrQW5pZ29HYWE0NGYxY2J4UHlueTNKaWpqZ1NwTV9RakZTQ2w5aFB1YmhFb01ZNkljSWNDZmdCWE5jZGc?oc=5"
-},
-{
-"title": "Highlights: Surf City El Salvador World Junior Championships 2026 - Finals Day",
-"link": "https://www.worldsurfleague.com/posts/563612/highlights-surf-city-el-salvador-world-junior-championships-2026-finals-day?playlistId=563380",
-"source": "World Surf League",
-"at": "2026-11-29T19:47+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/25429305ee3738882e2c93ad06e89fe8.png?&x=1280&y=720&icq=74&sig=566763861fd2ce446c5918b4b01d578c",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV1lncEpZZXpBMjIyWW9XVnZCbzFrY2stdDI1dVNqMUdFQlVmLXctUEJDQWZEbElOVk56Y0RzdWtXcTRRRGl5S3NEa1lIOXNYWml1N3hCbUlXVUw5MG8xNWIzcnp0TnRYTVJVOFB4S1ZET1UwT0hmR3N5R0FNT2lsM0xZYnJmTXE5cUtWN09RUllDd1ViX055bDBPWWJTdU0wMFdRMUNUbW5zUkg1ZzZ5SE5xX0JrVGh1RS1BaDdFdWdYQU40VDV2ckNidm5WMFQ4NW5HZw?oc=5"
-},
-{
-"title": "Surf music historian recounts early surfer reaction to Beach Boys in wake of Mike Love’s death at 85",
-"link": "https://beachgrit.com/2026/11/surf-music-historian-recounts-early-surfer-reaction-to-beach-boys-in-wake-of-mike-loves-death-at-85/",
-"source": "BeachGrit",
-"at": "2026-11-29T19:20+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-11.18.06-AM.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmlBS3F6Ry1Kcnd4X19NYTk3eGlMLXlhTk1UeVBJYWh4SEJHYTJZbHhneC04N3pHWU0tLW5id2Vtc2lqNVllMmRSMGJ1OTJSdEZoUnZ3VzhOc1BkRWJYZDFObkpWMG4tdndLQUk2V045ZDUxbUpQSDNYdTVhaDdQaS11Y3Z3elZQUklMLUVWQ2U3UVpsX3JtbmdTNUdIRFZkTW1XVm9ueV9IWFAzb0FaRGs4M2x6cU5wanpEb1lIMURUS2ZmOTIzaGh3?oc=5"
-},
-{
-"title": "La Jolla Surfer Mobbed by Playful Seal Pups During Historic King Tides (Video)",
-"link": "https://www.surfer.com/news/la-jolla-surfer-seal-pups-king-tides-video",
-"source": "Surfer",
-"at": "2026-11-29T19:13+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczNTkw/seals-la-jolla-surfer.png?profile=rss&x=51&y=41",
-"desc": "Curious young seals crash a La Jolla lineup, swarming one surfer as record king tides pound the Children’s Pool seawall just up the coast.",
-"surfers": [],
-"kind": "outlet"
-},
-{
-"title": "Lopez, Cassity make history at Surf City El Salvador World Junior Championships I Finals Day Post Show",
-"link": "https://www.worldsurfleague.com/posts/563609/lopez-cassity-victorious-at-surf-city-el-salvador-world-junior-championships-i-finals-day-post-show-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-29T19:11+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/01cb49af9c80a88692c0509c84319cbc.png?&x=1280&y=720&icq=74&sig=5c68e9ffad76a43e18da46327f0f9fb0",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSjJ4akRsYlpLOHVwak95dmhJMWI1ZHY4NFBMVE54Rk9CWDBRUzBlOVFNY2luVDlqUTAxdE93ejRRX3JkRVFTa1liWFlWbWhuMjhnTHV4ME9BWXg1aXdGOTQxQktpRG9GdGNBc2hSVjdnc3BTRWhJdi0tMjdCYmJUZktlY01telA5QXFpYjZ1NnRjazRnSUFCT21OSnA4Z2U5aUtubHJ4cjdlMlJZeFplRzdsTlI3d1RQeGwwUkdUenNiNTZrMkJZWVBfVmlqcTZ0WUJydGZuVWlIQ21vQWMyR3g0RWNOMURKMWZpWmZJSUFyeEtHNElROHV1c1BNVXlKR3lHMlh5ZTIyYUpuS0tBWU9GeXd2WVpJZG1ua1hn?oc=5"
-},
-{
-"title": "Final: Lucas Cassity brings Mexico it's first-ever World Junior Title in El Salvador",
-"link": "https://www.worldsurfleague.com/posts/563608/lucas-cassity-brings-mexico-its-first-ever-wsl-surf-city-el-salvador-world-junior-championships",
-"source": "World Surf League",
-"at": "2026-11-29T19:05+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/09452f3811a76cabd51de5b9f8876da7.jpg?&x=1280&y=720&cx=1315&cy=102&cw=4522&ch=2544&icq=74&sig=38498562488400c509b2399bd2bb2e56",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONm5OZlZyc015dnhMRGxiWDNtTlNxX1E3SV9KRlBtZWxvdHR6d0FVUExHelFWQmNCaWpDMVJVd3MxaTI3Y3VUV0pCdGhZVmJ5V2VBZTYweXR5LXVENEVDeFA1RzF6M05Wa3dnYmswdE9wRVpjWklVUC0xTmNZZm9QQjY1azdrZzk5cnZjSzAtZW15Qi1QYVNWaHBuWnlNTVV2SllVZDNwcE9Ycmt0ZnRTWGU2U3ByT19jU0ZDbDFkaER6MU5kSUs2UGJaRkZwX2xTZ1ViTWVUTQ?oc=5"
 }
 ]
 }
