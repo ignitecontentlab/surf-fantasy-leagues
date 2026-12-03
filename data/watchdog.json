@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-03T03:16:49+00:00",
- "ok": true,
+ "checked_at": "2026-12-03T05:48:57+00:00",
+ "ok": false,
  "checks": {
   "site": {
    "ok": true,
@@ -24,19 +24,19 @@
   },
   "events": {
    "ok": true,
-   "detail": "last success 124 min ago"
+   "detail": "last success 117 min ago"
   },
   "media": {
    "ok": true,
-   "detail": "news and videos last refreshed 159 min ago"
+   "detail": "news and videos last refreshed 152 min ago"
   },
   "pages": {
    "ok": true,
    "detail": "0 of last 3 deploys failed"
   },
   "event_sources": {
-   "ok": true,
-   "detail": "all sources answering"
+   "ok": false,
+   "detail": "failing: news (last good data kept)"
   }
  },
  "open_issues": {},
@@ -47,7 +47,7 @@
   "data_files": 0,
   "collector": 0,
   "pages": 0,
-  "event_sources": 0,
+  "event_sources": 1,
   "events": 0,
   "media": 0
  },
