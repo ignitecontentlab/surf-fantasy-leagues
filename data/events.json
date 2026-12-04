@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T22:09:38+00:00",
- "content_hash": "7eb942d735c2",
+ "updated_at": "2026-12-04T23:13:19+00:00",
+ "content_hash": "3b91a8ea77af",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-04T22:09:38+00:00"
+   "news_at": "2026-12-04T23:13:19+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -409,7 +409,7 @@
      "title": "Stories from the Eddie: Jack Soren",
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
-     "age": 282
+     "age": 283
     },
     {
      "title": "Stories From The Eddie: The Trophy",
@@ -493,7 +493,7 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTU5HSHRpazE1RVlNaEUwM1hvWm9UXzQ0WVgxbTlVUktTQ0tFTUZMS1Vxd05fWDNreGhDU0ZxcVFtRk5hUG5nZ2F2d2NpX0xMVDJndFU0THNSZlJKU01XczNHQ1Q4ZmRrZ19yYjBGOTFjTk9ZZ3BFMkJIaEd1Y2VGTm53clBwd1JrR281SlZSUQ?oc=5"
     }
    ],
-   "news_at": "2026-12-04T19:27:39+00:00"
+   "news_at": "2026-12-04T23:13:19+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -530,7 +530,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-04T19:27:39+00:00"
+   "news_at": "2026-12-04T23:13:19+00:00"
   },
   {
    "id": "la28-surfing",
@@ -550,7 +550,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-04T19:27:39+00:00"
+   "news_at": "2026-12-04T23:13:19+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1331,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-04T22:09:38+00:00"
+ "checked_at": "2026-12-04T23:13:19+00:00"
 }
