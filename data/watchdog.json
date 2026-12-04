@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T01:35:12+00:00",
+ "checked_at": "2026-12-04T03:25:32+00:00",
  "ok": false,
  "checks": {
   "site": {
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 76 min ago, 0 of last 3 failed"
+   "detail": "last success 43 min ago, 0 of last 3 failed"
   },
   "events": {
    "ok": true,
-   "detail": "last success 8 min ago"
+   "detail": "last success 118 min ago"
   },
   "media": {
    "ok": true,
-   "detail": "news and videos last refreshed 71 min ago"
+   "detail": "news and videos last refreshed 30 min ago"
   },
   "pages": {
    "ok": true,
@@ -39,7 +39,9 @@
    "detail": "failing: news (last good data kept)"
   }
  },
- "open_issues": {},
+ "open_issues": {
+  "event_sources": "https://github.com/ignitecontentlab/surf-fantasy-leagues/issues/28"
+ },
  "fail_counts": {
   "site": 0,
   "data_worker": 0,
@@ -47,7 +49,7 @@
   "data_files": 0,
   "collector": 0,
   "pages": 0,
-  "event_sources": 1,
+  "event_sources": 2,
   "events": 0,
   "media": 0
  },
