@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T22:56:51+00:00",
- "content_hash": "2cf23223b290",
+ "updated_at": "2026-12-04T01:26:52+00:00",
+ "content_hash": "9e73415ea2ae",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -11,7 +11,8 @@
    "note": "season page not published yet"
   },
   "news": {
-   "ok": true
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=LA28+Olympic+surfing+Trestles+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
   },
   "eddie": {
    "ok": true
@@ -39,7 +40,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-03T22:56:51+00:00"
+   "news_at": "2026-12-04T01:26:52+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -88,7 +89,7 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEpPQk9zT1FRaWZ1eENMOHdBc2ZUa2NkVVNhbXY2WVl2eWRvQlZZd1MzanpfaDYxS3hJRDdCUkJDN0hoeXNiVl8wZlB3NFFucGxndUstN24tcjRETS1wb2hQTXRQbFhickFTVVNKZGVsQWFsRjZfQnVTd0hwbFBYRUU3bzVmY3BaU3VBRFphV3BKNEtqUkdMSkVsUWdFWnVoVVRRYXg0VFlNbHQ4VnpoeUJESHFHRG93bURic2VDNWRreU1abXgyYlNDaw?oc=5"
     }
    ],
-   "news_at": "2026-12-03T20:23:38+00:00"
+   "news_at": "2026-12-04T01:26:52+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -434,13 +435,19 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNl84VmRNSTludzBJRmlKNTBpbjRjUnNTY29OMk43OHlEZ2FhazNpQkVqamdLbld5azZJd1VBUEItOE5hMEZMMjMwbmptdkRta05fZXFTTFpGTGRZWDB6Y1BvMmhUaFAxQzlqcHdR0gFzQVVfeXFMT3ZZQXZsUmdmck1kQ242YU92SDJ5Ym9ZXzFVa3VoMnlGVlh4QTFMM1dObEp4cHF2Y2l6dy0yRHpMN1JadFlHbWhlLW9mQ09lbW1pTGJLSjNfWkZXZVZEbl9ucXgzYmN6WXBKOVZrSy0wMy15aw?oc=5"
     },
     {
+     "title": "Eddie Aikau Invitational Kicks Off Waiting Period With Opening Ceremony",
+     "date": "2026-12-03",
+     "source": "The Inertia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDFaMVUzVGhfeThEWEdBdy0ySnlfeEtiaVNWOE5peERPY3M0NmVQRVRMRU1ZWTMyX0FwbnZ3aTBoaU91aUJUZENaTk9Tdjk3OGw1SEhFSVFRb0JnbVZOS3puN3EwbmZLUjVLc3luOE9FRmhjbXlQMG5Zb25SSUFJWjA3d0dyVllrYW1ELXN5Y2x0RFZZRVFSUGNzWWRIczZrSUlRTTUzdw?oc=5"
+    },
+    {
      "title": "Waimea Bay and The Eddie: Why Hawaii’s Big Wave Contest Waits",
      "date": "2026-12-01",
      "source": "deeparrival.com",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19STkJHc3dUczVpdXlrVDdIVEhLTTJ3emhia3hpaWI1YV9jMElVX2pYSWdJNzlvT1duX3ZmV3hoeGVyTEI3TnZ4YnQ3Ym1ldkVSRTNYbTdDNEZtZlV4X3JyeXFZMEptSUl0eTRLY3FoWWlocnQ4bV8tdmhidXM3emZFYjhSby0zTHFKUjVwa0lhUENFUElVUmFn?oc=5"
     }
    ],
-   "news_at": "2026-12-03T20:23:38+00:00"
+   "news_at": "2026-12-04T01:26:52+00:00"
   },
   {
    "id": "wsl-ct-2026-lexuspipemasters",
@@ -487,7 +494,7 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTU5HSHRpazE1RVlNaEUwM1hvWm9UXzQ0WVgxbTlVUktTQ0tFTUZMS1Vxd05fWDNreGhDU0ZxcVFtRk5hUG5nZ2F2d2NpX0xMVDJndFU0THNSZlJKU01XczNHQ1Q4ZmRrZ19yYjBGOTFjTk9ZZ3BFMkJIaEd1Y2VGTm53clBwd1JrR281SlZSUQ?oc=5"
     }
    ],
-   "news_at": "2026-12-03T20:23:38+00:00"
+   "news_at": "2026-12-04T01:26:52+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -506,7 +513,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-03T20:23:38+00:00"
+   "news_at": "2026-12-04T01:26:52+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -1325,5 +1332,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-03T22:56:51+00:00"
+ "checked_at": "2026-12-04T01:26:52+00:00"
 }
