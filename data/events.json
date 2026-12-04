@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T09:33:26+00:00",
- "content_hash": "46484be3fd3c",
+ "updated_at": "2026-12-04T11:17:23+00:00",
+ "content_hash": "a3aab0b0c729",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-04T09:33:26+00:00"
+   "news_at": "2026-12-04T11:17:23+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -530,7 +530,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-04T07:46:24+00:00"
+   "news_at": "2026-12-04T11:17:23+00:00"
   },
   {
    "id": "la28-surfing",
@@ -550,7 +550,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-04T07:46:24+00:00"
+   "news_at": "2026-12-04T11:17:23+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1331,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-04T09:33:26+00:00"
+ "checked_at": "2026-12-04T11:17:23+00:00"
 }
