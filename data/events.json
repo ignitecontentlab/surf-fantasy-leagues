@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T01:26:52+00:00",
- "content_hash": "9e73415ea2ae",
+ "updated_at": "2026-12-04T03:48:21+00:00",
+ "content_hash": "fc115ce52afd",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -11,8 +11,7 @@
    "note": "season page not published yet"
   },
   "news": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=LA28+Olympic+surfing+Trestles+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -40,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-04T01:26:52+00:00"
+   "news_at": "2026-12-04T03:48:21+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -531,7 +530,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-03T22:56:51+00:00"
+   "news_at": "2026-12-04T03:48:21+00:00"
   },
   {
    "id": "la28-surfing",
@@ -551,7 +550,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-03T20:23:38+00:00"
+   "news_at": "2026-12-04T03:48:21+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1332,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-04T01:26:52+00:00"
+ "checked_at": "2026-12-04T03:48:21+00:00"
 }
