@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T05:22:25+00:00",
+ "updated_at": "2026-12-05T05:48:44+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6849,32 +6849,25 @@
       "rank": 3
      },
      {
-      "key": "kevin-skvarna",
-      "name": "Kevin Skvarna",
-      "country": "United States",
-      "wsl_id": "9590",
-      "rank": 4
-     },
-     {
       "key": "rogelio-jr-esquievel",
       "name": "Rogelio Jr Esquievel",
       "country": "Philippines",
       "wsl_id": "17809",
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "taylor-jensen",
       "name": "Taylor Jensen",
       "country": "United States",
       "wsl_id": "1235",
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "tony-silvagni",
       "name": "Tony Silvagni",
       "country": "United States",
       "wsl_id": "1283",
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "antonio-dantas",
@@ -6882,7 +6875,7 @@
       "country": "Portugal",
       "wsl_id": "15642",
       "out": true,
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "ben-skinner",
@@ -6890,7 +6883,7 @@
       "country": "United Kingdom",
       "wsl_id": "1243",
       "out": true,
-      "rank": 9
+      "rank": 8
      },
      {
       "key": "chase-lieder",
@@ -6898,7 +6891,7 @@
       "country": "United States",
       "wsl_id": "15056",
       "out": true,
-      "rank": 10
+      "rank": 9
      },
      {
       "key": "cole-robbins",
@@ -6906,7 +6899,7 @@
       "country": "United States",
       "wsl_id": "1246",
       "out": true,
-      "rank": 11
+      "rank": 10
      },
      {
       "key": "declan-wyton",
@@ -6914,7 +6907,7 @@
       "country": "Australia",
       "wsl_id": "10068",
       "out": true,
-      "rank": 12
+      "rank": 11
      },
      {
       "key": "jack-tyro",
@@ -6922,7 +6915,7 @@
       "country": "New Zealand",
       "wsl_id": "17302",
       "out": true,
-      "rank": 13
+      "rank": 12
      },
      {
       "key": "jack-van-wagoner",
@@ -6930,7 +6923,7 @@
       "country": "United States",
       "wsl_id": "17437",
       "out": true,
-      "rank": 14
+      "rank": 13
      },
      {
       "key": "john-michael-van-hohenstein",
@@ -6938,7 +6931,7 @@
       "country": "Hawaii",
       "wsl_id": "12766",
       "out": true,
-      "rank": 15
+      "rank": 14
      },
      {
       "key": "julian-schweizer",
@@ -6946,7 +6939,7 @@
       "country": "Uruguay",
       "wsl_id": "8754",
       "out": true,
-      "rank": 16
+      "rank": 15
      },
      {
       "key": "kai-ellice-flint",
@@ -6954,13 +6947,21 @@
       "country": "Australia",
       "wsl_id": "13116",
       "out": true,
-      "rank": 17
+      "rank": 16
      },
      {
       "key": "kaniela-stewart",
       "name": "Kaniela Stewart",
       "country": "Hawaii",
       "wsl_id": "3916",
+      "out": true,
+      "rank": 17
+     },
+     {
+      "key": "kevin-skvarna",
+      "name": "Kevin Skvarna",
+      "country": "United States",
+      "wsl_id": "9590",
       "out": true,
       "rank": 18
      },
@@ -7201,7 +7202,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (17 men, 16 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (18 men, 16 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "antonio-dantas": {
@@ -7245,7 +7246,11 @@
      "points": 3320
     },
     "kaniela-stewart": {
-     "place": 8,
+     "place": 7,
+     "points": 4745
+    },
+    "kevin-skvarna": {
+     "place": 7,
      "points": 4745
     },
     "matt-chojnacki": {
@@ -7273,37 +7278,32 @@
      "points": 3320
     },
     "edouard-delpero": {
-     "place": 7,
+     "place": 6,
      "points": 4745,
      "live": true
     },
     "jomarie-ebueza": {
-     "place": 7,
+     "place": 6,
      "points": 4745,
      "live": true
     },
     "kai-sallas": {
-     "place": 7,
-     "points": 4745,
-     "live": true
-    },
-    "kevin-skvarna": {
-     "place": 7,
+     "place": 6,
      "points": 4745,
      "live": true
     },
     "rogelio-jr-esquievel": {
-     "place": 7,
+     "place": 6,
      "points": 4745,
      "live": true
     },
     "taylor-jensen": {
-     "place": 7,
+     "place": 6,
      "points": 4745,
      "live": true
     },
     "tony-silvagni": {
-     "place": 7,
+     "place": 6,
      "points": 4745,
      "live": true
     },
