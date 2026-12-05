@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T23:24:38+00:00",
+ "updated_at": "2026-12-05T23:58:30+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -7032,25 +7032,18 @@
       "rank": 2
      },
      {
-      "key": "kelis-kaleopaa",
-      "name": "Kelis Kaleopaa",
-      "country": "Hawaii",
-      "wsl_id": "9442",
-      "rank": 3
-     },
-     {
       "key": "rachael-tilly",
       "name": "Rachael Tilly",
       "country": "United States",
       "wsl_id": "3866",
-      "rank": 4
+      "rank": 3
      },
      {
       "key": "sive-jarrard",
       "name": "Sive Jarrard",
       "country": "American Samoa",
       "wsl_id": "16097",
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "alice-lemoigne",
@@ -7058,7 +7051,7 @@
       "country": "France",
       "wsl_id": "2900",
       "out": true,
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "avalon-gall",
@@ -7066,7 +7059,7 @@
       "country": "United States",
       "wsl_id": "12861",
       "out": true,
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "beatrice-conroy",
@@ -7074,7 +7067,7 @@
       "country": "Australia",
       "wsl_id": "17839",
       "out": true,
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "cash-hoover",
@@ -7082,7 +7075,7 @@
       "country": "United States",
       "wsl_id": "18975",
       "out": true,
-      "rank": 9
+      "rank": 8
      },
      {
       "key": "eglantine-balland",
@@ -7090,7 +7083,7 @@
       "country": "Australia",
       "wsl_id": "21772",
       "out": true,
-      "rank": 10
+      "rank": 9
      },
      {
       "key": "ginger-caimi",
@@ -7098,7 +7091,7 @@
       "country": "Italy",
       "wsl_id": "18383",
       "out": true,
-      "rank": 11
+      "rank": 10
      },
      {
       "key": "izaro-williamson-sasia",
@@ -7106,13 +7099,21 @@
       "country": "New Zealand",
       "wsl_id": "19976",
       "out": true,
-      "rank": 12
+      "rank": 11
      },
      {
       "key": "kaede-inoue",
       "name": "Kaede Inoue",
       "country": "Japan",
       "wsl_id": "16763",
+      "out": true,
+      "rank": 12
+     },
+     {
+      "key": "kelis-kaleopaa",
+      "name": "Kelis Kaleopaa",
+      "country": "Hawaii",
+      "wsl_id": "9442",
       "out": true,
       "rank": 13
      },
@@ -7207,7 +7208,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (20 men, 19 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (20 men, 20 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "antonio-dantas": {
@@ -7342,6 +7343,10 @@
      "place": 17,
      "points": 1330
     },
+    "kelis-kaleopaa": {
+     "place": 5,
+     "points": 4745
+    },
     "lia-diaz": {
      "place": 9,
      "points": 3320
@@ -7359,7 +7364,7 @@
      "points": 1330
     },
     "mason-schremmer": {
-     "place": 6,
+     "place": 5,
      "points": 4745
     },
     "natalia-wunderlich": {
@@ -7379,36 +7384,31 @@
      "points": 1330
     },
     "sophia-culhane": {
-     "place": 6,
+     "place": 5,
      "points": 4745
     },
     "tully-white": {
-     "place": 6,
+     "place": 5,
      "points": 4745
     },
     "hiroka-yoshikawa": {
-     "place": 5,
-     "points": 4745,
+     "place": 4,
+     "points": 6085,
      "live": true
     },
     "honolua-blomfield": {
-     "place": 5,
-     "points": 4745,
-     "live": true
-    },
-    "kelis-kaleopaa": {
-     "place": 5,
-     "points": 4745,
+     "place": 4,
+     "points": 6085,
      "live": true
     },
     "rachael-tilly": {
-     "place": 5,
-     "points": 4745,
+     "place": 4,
+     "points": 6085,
      "live": true
     },
     "sive-jarrard": {
-     "place": 5,
-     "points": 4745,
+     "place": 4,
+     "points": 6085,
      "live": true
     }
    },
