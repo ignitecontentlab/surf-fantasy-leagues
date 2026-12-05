@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T03:41:59+00:00",
+ "updated_at": "2026-12-05T04:48:35+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -7035,46 +7035,39 @@
       "rank": 3
      },
      {
-      "key": "lia-diaz",
-      "name": "Lia Diaz",
-      "country": "Costa Rica",
-      "wsl_id": "18759",
-      "rank": 4
-     },
-     {
       "key": "mason-schremmer",
       "name": "Mason Schremmer",
       "country": "United States",
       "wsl_id": "7448",
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "rachael-tilly",
       "name": "Rachael Tilly",
       "country": "United States",
       "wsl_id": "3866",
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "sive-jarrard",
       "name": "Sive Jarrard",
       "country": "American Samoa",
       "wsl_id": "16097",
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "sophia-culhane",
       "name": "Sophia Culhane",
       "country": "Hawaii",
       "wsl_id": "15352",
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "tully-white",
       "name": "Tully White",
       "country": "Australia",
       "wsl_id": "10894",
-      "rank": 9
+      "rank": 8
      },
      {
       "key": "alice-lemoigne",
@@ -7082,7 +7075,7 @@
       "country": "France",
       "wsl_id": "2900",
       "out": true,
-      "rank": 10
+      "rank": 9
      },
      {
       "key": "avalon-gall",
@@ -7090,7 +7083,7 @@
       "country": "United States",
       "wsl_id": "12861",
       "out": true,
-      "rank": 11
+      "rank": 10
      },
      {
       "key": "beatrice-conroy",
@@ -7098,7 +7091,7 @@
       "country": "Australia",
       "wsl_id": "17839",
       "out": true,
-      "rank": 12
+      "rank": 11
      },
      {
       "key": "cash-hoover",
@@ -7106,7 +7099,7 @@
       "country": "United States",
       "wsl_id": "18975",
       "out": true,
-      "rank": 13
+      "rank": 12
      },
      {
       "key": "eglantine-balland",
@@ -7114,7 +7107,7 @@
       "country": "Australia",
       "wsl_id": "21772",
       "out": true,
-      "rank": 14
+      "rank": 13
      },
      {
       "key": "ginger-caimi",
@@ -7122,7 +7115,7 @@
       "country": "Italy",
       "wsl_id": "18383",
       "out": true,
-      "rank": 15
+      "rank": 14
      },
      {
       "key": "izaro-williamson-sasia",
@@ -7130,13 +7123,21 @@
       "country": "New Zealand",
       "wsl_id": "19976",
       "out": true,
-      "rank": 16
+      "rank": 15
      },
      {
       "key": "kaede-inoue",
       "name": "Kaede Inoue",
       "country": "Japan",
       "wsl_id": "16763",
+      "out": true,
+      "rank": 16
+     },
+     {
+      "key": "lia-diaz",
+      "name": "Lia Diaz",
+      "country": "Costa Rica",
+      "wsl_id": "18759",
       "out": true,
       "rank": 17
      },
@@ -7199,7 +7200,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (16 men, 15 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (16 men, 16 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "antonio-dantas": {
@@ -7307,11 +7308,11 @@
      "live": true
     },
     "alice-lemoigne": {
-     "place": 10,
+     "place": 9,
      "points": 3320
     },
     "avalon-gall": {
-     "place": 10,
+     "place": 9,
      "points": 3320
     },
     "beatrice-conroy": {
@@ -7319,7 +7320,7 @@
      "points": 1330
     },
     "cash-hoover": {
-     "place": 10,
+     "place": 9,
      "points": 3320
     },
     "eglantine-balland": {
@@ -7327,7 +7328,7 @@
      "points": 1330
     },
     "ginger-caimi": {
-     "place": 10,
+     "place": 9,
      "points": 3320
     },
     "izaro-williamson-sasia": {
@@ -7338,12 +7339,16 @@
      "place": 17,
      "points": 1330
     },
+    "lia-diaz": {
+     "place": 9,
+     "points": 3320
+    },
     "luana-matthies": {
      "place": 17,
      "points": 1330
     },
     "malia-ilagan": {
-     "place": 10,
+     "place": 9,
      "points": 3320
     },
     "maria-fernanda-reyes": {
@@ -7351,11 +7356,11 @@
      "points": 1330
     },
     "natalia-wunderlich": {
-     "place": 10,
+     "place": 9,
      "points": 3320
     },
     "natsumi-taoka": {
-     "place": 10,
+     "place": 9,
      "points": 3320
     },
     "rori-reyntjes": {
@@ -7367,48 +7372,43 @@
      "points": 1330
     },
     "hiroka-yoshikawa": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     },
     "honolua-blomfield": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     },
     "kelis-kaleopaa": {
-     "place": 9,
-     "points": 3320,
-     "live": true
-    },
-    "lia-diaz": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     },
     "mason-schremmer": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     },
     "rachael-tilly": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     },
     "sive-jarrard": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     },
     "sophia-culhane": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     },
     "tully-white": {
-     "place": 9,
-     "points": 3320,
+     "place": 8,
+     "points": 4745,
      "live": true
     }
    },
