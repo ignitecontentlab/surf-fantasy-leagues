@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T02:44:18+00:00",
+ "updated_at": "2026-12-06T03:10:53+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -7021,18 +7021,11 @@
     ],
     "women": [
      {
-      "key": "honolua-blomfield",
-      "name": "Honolua Blomfield",
-      "country": "Hawaii",
-      "wsl_id": "3918",
-      "rank": 1
-     },
-     {
       "key": "rachael-tilly",
       "name": "Rachael Tilly",
       "country": "United States",
       "wsl_id": "3866",
-      "rank": 2
+      "rank": 1
      },
      {
       "key": "alice-lemoigne",
@@ -7040,7 +7033,7 @@
       "country": "France",
       "wsl_id": "2900",
       "out": true,
-      "rank": 3
+      "rank": 2
      },
      {
       "key": "avalon-gall",
@@ -7048,7 +7041,7 @@
       "country": "United States",
       "wsl_id": "12861",
       "out": true,
-      "rank": 4
+      "rank": 3
      },
      {
       "key": "beatrice-conroy",
@@ -7056,7 +7049,7 @@
       "country": "Australia",
       "wsl_id": "17839",
       "out": true,
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "cash-hoover",
@@ -7064,7 +7057,7 @@
       "country": "United States",
       "wsl_id": "18975",
       "out": true,
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "eglantine-balland",
@@ -7072,7 +7065,7 @@
       "country": "Australia",
       "wsl_id": "21772",
       "out": true,
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "ginger-caimi",
@@ -7080,13 +7073,21 @@
       "country": "Italy",
       "wsl_id": "18383",
       "out": true,
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "hiroka-yoshikawa",
       "name": "Hiroka Yoshikawa",
       "country": "Japan",
       "wsl_id": "3372",
+      "out": true,
+      "rank": 8
+     },
+     {
+      "key": "honolua-blomfield",
+      "name": "Honolua Blomfield",
+      "country": "Hawaii",
+      "wsl_id": "3918",
       "out": true,
       "rank": 9
      },
@@ -7213,7 +7214,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (23 men, 22 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (23 men, 23 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "taylor-jensen": {
@@ -7312,6 +7313,10 @@
      "place": 2,
      "points": 7800
     },
+    "rachael-tilly": {
+     "place": 1,
+     "points": 10000
+    },
     "alice-lemoigne": {
      "place": 9,
      "points": 3320
@@ -7339,6 +7344,10 @@
     "hiroka-yoshikawa": {
      "place": 3,
      "points": 6085
+    },
+    "honolua-blomfield": {
+     "place": 2,
+     "points": 7800
     },
     "izaro-williamson-sasia": {
      "place": 17,
@@ -7399,16 +7408,6 @@
     "tully-white": {
      "place": 5,
      "points": 4745
-    },
-    "honolua-blomfield": {
-     "place": 2,
-     "points": 7800,
-     "live": true
-    },
-    "rachael-tilly": {
-     "place": 2,
-     "points": 7800,
-     "live": true
     }
    },
    "wsl_url": "https://www.worldsurfleague.com/events/2026/lt/481/bioglan-bells-beach-longboard-classic",
