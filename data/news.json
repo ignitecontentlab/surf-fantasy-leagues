@@ -1,12 +1,12 @@
 {
-"updated_at": "2026-12-06T09:50:26+00:00",
+"updated_at": "2026-12-06T11:30:16+00:00",
 "sources": {
 "Surfer": 36,
 "ISA": 0,
-"Stab": 50,
+"Stab": 51,
 "Surfline": 5,
 "The Inertia": 27,
-"BeachGrit": 16,
+"BeachGrit": 15,
 "Tracks": 2,
 "World Surf League": 42,
 "Surfertoday": 7,
@@ -22,6 +22,17 @@
 "desc": "Sending shockwaves through local community.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "Young surfer identified as beach shark attack victim",
+"link": "https://aapnews.aap.com.au/news/search-for-missing-person-after-possible-shark-attack",
+"source": "https://aapnews.aap.com.au/",
+"at": "2026-12-06T09:40+00:00",
+"img": "https://aapnews.imgdeliver.net/article/lead_image/235816/849fcf95-cf0e-4545-8a35-6736e9f193ac.jpg?width=800",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelN4VjhFaEdVaWZFdURFanJfVFVlVElpZE52X2ZCUFZGOHR6Q3BzcGFrSmQzeUFlRG8tcUhlM2FzdUdfWmNKOU4wQ19HNVJRbGhQeGU0MmYtMlNSejkyZkh0N1VQNlFUMDdPUVM0bTNjbXN5eFVYUXBtMkpydi02VXBhS0ZSY2c3aFl6a2l3?oc=5"
 },
 {
 "title": "Robert Canaan",
@@ -46,6 +57,19 @@
 "gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVG50VWFZTnpNWk10bUhsOVUtR1pCRkFVREJnWmFnV0pIcENIMTR4WEUyVUg2RVBzX0VrbS1VdnZVWW9meVlSaVdqMGx4WFJoLW1XOFlCTnc5VmlsQjFHMGZsbVFQX1VoT1hnLUVsZENoekhYc21iVkhkX1NTMnZTOTEzSEJvcXJzdGZRUTl6TlVsMVNtSFB3a3BWWW9HZUJlRkRXWGRaVWl1MmNJUEFuX0loTElEcWc?oc=5"
 },
 {
+"title": "Rio Waida: It Ain’t Over Yet",
+"link": "https://stabmag.com/premium/rio-waida-it-aint-over-yet/",
+"source": "Stab",
+"at": "2026-12-06T07:53+00:00",
+"img": "https://stabmag.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-15.54.08-scaled.jpeg",
+"desc": "",
+"surfers": [
+"rio-waida"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BOTl3MDBlNkMybmt4WmdsZmtGZ2o1OEIxYXN1NjhKa0dndEFvNnEzR24tYmNJNE5XTF9ZaVpnRTFILV9sM1piMzlGc3V4Q0hpWXhqWHFwUDRPUUZ3cFRoVnZxb21FQQ?oc=5"
+},
+{
 "title": "Jensen and Tilly Triumph in Dramatic Bells Beach Longboard Classic Finals",
 "link": "https://www.sportzhub.com/article/jensen-and-tilly-triumph-in-dramatic-bells-beach-longboard-classic-finals.html",
 "source": "Sportzhub",
@@ -58,14 +82,14 @@
 },
 {
 "title": "Gruesome discovery as shark attack claims young surfer",
-"link": "https://aapnews.aap.com.au/news/search-for-missing-person-after-possible-shark-attack",
-"source": "https://aapnews.aap.com.au/",
-"at": "2026-12-06T04:39+00:00",
-"img": "https://aapnews.imgdeliver.net/article/lead_image/235816/849fcf95-cf0e-4545-8a35-6736e9f193ac.jpg?width=800",
+"link": "https://au.news.yahoo.com/frantic-search-missing-surfer-shark-002238857.html",
+"source": "Yahoo News Australia",
+"at": "2026-12-06T04:38+00:00",
+"img": "https://s.yimg.com/lo/mysterio/api/e96772f4d6307c04448cb45e9a5ce420d025d69f0be10e3b8ab81499c8a7a702/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faap.com.au%2Fe920256ba6cbd39c84f0b15480678da4.jpg",
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelN4VjhFaEdVaWZFdURFanJfVFVlVElpZE52X2ZCUFZGOHR6Q3BzcGFrSmQzeUFlRG8tcUhlM2FzdUdfWmNKOU4wQ19HNVJRbGhQeGU0MmYtMlNSejkyZkh0N1VQNlFUMDdPUVM0bTNjbXN5eFVYUXBtMkpydi02VXBhS0ZSY2c3aFl6a2l3?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWxtX3A0OFQ3M29ZRGFKaHUwVEhDZUhid1o5NDVLMldMX0s4VmRDU3gxblNRQTVJRC0zYlMxaXNlQ1J1azdMT2MzQ1hSajVSQmRtZFN6SDhubGxZTFM2X3ZVdTNDRDd4NEdpUTEyaktDcHprVi1jLUhaQUUyTGxLWEN3?oc=5"
 },
 {
 "title": "Human Remains Found After Shark Attack on Surfer in Australia",
@@ -77,19 +101,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFQ2SDhra2FBbE1ZMS1VTzFkY0tnWFIzbGNGNmFBblVPaHBqUEVzaFVybFBseTRVelRka0RTLVhiOFNGTFZYNWJ2SVU2eGJISGo0UXJkbmJsRVY2RDZWVHpTdVNYNXE1bS10M0l0Y0dfVXVnMDNYeEduWG9mSjQxQl9KbUJBZVpoc1BYSEU0Wm9IdTB0eHhXQ3h3?oc=5"
-},
-{
-"title": "Rio Waida: It Ain’t Over Yet",
-"link": "https://stabmag.com/premium/rio-waida-it-aint-over-yet/",
-"source": "Stab",
-"at": "2026-12-06T04:18+00:00",
-"img": "https://stabmag.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-15.54.08-scaled.jpeg",
-"desc": "",
-"surfers": [
-"rio-waida"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BOTl3MDBlNkMybmt4WmdsZmtGZ2o1OEIxYXN1NjhKa0dndEFvNnEzR24tYmNJNE5XTF9ZaVpnRTFILV9sM1piMzlGc3V4Q0hpWXhqWHFwUDRPUUZ3cFRoVnZxb21FQQ?oc=5"
 },
 {
 "title": "Final: Rachael Tilly claims a first-ever coveted Bell at Bells Beach Bioglan Longboard Classic",
@@ -123,17 +134,6 @@
 "kind": "outlet"
 },
 {
-"title": "UPDATE: High surf advisory extended for east-facing shores of Big Island",
-"link": "https://bigislandnow.com/2026/12/05/high-surf-advisory-issued-for-eastern-exposures-of-big-island/",
-"source": "Big Island Now",
-"at": "2026-12-06T01:31+00:00",
-"img": "https://cdn.bigislandnow.com/file/bigislandnow/2026/09/260926-nolowaves-19-1024x683.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzF1ZEFwV0VmMFMwVjl0WHVaWEVYUUhsSU9ZT0U1b2wwRzBENW81dkVTbmNKQnhvcEU1SDllQlZmZEN1WE1GdVFzZjRCN3h5UXhWbHhWeHVBcnFoNHMwUHBkTVVqRHZkb2RCQ1B6cTY4cVJuclJXcFFRYW5UOUxtMjF5NVFnMFpCWDh4dEVaSGphS05wcG5vQVpWMUpua3c?oc=5"
-},
-{
 "title": "805 Top Moments Day 3 - SLO CAL Open Morro Bay 2026",
 "link": "https://www.worldsurfleague.com/posts/564052/805-top-moments-day-3-slo-cal-open-morro-bay?playlistId=540454",
 "source": "World Surf League",
@@ -154,17 +154,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzBLVHVvbUE5ckVLQWdqN1FPQVp5LWprdktZVUlTRVJXS3AzSkNla1lxTFdvTGxiT19kTmNMWXpFSUtXSFZhMjhxa0dOMUo0bGVnQ0lDUTllU0I0bk9abUpFMDMtbVVjMjJ5c2NTbHlsLUk5Z1JzMDlpSVhleExHNnpWT19TMF95a3NqbldEbVJBYVFRNF9vWnhkVnA3cGN4cjdyNTdxZzNhNkg0TXhUbkF0X09oTTlzRXhHYg?oc=5"
-},
-{
-"title": "Champions Shine, Leaders Stumble as Bioglan Bells Beach Longboard Classic Presented by Bonsoy Opens",
-"link": "https://surfingvic.com/champions-shine-leaders-stumble-as-bioglan-bells-beach-longboard-classic-presented-by-bonsoy-opens/",
-"source": "Surfing Victoria",
-"at": "2026-12-05T23:36+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObzZHXzFfMkg3N21PbHE2Vng1SThyMkJLRld5dm5xelJDdW81ejVlWEZxQ25WeHlyS3oyYlZscFEtcGdGTGhNcVBtdVRmYlhkd2xEUU1QbXBIRWVnRl9mdzczYTh1a3BYRlhoZ3k1Y2J0NDJiVU1vYlhfd1ZocWNTLU9vdVd2Zm8zSWlEYlVSSXhUdFBfaU5hcW03aDZMQUVfSGdNc1ZucDFZT0FyZXRQdkRieW9TQTM2c0lfZmI0aw?oc=5"
 },
 {
 "title": "Local surfer killed in suspected shark attack on NSW south coast",
@@ -198,17 +187,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeUFEWnFMa2FpMDF3aVZfblJsY3Z4UGtBUWlNMzhNNVNJcDN2YVpnTF9zODZZUmNqU0FHY3k3bGhDUlU1U2hRczR2a0k4aFFBd0pOV1habXFfOFVFS0p5RmhpbXZnSkxNUFdBMGhjLXRBOEl6QjQ5Qktzc2gwR095MHVXcFlmdU1xZFhKX3JUM0JQamw4OF90NW1PY3ltV0xGYjFrTXNrRlgzeUxtU2VBNHBfeU4tWUFDNjQyTnJsdUE0RlVpdElYcnpVYjRnT1NpOTl2Ng?oc=5"
-},
-{
-"title": "Freezing temperatures, dangerous surf and coastal flooding threaten Southern California",
-"link": "https://ktla.com/weather/freezing-temperatures-dangerous-surf-and-coastal-flooding-threaten-southern-california/",
-"source": "KTLA",
-"at": "2026-12-05T17:51+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWJHMzlWc2stakUxb203QmdhNW9zVl9CYWdVOTl6c0g4a3VhclZQT09taW5HRk83SnNNVlBFT0xkV2paWXlKQXJaOXR4TnlzZ1FlRnY2Nk1hVE1wd1YxRUJWZjZMdk83bWNYVUV2T18zMXpUTWxlTmlVSVZRSHZnckFDYXdCdFR6UWxlTWMxWEstVWJrNDhkOUhVUXV3eFlMdEUwRkhKS0N6NlhSemdkR0ln0gG3AUFVX3lxTFBZRDdyMWJzcF8xS3JvaFVUczRtSjBwQ1ROOXZfYWJQNW9GMFpxUlhCNHZ3NzVfRzNzc3VsOHRMVlNMY0hxNW5nY3U5S0JoU0pKNmg4M2lPU0RXeHpJelRsZkRrUXV1cTJySmtFcWd5aGRzZ0dwVmNjdWNQVUhYc3Y4VUZWWDhfdVlwMWk3RmxWMFJhaGM2eUJCVmc5TnoxUEI5WW9JU2tMMFZXYWRSMXVDd2N2bE12aw?oc=5"
 },
 {
 "title": "Willa and Emma Webb take family rivalry to the waves",
@@ -253,6 +231,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSC1CeU1Ca2Z4cEN5OERSckw2bWFRUzdvUnVKUWowdWhxTHJVOEVfcVRYREU2dGQwT2Q1MmRQa2NSeWhGWE9rd2RsTzRJb2Q3UE9QVHVWWmlSWGFFUWw1RWNsdlNpTUdzR0ZQLTctSjBVR2Y3Wm1USUhvemN4eU54d3p0X3pwcTFtT3dKMzJyNnQzYzN3ZUJqTjFiSkFtaERDMGRCM1JIS3h1Y1h5TlJYbUs1dlVZbnhwR0pibDNtWUI4NDBWWkV5QXJfNA?oc=5"
+},
+{
+"title": "Community Tee",
+"link": "https://shop.tracksmag.com.au/products/community-tee",
+"source": "Tracks",
+"at": "2026-12-05T08:12+00:00",
+"img": "http://shop.tracksmag.com.au/cdn/shop/files/community-tee-atmosea-1257063448.jpg?crop=center&height=1200&v=1796259898&width=1200",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45REl3aFpfTEhqTV9WcTFwMThsMGxOUjBPQ01HOVY1R0xTX3JFc3pjZC1VdC1ib0lGRHlrREVVS0F5dF9hVjdybll3UjlEeFFydjhqT284NkpLVWdaOUJXMWlB?oc=5"
 },
 {
 "title": "Opening ceremony held for 2026-2027 Eddie Aikau Big Wave Invitational",
@@ -536,17 +525,6 @@
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEdfMndMS3EwNExMV250ZHppbDdpV1dtNFVRY1hSYU5Wb1AyUUpudjgtZ0xBajdpc0FkTTEtUzY4NVdtTDRRVkxYZnJBaFhLalF2RG1fNy1Na2MxODFrNVlaZU9fbjRIVnVHT25wck1SbUFMWjlJSEV0c2R6eVFvV1JCaTBxUDhldXhsWFEtbnQwQV9H?oc=5"
 },
 {
-"title": "Gemma Lee Swimwear Size Chart",
-"link": "https://shop.tracksmag.com.au/pages/gemma-lee-swimwear-size-chart",
-"source": "Tracks",
-"at": "2026-12-04T20:46+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HdEdnbzdpM3ltTU9iMF9BVDlWT2VSQzdGcm9PWHNvWWl5SVBReThKU0VmeUh3ejZ3ZXBFTmwyYWZnQ0hNaktmbmtWUExfTW02Z3lvUklGYjdhZVB2dGpadko0dl9PWlNEVmZNam5QVWFZNW8?oc=5"
-},
-{
 "title": "Big Waves Return To Seal Beach: Beach Hazards Advisory",
 "link": "https://patch.com/california/losalamitos/big-waves-return-seal-beach-beach-hazards-advisory",
 "source": "Patch",
@@ -686,6 +664,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkVDJ6bDRQb0gxTzJuZmZUMkI5NzNqblFhcW8tTVBOQlFTSUJ0aWNiNE1JRVhsX1VoMkhkcllrZEdTZ0xlTFBQNlRqUWFEbW40U2doQjJUZWY?oc=5"
+},
+{
+"title": "Pro surfers swear by Patagonia’s new wetsuit. I tried it for myself",
+"link": "https://www.usatoday.com/story/shopping/trending/drops/2026/12/04/patagonia-updated-regulator-wetsuit-surfer-review/93072425007/",
+"source": "USA Today",
+"at": "2026-12-04T12:04+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcEhKUE9uR2VTd1hXTUNTRlVmdl9UYVk1VEd3Q0phQkdrTkpZbnpjc01raDRINUNhZmQ0MTlfOURqQzl2VWFDQkJYcFJqTk4xak5nbmQtLXdiMW5zNjc3SDd6UUExODduZDdzRW9LdzBSNzk1TzU5Tlo1cjJxcHhEbEVNQVMxX3dWMFltVWJUWFlqcTNBaUIxWUJib2o2UVJNU2dkUzg0UlVSeXVpZUZLYjlHN25hOHVoOC0xdG11TG9qVzdjQnBF?oc=5"
 },
 {
 "title": "Great Pacific Garbage Patch Explodes to Twice the Size of Texas",
@@ -1119,17 +1108,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTFISWo3ZDhGTW0wdXdTU3QyVklaWjc3Q2ZaQVA3eEdpODVDU3BOc1h6a0d6TTFLTllTMW16ZU1GTFBaYW5FeGVUMVRqOTVOWDFVZmg4TTRhckRISV9RVzEydng1RkVLRXBxR1VMUjJabUV2MVR1cHBRNDktY2FQUDAtY2FHWjdCWFE?oc=5"
 },
 {
-"title": "From travel blogger to surfer: How surfing becomes new tourist draw in Da Nang",
-"link": "https://news.tuoitre.vn/from-travel-blogger-to-surfer-how-surfing-becomes-new-tourist-draw-in-da-nang-103261203220142086.htm",
-"source": "Tuoi Tre News | The News Gateway to Vietnam",
-"at": "2026-12-03T15:19+00:00",
-"img": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/3/19772155000047228196216805041984088642472c21788153a13b284ba8b839655725e2a-17961894790191126799289-17963090280721178030510-381-0-1692-2504-crop-17963092843211548897398.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXNlVExGMUowQlcxNEEzaXB0LWI1UFl0QUY0NHhvbzJvRks5aG9HdHA1TmxjMnZoSmlxbXA5UEVyeVI0SHcwN0hSNVFGZFlPR2V5enJ4bTlBNnI5RDdDX2VnaE1lejNPQXhvRHdwYnBKQjFfZGVEWGhTaWJFRGt4anRwN1FEaHVteHlHbkxRYVRzSTJfZ2R5S3R4bkxqMXNpOWJVM2RhbzRnWkJiWTdjcy14TXAyQnpRWXkwSXhOS1dxQQ?oc=5"
-},
-{
 "title": "European surfing championships take over Playa de las Américas",
 "link": "https://www.canarianweekly.com/posts/European-surfing-championships-take-over-Playa-de-las-Americas",
 "source": "Canarian Weekly",
@@ -1339,6 +1317,28 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Lc0Z2MHN0bEEwdnlzQjRHSGpwTFdUWmF5c3BkYUQ4aTlXdGpFMzZZUGdrTEx0Q2dLdjc3a1ZqbmxFdTJ5TkxNaUpReE95TUpLclhONnpNT2pBYXJubmhINQ?oc=5"
+},
+{
+"title": "North Pac Pattern Shift Tees up Big Surf for Hawaii; Fiji Says What Offseason?",
+"link": "https://www.surfline.com/surf-news/wave-fax-north-pacific-tropics-november-americas-tropics/222708",
+"source": "Surfline",
+"at": "2026-12-02T08:00+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThVSnYtekpOQy1fOWFDTS1kTlZqR0xWSUZmek5Pa21yLVRlTkZtbXBHa05MSnVtdkl1aFpKU05ucFhmU05oQjlaQUtSUmtMLVM2SWxBZjFJRnMxZnB0M0lidzAzakhBRTBRRmNwd2JhcER5MFI3QjJBNVQwZllob2dnWGJMd0s4NDYwLU1UZW1Oc2xBdmNoZDJPMFFORnM?oc=5"
+},
+{
+"title": "Bioglan Bells Beach Longboard Classic - Women's Round of 16 heat 1 - Condensed",
+"link": "https://www.worldsurfleague.com/posts/563980/bioglan-bells-beach-longboard-classic-womens-round-of-16-heat-1-condensed?statEventId=5344",
+"source": "World Surf League",
+"at": "2026-12-02T08:00+00:00",
+"img": "https://img.youtube.com/vi/fe4747cf-304b-4ee0-9b97-645885cce29c/hqdefault.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ3NnRE1wT0hKMWxOVzBFOVA4UWkyWXdGbVJ0QkRBMl9yQnJRR0pLMnN2UUpua2lJb1FPVDYzWVpENV9OTndiTEdRR3lidmtJYzBfNklSVFZhMEVIN2x6NW9HbnNPR3lRT0hfUmg3U0xaenF0R1NMbDc5LW1hY1EtRUkzZ2pkTUNFUGkwa2swc1Q1cmxlc1hmck85SXYyNC1PYUt2dmxfb0lOZWNWdGtRekx0Q2hOS0I5T19jUEVvTG1iVHVySXcxTVBFQ0M2XzlX?oc=5"
 }
 ]
 }
