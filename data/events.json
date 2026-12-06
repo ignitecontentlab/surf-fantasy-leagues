@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T16:03:36+00:00",
- "content_hash": "27e787534859",
+ "updated_at": "2026-12-06T17:05:40+00:00",
+ "content_hash": "a23fde33cdfa",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-06T16:03:36+00:00"
+   "news_at": "2026-12-06T17:05:40+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -88,7 +88,7 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZHM3Yk9OSlByVnpwWnRIYkpLSjNsOTg4cG1Ob09GQXo3MFlXRWFkXzNsQWRKRnljZ3RnM0ZHOV9FSlF6dlNCUUl3ZWhub18teG41V2hMd19HZnc0QjNldkZSR0xzYzRESEpxUEpnam9GUGxPdGxNSXAtXzJNZ0NNR2l1aVU?oc=5"
     }
    ],
-   "news_at": "2026-12-06T13:21:37+00:00"
+   "news_at": "2026-12-06T17:05:40+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -493,7 +493,7 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtWGRzRjVISHo3bGVDQTZYNzhGaDg1RDYyRG5HdThLTWYzbGVNQTNZNWZCVkNEeWxDZFpzWmxobF9Vb3V2ckRkdVFuQ3EzZGZNRzg4dFVZWnZOU1FMN2tFa3RiXzdhd0J5ay0wQ1VPR1JacmE5Qzc0Qg?oc=5"
     }
    ],
-   "news_at": "2026-12-06T13:21:37+00:00"
+   "news_at": "2026-12-06T17:05:40+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -512,7 +512,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-06T13:21:37+00:00"
+   "news_at": "2026-12-06T17:05:40+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -550,7 +550,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-06T13:21:37+00:00"
+   "news_at": "2026-12-06T17:05:40+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1331,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-06T16:03:36+00:00"
+ "checked_at": "2026-12-06T17:05:40+00:00"
 }
