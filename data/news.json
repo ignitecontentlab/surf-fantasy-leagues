@@ -1,18 +1,28 @@
 {
-"updated_at": "2026-12-06T09:32:20+00:00",
+"updated_at": "2026-12-06T09:50:26+00:00",
 "sources": {
-"Surfer": 35,
+"Surfer": 36,
 "ISA": 0,
-"Stab": 48,
+"Stab": 50,
 "Surfline": 5,
 "The Inertia": 27,
-"BeachGrit": 15,
-"Tracks": 1,
+"BeachGrit": 16,
+"Tracks": 2,
 "World Surf League": 42,
 "Surfertoday": 7,
-"In the news": 30
+"In the news": 27
 },
 "items": [
+{
+"title": "22-Year-Old Surfer Killed in Shark Attack In Australia",
+"link": "https://www.surfer.com/news/22-year-old-surfer-killed-in-shark-attack-in-australia",
+"source": "Surfer",
+"at": "2026-12-06T09:47+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MTUx/phillip.jpg?profile=rss",
+"desc": "Sending shockwaves through local community.",
+"surfers": [],
+"kind": "outlet"
+},
 {
 "title": "Robert Canaan",
 "link": "https://www.surfertoday.com/author/robert-canaan",
@@ -34,17 +44,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVG50VWFZTnpNWk10bUhsOVUtR1pCRkFVREJnWmFnV0pIcENIMTR4WEUyVUg2RVBzX0VrbS1VdnZVWW9meVlSaVdqMGx4WFJoLW1XOFlCTnc5VmlsQjFHMGZsbVFQX1VoT1hnLUVsZENoekhYc21iVkhkX1NTMnZTOTEzSEJvcXJzdGZRUTl6TlVsMVNtSFB3a3BWWW9HZUJlRkRXWGRaVWl1MmNJUEFuX0loTElEcWc?oc=5"
-},
-{
-"title": "The Nation’s Best Junior Surfers Kick Off The Australian Junior Surfing Titles at Margaret River’s Main Break",
-"link": "https://surfingvic.com/the-nations-best-junior-surfers-kick-off-the-australian-junior-surfing-titles-at-margaret-rivers-main-break/",
-"source": "Surfing Victoria",
-"at": "2026-12-06T08:02+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQURwQ09iYXhkOTVPN0lkckNENk13UnliZVY2T1RMVVpBSWpDenhBclMtd1dzbXZNci1yUk5mMC1UWUxueFduVWd4aGdPblVlR1k5bDZXcmFSd3ZpdEo2RGRjUlNlTDJCMkpLVW03enhsQ0dxNVo5ejZ6VnhrbEJZVW9OWmZ5ejNCNkc1WUhzdzJiMXVtZDJkR3owSWl4aWF5dVoya2k3VVNBdGlXOFRaQUFGOGotOHo0TWdIMElCc3pKNXA0aFIzaTNKdw?oc=5"
 },
 {
 "title": "Jensen and Tilly Triumph in Dramatic Bells Beach Longboard Classic Finals",
@@ -234,17 +233,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnJRT3ctYzJPdDFfSExzbkM1ZEY5TnhDX1ZaOENkbG5KNUJsUzkwU3N5SjNjOGs4OTQ1Rng4alNEakhMS3RVdlZyZnlVWUM2anQxMk9pMW5fOFJSczljVnFhV2NfZUNGN1p6WjR1TmZ1bUh2clUzS3V2c2NHMG9vUUY3ckY2MUlNamhUSklWRXpxY0ZGUXVES0R3LXBNLWp0YTVtSE4tVXEtSk5zSDFsTUh4QldUMjZLcFE?oc=5"
 },
 {
-"title": "Surfers hopeful Eddie will run amid strong El Nino",
-"link": "https://www.thegardenisland.com/2026/12/05/sports/surfers-hopeful-eddie-will-run-amid-strong-el-nino/",
-"source": "The Garden Island",
-"at": "2026-12-05T10:01+00:00",
-"img": "https://www.thegardenisland.com/wp-content/uploads/sites/9/2026/12/web1_CTY-Eddie-Opening-15.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHFGV2VaMWNoeF9FUldwamc4VV9WSWpReW1BbFp4UWpEd1BkeWIxTFVGTVFubWRFa09QSVZJRHQxT0pfN0ZiY19QckZDREN3VHc2RFlVcjdQVmNJM1FfZVFNZkJtdVVRblJjRzVGZE5xazNZR3VQdE5mVGItSWVvVDdZNW5TMW13ZW4zQXBtNkpLUGJtU0VyQ2VyUVhtNE5WY053?oc=5"
-},
-{
 "title": "Bioglan Bells Beach Longboard Classic - Men's Round of 16 heat 2 - Full Heat Replay",
 "link": "https://www.worldsurfleague.com/posts/563952/bioglan-bells-beach-longboard-classic-mens-round-of-16-heat-2-full-heat-replay",
 "source": "World Surf League",
@@ -331,17 +319,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3JOWnQyRGtBeUdBSnRvOHFURGZNTlRFTzhWN1hEa3RrdGN6OXUyLXhGRDJMR0tjSHdoSUJfTzVJTmxfSEVCaGVHaDFvNXpjaEhoY1ZYcVBPXzNMeGxBbGNBM3d6VExMZ1l4VzJDbjl2d1ZaeHdOZWE3aHF3a3VQSjJhbEZRSF9oeVFz?oc=5"
-},
-{
-"title": "UPDATE: High surf advisory for Ventura County Beaches until Saturday afternoon",
-"link": "https://www.sacbee.com/news/weather-news/article318397448.html",
-"source": "Sacramento Bee",
-"at": "2026-12-05T03:11+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yWlp0NXlHVGp6R1RRXzFsOEhpeWhnQ29FbmFOTXpNWFhrZkR4TXFCUjh2Z29GcllTQm16SXd3Smk0MFVJZVFvU1ZzOWRIRThHZkRLcXgxUFd0RlRwdVhqVFRNQTU1aDJNVDlRQVlXWQ?oc=5"
 },
 {
 "title": "One mindset, two sports : Ian Pegoraro excels in jiu-jitsu and big wave surfing",
@@ -559,6 +536,17 @@
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEdfMndMS3EwNExMV250ZHppbDdpV1dtNFVRY1hSYU5Wb1AyUUpudjgtZ0xBajdpc0FkTTEtUzY4NVdtTDRRVkxYZnJBaFhLalF2RG1fNy1Na2MxODFrNVlaZU9fbjRIVnVHT25wck1SbUFMWjlJSEV0c2R6eVFvV1JCaTBxUDhldXhsWFEtbnQwQV9H?oc=5"
 },
 {
+"title": "Gemma Lee Swimwear Size Chart",
+"link": "https://shop.tracksmag.com.au/pages/gemma-lee-swimwear-size-chart",
+"source": "Tracks",
+"at": "2026-12-04T20:46+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HdEdnbzdpM3ltTU9iMF9BVDlWT2VSQzdGcm9PWHNvWWl5SVBReThKU0VmeUh3ejZ3ZXBFTmwyYWZnQ0hNaktmbmtWUExfTW02Z3lvUklGYjdhZVB2dGpadko0dl9PWlNEVmZNam5QVWFZNW8?oc=5"
+},
+{
 "title": "Big Waves Return To Seal Beach: Beach Hazards Advisory",
 "link": "https://patch.com/california/losalamitos/big-waves-return-seal-beach-beach-hazards-advisory",
 "source": "Patch",
@@ -590,17 +578,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUm9QSjF3VDFQWS1Ua2R1N0gyQ1BkUmh1TjdxUHNMYjRDcy1FcGQyT0JsWmtvY0l2dzZoUzdFMmUzY2NhYy1LSlNkazFRWGE0SHdSTWp2RTE0WHY1bGlDWjJuaXo2TE5RU0Fuek02UXg1RVY1bzBNRlA2OEgtb3YyNnB6OHFvMW5MN25ERXdPS3pRR1dNcVV0RFVSaDFOSVg2ZmhHbTN2R0hGMWc4djFMV3dRd05OSG44b3NEcA?oc=5"
-},
-{
-"title": "Watch: Welcome to the Eddie Aikau Big Wave Invitational Opening Ceremony! The window opens on Dec 6",
-"link": "https://www.yardbarker.com/surfing/articles/watch_welcome_to_the_eddie_aikau_big_wave_invitational_opening_ceremony_the_window_opens_on_dec_6/s1_15176_44664217",
-"source": "Yardbarker",
-"at": "2026-12-04T19:07+00:00",
-"img": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaGpXS2IzUm90QnNDRFBSeDNEcWs1UnY5ejNBbTRDVTNxSGdtUnFNS1Jvam5iTmh0N2ZjcFFYeTd2ODBXM1VXa3Rsd3V3c2xFUG02SnYzWkxLMnA5NXpUM19tU1lIZmRXdlpQVVhueUVNV0FwRG9UalB2X0ZlM0NaLUd0eW5SM25WUE5qa2tEeXlpOWhQVmg2UHRScmtUMDhZMWZ2MHplQjlzMzdHTm1vM19xS1dUT1ZjNk1Od2VDWHhlSzJSTmVJdDM2TVAycC14alNjcFBEV0hhWDJidWlYYWxTeG1KdV8za0lXV1dQdFA?oc=5"
 },
 {
 "title": "UK, Ireland and Western Europe Winter Outlook",
@@ -721,15 +698,15 @@
 "kind": "outlet"
 },
 {
-"title": "Lisa Wermeister, l’interview",
-"link": "https://www.windsurfjournal.com/article,news,lisa-wermeister-the-interview,11833,en",
-"source": "Windsurfjournal.com",
-"at": "2026-12-04T11:09+00:00",
-"img": "https://www.windsurfjournal.com/files_articles/ITWLisaWermeisterNov261.jpg",
+"title": "Surfers hopeful Eddie will run amid strong El Nino",
+"link": "https://www.staradvertiser.com/2026/12/04/hawaii-news/surfers-hopeful-eddie-will-run-amid-strong-el-nino/",
+"source": "Honolulu Star-Advertiser",
+"at": "2026-12-04T10:34+00:00",
+"img": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_CTY-Eddie-Opening-7.jpg",
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYXRtWnpuUk9PSWVxc2Q5Z2t0UklQc1FISE9DcWZ2MkZ6bkZKM3MtLUg2MWJIZ3BRME1nVUdvN0VLRFVValNCTTBVcUs1em5BODBpc1VKb1I2Zkw0UnhCVG5GbUNPLWxoTjVXeGZrUVRGNnktaldrVlc5TXlkWGlQYmJjOVNmbnFBdk9N?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOck9SMjJmaTlaUHRrM2RNdS1RLWNFWWh0ZHdVR05PS19hWGlUbnhSNmlkSHA1NjNqUjZKV1J5ckR1T2RuMjZSaTgwZXJHMVBra3NuRTlubkNGS1ZRRi1tejVxdkRCR2F1X1ZISGs2YWpHWkhlQ1VwN0ZDT1ZPdlo2amhnbm5VWHJSMm5VdHRIYmZ1LW5vMzFIYjZGWDF1eVlDWmFEZEJNdFQ?oc=5"
 },
 {
 "title": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy",
@@ -763,17 +740,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWFNX2MxSGJucVlzbEpPcVVlalh3b2dyRXloYjU2U094STkxSjFZSHJxTkdNbFVtUmNZR3drWGhqRVE4bURoT21LTFB4NUlCcllJb2JQb3VrMFUxbXU3R0xvSS1Id1BHU1RWajd2VEJvSW1nNGZPQ1pPeV9qV3VvM2xCSFZEM2NybnFKY1FKTkdydEV2MmU2am9jenpBVjlyRElUMTdNQ0tIakR6T0dvWkdSY2lRZ0t3VTlXbWpxMnNzZjF1Y2ItRllXTlhkQ2FseVFxRE80WQ?oc=5"
-},
-{
-"title": "Surfers paddle out in The Eddie Opening Ceremony at Waimea Bay",
-"link": "https://www.yahoo.com/news/videos/surfers-paddle-eddie-opening-ceremony-044932218.html",
-"source": "Yahoo",
-"at": "2026-12-04T04:49+00:00",
-"img": "https://s.yimg.com/lo/mysterio/api/51e0ea2e51b0a30da4f6ec16848678eb211a8e1e511a04324c2628408668f298/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkhon-honolulu%2Ff6f148b16f004a4d218069ebf8e7be14.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUFUc1NsbHVhY1ljOHdlYk5Uck9lYXJISHZidmhVMURzZVlyMEVkS25uLWYzNUNZSFBHX3hEUzNnT1JDVjFHVzNzMS12WUxqR21JYUtYaThwNktLR2xweGxyWXlwWkRKVWpSUXB0dVdjVXJyanJjbXJWZ2NNbTE5ZjBLaFZHcE1RWXl4WThLOA?oc=5"
 },
 {
 "title": "Surfers await big waves as Eddie Aikau competition window approaches",
@@ -1342,6 +1308,37 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWhRbmxYaG4tSWdWQy1lQ3I2WGlzbXlRVWV2WGxaZ3pmZWhES1QwQlVNRzkzWUlCeS1yVklodGZvX1UtZ2NoWHVwcWlZX29BdElZQzQxTTVrbDRac1VKWDRZQ3pEM0xYZVIxT2tHOEtYel9fcnJtRFA4NEJxVk12UXEwQ3dPWjZaNnc3cnVqSnFhYnJCYnJFNHNveGg?oc=5"
+},
+{
+"title": "Are Surf Mats About To Go Mainstream?",
+"link": "https://www.surfer.com/gear/are-surf-mats-about-to-go-mainstream",
+"source": "Surfer",
+"at": "2026-12-02T17:50+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczOTQy/surfmat.png?profile=rss",
+"desc": "A sudden resurgence in the endlessly fun inflatable wave-riding vehicle is taking off in lineups around the world.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Jakey Hillhouse Rafts a Flooded LA River in Historic Storm and Instantly Regrets It (Video)",
+"link": "https://www.surfer.com/news/jakey-hillhouse-rafts-flooded-la-river-video",
+"source": "Surfer",
+"at": "2026-12-02T17:10+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTczOTMw/raft-la-river.png?profile=rss&x=50&y=53",
+"desc": "Jakey Hillhouse launches a $18 raft into a roaring, bacteria-filled LA River during a Level 4 storm. He gets the viral clip and a terrifying wake-up call.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Arrow Escape",
+"link": "https://www.surfertoday.com/the_games/arrow-escape/",
+"source": "Surfertoday",
+"at": "2026-12-02T15:49+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Lc0Z2MHN0bEEwdnlzQjRHSGpwTFdUWmF5c3BkYUQ4aTlXdGpFMzZZUGdrTEx0Q2dLdjc3a1ZqbmxFdTJ5TkxNaUpReE95TUpLclhONnpNT2pBYXJubmhINQ?oc=5"
 }
 ]
 }
