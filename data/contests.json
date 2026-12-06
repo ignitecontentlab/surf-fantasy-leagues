@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T23:58:30+00:00",
+ "updated_at": "2026-12-06T00:13:01+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -6835,25 +6835,18 @@
       "rank": 1
      },
      {
-      "key": "rogelio-jr-esquievel",
-      "name": "Rogelio Jr Esquievel",
-      "country": "Philippines",
-      "wsl_id": "17809",
-      "rank": 2
-     },
-     {
       "key": "taylor-jensen",
       "name": "Taylor Jensen",
       "country": "United States",
       "wsl_id": "1235",
-      "rank": 3
+      "rank": 2
      },
      {
       "key": "tony-silvagni",
       "name": "Tony Silvagni",
       "country": "United States",
       "wsl_id": "1283",
-      "rank": 4
+      "rank": 3
      },
      {
       "key": "antonio-dantas",
@@ -6861,7 +6854,7 @@
       "country": "Portugal",
       "wsl_id": "15642",
       "out": true,
-      "rank": 5
+      "rank": 4
      },
      {
       "key": "ben-skinner",
@@ -6869,7 +6862,7 @@
       "country": "United Kingdom",
       "wsl_id": "1243",
       "out": true,
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "chase-lieder",
@@ -6877,7 +6870,7 @@
       "country": "United States",
       "wsl_id": "15056",
       "out": true,
-      "rank": 7
+      "rank": 6
      },
      {
       "key": "cole-robbins",
@@ -6885,7 +6878,7 @@
       "country": "United States",
       "wsl_id": "1246",
       "out": true,
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "declan-wyton",
@@ -6893,7 +6886,7 @@
       "country": "Australia",
       "wsl_id": "10068",
       "out": true,
-      "rank": 9
+      "rank": 8
      },
      {
       "key": "jack-tyro",
@@ -6901,7 +6894,7 @@
       "country": "New Zealand",
       "wsl_id": "17302",
       "out": true,
-      "rank": 10
+      "rank": 9
      },
      {
       "key": "jack-van-wagoner",
@@ -6909,7 +6902,7 @@
       "country": "United States",
       "wsl_id": "17437",
       "out": true,
-      "rank": 11
+      "rank": 10
      },
      {
       "key": "john-michael-van-hohenstein",
@@ -6917,7 +6910,7 @@
       "country": "Hawaii",
       "wsl_id": "12766",
       "out": true,
-      "rank": 12
+      "rank": 11
      },
      {
       "key": "jomarie-ebueza",
@@ -6925,7 +6918,7 @@
       "country": "Philippines",
       "wsl_id": "17796",
       "out": true,
-      "rank": 13
+      "rank": 12
      },
      {
       "key": "julian-schweizer",
@@ -6933,7 +6926,7 @@
       "country": "Uruguay",
       "wsl_id": "8754",
       "out": true,
-      "rank": 14
+      "rank": 13
      },
      {
       "key": "kai-ellice-flint",
@@ -6941,7 +6934,7 @@
       "country": "Australia",
       "wsl_id": "13116",
       "out": true,
-      "rank": 15
+      "rank": 14
      },
      {
       "key": "kai-sallas",
@@ -6949,7 +6942,7 @@
       "country": "Hawaii",
       "wsl_id": "1252",
       "out": true,
-      "rank": 16
+      "rank": 15
      },
      {
       "key": "kaniela-stewart",
@@ -6957,7 +6950,7 @@
       "country": "Hawaii",
       "wsl_id": "3916",
       "out": true,
-      "rank": 17
+      "rank": 16
      },
      {
       "key": "kevin-skvarna",
@@ -6965,7 +6958,7 @@
       "country": "United States",
       "wsl_id": "9590",
       "out": true,
-      "rank": 18
+      "rank": 17
      },
      {
       "key": "matt-chojnacki",
@@ -6973,7 +6966,7 @@
       "country": "Australia",
       "wsl_id": "13260",
       "out": true,
-      "rank": 19
+      "rank": 18
      },
      {
       "key": "max-weston",
@@ -6981,7 +6974,7 @@
       "country": "Australia",
       "wsl_id": "6520",
       "out": true,
-      "rank": 20
+      "rank": 19
      },
      {
       "key": "nicholas-brewer",
@@ -6989,13 +6982,21 @@
       "country": "Australia",
       "wsl_id": "14427",
       "out": true,
-      "rank": 21
+      "rank": 20
      },
      {
       "key": "oliver-packham",
       "name": "Oliver Packham",
       "country": "South Africa",
       "wsl_id": "19270",
+      "out": true,
+      "rank": 21
+     },
+     {
+      "key": "rogelio-jr-esquievel",
+      "name": "Rogelio Jr Esquievel",
+      "country": "Philippines",
+      "wsl_id": "17809",
       "out": true,
       "rank": 22
      },
@@ -7208,7 +7209,7 @@
     ]
    },
    "roster_source": "WSL event page (official heat draw)",
-   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (20 men, 20 women) stay listed but cannot be picked.",
+   "roster_note": "Every surfer in the official WSL heat draw. Surfers already eliminated (21 men, 20 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
     "antonio-dantas": {
@@ -7283,6 +7284,10 @@
      "place": 9,
      "points": 3320
     },
+    "rogelio-jr-esquievel": {
+     "place": 4,
+     "points": 6085
+    },
     "samuel-dunton": {
      "place": 17,
      "points": 1330
@@ -7292,22 +7297,17 @@
      "points": 3320
     },
     "edouard-delpero": {
-     "place": 4,
-     "points": 6085,
-     "live": true
-    },
-    "rogelio-jr-esquievel": {
-     "place": 4,
+     "place": 3,
      "points": 6085,
      "live": true
     },
     "taylor-jensen": {
-     "place": 4,
+     "place": 3,
      "points": 6085,
      "live": true
     },
     "tony-silvagni": {
-     "place": 4,
+     "place": 3,
      "points": 6085,
      "live": true
     },
