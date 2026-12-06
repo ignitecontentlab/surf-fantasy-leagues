@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-06T07:54:47+00:00",
+"updated_at": "2026-12-06T09:32:20+00:00",
 "channels": {
 "World Surf League": 13,
 "ISA": 0,
@@ -17,7 +17,7 @@
 "Hurley": 0,
 "Mikey February": 1,
 "Surf Simply": 5,
-"Jack Robinson": 6,
+"Jack Robinson": 7,
 "Kanoa Igarashi": 0,
 "Gabriel Medina": 0,
 "Kelly Slater": 0,
@@ -41,72 +41,72 @@
 "title": "First XXL Maverick’s swell hit and it didn’t disappoint. Jack Snyder shot by Jack Sandler 😮‍💨",
 "channel": "Surfline",
 "at": "2026-11-18T18:58+00:00",
-"views": 374650,
-"per_day": 21361,
+"views": 374954,
+"per_day": 21296,
 "short": true,
 "link": "https://www.youtube.com/shorts/_I0OwrrWT0o",
 "surfers": [],
-"score": 37880
+"score": 37794
 },
 {
 "id": "ieCvP2Lor2M",
 "title": "Being a good surfer doesn't automatically make you a good river surfer",
 "channel": "Red Bull Surfing",
 "at": "2026-11-30T08:09+00:00",
-"views": 120734,
-"per_day": 20158,
+"views": 120647,
+"per_day": 19918,
 "short": true,
 "link": "https://www.youtube.com/shorts/ieCvP2Lor2M",
 "surfers": [],
-"score": 28832
+"score": 28554
 },
 {
 "id": "FSJznDfXEfY",
 "title": "This is what happens when you wipeout in a big wave",
 "channel": "Red Bull Surfing",
 "at": "2026-11-12T20:56+00:00",
-"views": 257467,
-"per_day": 10976,
+"views": 257559,
+"per_day": 10948,
 "short": true,
 "link": "https://www.youtube.com/shorts/FSJznDfXEfY",
 "surfers": [],
-"score": 20630
+"score": 20590
 },
 {
 "id": "YVNDpkKTju8",
 "title": "Sent in by the Ocean",
 "channel": "Nathan Florence",
 "at": "2026-12-02T20:53+00:00",
-"views": 42648,
-"per_day": 12330,
+"views": 42600,
+"per_day": 12079,
 "short": true,
 "link": "https://www.youtube.com/shorts/YVNDpkKTju8",
 "surfers": [],
-"score": 15801
+"score": 15540
 },
 {
 "id": "z5S2GN1DdpQ",
 "title": "Which ones would you add to the list?",
 "channel": "Red Bull Surfing",
 "at": "2026-12-02T10:02+00:00",
-"views": 28157,
-"per_day": 7199,
+"views": 28281,
+"per_day": 7108,
 "short": true,
 "link": "https://www.youtube.com/shorts/z5S2GN1DdpQ",
 "surfers": [],
-"score": 9456
+"score": 9368
 },
 {
 "id": "z-YJGVkJrk8",
 "title": "Who knew you could score waves this good in Munich? 👀",
 "channel": "Red Bull Surfing",
 "at": "2026-12-04T09:35+00:00",
-"views": 15179,
-"per_day": 7866,
+"views": 15314,
+"per_day": 7667,
 "short": true,
 "link": "https://www.youtube.com/shorts/z-YJGVkJrk8",
 "surfers": [],
-"score": 8969
+"score": 8802
 },
 {
 "id": "oCelSQ2iteU",
@@ -114,147 +114,159 @@
 "channel": "Rip Curl",
 "at": "2026-11-15T21:47+00:00",
 "views": 97171,
-"per_day": 4758,
+"per_day": 4742,
 "short": true,
 "link": "https://www.youtube.com/shorts/oCelSQ2iteU",
 "surfers": [
 "stephanie-gilmore"
 ],
-"score": 8699
-},
-{
-"id": "SHBeXOUeeVA",
-"title": "The water may be dirty, but the waves were clean today. Newport today from the SurflineTV stream.",
-"channel": "Surfline",
-"at": "2026-12-02T22:30+00:00",
-"views": 14589,
-"per_day": 4302,
-"short": true,
-"link": "https://www.youtube.com/shorts/SHBeXOUeeVA",
-"surfers": [],
-"score": 5491
-},
-{
-"id": "HHY0VILVJ1o",
-"title": "Cold water and no people or warm and crowded?",
-"channel": "Red Bull Surfing",
-"at": "2026-11-21T22:47+00:00",
-"views": 34764,
-"per_day": 2418,
-"short": true,
-"link": "https://www.youtube.com/shorts/HHY0VILVJ1o",
-"surfers": [],
-"score": 4120
-},
-{
-"id": "dADq_uRp3V8",
-"title": "Pipeline today , blessed 🙏🤙",
-"channel": "Jack Robinson",
-"at": "2026-12-06T04:57+00:00",
-"views": 865,
-"per_day": 6920,
-"short": true,
-"link": "https://www.youtube.com/shorts/dADq_uRp3V8",
-"surfers": [],
-"score": 3946
-},
-{
-"id": "U17M9b4kM1s",
-"title": "TAYLOR WINS!! 🏆 Congrats, @taylorjensentj, your 2026 @bioglanau #BellsBeachLongboardClassic Champion",
-"channel": "World Surf League",
-"at": "2026-12-06T03:00+00:00",
-"views": 1071,
-"per_day": 5243,
-"short": true,
-"link": "https://www.youtube.com/shorts/U17M9b4kM1s",
-"surfers": [],
-"score": 3809
-},
-{
-"id": "l6jFE7V2zek",
-"title": "Dropping a 9 like it’s nothing 🤯 What a final to watch by @taylorjensentj!!",
-"channel": "World Surf League",
-"at": "2026-12-06T02:41+00:00",
-"views": 990,
-"per_day": 4547,
-"short": true,
-"link": "https://www.youtube.com/shorts/l6jFE7V2zek",
-"surfers": [],
-"score": 3350
-},
-{
-"id": "VqQ5uTV1OWE",
-"title": "This is what a 48h surftrip in Munich looks like",
-"channel": "Red Bull Surfing",
-"at": "2026-11-25T14:03+00:00",
-"views": 21478,
-"per_day": 1999,
-"short": true,
-"link": "https://www.youtube.com/shorts/VqQ5uTV1OWE",
-"surfers": [],
-"score": 3214
-},
-{
-"id": "3gbB3hb5KvM",
-"title": "Now that’s how you kick off a Semifinal ✅@taylorjensentj",
-"channel": "World Surf League",
-"at": "2026-12-06T01:45+00:00",
-"views": 1059,
-"per_day": 4124,
-"short": true,
-"link": "https://www.youtube.com/shorts/3gbB3hb5KvM",
-"surfers": [],
-"score": 3142
-},
-{
-"id": "6zBg2D5Cb68",
-"title": "Pipeline 🙏❤️",
-"channel": "Jack Robinson",
-"at": "2026-12-06T01:11+00:00",
-"views": 1094,
-"per_day": 3905,
-"short": true,
-"link": "https://www.youtube.com/shorts/6zBg2D5Cb68",
-"surfers": [],
-"score": 3025
-},
-{
-"id": "yIFfH6SUUTs",
-"title": "RACHAEL WINS!! 🏆 Congratulations, @rachaeltilly, your 2026 @bioglanau #BellsBeachLongboardClassic",
-"channel": "World Surf League",
-"at": "2026-12-06T03:34+00:00",
-"views": 725,
-"per_day": 4008,
-"short": true,
-"link": "https://www.youtube.com/shorts/yIFfH6SUUTs",
-"surfers": [],
-"score": 2844
+"score": 8676
 },
 {
 "id": "xnyzv4yLdk4",
 "title": "@gabrielmedina standing tall in a Pipe pit like it’s any day in the office 👀 @lexususa #PipeMasters",
 "channel": "World Surf League",
 "at": "2026-12-06T06:09+00:00",
-"views": 610,
-"per_day": 4880,
+"views": 1403,
+"per_day": 9959,
 "short": true,
 "link": "https://www.youtube.com/shorts/xnyzv4yLdk4",
 "surfers": [
 "gabriel-medina"
 ],
-"score": 2783
+"score": 6400
+},
+{
+"id": "SHBeXOUeeVA",
+"title": "The water may be dirty, but the waves were clean today. Newport today from the SurflineTV stream.",
+"channel": "Surfline",
+"at": "2026-12-02T22:30+00:00",
+"views": 14609,
+"per_day": 4223,
+"short": true,
+"link": "https://www.youtube.com/shorts/SHBeXOUeeVA",
+"surfers": [],
+"score": 5412
+},
+{
+"id": "dADq_uRp3V8",
+"title": "Pipeline today , blessed 🙏🤙",
+"channel": "Jack Robinson",
+"at": "2026-12-06T04:57+00:00",
+"views": 1125,
+"per_day": 5902,
+"short": true,
+"link": "https://www.youtube.com/shorts/dADq_uRp3V8",
+"surfers": [],
+"score": 4226
+},
+{
+"id": "l6jFE7V2zek",
+"title": "Dropping a 9 like it’s nothing 🤯 What a final to watch by @taylorjensentj!!",
+"channel": "World Surf League",
+"at": "2026-12-06T02:41+00:00",
+"views": 1542,
+"per_day": 5401,
+"short": true,
+"link": "https://www.youtube.com/shorts/l6jFE7V2zek",
+"surfers": [],
+"score": 4202
+},
+{
+"id": "HHY0VILVJ1o",
+"title": "Cold water and no people or warm and crowded?",
+"channel": "Red Bull Surfing",
+"at": "2026-11-21T22:47+00:00",
+"views": 34864,
+"per_day": 2413,
+"short": true,
+"link": "https://www.youtube.com/shorts/HHY0VILVJ1o",
+"surfers": [],
+"score": 4116
+},
+{
+"id": "U17M9b4kM1s",
+"title": "TAYLOR WINS!! 🏆 Congrats, @taylorjensentj, your 2026 @bioglanau #BellsBeachLongboardClassic Champion",
+"channel": "World Surf League",
+"at": "2026-12-06T03:00+00:00",
+"views": 1200,
+"per_day": 4412,
+"short": true,
+"link": "https://www.youtube.com/shorts/U17M9b4kM1s",
+"surfers": [],
+"score": 3396
+},
+{
+"id": "VqQ5uTV1OWE",
+"title": "This is what a 48h surftrip in Munich looks like",
+"channel": "Red Bull Surfing",
+"at": "2026-11-25T14:03+00:00",
+"views": 21532,
+"per_day": 1992,
+"short": true,
+"link": "https://www.youtube.com/shorts/VqQ5uTV1OWE",
+"surfers": [],
+"score": 3206
+},
+{
+"id": "yIFfH6SUUTs",
+"title": "RACHAEL WINS!! 🏆 Congratulations, @rachaeltilly, your 2026 @bioglanau #BellsBeachLongboardClassic",
+"channel": "World Surf League",
+"at": "2026-12-06T03:34+00:00",
+"views": 1017,
+"per_day": 4091,
+"short": true,
+"link": "https://www.youtube.com/shorts/yIFfH6SUUTs",
+"surfers": [],
+"score": 3094
+},
+{
+"id": "3gbB3hb5KvM",
+"title": "Now that’s how you kick off a Semifinal ✅@taylorjensentj",
+"channel": "World Surf League",
+"at": "2026-12-06T01:45+00:00",
+"views": 1216,
+"per_day": 3747,
+"short": true,
+"link": "https://www.youtube.com/shorts/3gbB3hb5KvM",
+"surfers": [],
+"score": 2992
+},
+{
+"id": "6zBg2D5Cb68",
+"title": "Pipeline 🙏❤️",
+"channel": "Jack Robinson",
+"at": "2026-12-06T01:11+00:00",
+"views": 1156,
+"per_day": 3323,
+"short": true,
+"link": "https://www.youtube.com/shorts/6zBg2D5Cb68",
+"surfers": [],
+"score": 2689
+},
+{
+"id": "T8MSSsQuHSA",
+"title": "Looking forward to pipeline this year , let’s goo !",
+"channel": "Jack Robinson",
+"at": "2026-11-14T08:44+00:00",
+"views": 28408,
+"per_day": 1289,
+"short": true,
+"link": "https://www.youtube.com/shorts/T8MSSsQuHSA",
+"surfers": [],
+"score": 2393
 },
 {
 "id": "HDMxcbf5RfU",
 "title": "Surf the highline for speed",
 "channel": "Surf Simply",
 "at": "2026-11-19T13:28+00:00",
-"views": 22455,
-"per_day": 1339,
+"views": 22513,
+"per_day": 1337,
 "short": true,
 "link": "https://www.youtube.com/shorts/HDMxcbf5RfU",
 "surfers": [],
-"score": 2354
+"score": 2352
 },
 {
 "id": "GOrYAzhumF4",
@@ -262,23 +274,37 @@
 "channel": "Surfline",
 "at": "2026-12-01T16:17+00:00",
 "views": 7602,
-"per_day": 1635,
+"per_day": 1611,
 "short": true,
 "link": "https://www.youtube.com/shorts/GOrYAzhumF4",
 "surfers": [],
-"score": 2223
+"score": 2197
 },
 {
 "id": "ddrGhKichkM",
 "title": "First proper swell of the winter at home",
 "channel": "Rip Curl",
 "at": "2026-11-11T22:45+00:00",
-"views": 27373,
-"per_day": 1123,
+"views": 27375,
+"per_day": 1120,
 "short": true,
 "link": "https://www.youtube.com/shorts/ddrGhKichkM",
 "surfers": [],
-"score": 2127
+"score": 2122
+},
+{
+"id": "-gd3JC57Xmw",
+"title": "@barronmamiya is made for Pipeline. Can Barron become a 3x Pipe Master? 🏆  #PipeMasters | Dec 2 - 8",
+"channel": "World Surf League",
+"at": "2026-12-06T05:30+00:00",
+"views": 476,
+"per_day": 2833,
+"short": true,
+"link": "https://www.youtube.com/shorts/-gd3JC57Xmw",
+"surfers": [
+"barron-mamiya"
+],
+"score": 1980
 },
 {
 "id": "G1qplJLdOJM",
@@ -286,49 +312,35 @@
 "channel": "Rip Curl",
 "at": "2026-11-17T08:20+00:00",
 "views": 20133,
-"per_day": 1061,
+"per_day": 1057,
 "short": true,
 "link": "https://www.youtube.com/shorts/G1qplJLdOJM",
 "surfers": [],
-"score": 1911
+"score": 1905
 },
 {
 "id": "w6Cl7TydmAA",
 "title": "19 November 2026",
 "channel": "Red Bull Surfing",
 "at": "2026-11-19T09:58+00:00",
-"views": 16207,
-"per_day": 958,
+"views": 16224,
+"per_day": 955,
 "short": true,
 "link": "https://www.youtube.com/shorts/w6Cl7TydmAA",
 "surfers": [],
-"score": 1687
-},
-{
-"id": "-gd3JC57Xmw",
-"title": "@barronmamiya is made for Pipeline. Can Barron become a 3x Pipe Master? 🏆  #PipeMasters | Dec 2 - 8",
-"channel": "World Surf League",
-"at": "2026-12-06T05:30+00:00",
-"views": 271,
-"per_day": 2168,
-"short": true,
-"link": "https://www.youtube.com/shorts/-gd3JC57Xmw",
-"surfers": [
-"barron-mamiya"
-],
-"score": 1236
+"score": 1683
 },
 {
 "id": "etSWOiRJAyM",
 "title": "From mobility to endurance and breath control, surfing puts your body to the test in every way",
 "channel": "Red Bull Surfing",
 "at": "2026-11-09T15:25+00:00",
-"views": 11532,
+"views": 11566,
 "per_day": 432,
 "short": true,
 "link": "https://www.youtube.com/shorts/etSWOiRJAyM",
 "surfers": [],
-"score": 833
+"score": 834
 },
 {
 "id": "_hUSO4AmzTA",
@@ -336,11 +348,11 @@
 "channel": "Red Bull Surfing",
 "at": "2026-11-06T22:01+00:00",
 "views": 11625,
-"per_day": 395,
+"per_day": 394,
 "short": true,
 "link": "https://www.youtube.com/shorts/_hUSO4AmzTA",
 "surfers": [],
-"score": 777
+"score": 776
 },
 {
 "id": "JyIaX5D5Q5Y",
@@ -348,11 +360,11 @@
 "channel": "Surf Simply",
 "at": "2026-11-25T17:00+00:00",
 "views": 3677,
-"per_day": 346,
+"per_day": 344,
 "short": true,
 "link": "https://www.youtube.com/shorts/JyIaX5D5Q5Y",
 "surfers": [],
-"score": 555
+"score": 553
 },
 {
 "id": "h1-3rC8pF04",
@@ -360,11 +372,11 @@
 "channel": "Jack Robinson",
 "at": "2026-11-25T08:56+00:00",
 "views": 3577,
-"per_day": 326,
+"per_day": 324,
 "short": true,
 "link": "https://www.youtube.com/shorts/h1-3rC8pF04",
 "surfers": [],
-"score": 527
+"score": 524
 },
 {
 "id": "F2vbPIK1kTo",
@@ -372,23 +384,23 @@
 "channel": "Surfline",
 "at": "2026-11-19T15:51+00:00",
 "views": 4424,
-"per_day": 265,
+"per_day": 264,
 "short": true,
 "link": "https://www.youtube.com/shorts/F2vbPIK1kTo",
 "surfers": [],
-"score": 466
+"score": 464
 },
 {
 "id": "P47LQOQjZG4",
 "title": "a day at surf simply",
 "channel": "Surf Simply",
 "at": "2026-12-02T17:31+00:00",
-"views": 1292,
-"per_day": 359,
+"views": 1290,
+"per_day": 352,
 "short": true,
 "link": "https://www.youtube.com/shorts/P47LQOQjZG4",
 "surfers": [],
-"score": 464
+"score": 456
 },
 {
 "id": "oMqCmwF8eHc",
@@ -396,11 +408,11 @@
 "channel": "Jack Robinson",
 "at": "2026-11-28T02:11+00:00",
 "views": 2408,
-"per_day": 292,
+"per_day": 290,
 "short": true,
 "link": "https://www.youtube.com/shorts/oMqCmwF8eHc",
 "surfers": [],
-"score": 446
+"score": 443
 },
 {
 "id": "tlczo6reWUs",
@@ -408,23 +420,23 @@
 "channel": "Rip Curl",
 "at": "2026-11-28T22:00+00:00",
 "views": 1778,
-"per_day": 240,
+"per_day": 238,
 "short": true,
 "link": "https://www.youtube.com/shorts/tlczo6reWUs",
 "surfers": [],
-"score": 358
+"score": 355
 },
 {
 "id": "ZwgfpWjiwxo",
 "title": "Willow Hardy finding a few worth the drive",
 "channel": "Rip Curl",
 "at": "2026-11-27T22:00+00:00",
-"views": 1938,
+"views": 1947,
 "per_day": 230,
 "short": true,
 "link": "https://www.youtube.com/shorts/ZwgfpWjiwxo",
 "surfers": [],
-"score": 353
+"score": 352
 },
 {
 "id": "0quBjhuwJgc",
@@ -432,18 +444,18 @@
 "channel": "Rip Curl",
 "at": "2026-11-26T22:00+00:00",
 "views": 2072,
-"per_day": 220,
+"per_day": 219,
 "short": true,
 "link": "https://www.youtube.com/shorts/0quBjhuwJgc",
 "surfers": [],
-"score": 345
+"score": 343
 },
 {
 "id": "NvrtiwIaq9k",
 "title": "Maps to Nowhere is back! Full episode dropping November 24th 🗺️",
 "channel": "Surfline",
 "at": "2026-11-12T15:37+00:00",
-"views": 3888,
+"views": 3890,
 "per_day": 164,
 "short": true,
 "link": "https://www.youtube.com/shorts/NvrtiwIaq9k",
@@ -455,12 +467,12 @@
 "title": "Pipeline today was really fun 🤙",
 "channel": "Jack Robinson",
 "at": "2026-11-26T07:36+00:00",
-"views": 1902,
-"per_day": 190,
+"views": 1900,
+"per_day": 188,
 "short": true,
 "link": "https://www.youtube.com/shorts/kr9MbzTjkeU",
 "surfers": [],
-"score": 301
+"score": 299
 },
 {
 "id": "_Es82WUs8QY",
@@ -472,7 +484,7 @@
 "short": true,
 "link": "https://www.youtube.com/shorts/_Es82WUs8QY",
 "surfers": [],
-"score": 224
+"score": 223
 },
 {
 "id": "JB-iYw7np6A",
@@ -504,7 +516,7 @@
 "channel": "Rip Curl",
 "at": "2026-11-23T10:35+00:00",
 "views": 820,
-"per_day": 64,
+"per_day": 63,
 "short": true,
 "link": "https://www.youtube.com/shorts/biLfruxNsaU",
 "surfers": [],
@@ -520,14 +532,14 @@
 "short": true,
 "link": "https://www.youtube.com/shorts/JnME2z9zEfA",
 "surfers": [],
-"score": 97
+"score": 96
 },
 {
 "id": "eRP5qVE8BiY",
 "title": "Struggling to get past the waves?",
 "channel": "Surf Simply",
 "at": "2026-11-06T18:52+00:00",
-"views": 1124,
+"views": 1127,
 "per_day": 38,
 "short": true,
 "link": "https://www.youtube.com/shorts/eRP5qVE8BiY",
@@ -539,7 +551,7 @@
 "title": "In case you missed it...⁠",
 "channel": "Rip Curl",
 "at": "2026-11-20T09:25+00:00",
-"views": 441,
+"views": 443,
 "per_day": 28,
 "short": true,
 "link": "https://www.youtube.com/shorts/EidDLEDj9Ck",
@@ -565,14 +577,14 @@
 "title": "WORST PIPELINE PADDLE OUT ON THE BEST DAY OF THE SEASON SO FAR! ",
 "channel": "Nathan Florence",
 "at": "2026-11-29T19:33+00:00",
-"views": 264300,
-"per_day": 40568,
+"views": 264969,
+"per_day": 40252,
 "short": false,
 "link": "https://www.youtube.com/watch?v=kDvDGvcxla4",
 "surfers": [
 "nathan-florence"
 ],
-"score": 59014
+"score": 58676
 },
 {
 "id": "sOn_y8IDZqE",
@@ -580,39 +592,39 @@
 "channel": "Nathan Florence",
 "at": "2026-11-21T19:01+00:00",
 "views": 230220,
-"per_day": 15837,
+"per_day": 15764,
 "short": false,
 "link": "https://www.youtube.com/watch?v=sOn_y8IDZqE",
 "surfers": [
 "nathan-florence"
 ],
-"score": 27049
+"score": 26949
 },
 {
 "id": "ArcPBpFytRY",
 "title": "We went for the left. Nobody saw the right coming.",
 "channel": "Surfline",
 "at": "2026-11-24T19:00+00:00",
-"views": 176134,
-"per_day": 15266,
+"views": 176395,
+"per_day": 15199,
 "short": false,
 "link": "https://www.youtube.com/watch?v=ArcPBpFytRY",
 "surfers": [],
-"score": 24896
+"score": 24817
 },
 {
 "id": "3U--Z9_v_T4",
 "title": "Taylor Jensen vs Tony Silvagni I Bioglan Bells Beach Longboard Classic - Final 2026",
 "channel": "World Surf League",
 "at": "2026-12-06T02:57+00:00",
-"views": 5141,
-"per_day": 24942,
+"views": 6704,
+"per_day": 24479,
 "short": false,
 "link": "https://www.youtube.com/watch?v=3U--Z9_v_T4",
 "surfers": [
 "tony-silvagni"
 ],
-"score": 18139
+"score": 18856
 },
 {
 "id": "U-m3QL6D7_4",
@@ -620,37 +632,49 @@
 "channel": "Rip Curl",
 "at": "2026-12-02T23:21+00:00",
 "views": 27372,
-"per_day": 8155,
+"per_day": 7994,
 "short": false,
 "link": "https://www.youtube.com/watch?v=U-m3QL6D7_4",
 "surfers": [],
-"score": 10389
+"score": 10224
 },
 {
 "id": "hql8AvV0Ydc",
 "title": "Hiroka Yoshikawa vs. Rachael Tilly I Bioglan Bells Beach Longboard Classic - Semifinals 2026",
 "channel": "World Surf League",
 "at": "2026-12-06T01:43+00:00",
-"views": 2249,
-"per_day": 8731,
+"views": 2918,
+"per_day": 8969,
 "short": false,
 "link": "https://www.youtube.com/watch?v=hql8AvV0Ydc",
 "surfers": [
 "hiroka-yoshikawa"
 ],
-"score": 6644
+"score": 7155
 },
 {
 "id": "40zh7NSFypM",
 "title": "Highlights: Bioglan Bells Beach Longboard Classic Presented by Bonsoy 2026 - Finals Day",
 "channel": "World Surf League",
 "at": "2026-12-06T04:07+00:00",
-"views": 1213,
-"per_day": 7695,
+"views": 2085,
+"per_day": 9251,
 "short": false,
 "link": "https://www.youtube.com/watch?v=40zh7NSFypM",
 "surfers": [],
-"score": 5303
+"score": 6854
+},
+{
+"id": "V4UO0e-ZGlU",
+"title": "Rachael Tilly vs. Honolua Blomfield I Bioglan Bells Beach Longboard Classic - Final 2026",
+"channel": "World Surf League",
+"at": "2026-12-06T03:29+00:00",
+"views": 2067,
+"per_day": 8212,
+"short": false,
+"link": "https://www.youtube.com/watch?v=V4UO0e-ZGlU",
+"surfers": [],
+"score": 6220
 },
 {
 "id": "Yc2ZOH-1IKU",
@@ -658,104 +682,80 @@
 "channel": "Red Bull Surfing",
 "at": "2026-11-24T15:00+00:00",
 "views": 37701,
-"per_day": 3221,
+"per_day": 3203,
 "short": false,
 "link": "https://www.youtube.com/watch?v=Yc2ZOH-1IKU",
 "surfers": [],
-"score": 5268
-},
-{
-"id": "V4UO0e-ZGlU",
-"title": "Rachael Tilly vs. Honolua Blomfield I Bioglan Bells Beach Longboard Classic - Final 2026",
-"channel": "World Surf League",
-"at": "2026-12-06T03:29+00:00",
-"views": 1352,
-"per_day": 7349,
-"short": false,
-"link": "https://www.youtube.com/watch?v=V4UO0e-ZGlU",
-"surfers": [],
-"score": 5224
+"score": 5244
 },
 {
 "id": "psl-89tv_Fc",
 "title": "Edouard Delpero vs. Tony Silvagni I Bioglan Bells Beach Longboard Classic - Semifinals 2026",
 "channel": "World Surf League",
 "at": "2026-12-06T01:15+00:00",
-"views": 1571,
-"per_day": 5668,
+"views": 1747,
+"per_day": 5065,
 "short": false,
 "link": "https://www.youtube.com/watch?v=psl-89tv_Fc",
 "surfers": [
 "tony-silvagni",
 "edouard-delpero"
 ],
-"score": 4379
-},
-{
-"id": "YTevphr82KU",
-"title": "A Perfect 10 or a Heat Win? | Pro Surfing in Portugal",
-"channel": "Lakey Peterson",
-"at": "2026-12-04T15:00+00:00",
-"views": 5423,
-"per_day": 3182,
-"short": false,
-"link": "https://www.youtube.com/watch?v=YTevphr82KU",
-"surfers": [
-"lakey-peterson"
-],
-"score": 3539
-},
-{
-"id": "6UedLAlmGAQ",
-"title": "Banzai Pipeline raw session one week before the last event of the year",
-"channel": "Leonardo Fioravanti",
-"at": "2026-12-01T22:20+00:00",
-"views": 10300,
-"per_day": 2342,
-"short": false,
-"link": "https://www.youtube.com/watch?v=6UedLAlmGAQ",
-"surfers": [],
-"score": 3149
+"score": 4089
 },
 {
 "id": "jwGEBxiMaqo",
 "title": "Jensen, Tilly claim the iconic Bell in unbelievable Finals Day I Stone & Wood Post Show Finals Day",
 "channel": "World Surf League",
 "at": "2026-12-06T04:17+00:00",
-"views": 668,
-"per_day": 4426,
+"views": 1088,
+"per_day": 4975,
 "short": false,
 "link": "https://www.youtube.com/watch?v=jwGEBxiMaqo",
 "surfers": [
 "tony-silvagni"
 ],
-"score": 3027
+"score": 3667
+},
+{
+"id": "YTevphr82KU",
+"title": "A Perfect 10 or a Heat Win? | Pro Surfing in Portugal",
+"channel": "Lakey Peterson",
+"at": "2026-12-04T15:00+00:00",
+"views": 5574,
+"per_day": 3145,
+"short": false,
+"link": "https://www.youtube.com/watch?v=YTevphr82KU",
+"surfers": [
+"lakey-peterson"
+],
+"score": 3526
+},
+{
+"id": "6UedLAlmGAQ",
+"title": "Banzai Pipeline raw session one week before the last event of the year",
+"channel": "Leonardo Fioravanti",
+"at": "2026-12-01T22:20+00:00",
+"views": 10302,
+"per_day": 2307,
+"short": false,
+"link": "https://www.youtube.com/watch?v=6UedLAlmGAQ",
+"surfers": [],
+"score": 3111
 },
 {
 "id": "t6WlBknwaLk",
 "title": "Honolua Blomfield vs Sive Jarrard I Bioglan Bells Beach Longboard Classic - Semifinals 2026",
 "channel": "World Surf League",
 "at": "2026-12-06T02:15+00:00",
-"views": 906,
-"per_day": 3843,
+"views": 1087,
+"per_day": 3581,
 "short": false,
 "link": "https://www.youtube.com/watch?v=t6WlBknwaLk",
 "surfers": [
 "sive-jarrard"
 ],
-"score": 2876
-},
-{
-"id": "GCWO48fatLc",
-"title": "The Eddie 2026/27 | Opening Ceremony Highlights",
-"channel": "Rip Curl",
-"at": "2026-12-05T09:35+00:00",
-"views": 2695,
-"per_day": 2899,
-"short": false,
-"link": "https://www.youtube.com/watch?v=GCWO48fatLc",
-"surfers": [],
-"score": 2855
+"score": 2820
 },
 {
 "id": "ohJzp7fCqW4",
@@ -763,11 +763,23 @@
 "channel": "Mikey February",
 "at": "2026-11-10T16:00+00:00",
 "views": 36555,
-"per_day": 1424,
+"per_day": 1421,
 "short": false,
 "link": "https://www.youtube.com/watch?v=ohJzp7fCqW4",
 "surfers": [],
-"score": 2726
+"score": 2720
+},
+{
+"id": "GCWO48fatLc",
+"title": "The Eddie 2026/27 | Opening Ceremony Highlights",
+"channel": "Rip Curl",
+"at": "2026-12-05T09:35+00:00",
+"views": 2710,
+"per_day": 2717,
+"short": false,
+"link": "https://www.youtube.com/watch?v=GCWO48fatLc",
+"surfers": [],
+"score": 2714
 },
 {
 "id": "h17dE4Sr6nA",
@@ -775,11 +787,11 @@
 "channel": "Rip Curl",
 "at": "2026-11-11T23:24+00:00",
 "views": 13708,
-"per_day": 563,
+"per_day": 561,
 "short": false,
 "link": "https://www.youtube.com/watch?v=h17dE4Sr6nA",
 "surfers": [],
-"score": 1066
+"score": 1064
 },
 {
 "id": "ejuNhSAuw5Q",
@@ -787,11 +799,11 @@
 "channel": "Johanne Defay",
 "at": "2026-11-20T10:56+00:00",
 "views": 4247,
-"per_day": 268,
+"per_day": 266,
 "short": false,
 "link": "https://www.youtube.com/watch?v=ejuNhSAuw5Q",
 "surfers": [],
-"score": 465
+"score": 464
 },
 {
 "id": "JwTWE6oKKbU",
