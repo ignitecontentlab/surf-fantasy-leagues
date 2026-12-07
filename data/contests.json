@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-07T00:00:33+00:00",
+ "updated_at": "2026-12-07T00:26:18+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -527,23 +527,6 @@
      "points": 4745
     }
    },
-   "draftable": false
-  },
-  {
-   "id": "isa-wlc-2026",
-   "name": "ISA World Longboard Championship",
-   "org": "ISA",
-   "series": "ISA World Championships",
-   "location": "El Sunzal, El Salvador",
-   "start": "2026-10-16",
-   "end": "2026-10-22",
-   "status": "finished",
-   "official": "https://isasurf.org/event/2026-isa-world-longboard-championship/",
-   "roster": null,
-   "roster_source": null,
-   "roster_note": "Roster not published yet. Drafts open here as soon as the entry list is posted or the admin adds it.",
-   "conflicts": [],
-   "results": null,
    "draftable": false
   },
   {
