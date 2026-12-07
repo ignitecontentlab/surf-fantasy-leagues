@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T13:42:22+00:00",
- "content_hash": "ae2d0b1603ea",
+ "updated_at": "2026-12-07T17:21:08+00:00",
+ "content_hash": "a71347f06f09",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -11,8 +11,7 @@
    "note": "season page not published yet"
   },
   "news": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=LA28+Olympic+surfing+Trestles+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -40,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-07T13:42:22+00:00"
+   "news_at": "2026-12-07T17:21:08+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -89,7 +88,7 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZHM3Yk9OSlByVnpwWnRIYkpLSjNsOTg4cG1Ob09GQXo3MFlXRWFkXzNsQWRKRnljZ3RnM0ZHOV9FSlF6dlNCUUl3ZWhub18teG41V2hMd19HZnc0QjNldkZSR0xzYzRESEpxUEpnam9GUGxPdGxNSXAtXzJNZ0NNR2l1aVU?oc=5"
     }
    ],
-   "news_at": "2026-12-07T11:24:25+00:00"
+   "news_at": "2026-12-07T17:21:08+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -429,10 +428,10 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2g1dXJOMUVvRzBzeW9HbTBRa0ZOWXA2NVNxX3AzdFhheGk1V3VmWDZrNmRqbmd3bmVKNmozTWczT3Blc3FsY3BpcVZqLVhOQXRuZUczanY0NzdKNnFia01jWmVDcXFCN01NeFBsSWthcmlsMW5iWWpwRU5ETFpsMTk2U3ViMHVzTFE?oc=5"
     },
     {
-     "title": "Eddie Aikau Invitational Opening Ceremony at Waimea Bay kicks off big wave season",
+     "title": "People attend opening ceremony of 2026/27 Rip Curl Eddie Aikau Big Wave Invitational - Honolulu Star-Advertiser",
      "date": "2026-12-04",
-     "source": "KITV",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVUprb3FVQ3VZY1ZXN01PbUZzQ1JndGRxVmZTUFBzcWtJRzRhaENBQTJhMHZhZ2Z6ZjY4QjBwNGF4MGl2WHVGSlU0RVpFWG4tOHlBdXlibU5xOV81SXVzS01mOGNwc3AtY3ZkTWhtWXVBaGxacnV4cUdIamNlUVNsWVdLWkwxbnRiV1JtX202ZXRvaWlfOTdPZHFLSFNtdlg2WlBPUXdDVnpqazJMNkdkT2o3NGg2cmVBUS1MUXNiek1ZaFl6cG5RcExxVnduclZ1RVFDTWc3SVJ0bkdObkFWaGQ4OVU1b21ZSnY0?oc=5"
+     "source": "Honolulu Star-Advertiser",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdWc0aTg3bUg1MHFaS0kzUjdEWE5pc2p2ZmhOZUR6b2lHQWs5SFRqc2pPNWZ5MWJ0NF9PdTRPRlZGYU5xQVJ3WW1rV1FEZDhYQXVYVnBuekFNSTUweUxHOFNOMWVHSkkzcmN5YjBHa2NGR00tQmJ6dGJLbkJSekM2V1lwd2pZcnV1MGdLNUZQRjExRnFHd19BMHdsU2NSNUhCTl9jRFBCUkJCSzhsNUl5bGpfUElrT0I4UUFUZGlfVlNlZzBLQTloS2ltUDdRRGZQUEF6YlY3TG0?oc=5"
     },
     {
      "title": "Surfers paddle out in The Eddie Opening Ceremony at Waimea Bay",
@@ -447,7 +446,7 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVY4RmRqUmMzZlJLVm9KeWJQYXZjeDZnUW02WmEzQTFzVE1Cb05DOWNFeV9saEdPQjFMYVN5R1hUM29uUzN5dTBld1dzZC01dUl4MW9BMy1mX1RMWFp0WDQ0aW1CelN4b3pMT3B6eWJQdGNrLXhRelM0UTUzOUlJR29fbkIzWWN6cDBmVnFNTFRuUV9oVXdESXNFdE5YZWtMUmlQdFlXLTJCVENuYXZvUXdn?oc=5"
     }
    ],
-   "news_at": "2026-12-07T11:24:25+00:00"
+   "news_at": "2026-12-07T17:21:08+00:00"
   },
   {
    "id": "wsl-ct-2026-lexuspipemasters",
@@ -476,10 +475,10 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGh3bzZKeDNtVVF0NGtsdnlDNm90RHROUFY2Wm81T0UxNXJENDZhRHBfTWVsOFpGaXROOFBWaHNPWWZINjA4Tk05RTgtSEl1UDZVQzdRdVVmWE91bVdlTUhVcHhLZlRXU2t1aW1aMGZ2X05qLVhIZXlKY0h5bmJvZU9BcW0?oc=5"
     },
     {
-     "title": "Lexus Pipe Masters Pro WSL 2026 CT Pro Surfers Warm up Session at Pipeline – Dec 4, 2026",
-     "date": "2026-12-05",
-     "source": "Surf News Network",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeE05cDJCQnNOalc2VVdxVzZORkdCYUs4ZjFBOW44ME96LThheThUWERacnV6ZFgxaVJLNGlhTm9xVkUwTDZxYlBqeFAyYzEyUEJwTkVzd3RxbUxYMHNmTmZ1dmFJdG1zM1BaVmQwMXNVT1Q1Rko4Y08yTTVMblpiUGhpMHQ0RWNYb1FwUXp0eXUxaHllcnBoQjc3UGFFZHpKZXJaQkNlMUZ0Q0xOWFg1dW1xd0JBRkFDX2c?oc=5"
+     "title": "Free surf – Lexus Pipe Masters 2026",
+     "date": "2026-12-07",
+     "source": "Carve Surfing Magazine",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iTVBNQ1hlRkZEaUpaZG5fWHhKbkRvSTRyVV9aRUROanBweFlKX0o0dXktNUlpSHFrTlRZYTFMVFZsa28ya3pSeHlDUV9vWlRZcDlRM1VrcWhnNURYOURGNzY2SHRVaW04U24yeEVsMDJaazBuVmc?oc=5"
     },
     {
      "title": "Lexus Pipe Masters Official Forecast",
@@ -494,7 +493,7 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaU1oNUlLN043bjBLTlVISTRKTWJiaHVaek95dlBWSUlCcGM1aUs4M1ZQaVBFdjhmNlg0SXFaVVprS2lMY1c2Unh6SHRfY3lqZkR3YkQtRld5UkpxVV82cG1sbDkyV1RhdmpCZnR4R3ZMd0xlRHNiUGIzNHAxek94VkR0UG01WHo5M0p4Rkc1cFBKXzdSNGttcFBzeEVTcnBvcFdRUHZGdjlDTkFBaXowUlFDWmdWRFF2?oc=5"
     }
    ],
-   "news_at": "2026-12-07T11:24:25+00:00"
+   "news_at": "2026-12-07T17:21:08+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -513,7 +512,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-07T11:24:25+00:00"
+   "news_at": "2026-12-07T17:21:08+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -531,7 +530,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-07T11:24:25+00:00"
+   "news_at": "2026-12-07T17:21:08+00:00"
   },
   {
    "id": "la28-surfing",
@@ -551,7 +550,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-07T11:24:25+00:00"
+   "news_at": "2026-12-07T17:21:08+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1332,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-07T15:27:38+00:00"
+ "checked_at": "2026-12-07T17:21:08+00:00"
 }
