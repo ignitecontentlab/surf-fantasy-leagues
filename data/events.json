@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T23:02:08+00:00",
- "content_hash": "c735a343cf42",
+ "updated_at": "2026-12-06T23:59:29+00:00",
+ "content_hash": "527c2bb7a0a9",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -11,8 +11,7 @@
    "note": "season page not published yet"
   },
   "news": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Challenger+Series+Newcastle+surf+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -40,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-06T23:02:08+00:00"
+   "news_at": "2026-12-06T23:59:29+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -89,7 +88,7 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZHM3Yk9OSlByVnpwWnRIYkpLSjNsOTg4cG1Ob09GQXo3MFlXRWFkXzNsQWRKRnljZ3RnM0ZHOV9FSlF6dlNCUUl3ZWhub18teG41V2hMd19HZnc0QjNldkZSR0xzYzRESEpxUEpnam9GUGxPdGxNSXAtXzJNZ0NNR2l1aVU?oc=5"
     }
    ],
-   "news_at": "2026-12-06T20:13:02+00:00"
+   "news_at": "2026-12-06T23:59:29+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -494,7 +493,7 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtWGRzRjVISHo3bGVDQTZYNzhGaDg1RDYyRG5HdThLTWYzbGVNQTNZNWZCVkNEeWxDZFpzWmxobF9Vb3V2ckRkdVFuQ3EzZGZNRzg4dFVZWnZOU1FMN2tFa3RiXzdhd0J5ay0wQ1VPR1JacmE5Qzc0Qg?oc=5"
     }
    ],
-   "news_at": "2026-12-06T20:13:02+00:00"
+   "news_at": "2026-12-06T23:59:29+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -513,7 +512,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-06T20:13:02+00:00"
+   "news_at": "2026-12-06T23:59:29+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -531,7 +530,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-06T19:15:06+00:00"
+   "news_at": "2026-12-06T23:59:29+00:00"
   },
   {
    "id": "la28-surfing",
@@ -551,7 +550,7 @@
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-06T20:13:02+00:00"
+   "news_at": "2026-12-06T23:59:29+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1332,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-06T23:02:08+00:00"
+ "checked_at": "2026-12-06T23:59:29+00:00"
 }
