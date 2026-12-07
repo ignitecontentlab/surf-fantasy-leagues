@@ -1,16 +1,16 @@
 {
-"updated_at": "2026-12-07T09:55:37+00:00",
+"updated_at": "2026-12-07T10:15:07+00:00",
 "sources": {
 "Surfer": 35,
 "ISA": 0,
-"Stab": 63,
+"Stab": 62,
 "Surfline": 6,
 "The Inertia": 24,
-"BeachGrit": 15,
+"BeachGrit": 16,
 "Tracks": 3,
-"World Surf League": 44,
+"World Surf League": 43,
 "Surfertoday": 6,
-"In the news": 25
+"In the news": 23
 },
 "items": [
 {
@@ -45,17 +45,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUThGd2U4VHVseDU1Ui1Qbk9rQUNUdDZNUkttVVhEMjVvb3BNR0xpbGI4Vmptdl8wX2pSZU5SeGc3UnN5N1F5c1MtMHpxR1FSNkVkcEhNdENxSnpMdG10M3Y1SWZmdlQzMFVJd2pSeDNwd0FmZWNCZ2hlZHRDUWpKZlpDUUE1bUEzc1Q0dlVKRGY2MG16TzRnMU9Oell5YmdPRkJPRUlZclpIS3Y5ZDIwMnNOUWtZalBJNzh4cGJrX0ZZQzFGS0hCNXpabGR2VmhHTjEyR0tuQjVfcXpa?oc=5"
-},
-{
-"title": "Bioglan Bells Beach Longboard Classic - Women's Quarterfinals heat 4 - Condensed",
-"link": "https://www.worldsurfleague.com/posts/564045/bioglan-bells-beach-longboard-classic-womens-quarterfinals-heat-4-condensed?statEventId=5344",
-"source": "World Surf League",
-"at": "2026-12-07T07:59+00:00",
-"img": "https://img.youtube.com/vi/9e8a119c-f87c-4a9a-8f7d-5adaf38fcf2c/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHA2bV9oRVhycnlfLVJkU1hGcHVEY0hyZ2dwR3JVWnY4blJJbWFmVjZ5MVgwUkc5X0JIbElpLWRNcV9HRDhTOVFsbmxLSmhiOWhFcTBYcHpyM1NrTkxxM0RxanJ5bFNOay00bW85WHVSb24xdDdQVjZxWnlJc0hnSU9Jc056MzZtTC1CX1pya3ZkeVFMVy1leDY1Yld3U3NZa1JORVFreFJfUkRCdXFxRUFXLUxVd1Z5YnN1MjVkWWZLX09XM2lUZUxpekJZSHdIanl3?oc=5"
 },
 {
 "title": "Bioglan Bells Beach Longboard Classic",
@@ -145,13 +134,14 @@
 },
 {
 "title": "Bite marks on board confirm great white killed surfer",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzdyOEU2dkpjMHRqQ29MSFlCdXB3MlJjeXF3OGY1ZjlHOWVLY295RGdHcEJjd1BZdVJkNS1ObmljLVAyY21YLU9YeU53OUFIZFRZT2c2ZmJrU2YwMlpFZFM2djFWamRvZWFmbEN5bjZSMGszMm1Qb2RaMjhCbkNkdVpxU3A2N1h1ZUZ5dnhlX2d5QzZRRlBlUUJQOW9fa3A4MkZWZWxZbi1NWVhFdmxxRHpB?oc=5",
-"source": "Eastern Riverina Chronicle",
-"at": "2026-12-07T03:36+00:00",
-"img": null,
+"link": "https://www.canberratimes.com.au/story/9404625/bite-marks-on-board-confirm-great-white-killed-surfer/",
+"source": "The Canberra Times",
+"at": "2026-12-07T03:27+00:00",
+"img": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/00db9a9d-e010-47dc-84e4-3604ad40bb3c.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
 "desc": "",
 "surfers": [],
-"kind": "media"
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUhzbm4ySlBmX1N4N0NZZDgxemdkX1BuYmZpaHJpY2NNR3VZV3NoUG1wYUMzcDhSTkxuLWcyYWh2QXNuUlhJTDF1N3E4cy03b3llNnA2ajdsbUUxRlRialAtZDRfeFUtLThsZ1BiMTVHZjNESXJadmE0U2UyeE5YenE4bGdZMnRCV2tqdi04eWZ6MFJnc2pqSHRrMEF2WmhUSHZZ?oc=5"
 },
 {
 "title": "UPDATE: High surf warning to take effect at midnight Monday for Kaua‘i, Ni‘ihau",
@@ -163,6 +153,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHBvdDJnRkJfbHAzVjNoT2V6ZHdHdm1xUnFTQ3AweGR3R3JIM19wdnEtYWtZRjRpVHdyejVfd1N2ZWprbHpwME5wWG1jbDhheF9uTGh6bzdtajcyaTBtNUcwMzBzazFEd0lqNkhPdzR3VGVzY3pQSllKdXBSTm56em16Qkx0dlYySktfNGxmQnp0QXFkSWd6RUpkSjh1MDFCcXFoNEVLb25ORHVXbXNPdEZoYjFBaXNtMGt0QmNrZU0?oc=5"
+},
+{
+"title": "Jensen and Tilly Win Bells Beach Longboard Classic",
+"link": "https://wisevoter.com/world/2026/12/07/jensen-tilly-win-bells-beach-longboard-classic",
+"source": "Wisevoter",
+"at": "2026-12-07T02:23+00:00",
+"img": "https://images.highwise.com/stories/505655-1796610244552.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3FaZkVKczZzWk12aE8xNGF4TmNzTnNySlBaRnAzTFI5VUR0dkZYUHI2dDZPSTVoLUJEYkxJbi1nQzdBRzZoZk90MlNFTHBDUEh1MERoQkotSk91enFxRUkyVW9sRnk0T040SUNHN3Q2c0pBMVpmb01vdmVaTEx0UGFnUVNBZll2cG0wMmdR?oc=5"
 },
 {
 "title": "Free surf - Lexus Pipe Masters 2026",
@@ -230,17 +231,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMl9EaVVPZmIwc3g1VE93a0JsUG5WWVc2a28xSDRvb1FpTFlqVWM2U1BNV2xrUW9ReURvZ2pPbVJtUWFIWXRqRkM0cmk4UzJNazFOMWdwYzBrVmo0NG9EWjluYU1mVTh0amdNSjNXNmc0YzdTTUs0a01PV1ZlbG5wMEZKRE8zcll4eWRpOUpFck0?oc=5"
-},
-{
-"title": "San Francisco 25-Foot Surf Monday, King Tide Flooding to Dec. 10",
-"link": "https://deeparrival.com/news/san-francisco-25-foot-surf-king-tides-december-7-10-2026/",
-"source": "deeparrival.com",
-"at": "2026-12-06T18:06+00:00",
-"img": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-281cd2dde77f544c47f53439f15ed4e0f6b3b3e0eaf95b4cbc3e1969896ac924-6c70277c8fb4ffe5.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFd2ODVfZGVQbEVvanhvR2t3ZU8wdE5kalplcnp3cklKZVJWSW05U3BsaThzZDFyVWJTZGFpLW1tQURWWk5yUklPV05CeXg1NmZSTnJWRWpfdnJyRHlWTHJZRktZd2RBaWRnUzc5UlpKZHpZN2FZejdkWnZLcWctcGcxRTQycFdmMXRFcDJNUQ?oc=5"
 },
 {
 "title": "Southern California Surf Hits Epic Levels After Record Storm",
@@ -493,17 +483,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb3NYRFBEb1VKSzJrVldXaFRVZzhuWjVqY0FUbHpna2xMeEo5ZzA5emYzLXRRU2NDOWVSemFwbTBXSmI2RkE4c21lYVhUd2hQM2wydGswdU1yLVFVc2tsb25EOGtOTEg0YWRtZVBJZmhxMVVaUXJBeXZQd0pWVVhpdnNTQXNzV3RnTTg0Q2VnNnIwUVo1bjg3ZG9xa0lxblc3enU1MnBqTWNzem1mVmRKcWd1SjJaQXhtNGRjbVFubnNwMG8?oc=5"
 },
 {
-"title": "Surf coach speaks out after rescuing father, daughter from rip current",
-"link": "https://abcnews.com/GMA/Living/surf-coach-speaks-after-rescuing-father-daughter-rip/story?id=131319037",
-"source": "ABC News - Breaking News, Latest News and Videos",
-"at": "2026-12-06T00:37+00:00",
-"img": "https://i.abcnewsfe.com/a/48a39dad-87a9-4a53-aae8-0afcb6db067c/rip-current-ht-gmh-260323_1774272055600_hpMain_16x9.jpg?w=1600",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdnFtNmd6VURnWU5TTFUzZjQ0dVloT1RocFlhTFdSWVFBZWZGZXlnTWV3S08wLXFFM0cxMF9jM0NRV2pSUDJ5OU01dnRkcUdzbHBkT0tlTXlLVENQN3dOY2NMR3MtaTBCcm9Tbl9nNklNLWx6MnlSNWtCYk8xaXNwZ3Fxdnp2Mm1fcmZud0FsNUlmQTlDSlJPVFFBM0JrNFY2aG0zQdIBqgFBVV95cUxOM0MzcU0zOWY0VXM3RVpKWXVZSHhFeE56N1lQa09hWmFLekQ3N3RFdm9RWVNzZEdBcDI1cVlIMG1aM2lCZ0dvLUtwbG5ZbXhycnZkZlRUUTZGbzJiWFNObGRHYkhNeVFwb3pxOVVsTXBuMGZleDdxZHVyRDFmVFdRTmRGN1V0X3VYZEpLYURUaV8xVFE2dGtIdlh0dTJ2bURXYkNoZXllbGhOdw?oc=5"
-},
-{
 "title": "Quarterfinals: Honolua Blomfield's beautiful tribute goes excellent on Finals Day at Bells Beach",
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc19FZ3h3SlQ1cDdabTR0MmdKV0ZuUXkwaFhWbnpGMEFndnI1aDgzRUlQN1JnYW9UX0RJSlcta0RjSm1RdTJ5S2R5M0JxazNOWm9SeWVOVXNlM1Juak52TlBmYXRjWTlDYzBvUXMxUjFSbWtQWmtkMnhmeEI1VWY2Nk5XTjN5c1YwekpnN0FOZGtRQTh5Nzlpa0tmMC0zdVN3dXN1NXl0S0RoYXQ4RGZUd2UtLU5ybGp4X1BYUExDaXViVUJNOGhVSzdicGxNT3c?oc=5",
 "source": "World Surf League",
@@ -569,17 +548,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUndnOTdsdEI1eFVtcnhSNGRDSnFOMWdHYWg1MUZrcmxJMExCNmN5aHNVZ0h4b3JTT3JFa01rQzBwczZXaENCSFp3VTEwWmhOVHB3QU1BM0RBT2hXX2Z1aDg2ckNnMXdhUmROM01FTkpHM1VvWWc0RnVKd19mZEgxclY4SGRjMHoxX3l6Mg?oc=5"
-},
-{
-"title": "California freeze and high surf hit both ends of the state this weekend",
-"link": "https://rollingout.com/2026/12/05/californias-surf-threat-sf-to-san-diego/",
-"source": "Rolling Out",
-"at": "2026-12-05T19:51+00:00",
-"img": "https://rollingout.com/wp-content/uploads/2026/10/shutterstock_2653536969-scaled-e1791322326468.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12M0xnTXQ2b2ZwQjVfZVdqWTNxbVRIamllTzYzOWpKRC1sdElTeHc0QTJ5SzgwZkRPVUk2LUt0WDI4eVlpRjlEQ0toYkNoYTZmNUVMVFRlQkdnc1FhRHBBa0JpNnV3M1hsXzhTY2ROVWY5QWVGbnBSQTFLNGNLNGc?oc=5"
 },
 {
 "title": "High Surf, Wind Advisories For Hawaiʻi Island on Saturday, December 5",
@@ -1332,6 +1300,41 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblMyckpWVDZzSFNFQ244Rk84QU5tXzNWUVVyVVFPR1Jkb0pwQU42ZVdoVkpkYjVMaHlqSml6RXpZRDc3VVZreW1HNjAweHUxalUzYUpXVGp2YlZvNndCdjRveEExNlRxVlZsZjlkUHBsRE04cDh4X3JSZEJOY3JCMVBIdFhDQ2hqX0VXVmhvZDB2MUQ5c2hURGhHMEhNalE?oc=5"
+},
+{
+"title": "Mahina, Nathan Florence Announce First Child Together",
+"link": "https://www.theinertia.com/surf/mahina-nathan-florence-announce-first-child-together/",
+"source": "The Inertia",
+"at": "2026-12-03T17:24+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"nathan-florence"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTktUb19ubkRaMncxblM2YUVFNzE2MTFkQ0dCX3BKVHJqRFdsSjlKODhGRktMd0hVUl9OYnBnRkpyS01lZUJjdHhueVZwYnBHWVNleUtRR0tQd2lJNWNiZnNmVEdlMmRwajF2MXdkWWV5eXBkc3VobUplZm84LXN6UzhKRlpMRkxYN2hJb1RB?oc=5"
+},
+{
+"title": "California Surfers Torn As Waves Pump After Torrential Rains Flush Much Yuck Into Pacific",
+"link": "https://beachgrit.com/2026/12/california-surfers-torn-as-waves-pump-after-torrential-rains-flush-much-yuck-into-pacific/",
+"source": "BeachGrit",
+"at": "2026-12-03T17:23+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcEM4VjNaTVE5bVRpRFFvSWdndXMyRVMzZ1hLOWJTbDl3VGhSLWl2Nm1yY1REVDJ2LUl0QlZiZ3ZxS3VMRDBNcWt4WmlhN3Jib0VWemdIZFNiQUtWb0FBWXdfMjFUekRnUjduQTlUU09hRU54SC1xcERNVnZYYmw4TTBlMHBaNHJLUnpMazdLZUI3aHA5a3hTZ3pLSmdydUotS1pjRHkxdWlTYVMtYWgzU1NmZ1UyVjh1eWdFZA?oc=5"
+},
+{
+"title": "Bioglan Bells Beach Longboard Classic - Men's Opening Round heat 4 - Condensed",
+"link": "https://www.worldsurfleague.com/posts/563791/bioglan-bells-beach-longboard-classic-mens-opening-round-heat-4-condensed",
+"source": "World Surf League",
+"at": "2026-12-03T10:29+00:00",
+"img": "https://img.youtube.com/vi/741feea8-9720-44e1-a0d8-659077384f9b/hqdefault.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGVyT3otUUhMcDlaT2M4ekxkQVZnSjMxY2E3MEtFSVlqNURmNjA3bGNXMkJINDVWdlQyOER1Ui1BRURwNWttYUpfOWt4czMyRUl6S2tIdHVCTmRFNW5BZDgwUldwZmFCV3V1NDNoVTNCZHFRVk9iS3dBSlh2YXVjelkyUzNuV3pSU1lkSjdYbUs4am0tVm1yY0ZXRFpYM2J3ZG51M2lnM19fSWRUVDZPY2lqTG5aR05BbEE?oc=5"
 }
 ]
 }
