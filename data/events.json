@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T21:17:18+00:00",
- "content_hash": "a08b996d67a9",
+ "updated_at": "2026-12-07T23:21:55+00:00",
+ "content_hash": "148d17bdf256",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-07T21:17:18+00:00"
+   "news_at": "2026-12-07T23:21:55+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -409,13 +409,13 @@
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
      "date": "2026-10-29",
      "url": "https://www.ripcurl.com/blogs/events/invitees-announced-for-2026-27-rip-curl-eddie-aikau-big-wave-invitational",
-     "age": 38
+     "age": 39
     },
     {
      "title": "Stories from the Eddie: Jack Soren",
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
-     "age": 285
+     "age": 286
     }
    ],
    "watch_note": "",
@@ -1331,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-07T21:17:18+00:00"
+ "checked_at": "2026-12-07T23:21:55+00:00"
 }
