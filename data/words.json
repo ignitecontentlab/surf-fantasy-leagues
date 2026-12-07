@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "base": "2026-11-15",
  "note": "Surf words glossary. Add new words with an 'added' date; words added in the last 60 days show as New. Words added after 'base' count as new; a word added today becomes the word of the day.",
  "words": [
@@ -1112,6 +1112,36 @@
    "d": "A low finish that gets dropped from a surfer's season total. On the 2026 tour only the best nine of twelve results count, so three results get thrown away.",
    "cat": "Contest",
    "added": "2026-11-30"
+  },
+  {
+   "w": "Pipe Master",
+   "d": "The title for the winner of the Pipe Masters contest at Banzai Pipeline. In 2026 the event crowns the season's world champions too, and women compete for the title for the first time.",
+   "cat": "Contest",
+   "added": "2026-12-07"
+  },
+  {
+   "w": "Free surf",
+   "d": "Surfing just for practice or fun, outside a contest heat. Pros free surf the break in the days before an event to learn how it's breaking.",
+   "cat": "Contest",
+   "added": "2026-12-07"
+  },
+  {
+   "w": "Fixed bracket",
+   "d": "A draw where the path through the rounds is set ahead of time, so you know which heat the winner moves into next. The WSL runs its 2026 events this way.",
+   "cat": "Contest",
+   "added": "2026-12-07"
+  },
+  {
+   "w": "Team slot",
+   "d": "An Olympic place won by a country, not a single surfer, for having the best-ranked national team at the ISA World Surfing Games. The country then picks who fills it.",
+   "cat": "Contest",
+   "added": "2026-12-07"
+  },
+  {
+   "w": "Continental slot",
+   "d": "An Olympic place saved for the top eligible surfer from a given continent. For LA28, Africa and Oceania each get one per gender through the 2027 World Surfing Games.",
+   "cat": "Contest",
+   "added": "2026-12-07"
   }
  ]
 }
