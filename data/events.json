@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T23:59:29+00:00",
- "content_hash": "527c2bb7a0a9",
+ "updated_at": "2026-12-07T01:40:22+00:00",
+ "content_hash": "8bd1acba0a8b",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-06T23:59:29+00:00"
+   "news_at": "2026-12-07T01:40:22+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -400,6 +400,12 @@
    "partner": "Eddie Aikau Foundation",
    "official_news": [
     {
+     "title": "Big wave surfing’s best gather for The Rip Curl Eddie Aikau Big Wave Invitational opening ceremony",
+     "date": "2026-12-03",
+     "url": "https://www.ripcurl.com/blogs/events/he-eddie-aikau-big-wave-invitational-opening-ceremony",
+     "age": 3
+    },
+    {
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
      "date": "2026-10-29",
      "url": "https://www.ripcurl.com/blogs/events/invitees-announced-for-2026-27-rip-curl-eddie-aikau-big-wave-invitational",
@@ -410,12 +416,6 @@
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
      "age": 285
-    },
-    {
-     "title": "Stories From The Eddie: The Trophy",
-     "date": "2026-01-13",
-     "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-the-trophy",
-     "age": 327
     }
    ],
    "watch_note": "",
@@ -1331,5 +1331,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-06T23:59:29+00:00"
+ "checked_at": "2026-12-07T01:40:22+00:00"
 }
