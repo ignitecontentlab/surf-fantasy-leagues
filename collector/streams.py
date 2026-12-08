@@ -43,7 +43,14 @@ def parse(html):
             title = json.loads('"' + title + '"')
         except Exception:
             pass
-        out.append({"id": vid, "title": title, "live": "LIVE_NOW" in seg[:2500], "upcoming": "upcomingEventData" in seg[:2500]})
+        # the card runs until the next different video id (new lockup layout puts badges further down)
+        full = html[m.end():m.end() + 9000]
+        nx = re.search(r'"videoId":"(?!%s)[\w-]{11}"' % re.escape(vid), full)
+        card = full[:nx.start()] if nx else full
+        sch = re.search(r'Scheduled for ([^"\\]+)', card)
+        live = "LIVE_NOW" in card or "BADGE_STYLE_LIVE" in card or "BADGE_STYLE_TYPE_LIVE_NOW" in card or bool(re.search(r'[\d,.]+K? watching', card))
+        out.append({"id": vid, "title": title, "live": live and not sch, "upcoming": bool(sch) or "upcomingEventData" in card,
+                    "scheduled": sch.group(1).strip() if sch else None})
         if len(out) >= 40:
             break
     return out
@@ -129,12 +136,12 @@ def main():
             rec = data.setdefault(e["id"], {"name": e["name"], "videos": []})
             old = next((x for x in rec["videos"] if x["id"] == v["id"]), None)
             if old:
-                old.update(title=v["title"], live=v["live"], upcoming=v["upcoming"])
+                old.update(title=v["title"], live=v["live"], upcoming=v["upcoming"], scheduled=v.get("scheduled"))
                 if v["live"] and not old.get("was_live"):
                     old["was_live"] = True
                 continue
             rec["videos"].append({"id": v["id"], "title": v["title"], "kind": kind, "lang": lang, "day": day, "round": rnd,
-                                  "live": v["live"], "upcoming": v["upcoming"], "was_live": v["live"], "org": org,
+                                  "live": v["live"], "upcoming": v["upcoming"], "scheduled": v.get("scheduled"), "was_live": v["live"], "org": org,
                                   "seen": now.isoformat(timespec="seconds")})
         # a stream that drops off the live list is no longer live
         if url.endswith("/streams"):
