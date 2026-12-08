@@ -1,6 +1,12 @@
 {
  "changes": [
   {
+   "at": "2026-12-08T01:39:49+00:00",
+   "event": "wsl-ct-2026-lexuspipemasters",
+   "text": "**Lexus Pipe Masters**: status changed from `upcoming` to `live`",
+   "important": true
+  },
+  {
    "at": "2026-12-06T01:33:45+00:00",
    "event": "eddie-2026-27",
    "text": "**The Eddie (Eddie Aikau Big Wave Invitational)**: status changed from `upcoming` to `window`",
