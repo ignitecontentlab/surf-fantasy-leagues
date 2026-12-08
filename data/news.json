@@ -1,16 +1,16 @@
 {
-"updated_at": "2026-12-08T10:06:23+00:00",
+"updated_at": "2026-12-08T11:38:15+00:00",
 "sources": {
 "Surfer": 31,
 "ISA": 0,
-"Stab": 66,
+"Stab": 61,
 "Surfline": 8,
 "The Inertia": 31,
 "BeachGrit": 16,
-"Tracks": 2,
-"World Surf League": 41,
+"Tracks": 3,
+"World Surf League": 40,
 "Surfertoday": 7,
-"In the news": 28
+"In the news": 24
 },
 "items": [
 {
@@ -23,6 +23,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0U5RE0xRVFBRWM1SHdqT1dtdlZISjZDNU9WRUs5UUt2R2JMcEM4c0V3LWF6emZ5dVY3SEtvVTI1NHVwRmk2NmJGWkt0c0hFTC1KYlVMQW1LM2QyUGFlZ0dJa0hKaDJiUi1Hd29FOHpPVHljWjdadDJJd2Y5M0J4U0FVaGRoYkhTcFpoWTRwLURMVml4SWdOYtIBrAFBVV95cUxQZjhpbEZjWkpCeW94YWJOX000QkZrRnlDcTVMeTdodjZzcEQ4dEhyS0lHZTJoUkYwdFBzaTVuQlhlbEhJcVNNNDFaUVA3MXRxZ2ZmQ2lNRzgwN3FXQWRweHFIYzhhVndQZE03a3BIZGVrbXl1N0pFZTZ6dHNjT015VWJ5UVJpUVV5RUxnYTg3aVVYdGl4Z05sM3N5bU5MYzFJMFhKaXBUOWJxalV4?oc=5"
+},
+{
+"title": "Picklum’s Pipe dream: title glory on a dangerous wave",
+"link": "https://www.theaustralian.com.au/sport/molly-picklum-chases-backtoback-world-surfing-titles-in-historic-pipeline-showdown/news-story/65548d642a1c15ea3a6b6a1eb0631444",
+"source": "The Australian",
+"at": "2026-12-08T09:04+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONS1rdnVJbFVyNVE4UlNGV2JwSk0wRE5yRDFOSjZhQWo0NVBCSldvRFkxRWJNeWxTUW4tODJMeGxJTjQ5VW1oT09ETkpwT0VSczc0TGxuN3E1SlVkTXB6bmpESlQweEtDTXk1Q3pFZmdmR1FtOHhPSmpsaDhYaTNvTVNoRVJwNFdDOHlwcU9DVWZKbi1hQ3puSXB2N1gxX2hYdExqUzk1QUF1TmxXWUt1VEpzbHZ2VzZvWkNZdHVoeDBRS00yaU80QWdaMEV3a3poU0dlU1VmeUdQSDJVWHdfVnJtNHQ5UE5oWkFUMDNEX1hHcG1TVXN1aA?oc=5"
 },
 {
 "title": "Far North Coast para surfers win world championship medals with Australian team",
@@ -66,17 +77,6 @@
 "desc": "The Molokai 2 Oahu Paddleboard World Championships is ending after nearly 30 years amid a federal copyright lawsuit between PCH Sports Marketing and Zone Media LLC.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "8-year-old subway surfer arrested for subway surfing in Alexandria, Egypt",
-"link": "https://www.straitstimes.com/videos/6409412283112",
-"source": "The Straits Times",
-"at": "2026-12-08T05:46+00:00",
-"img": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41TThfQVJTTlBZT3Q3Mmpyai1zQ1d0c3dUdmo2TWpKVWh4Q09CYmpjS3dpYzJEYnh5ZG15WXl5N0NXRUVzMHNYd1REQzBTRlZNM2t3WEhOMi1GTnpmWHc?oc=5"
 },
 {
 "title": "Could The Eddie Have Run Today?",
@@ -393,17 +393,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPam9Ta05NdmZSZmJqQUREZm5LVHAybG9GU1V0NUdMVUlJTVhoOElZcm9ZUThPTWJ4dXJDTk5KOENfZFhkNHdocDhPT1pkcUY3ZXMzaVdmUW9DcUQ4N2h3WWoyb2xKVHdkMTJueUp4cGtuYnQwU0VwRFNZUE0xZHpKRnNBTHJiYVp6d2c?oc=5"
 },
 {
-"title": "UPDATE: High surf warning to take effect at midnight Monday for Kaua‘i, Ni‘ihau",
-"link": "https://kauainownews.com/2026/12/07/update-high-surf-advisories-in-effect-for-most-shorelines-extended-around-kauai-niihau/",
-"source": "Kauai Now",
-"at": "2026-12-07T17:36+00:00",
-"img": "https://media.kauainownews.com/file/kauainow/2026/07/1784778290440733.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0FjZl9xenAxb2NSRm9MYTlZYnlsVTBqZllKSm9ZUl9fb2tlcV9pQ3lDR2sySElObWwxejRKcm8zeml4dVhoTGRMUENUT05LS01pbThLREFYblFXNGxUMndUb29GajItX25jYzZyLWZEak1mSVJyVUVrMDQwX0p2NWRRWHN0SkVoeVc2ZDJGZFVzb3Y4VVp3NzEtQWpzMURJUXZoMHlhVkhDQTdCU0tPbE5zS282MEFMM3JYSEVJRWg?oc=5"
-},
-{
 "title": "The Ultimate Stay-Put Swimsuits? Jolyn x Eryn Krouse Surf Collection",
 "link": "https://gearjunkie.com/apparel/jolyn-x-eryn-krouse-surf-collection-review",
 "source": "GearJunkie",
@@ -460,14 +449,14 @@
 },
 {
 "title": "Indialantic surfer Daya McCart wins Super Girl title in Jacksonville",
-"link": "https://www.floridatoday.com/story/sports/2026/12/07/surfer-daya-mccart-wins-super-girl-title-in-jacksonville/93118763007/",
-"source": "Florida Today",
+"link": "https://sports.yahoo.com/college-sports/articles/indialantic-surfer-daya-mccart-wins-100833679.html",
+"source": "Yahoo Sports",
 "at": "2026-12-07T10:08+00:00",
-"img": null,
+"img": "https://s.yimg.com/lo/mysterio/api/87d56ebaed57f215c08da86393829f84bec273ea36b50afe20078ca7d9d33d5e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fflorida-today%2Ff2f74527c103e189f7fde56cc01490b8.jpg_up.jpg",
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOXzdoM1pOQk5KbDdEazRQS2dWdGR4ZGJjcW83SVNBMVRnMG5JOU4xU01pbnlzYm9xRnNQS0tzYXNqeHZ3bHYxOTBpb2pVU2ZObnAwamJVSzNqdWdUVThmcU1IeGpaSFM0OF9CdzIzQ3ZVOEdNdTh1Nmg1U3dpSlN4RHZlckFrUDk1aFFBRWNEYjZQYmtPNTJYb2lHVWt1MjhSRnZhdm1YcWZVVXlNdUFMYWlKZ1FreTdmQWZRcVhVVQ?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQVJNZnh4YTdKM2pzWFZvQUVTVDJDWFN6cHh2OGVXX2VfMEEtSVpRSHVzM3ZOUkRMcnJLZnpIT1h2bXJlZ2V4WF9zYTVpYjVqdGktbDJiM0Y1UUtod2k3R2dURW1BZ1N4TlgyWVdROTNkN3JEeG5IaU90U21nVGNhY3RJeXFVYl94OThrZUotZjF4OF9TZ2VPd3NFQkxVdWst?oc=5"
 },
 {
 "title": "22-Year-Old Surfer Killed in Shark Attack",
@@ -600,6 +589,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVF4bkhwYnFfeDhWWHlMMWxKR2g2THgweFBzcjZYbUdmOHVrMmcwbVhBWXVXV3ZEellKSUhTZTF2TmFjcVEySmVHTVB0Y0VDc2dIZnJNdDNFY1paay1LQ21keTduS1B0U3JTdkVZeWFVOExZTzhpa0VMalNkLTVJWFJRNlFRVDRLVjBKWGpiYzVIMlRVOWI4MFRaTXRpd0s3Y0hhYUdkM0RzQ3NFUGFyRg?oc=5"
+},
+{
+"title": "Shark species that killed NSW South Coast surfer identified",
+"link": "https://www.smh.com.au/national/nsw/shark-that-killed-nsw-south-coast-surfer-identified-20261207-p61kgj.html",
+"source": "SMH.com.au",
+"at": "2026-12-07T04:01+00:00",
+"img": "https://static.ffx.io/images/$zoom_0.5676%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_6%2C$y_0/t_crop_custom/q_86%2Cf_auto/68aa65ed5e1cd170277107d2b125711e32b9483d",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmQyOE1QNGF3cUJnU2U1ZGwtX3VTZ0VwRXJ1b2NNVENoamVRUFFQaUE1bVV1dWNTX2hfeFJtOWtWeXQxenN0WHh4a1AtYnJtNnZXVGRLaGxsamVJb296MGwwQi1jNUFxYmMwNXY4U1MtVXpGVEFiamZrQ2VSLTZBMklEVnRja0p1OWxRdF9ERzFqdjRmT3J6ZFRhVFRBeXdrUXdRYlF6bklRS3JM?oc=5"
 },
 {
 "title": "UPDATE: High surf advisory active until Thursday afternoon",
@@ -737,17 +737,6 @@
 "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMl9EaVVPZmIwc3g1VE93a0JsUG5WWVc2a28xSDRvb1FpTFlqVWM2U1BNV2xrUW9ReURvZ2pPbVJtUWFIWXRqRkM0cmk4UzJNazFOMWdwYzBrVmo0NG9EWjluYU1mVTh0amdNSjNXNmc0YzdTTUs0a01PV1ZlbG5wMEZKRE8zcll4eWRpOUpFck0?oc=5"
 },
 {
-"title": "San Francisco 25-Foot Surf Monday, King Tide Flooding to Dec. 10",
-"link": "https://deeparrival.com/news/san-francisco-25-foot-surf-king-tides-december-7-10-2026/",
-"source": "deeparrival.com",
-"at": "2026-12-06T18:06+00:00",
-"img": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-281cd2dde77f544c47f53439f15ed4e0f6b3b3e0eaf95b4cbc3e1969896ac924-6c70277c8fb4ffe5.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFd2ODVfZGVQbEVvanhvR2t3ZU8wdE5kalplcnp3cklKZVJWSW05U3BsaThzZDFyVWJTZGFpLW1tQURWWk5yUklPV05CeXg1NmZSTnJWRWpfdnJyRHlWTHJZRktZd2RBaWRnUzc5UlpKZHpZN2FZejdkWnZLcWctcGcxRTQycFdmMXRFcDJNUQ?oc=5"
-},
-{
 "title": "Southern California Surf Hits Epic Levels After Record Storm",
 "link": "https://wisevoter.com/world/us/ca/2026/12/06/southern-california-epic-beachbreak-surf",
 "source": "Wisevoter",
@@ -812,6 +801,17 @@
 "kind": "outlet"
 },
 {
+"title": "Surfing Series Articles: Latest Surf Series News, Videos, & Photos at Surfline",
+"link": "https://www.surfline.com/series/seasonal-outlooks",
+"source": "Surfline",
+"at": "2026-12-06T10:40+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95NC1YQmFMX1F2MDZDblFIamIzVGdXTWV5Zm9Ib2poSTFxbHdHeHB4U1I3WEYzQng4RXVrUHJucDFFRVB3N0xvd1pFa2UzSFhaQ1FqRWQ3azFYRjZPb2c?oc=5"
+},
+{
 "title": "22-Year-Old Surfer Killed in Australia Shark Attack",
 "link": "https://www.surfer.com/news/22-year-old-surfer-killed-in-shark-attack-in-australia",
 "source": "Surfer",
@@ -820,17 +820,6 @@
 "desc": "Sending shockwaves through local community.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "Surfing Series Articles: Latest Surf Series News, Videos, & Photos at Surfline",
-"link": "https://www.surfline.com/series/seasonal-outlooks",
-"source": "Surfline",
-"at": "2026-12-06T09:42+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95NC1YQmFMX1F2MDZDblFIamIzVGdXTWV5Zm9Ib2poSTFxbHdHeHB4U1I3WEYzQng4RXVrUHJucDFFRVB3N0xvd1pFa2UzSFhaQ1FqRWQ3azFYRjZPb2c?oc=5"
 },
 {
 "title": "Robert Canaan",
@@ -978,17 +967,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb3NYRFBEb1VKSzJrVldXaFRVZzhuWjVqY0FUbHpna2xMeEo5ZzA5emYzLXRRU2NDOWVSemFwbTBXSmI2RkE4c21lYVhUd2hQM2wydGswdU1yLVFVc2tsb25EOGtOTEg0YWRtZVBJZmhxMVVaUXJBeXZQd0pWVVhpdnNTQXNzV3RnTTg0Q2VnNnIwUVo1bjg3ZG9xa0lxblc3enU1MnBqTWNzem1mVmRKcWd1SjJaQXhtNGRjbVFubnNwMG8?oc=5"
 },
 {
-"title": "Surf coach speaks out after rescuing father, daughter from rip current",
-"link": "https://abcnews.com/GMA/Living/surf-coach-speaks-after-rescuing-father-daughter-rip/story?id=131319037",
-"source": "ABC News - Breaking News, Latest News and Videos",
-"at": "2026-12-06T00:37+00:00",
-"img": "https://i.abcnewsfe.com/a/48a39dad-87a9-4a53-aae8-0afcb6db067c/rip-current-ht-gmh-260323_1774272055600_hpMain_16x9.jpg?w=1600",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdnFtNmd6VURnWU5TTFUzZjQ0dVloT1RocFlhTFdSWVFBZWZGZXlnTWV3S08wLXFFM0cxMF9jM0NRV2pSUDJ5OU01dnRkcUdzbHBkT0tlTXlLVENQN3dOY2NMR3MtaTBCcm9Tbl9nNklNLWx6MnlSNWtCYk8xaXNwZ3Fxdnp2Mm1fcmZud0FsNUlmQTlDSlJPVFFBM0JrNFY2aG0zQdIBqgFBVV95cUxOM0MzcU0zOWY0VXM3RVpKWXVZSHhFeE56N1lQa09hWmFLekQ3N3RFdm9RWVNzZEdBcDI1cVlIMG1aM2lCZ0dvLUtwbG5ZbXhycnZkZlRUUTZGbzJiWFNObGRHYkhNeVFwb3pxOVVsTXBuMGZleDdxZHVyRDFmVFdRTmRGN1V0X3VYZEpLYURUaV8xVFE2dGtIdlh0dTJ2bURXYkNoZXllbGhOdw?oc=5"
-},
-{
 "title": "Quarterfinals: Honolua Blomfield's beautiful tribute goes excellent on Finals Day at Bells Beach",
 "link": "https://www.worldsurfleague.com/posts/564044/honolua-blomfields-beautiful-tribute-goes-excellent-bioglan-bells-beach-longboard-classic",
 "source": "World Surf League",
@@ -1057,17 +1035,6 @@
 "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUndnOTdsdEI1eFVtcnhSNGRDSnFOMWdHYWg1MUZrcmxJMExCNmN5aHNVZ0h4b3JTT3JFa01rQzBwczZXaENCSFp3VTEwWmhOVHB3QU1BM0RBT2hXX2Z1aDg2ckNnMXdhUmROM01FTkpHM1VvWWc0RnVKd19mZEgxclY4SGRjMHoxX3l6Mg?oc=5"
 },
 {
-"title": "California freeze and high surf hit both ends of the state this weekend",
-"link": "https://rollingout.com/2026/12/05/californias-surf-threat-sf-to-san-diego/",
-"source": "Rolling Out",
-"at": "2026-12-05T19:51+00:00",
-"img": "https://rollingout.com/wp-content/uploads/2026/10/shutterstock_2653536969-scaled-e1791322326468.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12M0xnTXQ2b2ZwQjVfZVdqWTNxbVRIamllTzYzOWpKRC1sdElTeHc0QTJ5SzgwZkRPVUk2LUt0WDI4eVlpRjlEQ0toYkNoYTZmNUVMVFRlQkdnc1FhRHBBa0JpNnV3M1hsXzhTY2ROVWY5QWVGbnBSQTFLNGNLNGc?oc=5"
-},
-{
 "title": "Psychos and Freaks hoping beyond hope that Super El Niño will green light Eddie Aikau Big Wave Invitational",
 "link": "https://beachgrit.com/2026/12/psychos-and-freaks-hoping-beyond-hope-that-super-el-nino-will-green-light-eddie-aikau-big-wave-invitational/",
 "source": "BeachGrit",
@@ -1121,17 +1088,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnJRT3ctYzJPdDFfSExzbkM1ZEY5TnhDX1ZaOENkbG5KNUJsUzkwU3N5SjNjOGs4OTQ1Rng4alNEakhMS3RVdlZyZnlVWUM2anQxMk9pMW5fOFJSczljVnFhV2NfZUNGN1p6WjR1TmZ1bUh2clUzS3V2c2NHMG9vUUY3ckY2MUlNamhUSklWRXpxY0ZGUXVES0R3LXBNLWp0YTVtSE4tVXEtSk5zSDFsTUh4QldUMjZLcFE?oc=5"
-},
-{
-"title": "WEST COAST HISTORY: Cath Bruhwiler conquers the world’s biggest waves",
-"link": "https://westerlynews.ca/2026/12/05/west-coast-history-cath-bruhwiler-conquers-the-worlds-biggest-waves/",
-"source": "Tofino/Ucluelet Westerly News",
-"at": "2026-12-05T11:33+00:00",
-"img": "https://westerlynews.ca/wp-content/uploads/sites/26/2026/11/History-photo-02dec2026.jpg?w=1024",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkh4c091bUxwMVRzcVZiV0g2VW5DQ0NzT3NfS1AyWmp2ZE9tU2tMaU52LTBYVzNzaEFqVDlyNEh4a2h2bGgtUE1fTTA4QXROZ1g1QzB2LVR5VmZ2MW51YVlmRVg3YkdiOV9DMmJvbm53Ri02cHFDZTRwbjJnbGNOSTNiRVRQQkhlNzlpMkg5TlVSSHBhYml1QmNlUU1hUU5pV25HY3Bn?oc=5"
 },
 {
 "title": "Community Tee",
@@ -1269,14 +1225,14 @@
 },
 {
 "title": "Viral L.A. River ‘Rafter’ Arrested by ICE",
-"link": "https://www.theinertia.com/uncategorized/viral-l-a-river-rafter-arrested-by-ice/",
+"link": "https://www.theinertia.com/surf/viral-l-a-river-rafter-arrested-by-ice/",
 "source": "The Inertia",
 "at": "2026-12-04T22:10+00:00",
 "img": null,
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc1BDbWlIUTBLY19qZW1rRkhkM2FoQTR3cU9BbHFmaGJWc2tLU3V2Sm9aSzR4bmhuUkU1R2pqU3pxenM1ZnNENmxYUFh0S2xyaFFpdk02ekJWVHpvam5lR3V6blphanctM18zVnJoVjRfZWlYNEN2SlV6TjRBQm9RNWY0c0x1eGM?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwZ1RyaHhnc2NycjJsNXZyZmFkbXlrNXZCS1RmOU9uMmo5T1NJTHRULVFkZk1zUjVqb28xcVgwYnVpNUR6U1FDbDRZdVJ2Z2o4U2M5Xy1pVzdCQXZoTzl6Q19TVzg3TEZydkg1bU16XzQ3YzhndlB6blRVQQ?oc=5"
 },
 {
 "title": "Round of 16: Edouard Delpero delivers iconic performance in macking Bells Beach",
@@ -1314,6 +1270,17 @@
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEdfMndMS3EwNExMV250ZHppbDdpV1dtNFVRY1hSYU5Wb1AyUUpudjgtZ0xBajdpc0FkTTEtUzY4NVdtTDRRVkxYZnJBaFhLalF2RG1fNy1Na2MxODFrNVlaZU9fbjRIVnVHT25wck1SbUFMWjlJSEV0c2R6eVFvV1JCaTBxUDhldXhsWFEtbnQwQV9H?oc=5"
 },
 {
+"title": "Gemma Lee Swimwear Size Chart",
+"link": "https://shop.tracksmag.com.au/pages/gemma-lee-swimwear-size-chart",
+"source": "Tracks",
+"at": "2026-12-04T20:46+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HdEdnbzdpM3ltTU9iMF9BVDlWT2VSQzdGcm9PWHNvWWl5SVBReThKU0VmeUh3ejZ3ZXBFTmwyYWZnQ0hNaktmbmtWUExfTW02Z3lvUklGYjdhZVB2dGpadko0dl9PWlNEVmZNam5QVWFZNW8?oc=5"
+},
+{
 "title": "Malibu Shuttered After Nearby Sewage Plant Pumps Millions Of Gallons Of Funk Into Pacific",
 "link": "https://beachgrit.com/2026/12/malibu-shuttered-after-nearby-sewage-plant-pumps-millions-of-gallons-of-funk-into-pacific/",
 "source": "BeachGrit",
@@ -1334,6 +1301,38 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEdDeTl3VHVpazRndExqbGtsUjh3Wl9JQld2UUxBVGdIVERKMDlwUnVFTENJUnp3Y3Y2MXNWYklMdTRqcWVRMGxjWmRqT0NuaXZzS2xEbmNOQ0xlVTRfRm8tZUhBeFQ1NE1pOWw1S0h0WUhVMUxQREZ5aWlMM0lzS1JuQWJkSUhCaHE3Tll0eERlTWxi?oc=5"
+},
+{
+"title": "UK, Ireland and Western Europe Winter Outlook",
+"link": "https://www.surfline.com/surf-news/uk-ireland-western-europe-winter-surf-outlook-portugal/28R1kqb8Po9zMCG3LE8EQJ",
+"source": "Surfline",
+"at": "2026-12-04T17:56+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0wyUTRIbk9FWGo2cXNUV1lEUk5jaUFSMmItc2lNZkE3UnJtSEZtZmdaNWVNSzZmRU9ldmNYeGkxcHFnRElTUnk4U0VJMFV5eWxHQ2ZzMWFIeWdXTFRLSlpDSThBRjlIendRU0V6QWFoa0tGQlloejFIc2pxVzM0S0prV21hZVgtMzdIaGYzUUNKVThMbHF2bklPZHJyMlh2V0FtY0hoS1BhVFhxcTVRQ2pn?oc=5"
+},
+{
+"title": "Boat Gets Swept Over 44-Foot Dam as Historic California Storm Explodes Malibou Lake (Video)",
+"link": "https://www.surfer.com/news/boat-malibou-lake-dam-video",
+"source": "Surfer",
+"at": "2026-12-04T17:43+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MDg2/boat-waterfall.png?profile=rss&x=48&y=46",
+"desc": "A powerful December 1st storm floods Malibou Lake near Agoura Hills, sending a recreational boat toward the spillway as local news crews document the chaos.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Noah Beschen Explains to Jamie O’Brien Why He Doesn’t Compete",
+"link": "https://www.theinertia.com/surf/noah-beschen-explains-jamie-obrien-why-he-doesnt-compete/",
+"source": "The Inertia",
+"at": "2026-12-04T17:31+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWN6N3Q0azExWDZjRXZtTnZlci1LcUNHV1FtenRMcTExWDV6TVhzSEhjS3ZMYm9ZenMtMlBuNjV6eEVLU2ZmTjNlMkxRaXJYVHVGSVRaTGtob1ZNRXc3Q2tDX0xPaWpUQXFjUW15UzVVWERBMEJhNFlkelh5V2Y1QlYzTVZTRHpMZlE5RWViZk9DQlk?oc=5"
 }
 ]
 }
