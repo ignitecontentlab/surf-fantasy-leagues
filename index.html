@@ -437,7 +437,7 @@ table.board td,table.board th{font-size:12.5px;white-space:nowrap}table.board td
 </div>
 <div id="sheet" class="sheet" hidden></div>
 <script>
-const VERSION='2.24.0';
+const VERSION='2.25.0';
 const WORKER='https://isa-proxy.ignitecontentlab.workers.dev/';
 const ISO={USA:'US',AUS:'AU',BRA:'BR',PER:'PE',JPN:'JP',FRA:'FR',ESP:'ES',POR:'PT',ARG:'AR',GER:'DE',ITA:'IT',INA:'ID',ESA:'SV',RSA:'ZA',CRC:'CR',MEX:'MX',VEN:'VE',CHI:'CL',CAN:'CA',NZL:'NZ',GBR:'GB',PUR:'PR',PHI:'PH',CHN:'CN',TPE:'TW',NED:'NL',GUA:'GT',PAN:'PA',ECU:'EC',ISR:'IL',MAR:'MA',GRE:'GR',LAT:'LV',NOR:'NO',AUT:'AT',POL:'PL',SVK:'SK',ROU:'RO',CZE:'CZ',SWE:'SE',UZB:'UZ',JAM:'JM',NCA:'NI',DOM:'DO',BAR:'BB',PYF:'PF',IRL:'IE',URU:'UY',FIN:'FI',ASA:'AS',IVB:'VG',UKR:'UA',COL:'CO',HAW:'US-HI',FIJ:'FJ',UAE:'AE',ENG:'GB-ENG',IND:'IN',KOR:'KR',THA:'TH',SEN:'SN',BEL:'BE',SUI:'CH',DEN:'DK',HKG:'HK',SGP:'SG',SRI:'LK',TAH:'PF',MDV:'MV',PNG:'PG'};
 const $=id=>document.getElementById(id);
@@ -706,6 +706,7 @@ async function poolSheet(edit){let C=edit?null:await api('/api/contests'),list=C
  ${edit?'':`<label>Contest<select id="pc">${list.map(c=>`<option value="${esc(c.id)}">${esc(c.title)} · ${esc(dates(c.start_date,c.end_date))} · ${c.men} men, ${c.women} women</option>`).join('')}</select></label>
  <label>Pool name<input id="pn" maxlength="40" placeholder="Pipe Crew 2026" required></label><label>Your team name<input id="pt" maxlength="30" required></label>
  <div class="frm2">${num('pm','Max teams',8,2,20)}<label>Group chat link (optional)<input id="pch" type="url" placeholder="https://chat.whatsapp.com/…"></label></div>`}
+ ${edit?`<div class="frm2">${num('pm','Max teams (2 to 20)',edit.max||8,Math.max(2,edit.have||2),20)}<p class="pwhint" style="margin:0;align-self:end">${edit.have||1} team${edit.have===1?' has':'s have'} joined. Raise the limit to let more in, any time before the draft starts.</p></div>`:''}
  <div class="frm2"><label>Draft date and time<input id="pa" type="datetime-local" value="${localInput(at)}" required></label><label>Time per pick<select id="pk">${opt(CLOCKS,R.clock)}</select></label></div>
  <label>If time runs out<select id="pau">${opt([['best','Auto-pick the best-ranked surfer left'],['random','Auto-pick a random surfer left']],R.auto)}</select></label>
  <div class="frm2">${num('prm','Rounds of men',R.men,1,6)}${num('prw','Rounds of women',R.women,0,4)}</div>
@@ -722,8 +723,9 @@ async function poolSheet(edit){let C=edit?null:await api('/api/contests'),list=C
  $('pf').onsubmit=async e=>{e.preventDefault();let v=id=>($(id)?.value||'').trim(),err=$('perr'),btn=e.target.querySelector('.go');err.textContent='';
   let at=Date.parse(v('pa'));if(!at){err.textContent='Pick a draft date and time.';return}
   let rules={draftAt:at,clock:+v('pk'),auto:v('pau'),men:+v('prm'),women:+v('prw'),snake:$('psn').checked,flipWomen:$('pfl').checked,buyIn:+v('pbi')||0,bonus:+v('pbo')||0,payMode:PZmode,prizes:PZ.map(x=>({cat:x.cat,amt:+x.amt||0,n:+x.n||undefined,random:x.cat==='wild'?x.random!==false:undefined})),note:v('pno')};
+  if(edit){let m=+v('pm');if(!(m>=2&&m<=20)){err.textContent='A pool needs 2 to 20 teams.';return}if(m<(edit.have||0)){err.textContent=`${edit.have} teams have already joined, so the limit cannot go below ${edit.have}.`;return}}
   btn.disabled=true;btn.textContent='Saving…';
-  let r=edit?await api('/api/pools/rules',{poolId:edit.id,rules}):await api('/api/pools/create',{contestId:v('pc'),name:v('pn'),teamName:v('pt'),maxMembers:+v('pm'),chatUrl:v('pch'),rules});
+  let r=edit?await api('/api/pools/rules',{poolId:edit.id,maxMembers:+v('pm'),rules}):await api('/api/pools/create',{contestId:v('pc'),name:v('pn'),teamName:v('pt'),maxMembers:+v('pm'),chatUrl:v('pch'),rules});
   btn.disabled=false;btn.textContent=edit?'Save rules':'Create pool';if(!r.ok){err.textContent=r.d.error||'That did not work.';return}
   if(edit){closeSheet();PDsig='';render();return}
   sheetOpen(`<h2>Your pool is ready</h2><p class="note">Send this join code to your friends. They sign in, enter the code, read your rules and pick a team name.</p><div class="reccode">${esc(r.d.code)}</div><div class="chips"><button type="button" data-copy="${esc(r.d.code)}">Copy code</button></div><a class="readfull" href="#pool/${r.d.poolId}" data-close style="display:block;text-align:center">Open the pool</a>`,460);
@@ -782,7 +784,7 @@ function paintPool(){if(!PD||route.tab!=='pool')return;let D=PD.draft,P=PD.pool,
  $('pdboard').innerHTML=PD.standings&&!PD.live?`<h3 class="grouph" style="margin-top:0">Standings</h3>${PD.standings.map(s=>`<h4 class="pdsub">${{men:"Men's winner",women:"Women's winner",team:'Overall team'}[s.cat]}${s.pay?' · $'+s.pay:''}</h4><div class="tablewrap"><table><tbody>${s.rows.map((x,i)=>`<tr><td class="num">${i+1}</td><td>${esc(x.team)}</td><td class="num">${x.best!=null?'Best '+ord(x.best):''}</td><td class="num"><b>${(x.points||0).toLocaleString()}</b></td></tr>`).join('')}</tbody></table></div>`).join('')}`+boardHtml(order,rounds,R):`<h3 class="grouph" style="margin-top:0">Draft board</h3>`+(D&&order.length?boardHtml(order,rounds,R):'<p class="note">The pick order is drawn at random when the draft starts.</p>');
  bindPool()}
 function boardHtml(order,rounds,R){let D=PD.draft,by={};PD.picks.forEach(p=>by[p.n]=p);return `<div class="tablewrap"><table class="board"><thead><tr><th>Rd</th>${order.map(t=>`<th>${esc(t)}</th>`).join('')}</tr></thead><tbody>${[...Array(rounds).keys()].map(r=>{let cells=order.map((t,c)=>{let i=D.seq.findIndex((s,j)=>Math.floor(j/order.length)===r&&s.team===t),p=by[i],now=D.status==='live'&&i===D.pickNo;return `<td class="${now?'now':''}${p&&p.mine?' mine':''}">${p?`${cflag(ctryOf(R,p.surfer))}${esc(nameOf(R,p.surfer))}${p.auto?' <span class="faint" title="Auto-pick">auto</span>':''}`:now?'On the clock':''}</td>`});return `<tr><td class="faint">${(x=>x?(x.division==='women'?'W'+(x.round-PD.rules.men):'M'+x.round):'')(D.seq[r*order.length])}</td>${cells.join('')}</tr>`}).join('')}</tbody></table></div>`}
-function bindPool(){let v=$('view');bindLive(v);let e=$('pdedit');if(e)e.onclick=()=>poolSheet({id:PD.pool.id,max:PD.pool.max,rules:PD.rules,at:PD.draft?.at||Date.now()+86400000});
+function bindPool(){let v=$('view');bindLive(v);let e=$('pdedit');if(e)e.onclick=()=>poolSheet({id:PD.pool.id,max:PD.pool.max,have:PD.members.length,rules:PD.rules,at:PD.draft?.at||Date.now()+86400000});
  let s=$('pdstart');if(s)s.onclick=async()=>{if(!confirm('Start the draft now? Joining closes and the pick order is drawn.'))return;s.disabled=true;let r=await api('/api/draft/start',{poolId:PD.pool.id});if(!r.ok){alert(r.d.error||'Could not start.');s.disabled=false;return}refreshPool(true)};
  v.querySelectorAll('[data-pdd]').forEach(b=>b.onclick=()=>{PDdiv=b.dataset.pdd;paintPool()});
  let q=$('pdq');if(q)q.oninput=()=>{PDq=q.value;let k=keyOf(PDq);v.querySelectorAll('.pdrow').forEach(r=>r.hidden=!!k&&!r.dataset.name.includes(k))};
