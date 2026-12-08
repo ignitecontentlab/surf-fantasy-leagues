@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T04:49:55+00:00",
+ "updated": "2026-12-08T05:37:30+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-08T04:49:55+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-08T04:25:20+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-08T04:49:55+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-08T04:25:20+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-08T05:37:30+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-08T05:37:30+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-08T05:37:30+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-08T05:37:30+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -21,7 +21,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "X6dcELGWKeg",
@@ -34,7 +35,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "01RAB_4yBYI",
@@ -47,7 +49,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "fLnjpV28Z10",
@@ -107,7 +110,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "3U--Z9_v_T4",
@@ -120,7 +124,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "t6WlBknwaLk",
@@ -133,7 +138,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "hql8AvV0Ydc",
@@ -146,7 +152,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "psl-89tv_Fc",
@@ -159,7 +166,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "Rsfb4euzGZE",
@@ -172,7 +180,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "-ZtEVPkJCRo",
@@ -185,7 +194,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "698mylnFyGg",
@@ -198,7 +208,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "LA4cNs5LKFo",
@@ -211,7 +222,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "t0Y2B7_mvKo",
@@ -224,7 +236,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "sZW1Et8LSX4",
@@ -237,7 +250,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "drwdiqg0_Uc",
@@ -264,7 +278,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "oaa3yKbkcB4",
@@ -277,7 +292,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "nQctbIWGhAI",
@@ -304,7 +320,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "dRXbCupo5zI",
@@ -317,7 +334,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "RnghSX30F9M",
@@ -344,7 +362,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     }
    ]
   },
@@ -362,7 +381,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "7sSNlxfPcTA",
@@ -375,7 +395,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "Re-8OfG1W1k",
@@ -388,7 +409,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "tCDB8DOosss",
@@ -471,7 +493,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "nyDS4gOEC7I",
@@ -484,7 +507,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "WSL",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     }
    ]
   },
@@ -530,7 +554,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "-HtIohl7Nxk",
@@ -557,7 +582,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "4XWgL2ITmec",
@@ -584,7 +610,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     }
    ]
   },
@@ -616,7 +643,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "H81T9DaTWR0",
@@ -657,7 +685,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "JLq-2fsgtXI",
@@ -698,7 +727,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "Q_DTix8f7wk",
@@ -753,7 +783,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "X7CWea7ASvg",
@@ -808,7 +839,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "XYbviQaDIZY",
@@ -877,7 +909,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "b6X92_N4hes",
@@ -918,7 +951,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "xoi6wUgr2iU",
@@ -973,7 +1007,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "5q8-2oQrk0I",
@@ -1014,7 +1049,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     },
     {
      "id": "TtO5Ap38d7c",
@@ -1069,7 +1105,8 @@
      "upcoming": false,
      "was_live": false,
      "org": "ISA",
-     "seen": "2026-12-08T04:25:20+00:00"
+     "seen": "2026-12-08T04:25:20+00:00",
+     "scheduled": null
     }
    ]
   }
