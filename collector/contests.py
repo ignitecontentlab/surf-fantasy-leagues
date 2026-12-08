@@ -80,6 +80,94 @@ def wsl_list(div, year):
 
 
 WSL_URLS = load(os.path.join(C, "wsl_events.json"), {})
+CHANGES = load(os.path.join(C, "roster_changes.json"), {})
+# event-local UTC offsets (hours) so "end of the day" means the end of the day at the beach
+TZ = [("hawaii", -10), ("oahu", -10), ("tahiti", -10), ("california", -8), ("trestles", -8), ("el salvador", -6), ("mexico", -6),
+      ("brazil", -3), ("rio", -3), ("portugal", 0), ("peniche", 0), ("morocco", 1), ("france", 1), ("abu dhabi", 4),
+      ("philippines", 8), ("taiwan", 8), ("japan", 9), ("australia", 10), ("bells", 10), ("margaret", 8), ("gold coast", 10),
+      ("fiji", 12), ("new zealand", 13)]
+
+
+def tz_of(location):
+    loc = (location or "").lower()
+    return next((h for k, h in TZ if k in loc), 0)
+
+
+def ct_extras(e, start, c, old, today):
+    """CT events: confirmed withdrawals, the official heat draw (event wildcards, who has surfed, who is out)
+    and the local trials. Trialists are pickable from day one and only score if they qualify. (v2.24)"""
+    R = c["roster"]
+    o = old.get(e["id"]) or {}
+    for nm, why in (CHANGES.get(e["id"], {}).get("out") or {}).items():
+        for d in R:
+            for s in R[d]:
+                if key(s["name"]) == key(nm) or key(s["name"]).startswith(key(nm) + "-"):
+                    s["out"], s["out_reason"] = True, why.split(" (")[0]
+    if c["status"] == "finished" or (start - today).days > 10:
+        return
+    url = WSL_URLS.get(e["id"]) or o.get("wsl_url") or wsl_event.find_event_url(e.get("name"), start.year)
+    if not url:
+        return
+    c["wsl_url"] = url
+    have = lambda d, k: next((s for s in R[d] if key(s["name"]) == k), None)
+    try:
+        draw = wsl_event.roster(url)
+    except Exception:
+        draw = None
+    if draw:
+        for d in ("men", "women"):
+            for x in draw[d]:
+                if wsl_event.placeholder(x["name"]):
+                    continue
+                s = have(d, key(x["name"]))
+                if not s:
+                    s = {"key": key(x["name"]), "name": x["name"], "country": x["country"], "wildcard": True}
+                    R[d].append(s)
+                s["wsl_id"] = x["wsl_id"]
+                if x.get("started"):
+                    s["started"] = True
+                if x["out"]:
+                    s["out"] = True
+    turl = o.get("trials_url") or wsl_event.find_trials_url(url, start.year)
+    if not turl:
+        return
+    c["trials_url"] = turl
+    try:
+        tr = wsl_event.roster(turl)
+    except Exception:
+        tr = None
+    if not tr:
+        c["conflicts"].append("The WSL trials page could not be read this run.")
+        return
+    in_draw = {key(x["name"]) for d in ("men", "women") for x in (draw or {}).get(d, []) if not wsl_event.placeholder(x["name"])}
+    slots_open = any(wsl_event.placeholder(x["name"]) for d in ("men", "women") for x in (draw or {}).get(d, []))
+    off = tz_of(e.get("location"))
+    local_today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=off)).date()
+    done_on = o.get("trials_done") or (local_today.isoformat() if tr["done"] else None)
+    for d in ("men", "women"):
+        for x in tr[d]:
+            k = key(x["name"])
+            s = have(d, k)
+            if s and not s.get("trials"):
+                continue  # already in the main field
+            if not s:
+                s = {"key": k, "name": x["name"], "country": x["country"], "trials": True}
+                R[d].append(s)
+            s["wsl_id"] = x["wsl_id"]
+            qualified = k in in_draw
+            s["trial_status"] = "qualified" if qualified else ("out" if x["out"] or (done_on and not slots_open) else "pending")
+            if s["trial_status"] == "out":
+                s["out"], s["out_reason"] = True, "Did not qualify through the trials"
+            elif qualified:
+                s.pop("out", None)
+    c["trials_done"] = done_on
+    if done_on:
+        # picks and trades stay open to the end of the day after the trials, at the event
+        end = dt.datetime.combine(dt.date.fromisoformat(done_on) + dt.timedelta(days=1), dt.time(23, 59, 59)) - dt.timedelta(hours=off)
+        c["picks_until"] = int(end.replace(tzinfo=dt.timezone.utc).timestamp() * 1000)
+    nt = sum(1 for d in R for s in R[d] if s.get("trials"))
+    c["roster_note"] = (f"Championship Tour field plus {nt} Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. "
+                        "Teams can be changed until the end of the day after the Trials" + (" (" + done_on + ")." if done_on else ", once they run."))
 
 
 def wsl_roster(e, start, c, old):
@@ -229,6 +317,11 @@ def main():
             elif old.get(e["id"], {}).get("roster"):
                 c.update({k: old[e["id"]][k] for k in ("roster", "roster_source", "roster_note")})
                 c["conflicts"].append("Roster sources could not be reached this run; kept the last good roster.")
+            if c["roster"]:
+                try:
+                    ct_extras(e, start, c, old, today)
+                except Exception as ex:
+                    c["conflicts"].append(f"Heat draw / trials check failed this run: {ex}")
             # results from the standings table, once posted for this event
             if e["id"] in ct_events:
                 i = ct_events.index(e["id"])

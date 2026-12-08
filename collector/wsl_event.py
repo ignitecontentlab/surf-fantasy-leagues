@@ -29,6 +29,14 @@ def _size(name):
     return int(m.group(1)) if m else None
 
 
+def _heat_status(page, pos):
+    i = page.rfind("hot-heat--heat-status-", 0, pos)
+    if i < 0:
+        return ""
+    m = re.match(r"hot-heat--heat-status-([a-z]*)", page[i:])
+    return m.group(1) if m else ""
+
+
 def _athletes(page):
     out = []
     for m in re.finditer(r'class="hot-heat-athlete ([^"]*)"\s+data-athlete-id="(\d+)"', page):
@@ -40,7 +48,8 @@ def _athletes(page):
         c = re.search(r'athlete-country-flag[^>]*title="([^"]+)"', seg)
         pl = re.search(r"athlete-place-(\d+)", cls)
         out.append({"id": aid, "name": H.unescape(n.group(1)).strip(), "country": H.unescape(c.group(1)) if c else "",
-                    "out": "--eliminated" in cls, "place": int(pl.group(1)) if pl else None})
+                    "out": "--eliminated" in cls, "place": int(pl.group(1)) if pl else None,
+                    "heat": _heat_status(page, m.start())})
     return out
 
 
@@ -63,18 +72,23 @@ def roster(event_url):
         divs = [(None, "Men's Heats")]
     R = {"men": {}, "women": {}}
     meta = {}
+    heats = []
     for sid, title in dict.fromkeys(divs):
         d = "women" if "women" in title.lower() else "men"
         page = first if sid is None else _get(url + "?statEventId=" + sid)
         rounds = _rounds(page)
         meta[d] = {"statEventId": sid, "rounds": [r[1] for r in rounds]}
         for i, (rid, rname) in enumerate(rounds):
+            dd = "women" if "women" in rname.lower() else ("men" if re.search(r"\bmen\b", rname.lower()) else d)  # trials list men and women as rounds
             try:
                 rp = _get(url + "?roundId=" + rid + ("&statEventId=" + sid if sid else ""))
             except Exception:
                 continue
             for a in _athletes(rp):
-                s = R[d].setdefault(a["id"], {"wsl_id": a["id"], "name": a["name"], "country": a["country"], "out": False, "place": None, "first_round": i})
+                s = R[dd].setdefault(a["id"], {"wsl_id": a["id"], "name": a["name"], "country": a["country"], "out": False, "place": None, "first_round": i, "started": False})
+                if a["heat"] and a["heat"] != "upcoming":
+                    s["started"] = True
+                heats.append(a["heat"])
                 if a["out"]:
                     s["out"] = True
                     s["elim"] = i
@@ -88,7 +102,28 @@ def roster(event_url):
             s.pop("first_round", None)
             s.pop("elim", None)
         R[d] = L
-    return {"men": R["men"], "women": R["women"], "divisions": meta, "url": url}
+    done = bool(heats) and all(h == "over" for h in heats)
+    return {"men": R["men"], "women": R["women"], "divisions": meta, "url": url, "done": done}
+
+
+def placeholder(name):
+    """Heat-draw slots that are not a surfer yet ("Wildcard", "Event seed #34", "TBD")."""
+    return bool(re.match(r"(wild ?card|event seed|seed #|tbd|tba|replacement)\b", (name or "").strip().lower()))
+
+
+def find_trials_url(event_url, year):
+    """A CT event's local trials are a specialty event on the WSL schedule named '<event> Trials'."""
+    slug = (event_url or "").rstrip("/").removesuffix("/main").removesuffix("/results").rsplit("/", 1)[-1]
+    if not slug:
+        return None
+    try:
+        page = _get(f"{BASE}/events?all=1&year={year}")
+    except Exception:
+        return None
+    for path, s in set(re.findall(r'href="(?:https://www\.worldsurfleague\.com)?(/events/%d/[a-z]+/\d+/([a-z0-9-]+))' % year, page)):
+        if s == slug + "-trials":
+            return BASE + path
+    return None
 
 
 def find_event_url(name, year):
