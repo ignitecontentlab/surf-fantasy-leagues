@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T17:39:56+00:00",
+ "updated": "2026-12-08T18:29:10+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-08T17:39:56+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-08T17:39:56+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-08T17:39:56+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-08T17:39:56+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-08T18:29:10+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-08T18:29:10+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-08T18:29:10+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-08T18:29:10+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -54,12 +54,12 @@
     },
     {
      "id": "fLnjpV28Z10",
-     "title": "🔴 AO VIVO - Lexus Pipe Masters 2026 - Dia 1",
+     "title": "Dawn Patrol em português | Lexus Pipe Masters 2026",
      "kind": "webcast",
      "lang": "pt",
      "day": 1,
      "round": null,
-     "live": true,
+     "live": false,
      "upcoming": false,
      "was_live": true,
      "org": "WSL",
@@ -68,17 +68,45 @@
     },
     {
      "id": "KOuQUc_cmKE",
-     "title": "🔴 WATCH LIVE - Lexus Pipe Masters 2026 - Day 1",
+     "title": "This is it. The Lexus Pipe Masters will crown history | Dawn Patrol",
      "kind": "webcast",
      "lang": "en",
      "day": 1,
      "round": null,
-     "live": true,
+     "live": false,
      "upcoming": false,
      "was_live": true,
      "org": "WSL",
      "seen": "2026-12-08T04:25:20+00:00",
      "scheduled": null
+    },
+    {
+     "id": "uc2P3Ww0Ckk",
+     "title": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Day 1",
+     "kind": "webcast",
+     "lang": "en",
+     "day": 1,
+     "round": null,
+     "live": false,
+     "upcoming": true,
+     "scheduled": "12/9/26, 7:30 AM",
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-08T18:29:10+00:00"
+    },
+    {
+     "id": "rXZeN_GvdAY",
+     "title": "🔴 AO VIVO - Lexus Pipe Masters 2026- Dia 1",
+     "kind": "webcast",
+     "lang": "pt",
+     "day": 1,
+     "round": null,
+     "live": false,
+     "upcoming": true,
+     "scheduled": "12/9/26, 7:30 AM",
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-08T18:29:10+00:00"
     }
    ]
   },
