@@ -1,18 +1,40 @@
 {
-"updated_at": "2026-12-08T08:03:47+00:00",
+"updated_at": "2026-12-08T09:49:35+00:00",
 "sources": {
 "Surfer": 31,
 "ISA": 0,
-"Stab": 65,
-"Surfline": 9,
+"Stab": 66,
+"Surfline": 11,
 "The Inertia": 31,
 "BeachGrit": 16,
-"Tracks": 3,
-"World Surf League": 41,
+"Tracks": 2,
+"World Surf League": 40,
 "Surfertoday": 7,
-"In the news": 29
+"In the news": 28
 },
 "items": [
+{
+"title": "High surf sparks erosion concerns on Oahu’s north shore",
+"link": "https://www.hawaiinewsnow.com/2026/12/08/high-surf-sparks-erosion-concerns-oahus-north-shore/",
+"source": "Hawaii News Now",
+"at": "2026-12-08T09:04+00:00",
+"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/HK6XNEHILRDSTHMISFI32NZWJ4.png?auth=5c10e3342694e6f096b815034496600cd454957cbdce3efaa0174ef4e0182514&width=1200&height=600&smart=true",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0U5RE0xRVFBRWM1SHdqT1dtdlZISjZDNU9WRUs5UUt2R2JMcEM4c0V3LWF6emZ5dVY3SEtvVTI1NHVwRmk2NmJGWkt0c0hFTC1KYlVMQW1LM2QyUGFlZ0dJa0hKaDJiUi1Hd29FOHpPVHljWjdadDJJd2Y5M0J4U0FVaGRoYkhTcFpoWTRwLURMVml4SWdOYtIBrAFBVV95cUxQZjhpbEZjWkpCeW94YWJOX000QkZrRnlDcTVMeTdodjZzcEQ4dEhyS0lHZTJoUkYwdFBzaTVuQlhlbEhJcVNNNDFaUVA3MXRxZ2ZmQ2lNRzgwN3FXQWRweHFIYzhhVndQZE03a3BIZGVrbXl1N0pFZTZ6dHNjT015VWJ5UVJpUVV5RUxnYTg3aVVYdGl4Z05sM3N5bU5MYzFJMFhKaXBUOWJxalV4?oc=5"
+},
+{
+"title": "Surfer, 22, dies in suspected shark attack",
+"link": "https://en.newsner.com/news/surfer-22-dies-in-suspected-shark-attack/",
+"source": "Newsner",
+"at": "2026-12-08T07:45+00:00",
+"img": "https://cdn-main.newsner.com/wp-content/uploads/sites/11/2026/12/07132848/Sharkattack.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5T0Q3cXltejBOejJZUEtLT2VrekJOaUYwWjFORjZnaWZIUERSX1hYQy1FOWNBeHpLYVFEWk1WVnR3UmxyTGlQWUh4WEQ4YU1mWkdoMkRLc3AtMHFheDB1MGRnRFV0T0lRcnl2SkVFNEw4OGxJZFNsag?oc=5"
+},
 {
 "title": "Ocean Safety Reports 40 Rescues on North Shore",
 "link": "https://wisevoter.com/world/us/hi/2026/12/08/ocean-safety-rescues-north-shore-swell",
@@ -23,6 +45,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1NaT2V4X0RfYWpEcWVZYXJEb25HY3dVVkVFU3BWOTMwMlhmbGVjVVNNS0xhbWVQWS1XLUJ6VTg0WHdzRkN1WFF0blFlZ1VXcTMwWUhyQmpYRGh1a3ptelJjX2ZsRnJkdkpOTncyRnhXZXVoUzJjdTlWOVgyMFV4RVhOa2RXYkFnN3N3?oc=5"
+},
+{
+"title": "At least 40 rescued as massive swells hit Oahu’s North Shore",
+"link": "https://www.khon2.com/local-news/big-swell-north-shore-rescues/",
+"source": "KHON2",
+"at": "2026-12-08T07:15+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tUGpzUklZZGx0RzYxaklwZkVzNmJWNHp2eExXMmlIVUZLbTUxN3p4LXYxdWVUSVpYb3ZRVXpCM1dYeU9kUGtjME5hNElTQlc5MlQyN2hjel9rOV9BRWFnUHNhMVRpeHp5MVplTnNsZUjSAXZBVV95cUxPX0FETGxqOW1wZm1mcWRwV0U5cDlqbjVaSDNqN1pmaWZQbkVWY0ZKN3RQSU1tdVQ4ZmVodlVKZHNocnNXRWFpeWF2RENwSWhRSUtqNlR2Q2NGVThLdEo0TTBFdEVQa2dCd2g2QlAxeDY0dEdUbEVR?oc=5"
 },
 {
 "title": "Iconic Molokai 2 Oahu Paddleboard Race Ends After Nearly 30 Years Amid Federal Copyright Lawsuit",
@@ -38,7 +71,7 @@
 "title": "8-year-old subway surfer arrested for subway surfing in Alexandria, Egypt",
 "link": "https://www.straitstimes.com/videos/6409412283112",
 "source": "The Straits Times",
-"at": "2026-12-08T05:45+00:00",
+"at": "2026-12-08T05:46+00:00",
 "img": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
 "desc": "",
 "surfers": [],
@@ -207,17 +240,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZjk2OV90WFc0dTR5Z2lHcW9VZUlZUEgyX1kzb2R6dEtjR0pYekJuNHplanpaaGItN3czdy1oTTFsSlJWV054T2E3S0lKNlNrVkNFZEo1TXdiaEhxbGpwWm5jOGRHWVR4UGhCYTVqcHBNTVdzT3hydkZScW9iRG9hRFY5VTY?oc=5"
-},
-{
-"title": "Australia’s Junior Surfing Champions Crowned in a Spectacular Finals Day at Margaret River, WA.",
-"link": "https://surfingvic.com/australias-junior-surfing-champions-crowned-in-a-spectacular-finals-day-at-margaret-river-wa/",
-"source": "Surfing Victoria",
-"at": "2026-12-07T23:11+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVENMWGYyWFlQaEFiZExSYkFyZ0hiNHRWRUt3eTROWXd5VG9Od3JZTGRadUpsdlVWOFRsVk5YdElxLWQ0VEJsMjVzclc2cVR0MlJJM3IwUlBaNjVmUFBJaGdkSG1rUlFPQVdxVnJ1a1hXdHBlSHYwemhzU1d3SzQ0WGp5Y1ZwMkpZY3k0WllYZTRfMExmQW51ZVo2QXM3ODFGb1lnUE1ia2JFYmo0NlVaWldhWkRCdXc?oc=5"
 },
 {
 "title": "The Surf Target Shooting Game",
@@ -682,17 +704,6 @@
 "kind": "outlet"
 },
 {
-"title": "Record-Breaking 50-Foot Rogue Wave Detected Near Cape Hatteras as Thanksgiving Storm Devastates Outer Banks",
-"link": "https://www.surfer.com/news/50-foot-rogue-wave-cape-hatteras-thanksgiving-storm",
-"source": "SURFER Magazine",
-"at": "2026-12-06T19:47+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkZxaVEwbzZhSnFqTVk2TDRaaVV6ZzFDaTQ2RnJ4ZGVWNXpFREVRWHhjam9GVlZSX3ZBel8tcUxGR3NYX3dsSTRQejN3ZUcySzFQWnN2RTdHalZLN01sN1pjbTM0bTF2M010UUIwWThYVXJsb3FhSTZmczduU09KMll5c0NQQQ?oc=5"
-},
-{
 "title": "UPDATE: High surf advisory in place for Bay Area Shorelines for Monday",
 "link": "https://www.sacbee.com/news/weather-news/article318419793.html",
 "source": "Sacramento Bee",
@@ -811,6 +822,17 @@
 "kind": "outlet"
 },
 {
+"title": "Surfing Series Articles: Latest Surf Series News, Videos, & Photos at Surfline",
+"link": "https://www.surfline.com/series/seasonal-outlooks",
+"source": "Surfline",
+"at": "2026-12-06T09:42+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95NC1YQmFMX1F2MDZDblFIamIzVGdXTWV5Zm9Ib2poSTFxbHdHeHB4U1I3WEYzQng4RXVrUHJucDFFRVB3N0xvd1pFa2UzSFhaQ1FqRWQ3azFYRjZPb2c?oc=5"
+},
+{
 "title": "Robert Canaan",
 "link": "https://www.surfertoday.com/author/robert-canaan",
 "source": "Surfertoday",
@@ -855,17 +877,6 @@
 ],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BOTl3MDBlNkMybmt4WmdsZmtGZ2o1OEIxYXN1NjhKa0dndEFvNnEzR24tYmNJNE5XTF9ZaVpnRTFILV9sM1piMzlGc3V4Q0hpWXhqWHFwUDRPUUZ3cFRoVnZxb21FQQ?oc=5"
-},
-{
-"title": "Surfing Series Articles: Latest Surf Series News, Videos, & Photos at Surfline",
-"link": "https://www.surfline.com/series/seasonal-outlooks",
-"source": "Surfline",
-"at": "2026-12-06T07:46+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95NC1YQmFMX1F2MDZDblFIamIzVGdXTWV5Zm9Ib2poSTFxbHdHeHB4U1I3WEYzQng4RXVrUHJucDFFRVB3N0xvd1pFa2UzSFhaQ1FqRWQ3azFYRjZPb2c?oc=5"
 },
 {
 "title": "Jensen and Tilly Triumph in Dramatic Bells Beach Longboard Classic Finals",
@@ -1312,17 +1323,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEdfMndMS3EwNExMV250ZHppbDdpV1dtNFVRY1hSYU5Wb1AyUUpudjgtZ0xBajdpc0FkTTEtUzY4NVdtTDRRVkxYZnJBaFhLalF2RG1fNy1Na2MxODFrNVlaZU9fbjRIVnVHT25wck1SbUFMWjlJSEV0c2R6eVFvV1JCaTBxUDhldXhsWFEtbnQwQV9H?oc=5"
-},
-{
-"title": "Gemma Lee Swimwear Size Chart",
-"link": "https://shop.tracksmag.com.au/pages/gemma-lee-swimwear-size-chart",
-"source": "Tracks",
-"at": "2026-12-04T20:46+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HdEdnbzdpM3ltTU9iMF9BVDlWT2VSQzdGcm9PWHNvWWl5SVBReThKU0VmeUh3ejZ3ZXBFTmwyYWZnQ0hNaktmbmtWUExfTW02Z3lvUklGYjdhZVB2dGpadko0dl9PWlNEVmZNam5QVWFZNW8?oc=5"
 },
 {
 "title": "Malibu Shuttered After Nearby Sewage Plant Pumps Millions Of Gallons Of Funk Into Pacific",
