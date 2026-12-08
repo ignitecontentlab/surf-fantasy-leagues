@@ -1,6 +1,150 @@
 {
  "changes": [
   {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wjsc-2026",
+   "text": "**ISA World Junior Surfing Championship**: Men's winner posted: Jett Maughan",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wjsc-2026",
+   "text": "**ISA World Junior Surfing Championship**: Men's runner-up posted: Ben Zanatta Creagh",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wjsc-2026",
+   "text": "**ISA World Junior Surfing Championship**: Women's winner posted: Leihani Zoric",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wjsc-2026",
+   "text": "**ISA World Junior Surfing Championship**: Women's runner-up posted: Zoie Zietz",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wsg-2026",
+   "text": "**ISA World Surfing Games**: status changed from `finished` to `completed`",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wsg-2026",
+   "text": "**ISA World Surfing Games**: Men's winner posted: Ethan Ewing",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wsg-2026",
+   "text": "**ISA World Surfing Games**: Men's runner-up posted: Lucca Mesinas",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wsg-2026",
+   "text": "**ISA World Surfing Games**: Women's winner posted: Leihani Zoric",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "isa-wsg-2026",
+   "text": "**ISA World Surfing Games**: Women's runner-up posted: Johanne Defay",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "qs-taiwan-2026",
+   "text": "**QS 6,000 Taiwan**: status changed from `finished` to `completed`",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "qs-taiwan-2026",
+   "text": "**QS 6,000 Taiwan**: Men's winner posted: Jarvis Earle",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "qs-taiwan-2026",
+   "text": "**QS 6,000 Taiwan**: Men's runner-up posted: Mateus Herdy",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "qs-taiwan-2026",
+   "text": "**QS 6,000 Taiwan**: Women's winner posted: Sophie McCulloch",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "qs-taiwan-2026",
+   "text": "**QS 6,000 Taiwan**: Women's runner-up posted: Alana Lopez",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-wjc-2026",
+   "text": "**Surf City El Salvador World Junior Championships**: status changed from `finished` to `completed`",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-wjc-2026",
+   "text": "**Surf City El Salvador World Junior Championships**: Men's winner posted: Lucas Cassity",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-wjc-2026",
+   "text": "**Surf City El Salvador World Junior Championships**: Men's runner-up posted: Ryan Kainalo",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-wjc-2026",
+   "text": "**Surf City El Salvador World Junior Championships**: Women's winner posted: Alana Lopez",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-wjc-2026",
+   "text": "**Surf City El Salvador World Junior Championships**: Women's runner-up posted: Lucy Darragh",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-lt-bells-2026",
+   "text": "**Bioglan Bells Beach Longboard Classic**: status changed from `finished` to `completed`",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-lt-bells-2026",
+   "text": "**Bioglan Bells Beach Longboard Classic**: Men's winner posted: Taylor Jensen",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-lt-bells-2026",
+   "text": "**Bioglan Bells Beach Longboard Classic**: Men's runner-up posted: Tony Silvagni",
+   "important": false
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-lt-bells-2026",
+   "text": "**Bioglan Bells Beach Longboard Classic**: Women's winner posted: Rachael Tilly",
+   "important": true
+  },
+  {
+   "at": "2026-12-08T05:20:22+00:00",
+   "event": "wsl-lt-bells-2026",
+   "text": "**Bioglan Bells Beach Longboard Classic**: Women's runner-up posted: Honolua Blomfield",
+   "important": false
+  },
+  {
    "at": "2026-12-08T01:39:49+00:00",
    "event": "wsl-ct-2026-lexuspipemasters",
    "text": "**Lexus Pipe Masters**: status changed from `upcoming` to `live`",

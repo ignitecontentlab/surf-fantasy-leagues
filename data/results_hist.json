@@ -1,0 +1,3157 @@
+{
+ "updated": "2026-12-08T05:20:00Z",
+ "since": "2025-12-07",
+ "source": "World Surf League official event results pages",
+ "events": {
+  "lt-468": {
+   "wsl_id": "468",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "HTA HIC Haleiwa Longboard Pro",
+   "location": "Haleiwa, Hawaii, United States",
+   "start": "2025-11-29",
+   "end": "2025-12-07",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2025/lt/468/hta-hic-haleiwa-longboard-pro",
+   "results": {
+    "men_champ": {
+     "name": "Nelson III Ahina",
+     "country": "HAW",
+     "score": 15.84
+    },
+    "men_runner": {
+     "name": "Kaniela Stewart",
+     "country": "HAW",
+     "score": 13.76
+    },
+    "women_champ": {
+     "name": "Sive Jarrard",
+     "country": "ASA",
+     "score": 13.66
+    },
+    "women_runner": {
+     "name": "Alana Johnson",
+     "country": "HAW",
+     "score": 12.74
+    }
+   },
+   "checked": "2026-12-08T05:08:55Z"
+  },
+  "qs-467": {
+   "wsl_id": "467",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "HTA HIC Haleiwa Pro",
+   "location": "Haleiwa, Hawaii, United States",
+   "start": "2025-11-29",
+   "end": "2025-12-07",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2025/qs/467/hta-hic-haleiwa-pro",
+   "results": {
+    "men_champ": {
+     "name": "Finn McGill",
+     "country": "HAW",
+     "score": 17.56
+    },
+    "men_runner": {
+     "name": "Barron Mamiya",
+     "country": "HAW",
+     "score": 17.0
+    },
+    "women_champ": {
+     "name": "Bettylou Sakura Johnson",
+     "country": "HAW",
+     "score": 18.3
+    },
+    "women_runner": {
+     "name": "Carissa Moore",
+     "country": "HAW",
+     "score": 16.6
+    }
+   },
+   "checked": "2026-12-08T05:09:01Z"
+  },
+  "qs-469": {
+   "wsl_id": "469",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "SLO CAL Open Morro Bay",
+   "location": "Morro Bay, California, United States",
+   "start": "2025-12-04",
+   "end": "2025-12-07",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2025/qs/469/slo-cal-open-morro-bay",
+   "results": {
+    "men_champ": {
+     "name": "John Mel",
+     "country": "USA",
+     "score": 14.9
+    },
+    "men_runner": {
+     "name": "Nick Marshall",
+     "country": "USA",
+     "score": 11.65
+    },
+    "women_champ": {
+     "name": "Eden Walla",
+     "country": "USA",
+     "score": 12.5
+    },
+    "women_runner": {
+     "name": "Ella McCaffray",
+     "country": "USA",
+     "score": 12.25
+    }
+   },
+   "checked": "2026-12-08T05:09:08Z"
+  },
+  "qs-465": {
+   "wsl_id": "465",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Florence Pipe Pro",
+   "location": "Oahu, Hawaii",
+   "start": "2025-12-10",
+   "end": "2025-12-20",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2025/qs/465/florence-pipe-pro",
+   "results": {
+    "men_champ": {
+     "name": "Eli Hanneman",
+     "country": "HAW",
+     "score": 17.1
+    },
+    "men_runner": {
+     "name": "John John Florence",
+     "country": "HAW",
+     "score": 15.9
+    },
+    "women_champ": {
+     "name": "Carissa Moore",
+     "country": "HAW",
+     "score": 16.66
+    },
+    "women_runner": {
+     "name": "Gabriela Bryan",
+     "country": "HAW",
+     "score": 13.73
+    }
+   },
+   "checked": "2026-12-08T05:09:16Z"
+  },
+  "jun-477": {
+   "wsl_id": "477",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "WSL International Wanning Pro Junior",
+   "location": "Wanning, Hainan Island, China",
+   "start": "2025-12-11",
+   "end": "2025-12-17",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2025/jun/477/wsl-international-wanning-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Ikko Watanabe",
+     "country": "JPN",
+     "score": 15.1
+    },
+    "men_runner": {
+     "name": "Yuma Nagasawa",
+     "country": "JPN",
+     "score": 12.17
+    },
+    "women_champ": {
+     "name": "Jingwei Wang",
+     "country": "CHN",
+     "score": 13.5
+    },
+    "women_runner": {
+     "name": "Rita Suzuki",
+     "country": "JPN",
+     "score": 11.27
+    }
+   },
+   "checked": "2026-12-08T05:09:21Z"
+  },
+  "qs-476": {
+   "wsl_id": "476",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "WSL International Wanning Corona Cero Pro",
+   "location": "Wanning, Hainan Island, China",
+   "start": "2025-12-11",
+   "end": "2025-12-17",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2025/qs/476/wsl-international-wanning-corona-cero-pro",
+   "results": {
+    "men_champ": {
+     "name": "Riaru Ito",
+     "country": "JPN",
+     "score": 16.0
+    },
+    "men_runner": {
+     "name": "I Made Ariyana",
+     "country": "INA",
+     "score": 11.17
+    },
+    "women_champ": {
+     "name": "Sara Wakita",
+     "country": "JPN",
+     "score": 16.3
+    },
+    "women_runner": {
+     "name": "Kana Nakashio",
+     "country": "JPN",
+     "score": 12.57
+    }
+   },
+   "checked": "2026-12-08T05:09:27Z"
+  },
+  "qs-450": {
+   "wsl_id": "450",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Circuito Banco do Brasil de Surfe - etapa BB Seguros / Fortaleza",
+   "location": "Praia do Futuro, Fortaleza, Ceará, Brazil",
+   "start": "2025-12-12",
+   "end": "2025-12-14",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2025/qs/450/circuito-banco-do-brasil-de-surfe-etapa-bb-seguros-fortaleza",
+   "results": {
+    "men_champ": {
+     "name": "Michel Roque",
+     "country": "BRA",
+     "score": 14.67
+    },
+    "men_runner": {
+     "name": "Cauã Costa",
+     "country": "BRA",
+     "score": 9.73
+    },
+    "women_champ": {
+     "name": "Juliana Santos",
+     "country": "BRA",
+     "score": 11.83
+    },
+    "women_runner": {
+     "name": "Silvana Lima",
+     "country": "BRA",
+     "score": 5.7
+    }
+   },
+   "checked": "2026-12-08T05:09:34Z"
+  },
+  "qs-487": {
+   "wsl_id": "487",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "SLO CAL Open Pismo Beach",
+   "location": "Pismo Beach, California, United States",
+   "start": "2026-01-19",
+   "end": "2026-01-25",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/487/slo-cal-open-pismo-beach",
+   "results": {
+    "women_champ": {
+     "name": "Eden Walla",
+     "country": "USA",
+     "score": 15.95
+    },
+    "women_runner": {
+     "name": "Reid Van Wagoner",
+     "country": "USA",
+     "score": 14.35
+    },
+    "men_champ": {
+     "name": "Taj Lindblad",
+     "country": "USA",
+     "score": 17.0
+    },
+    "men_runner": {
+     "name": "Lucca Mesinas",
+     "country": "PER",
+     "score": 13.45
+    }
+   },
+   "checked": "2026-12-08T05:09:40Z"
+  },
+  "jun-488": {
+   "wsl_id": "488",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "SLO CAL Open Pismo Beach",
+   "location": "Pismo Beach,California, United States",
+   "start": "2026-01-19",
+   "end": "2026-01-25",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/488/slo-cal-open-pismo-beach",
+   "results": {
+    "men_champ": {
+     "name": "Teo Gale Grani",
+     "country": "PAN",
+     "score": 16.3
+    },
+    "men_runner": {
+     "name": "Eeli Timperi",
+     "country": "FIN",
+     "score": 16.15
+    },
+    "women_champ": {
+     "name": "Alana Lopez",
+     "country": "USA",
+     "score": 15.35
+    },
+    "women_runner": {
+     "name": "Reid Van Wagoner",
+     "country": "USA",
+     "score": 13.95
+    }
+   },
+   "checked": "2026-12-08T05:09:47Z"
+  },
+  "jun-479": {
+   "wsl_id": "479",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Kim Burton Pro Junior",
+   "location": "Newcastle, NSW, Australia",
+   "start": "2026-01-31",
+   "end": "2026-02-01",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/479/kim-burton-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Lucas Hickson",
+     "country": "AUS",
+     "score": 11.47
+    },
+    "men_runner": {
+     "name": "Leo Matchett",
+     "country": "AUS",
+     "score": 10.43
+    },
+    "women_champ": {
+     "name": "Milla Coco Brown",
+     "country": "AUS",
+     "score": 12.67
+    },
+    "women_runner": {
+     "name": "Ava Arghyros",
+     "country": "AUS",
+     "score": 7.86
+    }
+   },
+   "checked": "2026-12-08T05:09:52Z"
+  },
+  "qs-478": {
+   "wsl_id": "478",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "Gold Coast Open",
+   "location": "Burleigh Heads, Queensland, Australia",
+   "start": "2026-02-18",
+   "end": "2026-02-22",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/478/gold-coast-open",
+   "results": {
+    "men_champ": {
+     "name": "Dane Henry",
+     "country": "AUS",
+     "score": 17.4
+    },
+    "men_runner": {
+     "name": "Bronson Meydi",
+     "country": "INA",
+     "score": 12.25
+    },
+    "women_champ": {
+     "name": "Isla Huppatz",
+     "country": "AUS",
+     "score": 13.35
+    },
+    "women_runner": {
+     "name": "Milla Coco Brown",
+     "country": "AUS",
+     "score": 13.0
+    }
+   },
+   "checked": "2026-12-08T05:10:01Z"
+  },
+  "qs-486": {
+   "wsl_id": "486",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 6,000",
+   "name": "BTMI Barbados Surf Pro",
+   "location": "Soup Bowl, Bathsheba, Barbados",
+   "start": "2026-02-23",
+   "end": "2026-03-01",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/486/btmi-barbados-surf-pro",
+   "results": {
+    "men_champ": {
+     "name": "Taj Lindblad",
+     "country": "USA",
+     "score": 12.9
+    },
+    "men_runner": {
+     "name": "Alan Cleland",
+     "country": "MEX",
+     "score": 10.9
+    },
+    "women_champ": {
+     "name": "Eden Walla",
+     "country": "USA",
+     "score": 16.33
+    },
+    "women_runner": {
+     "name": "Havanna Cabrero",
+     "country": "PUR",
+     "score": 10.33
+    }
+   },
+   "checked": "2026-12-08T05:10:08Z"
+  },
+  "jun-484": {
+   "wsl_id": "484",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Live Like Zander Junior Pro In Loving Memory Zander Venezia",
+   "location": "Soup Bowl, Bathsheba, Barbados",
+   "start": "2026-02-23",
+   "end": "2026-03-01",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/484/live-like-zander-junior-pro-in-loving-memory-zander-venezia",
+   "results": {
+    "men_champ": {
+     "name": "Enzo Ackermann",
+     "country": "MEX",
+     "score": 13.23
+    },
+    "men_runner": {
+     "name": "Will Deane",
+     "country": "USA",
+     "score": 11.2
+    },
+    "women_champ": {
+     "name": "Talia Swindal",
+     "country": "USA",
+     "score": 11.83
+    },
+    "women_runner": {
+     "name": "Bailey Turner",
+     "country": "USA",
+     "score": 11.67
+    }
+   },
+   "checked": "2026-12-08T05:10:15Z"
+  },
+  "qs-474": {
+   "wsl_id": "474",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 2,000 WQS 2,000 MJR 1,000 WJR 1,000",
+   "name": "Señoritas Open Pro",
+   "location": "Señoritas, Punta Hermosa, Peru",
+   "start": "2026-02-25",
+   "end": "2026-02-28",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/474/seoritas-open-pro",
+   "results": {
+    "men_champ": {
+     "name": "Ryan Kainalo",
+     "country": "BRA",
+     "score": 17.5
+    },
+    "men_runner": {
+     "name": "Rickson Falcao",
+     "country": "BRA",
+     "score": 8.13
+    },
+    "women_champ": {
+     "name": "Arena Rodriguez",
+     "country": "PER",
+     "score": 10.9
+    },
+    "women_runner": {
+     "name": "Sol Aguirre",
+     "country": "PER",
+     "score": 9.5
+    }
+   },
+   "checked": "2026-12-08T05:10:22Z"
+  },
+  "qs-490": {
+   "wsl_id": "490",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 4,000 WQS 4,000 MJR 1,000 WJR 1,000",
+   "name": "Phillip Island Pro QS & JQS",
+   "location": "Cape Woolamai, Phillip Island, Australia",
+   "start": "2026-02-26",
+   "end": "2026-03-04",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/490/phillip-island-pro-qs-jqs",
+   "results": {
+    "men_champ": {
+     "name": "Alister Reginato",
+     "country": "AUS",
+     "score": 10.75
+    },
+    "men_runner": {
+     "name": "Tully Wylie",
+     "country": "AUS",
+     "score": 9.0
+    },
+    "women_champ": {
+     "name": "Lucy Darragh",
+     "country": "AUS",
+     "score": 11.75
+    },
+    "women_runner": {
+     "name": "Anon Matsuoka",
+     "country": "JPN",
+     "score": 10.2
+    }
+   },
+   "checked": "2026-12-08T05:10:28Z"
+  },
+  "qs-485": {
+   "wsl_id": "485",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "WSL Layback Pro Taíba",
+   "location": "Praia da Taíba, Ceará, Brazil",
+   "start": "2026-03-11",
+   "end": "2026-03-15",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/485/wsl-layback-pro-taba",
+   "results": {
+    "men_champ": {
+     "name": "Rafael Barbosa",
+     "country": "BRA",
+     "score": 14.46
+    },
+    "men_runner": {
+     "name": "Douglas Silva",
+     "country": "BRA",
+     "score": 12.4
+    },
+    "women_champ": {
+     "name": "Daniella Rosas",
+     "country": "PER",
+     "score": 13.97
+    },
+    "women_runner": {
+     "name": "Silvana Lima",
+     "country": "BRA",
+     "score": 11.17
+    }
+   },
+   "checked": "2026-12-08T05:10:35Z"
+  },
+  "qs-491": {
+   "wsl_id": "491",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "LayBack Pro Costão Floripa",
+   "location": "Florianópolis, Santa Catarina , Brazil",
+   "start": "2026-03-18",
+   "end": "2026-03-22",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/491/layback-pro-costo-floripa",
+   "results": {
+    "men_champ": {
+     "name": "Thiago Passeri",
+     "country": "ARG",
+     "score": 12.64
+    },
+    "men_runner": {
+     "name": "Douglas Silva",
+     "country": "BRA",
+     "score": 11.33
+    },
+    "women_champ": {
+     "name": "Taina Hinckel",
+     "country": "BRA",
+     "score": 13.67
+    },
+    "women_runner": {
+     "name": "Kiany Hyakutake",
+     "country": "BRA",
+     "score": 9.67
+    }
+   },
+   "checked": "2026-12-08T05:10:42Z"
+  },
+  "lt-480": {
+   "wsl_id": "480",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "Noosa Longboard Pro",
+   "location": "Noosa, Queensland, Australia",
+   "start": "2026-03-19",
+   "end": "2026-03-22",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/480/noosa-longboard-pro",
+   "results": {
+    "men_champ": {
+     "name": "Nicholas Brewer",
+     "country": "AUS",
+     "score": 14.5
+    },
+    "men_runner": {
+     "name": "Clinton Guest",
+     "country": "AUS",
+     "score": 14.0
+    },
+    "women_champ": {
+     "name": "Malia Ilagan",
+     "country": "USA",
+     "score": 15.8
+    },
+    "women_runner": {
+     "name": "Luana Matthies",
+     "country": "AUS",
+     "score": 12.84
+    }
+   },
+   "checked": "2026-12-08T05:10:47Z"
+  },
+  "qs-497": {
+   "wsl_id": "497",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "Pro Taghazout Bay",
+   "location": "Taghazout Bay, Morocco",
+   "start": "2026-03-22",
+   "end": "2026-03-29",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/497/pro-taghazout-bay",
+   "results": {
+    "men_champ": {
+     "name": "Adur Amatriain",
+     "country": "EUS",
+     "score": 13.4
+    },
+    "men_runner": {
+     "name": "Conor Donegan Dos Santos",
+     "country": "ESP",
+     "score": 12.1
+    },
+    "women_champ": {
+     "name": "Janire Gonzalez Etxabarri",
+     "country": "ESP",
+     "score": 14.83
+    },
+    "women_runner": {
+     "name": "Alys Barton",
+     "country": "GBR",
+     "score": 11.33
+    }
+   },
+   "checked": "2026-12-08T05:10:54Z"
+  },
+  "qs-498": {
+   "wsl_id": "498",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 6,000",
+   "name": "Circuito Banco do Brasil de Surfe - Imbituba",
+   "location": "Imbituba, Santa Catarina , Brazil",
+   "start": "2026-03-25",
+   "end": "2026-03-29",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/498/circuito-banco-do-brasil-de-surfe-imbituba",
+   "results": {
+    "men_champ": {
+     "name": "Luan Wood",
+     "country": "BRA",
+     "score": 13.67
+    },
+    "men_runner": {
+     "name": "Lucas Vicente",
+     "country": "BRA",
+     "score": 13.1
+    },
+    "women_champ": {
+     "name": "Sophia Medina",
+     "country": "BRA",
+     "score": 11.17
+    },
+    "women_runner": {
+     "name": "Daniella Rosas",
+     "country": "PER",
+     "score": 9.5
+    }
+   },
+   "checked": "2026-12-08T05:11:01Z"
+  },
+  "ct-436": {
+   "wsl_id": "436",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 01",
+   "name": "Rip Curl Pro Bells Beach",
+   "location": "Bells Beach, Victoria, Australia",
+   "start": "2026-04-01",
+   "end": "2026-04-11",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/436/rip-curl-pro-bells-beach",
+   "results": {
+    "men_champ": {
+     "name": "Miguel Pupo",
+     "country": "BRA",
+     "score": 15.6
+    },
+    "men_runner": {
+     "name": "Yago Dora",
+     "country": "BRA",
+     "score": 13.9
+    },
+    "women_champ": {
+     "name": "Gabriela Bryan",
+     "country": "HAW",
+     "score": 14.83
+    },
+    "women_runner": {
+     "name": "Molly Picklum",
+     "country": "AUS",
+     "score": 8.33
+    }
+   },
+   "checked": "2026-12-08T05:11:09Z"
+  },
+  "qs-493": {
+   "wsl_id": "493",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 4,000 WQS 2,000",
+   "name": "Royal St Andrews Hotel Rip Curl Cup",
+   "location": "East Beach, Eastern Cape, South Africa",
+   "start": "2026-04-03",
+   "end": "2026-04-06",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/493/royal-st-andrews-hotel-rip-curl-cup",
+   "results": {
+    "men_champ": {
+     "name": "Teva Bouchgua",
+     "country": "MAR",
+     "score": 14.44
+    },
+    "men_runner": {
+     "name": "Connor Slijpen",
+     "country": "RSA",
+     "score": 12.53
+    },
+    "women_champ": {
+     "name": "Lilias Tebbai",
+     "country": "MAR",
+     "score": 12.5
+    },
+    "women_runner": {
+     "name": "Zoë Steyn",
+     "country": "RSA",
+     "score": 7.5
+    }
+   },
+   "checked": "2026-12-08T05:11:15Z"
+  },
+  "ct-437": {
+   "wsl_id": "437",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 02",
+   "name": "Western Australia Margaret River Pro",
+   "location": "Margaret River, Western Australia, Australia",
+   "start": "2026-04-16",
+   "end": "2026-04-26",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/437/western-australia-margaret-river-pro",
+   "results": {
+    "men_champ": {
+     "name": "George Pittar",
+     "country": "AUS",
+     "score": 15.17
+    },
+    "men_runner": {
+     "name": "Gabriel Medina",
+     "country": "BRA",
+     "score": 12.46
+    },
+    "women_champ": {
+     "name": "Lakey Peterson",
+     "country": "USA",
+     "score": 12.23
+    },
+    "women_runner": {
+     "name": "Luana Silva",
+     "country": "BRA",
+     "score": 11.83
+    }
+   },
+   "checked": "2026-12-08T05:11:23Z"
+  },
+  "jun-512": {
+   "wsl_id": "512",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Surfboard Empire North Narrabeen Pro Junior",
+   "location": "North Narrabeen, NSW, Australia",
+   "start": "2026-04-22",
+   "end": "2026-04-26",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/512/surfboard-empire-north-narrabeen-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Dane Henry",
+     "country": "AUS",
+     "score": 17.87
+    },
+    "men_runner": {
+     "name": "Ocean Lancaster",
+     "country": "AUS",
+     "score": 15.26
+    },
+    "women_champ": {
+     "name": "Ocea Curtis",
+     "country": "AUS",
+     "score": 14.06
+    },
+    "women_runner": {
+     "name": "Talia Tebb",
+     "country": "AUS",
+     "score": 13.9
+    }
+   },
+   "checked": "2026-12-08T05:11:29Z"
+  },
+  "qs-496": {
+   "wsl_id": "496",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "Vans Jack's Surfboards Pro",
+   "location": "Huntington Beach, California, United States",
+   "start": "2026-04-22",
+   "end": "2026-04-26",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/496/vans-jacks-surfboards-pro",
+   "results": {
+    "men_champ": {
+     "name": "Parker Cohn",
+     "country": "USA",
+     "score": 11.6
+    },
+    "men_runner": {
+     "name": "Levi Slawson",
+     "country": "USA",
+     "score": 10.84
+    },
+    "women_champ": {
+     "name": "Bailey Turner",
+     "country": "USA",
+     "score": 11.0
+    },
+    "women_runner": {
+     "name": "Reid Van Wagoner",
+     "country": "USA",
+     "score": 10.16
+    }
+   },
+   "checked": "2026-12-08T05:11:36Z"
+  },
+  "qs-513": {
+   "wsl_id": "513",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "Circuito Banco do Brasil de Surfe - Ubatuba",
+   "location": "Ubatuba, Sao Paulo, Brazil",
+   "start": "2026-04-30",
+   "end": "2026-05-03",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/513/circuito-banco-do-brasil-de-surfe-ubatuba",
+   "results": {
+    "men_champ": {
+     "name": "Heitor Mueller",
+     "country": "BRA",
+     "score": 13.93
+    },
+    "men_runner": {
+     "name": "Giovani Pontes",
+     "country": "BRA",
+     "score": 12.6
+    },
+    "women_champ": {
+     "name": "Sophia Medina",
+     "country": "BRA",
+     "score": 14.53
+    },
+    "women_runner": {
+     "name": "Catalina Zariquiey",
+     "country": "PER",
+     "score": 12.67
+    }
+   },
+   "checked": "2026-12-08T05:11:44Z"
+  },
+  "ct-438": {
+   "wsl_id": "438",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 03",
+   "name": "Bonsoy Gold Coast Pro",
+   "location": "Gold Coast, Queensland, Australia",
+   "start": "2026-05-01",
+   "end": "2026-05-11",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/438/bonsoy-gold-coast-pro",
+   "results": {
+    "men_champ": {
+     "name": "Ethan Ewing",
+     "country": "AUS",
+     "score": 14.56
+    },
+    "men_runner": {
+     "name": "Connor O'Leary",
+     "country": "JPN",
+     "score": 14.17
+    },
+    "women_champ": {
+     "name": "Stephanie Gilmore",
+     "country": "AUS",
+     "score": 17.33
+    },
+    "women_runner": {
+     "name": "Luana Silva",
+     "country": "BRA",
+     "score": 14.07
+    }
+   },
+   "checked": "2026-12-08T05:11:52Z"
+  },
+  "lt-526": {
+   "wsl_id": "526",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "Surf Emporium SA Longboard Championship",
+   "location": "Jeffreys Bay, Eastern Cape, South Africa",
+   "start": "2026-05-02",
+   "end": "2026-05-02",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/526/surf-emporium-sa-longboard-championship",
+   "results": {
+    "men_champ": {
+     "name": "Steven Sawyer",
+     "country": "RSA",
+     "score": 16.57
+    },
+    "men_runner": {
+     "name": "Sam Christianson",
+     "country": "RSA",
+     "score": 14.13
+    },
+    "women_champ": {
+     "name": "Christy Gilmour",
+     "country": "RSA",
+     "score": 12.6
+    },
+    "women_runner": {
+     "name": "Emma Schermbrucker",
+     "country": "RSA",
+     "score": 12.04
+    }
+   },
+   "checked": "2026-12-08T05:11:58Z"
+  },
+  "jun-523": {
+   "wsl_id": "523",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Morocco Mall Junior Pro Casablanca",
+   "location": "Ain Diab, Casablanca, Morocco",
+   "start": "2026-05-06",
+   "end": "2026-05-10",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/523/morocco-mall-junior-pro-casablanca",
+   "results": {
+    "men_champ": {
+     "name": "Lukas Skinner",
+     "country": "GBR",
+     "score": 14.6
+    },
+    "men_runner": {
+     "name": "Joshua Karbus",
+     "country": "IRL",
+     "score": 13.4
+    },
+    "women_champ": {
+     "name": "Sol Borelli",
+     "country": "ESP",
+     "score": 13.57
+    },
+    "women_runner": {
+     "name": "Carla Morera De La Vall",
+     "country": "ESP",
+     "score": 12.77
+    }
+   },
+   "checked": "2026-12-08T05:12:06Z"
+  },
+  "qs-510": {
+   "wsl_id": "510",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 2,000 WQS 2,000 MLT 1,000 WLT 1,000",
+   "name": "Hamamatsu Open QS 2,000 & LQS",
+   "location": "Nakatajima Beach, Hamamatsu , Japan",
+   "start": "2026-05-13",
+   "end": "2026-05-17",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/510/hamamatsu-open-qs-2000-lqs",
+   "results": {
+    "men_champ": {
+     "name": "Kei Kobayashi",
+     "country": "JPN",
+     "score": 11.9
+    },
+    "men_runner": {
+     "name": "Reo Inaba",
+     "country": "JPN",
+     "score": 9.27
+    },
+    "women_champ": {
+     "name": "Cocona Kawase",
+     "country": "JPN",
+     "score": 11.57
+    },
+    "women_runner": {
+     "name": "Kako Yoshida",
+     "country": "JPN",
+     "score": 5.84
+    }
+   },
+   "checked": "2026-12-08T05:12:13Z"
+  },
+  "ct-494": {
+   "wsl_id": "494",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 04",
+   "name": "Corona Cero New Zealand Pro",
+   "location": "Raglan, New Zealand",
+   "start": "2026-05-15",
+   "end": "2026-05-25",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/494/corona-cero-new-zealand-pro",
+   "results": {
+    "men_champ": {
+     "name": "Italo Ferreira",
+     "country": "BRA",
+     "score": 17.5
+    },
+    "men_runner": {
+     "name": "Morgan Cibilic",
+     "country": "AUS",
+     "score": 15.8
+    },
+    "women_champ": {
+     "name": "Carissa Moore",
+     "country": "HAW",
+     "score": 17.9
+    },
+    "women_runner": {
+     "name": "Sawyer Lindblad",
+     "country": "USA",
+     "score": 16.67
+    }
+   },
+   "checked": "2026-12-08T05:12:19Z"
+  },
+  "qs-515": {
+   "wsl_id": "515",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "TOA Pro Punaauia",
+   "location": "Taapuna, Punaauia, French Polynesia",
+   "start": "2026-05-18",
+   "end": "2026-05-24",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/515/toa-pro-punaauia",
+   "results": {
+    "men_champ": {
+     "name": "Jackson Bunch",
+     "country": "HAW",
+     "score": 17.77
+    },
+    "men_runner": {
+     "name": "Matahi Drollet",
+     "country": "TAH",
+     "score": 15.2
+    },
+    "women_champ": {
+     "name": "Moana Jones Wong",
+     "country": "HAW",
+     "score": 17.83
+    },
+    "women_runner": {
+     "name": "Aelan Vaast",
+     "country": "TAH",
+     "score": 14.76
+    }
+   },
+   "checked": "2026-12-08T05:12:25Z"
+  },
+  "lt-517": {
+   "wsl_id": "517",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "Coastal Edge Steel Pier Classic",
+   "location": "Virginia Beach, Virginia, United States",
+   "start": "2026-05-23",
+   "end": "2026-05-25",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/517/coastal-edge-steel-pier-classic",
+   "results": {
+    "men_champ": {
+     "name": "Tony Silvagni",
+     "country": "USA",
+     "score": 12.17
+    },
+    "men_runner": {
+     "name": "Cole Robbins",
+     "country": "USA",
+     "score": 11.5
+    },
+    "women_champ": {
+     "name": "Malia Ilagan",
+     "country": "USA",
+     "score": 15.34
+    },
+    "women_runner": {
+     "name": "Cash Hoover",
+     "country": "USA",
+     "score": 9.63
+    }
+   },
+   "checked": "2026-12-08T05:12:30Z"
+  },
+  "lt-516": {
+   "wsl_id": "516",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "TOA Pro Papara Longboard",
+   "location": "Paparā, Tahiti, French Polynesia",
+   "start": "2026-05-25",
+   "end": "2026-05-30",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/516/toa-pro-papara-longboard",
+   "results": {
+    "men_champ": {
+     "name": "Moana Domenech",
+     "country": "TAH",
+     "score": 16.0
+    },
+    "men_runner": {
+     "name": "Zachary Newton",
+     "country": "HAW",
+     "score": 15.34
+    },
+    "women_champ": {
+     "name": "Sive Jarrard",
+     "country": "ASA",
+     "score": 14.47
+    },
+    "women_runner": {
+     "name": "Sophia Culhane",
+     "country": "HAW",
+     "score": 12.07
+    }
+   },
+   "checked": "2026-12-08T05:12:36Z"
+  },
+  "qs-495": {
+   "wsl_id": "495",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "TOA Pro Papara",
+   "location": "Paparā, Tahiti, French Polynesia",
+   "start": "2026-05-25",
+   "end": "2026-05-30",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/495/toa-pro-papara",
+   "results": {
+    "men_champ": {
+     "name": "Jackson Bunch",
+     "country": "HAW",
+     "score": 14.93
+    },
+    "men_runner": {
+     "name": "Oliver Zietz",
+     "country": "NED",
+     "score": 11.7
+    },
+    "women_champ": {
+     "name": "Vaihitimahana Inso",
+     "country": "HAW",
+     "score": 14.0
+    },
+    "women_runner": {
+     "name": "Kiara Goold",
+     "country": "TAH",
+     "score": 13.66
+    }
+   },
+   "checked": "2026-12-08T05:12:42Z"
+  },
+  "lt-522": {
+   "wsl_id": "522",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "Egmont Honey Pro LQS",
+   "location": "Taranaki, North Island, New Zealand",
+   "start": "2026-05-30",
+   "end": "2026-06-01",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/522/egmont-honey-pro-lqs",
+   "results": {
+    "men_champ": {
+     "name": "Jack Tyro",
+     "country": "NZL",
+     "score": 14.44
+    },
+    "men_runner": {
+     "name": "Nicholas Brewer",
+     "country": "AUS",
+     "score": 11.8
+    },
+    "women_champ": {
+     "name": "Beatrice Conroy",
+     "country": "AUS",
+     "score": 12.86
+    },
+    "women_runner": {
+     "name": "Te Waiotu Fairlie",
+     "country": "NZL",
+     "score": 8.86
+    }
+   },
+   "checked": "2026-12-08T05:12:48Z"
+  },
+  "lt-519": {
+   "wsl_id": "519",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "Local Motion Surf Into Summer Longboard",
+   "location": "Ala Moana Bowls, Oahu, Hawaii",
+   "start": "2026-06-01",
+   "end": "2026-06-02",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/519/local-motion-surf-into-summer-longboard",
+   "results": {
+    "men_champ": {
+     "name": "Kaniela Stewart",
+     "country": "HAW",
+     "score": 16.5
+    },
+    "men_runner": {
+     "name": "Nelson III Ahina",
+     "country": "HAW",
+     "score": 16.44
+    },
+    "women_champ": {
+     "name": "Sophia Culhane",
+     "country": "HAW",
+     "score": 16.07
+    },
+    "women_runner": {
+     "name": "Kelis Kaleopaa",
+     "country": "HAW",
+     "score": 15.4
+    }
+   },
+   "checked": "2026-12-08T05:12:54Z"
+  },
+  "ct-439": {
+   "wsl_id": "439",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 05",
+   "name": "Surf City El Salvador Pro",
+   "location": "Punta Roca, La Libertad, El Salvador",
+   "start": "2026-06-05",
+   "end": "2026-06-15",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/439/surf-city-el-salvador-pro",
+   "results": {
+    "men_champ": {
+     "name": "Leonardo Fioravanti",
+     "country": "ITA",
+     "score": 15.33
+    },
+    "men_runner": {
+     "name": "Italo Ferreira",
+     "country": "BRA",
+     "score": 10.9
+    },
+    "women_champ": {
+     "name": "Carissa Moore",
+     "country": "HAW",
+     "score": 15.1
+    },
+    "women_runner": {
+     "name": "Tyler Wright",
+     "country": "AUS",
+     "score": 13.84
+    }
+   },
+   "checked": "2026-12-08T05:13:00Z"
+  },
+  "qs-518": {
+   "wsl_id": "518",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Local Motion Surf Into Summer",
+   "location": "Ala Moana Bowls, Oahu, Hawaii",
+   "start": "2026-06-13",
+   "end": "2026-06-16",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/518/local-motion-surf-into-summer",
+   "results": {
+    "men_champ": {
+     "name": "Jackson Bunch",
+     "country": "HAW",
+     "score": 19.5
+    },
+    "men_runner": {
+     "name": "Finn McGill",
+     "country": "HAW",
+     "score": 15.65
+    },
+    "women_champ": {
+     "name": "Vaihitimahana Inso",
+     "country": "HAW",
+     "score": 17.45
+    },
+    "women_runner": {
+     "name": "Moana Jones Wong",
+     "country": "HAW",
+     "score": 14.8
+    }
+   },
+   "checked": "2026-12-08T05:13:08Z"
+  },
+  "ct-440": {
+   "wsl_id": "440",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 06",
+   "name": "VIVO Rio Pro",
+   "location": "Saquarema, Rio de Janeiro, Brazil",
+   "start": "2026-06-19",
+   "end": "2026-06-27",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/440/vivo-rio-pro",
+   "results": {
+    "men_champ": {
+     "name": "Yago Dora",
+     "country": "BRA",
+     "score": 15.0
+    },
+    "men_runner": {
+     "name": "Leonardo Fioravanti",
+     "country": "ITA",
+     "score": 13.17
+    },
+    "women_champ": {
+     "name": "Sawyer Lindblad",
+     "country": "USA",
+     "score": 7.67
+    },
+    "women_runner": {
+     "name": "Tya Zebrowski",
+     "country": "FRA",
+     "score": 6.1
+    }
+   },
+   "checked": "2026-12-08T05:13:15Z"
+  },
+  "jun-531": {
+   "wsl_id": "531",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Rip Curl Vic Bay Surf Pro Junior",
+   "location": "Victoria Bay, Western Cape, South Africa",
+   "start": "2026-06-19",
+   "end": "2026-06-21",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/531/rip-curl-vic-bay-surf-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Simon Winter",
+     "country": "RSA",
+     "score": 13.5
+    },
+    "men_runner": {
+     "name": "Levi Epenetos",
+     "country": "RSA",
+     "score": 11.53
+    },
+    "women_champ": {
+     "name": "Anastasia Venter",
+     "country": "RSA",
+     "score": 10.67
+    },
+    "women_runner": {
+     "name": "Louise Lepront",
+     "country": "RSA",
+     "score": 9.44
+    }
+   },
+   "checked": "2026-12-08T05:13:22Z"
+  },
+  "qs-492": {
+   "wsl_id": "492",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Rip Curl Vic Bay Surf Pro",
+   "location": "Victoria Bay, Western Cape, South Africa",
+   "start": "2026-06-19",
+   "end": "2026-06-21",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/492/rip-curl-vic-bay-surf-pro",
+   "results": {
+    "men_champ": {
+     "name": "Adin Masencamp",
+     "country": "RSA",
+     "score": 14.5
+    },
+    "men_runner": {
+     "name": "Brad Scott",
+     "country": "RSA",
+     "score": 9.5
+    },
+    "women_champ": {
+     "name": "Sarah Baum",
+     "country": "RSA",
+     "score": 12.83
+    },
+    "women_runner": {
+     "name": "Sarah Leiceaga",
+     "country": "FRA",
+     "score": 11.84
+    }
+   },
+   "checked": "2026-12-08T05:13:27Z"
+  },
+  "lt-530": {
+   "wsl_id": "530",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "GADIS Longboard Pro Ferrol",
+   "location": "Praia da Fragata, Ferrol, Galicia, Spain",
+   "start": "2026-06-24",
+   "end": "2026-06-28",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/530/gadis-longboard-pro-ferrol",
+   "results": {
+    "men_champ": {
+     "name": "Edouard Delpero",
+     "country": "FRA",
+     "score": 14.67
+    },
+    "men_runner": {
+     "name": "Ben Skinner",
+     "country": "GBR",
+     "score": 13.27
+    },
+    "women_champ": {
+     "name": "Ginger Caimi",
+     "country": "ITA",
+     "score": 16.44
+    },
+    "women_runner": {
+     "name": "Emily Currie",
+     "country": "GBR",
+     "score": 13.36
+    }
+   },
+   "checked": "2026-12-08T05:13:33Z"
+  },
+  "jun-529": {
+   "wsl_id": "529",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "GADIS Junior Pro Ferrol",
+   "location": "Praia da Fragata, Ferrol, Galicia, Spain",
+   "start": "2026-06-24",
+   "end": "2026-06-28",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/529/gadis-junior-pro-ferrol",
+   "results": {
+    "men_champ": {
+     "name": "John John Rabinovitch",
+     "country": "",
+     "score": 12.77
+    },
+    "men_runner": {
+     "name": "Hans Odriozola",
+     "country": "GER",
+     "score": 12.6
+    },
+    "women_champ": {
+     "name": "Tiara Van Der Huls",
+     "country": "NED",
+     "score": 11.5
+    },
+    "women_runner": {
+     "name": "Naïa Monte",
+     "country": "FRA",
+     "score": 9.9
+    }
+   },
+   "checked": "2026-12-08T05:13:40Z"
+  },
+  "qs-527": {
+   "wsl_id": "527",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 6,000 WQS 6,000 MLT 1,000 WLT 1,000",
+   "name": "Siheung Korea Open QS 6,000 & LQS",
+   "location": "Siheung, Gyeonggi-Do, Korea, Republic of",
+   "start": "2026-07-03",
+   "end": "2026-07-05",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/527/siheung-korea-open-qs-6000-lqs",
+   "results": {
+    "men_champ": {
+     "name": "Kobi Clements",
+     "country": "AUS",
+     "score": 16.13
+    },
+    "men_runner": {
+     "name": "Kei Kobayashi",
+     "country": "JPN",
+     "score": 14.93
+    },
+    "women_champ": {
+     "name": "Kana Nakashio",
+     "country": "JPN",
+     "score": 16.16
+    },
+    "women_runner": {
+     "name": "Kokoro Baba",
+     "country": "JPN",
+     "score": 15.63
+    }
+   },
+   "checked": "2026-12-08T05:13:47Z"
+  },
+  "jun-538": {
+   "wsl_id": "538",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Quiksilver ROXY Junior Pro Capbreton",
+   "location": "Capbreton, Nouvelle-Aquitaine, France",
+   "start": "2026-07-03",
+   "end": "2026-07-05",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/538/quiksilver-roxy-junior-pro-capbreton",
+   "results": {
+    "men_champ": {
+     "name": "Axel Dominguez",
+     "country": "FRA",
+     "score": 14.27
+    },
+    "men_runner": {
+     "name": "Leonardo Apreda",
+     "country": "ITA",
+     "score": 11.63
+    },
+    "women_champ": {
+     "name": "Lua Escudeiro",
+     "country": "POR",
+     "score": 11.0
+    },
+    "women_runner": {
+     "name": "Tiara Van Der Huls",
+     "country": "NED",
+     "score": 10.9
+    }
+   },
+   "checked": "2026-12-08T05:13:54Z"
+  },
+  "jun-537": {
+   "wsl_id": "537",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "O'Neill SMTH Shapes Ballito Pro Junior",
+   "location": "Ballito, KwaZulu-Natal, South Africa",
+   "start": "2026-07-07",
+   "end": "2026-07-08",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/537/oneill-smth-shapes-ballito-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Ryan Kainalo",
+     "country": "BRA",
+     "score": 14.87
+    },
+    "men_runner": {
+     "name": "Dane Henry",
+     "country": "AUS",
+     "score": 13.54
+    },
+    "women_champ": {
+     "name": "Charli Hately",
+     "country": "AUS",
+     "score": 10.9
+    },
+    "women_runner": {
+     "name": "Louise Lepront",
+     "country": "RSA",
+     "score": 9.83
+    }
+   },
+   "checked": "2026-12-08T05:14:00Z"
+  },
+  "jun-525": {
+   "wsl_id": "525",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Traeger Grills Pro Junior",
+   "location": "Lennox Head, NSW, Australia",
+   "start": "2026-07-07",
+   "end": "2026-07-12",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/525/traeger-grills-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Lachlan Arghyros",
+     "country": "AUS",
+     "score": 10.27
+    },
+    "men_runner": {
+     "name": "Rico Haybittle",
+     "country": "NZL",
+     "score": 9.93
+    },
+    "women_champ": {
+     "name": "Talia Tebb",
+     "country": "AUS",
+     "score": 12.67
+    },
+    "women_runner": {
+     "name": "Willow Hardy",
+     "country": "AUS",
+     "score": 8.67
+    }
+   },
+   "checked": "2026-12-08T05:14:07Z"
+  },
+  "qs-533": {
+   "wsl_id": "533",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Caraïbos Lacanau Pro",
+   "location": "Gironde, Gironde, France",
+   "start": "2026-07-08",
+   "end": "2026-07-13",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/533/carabos-lacanau-pro",
+   "results": {
+    "men_champ": {
+     "name": "Hans Odriozola",
+     "country": "GER",
+     "score": 13.83
+    },
+    "men_runner": {
+     "name": "Noe Ledee",
+     "country": "FRA",
+     "score": 11.7
+    },
+    "women_champ": {
+     "name": "Victoria Duprat",
+     "country": "USA",
+     "score": 13.6
+    },
+    "women_runner": {
+     "name": "Erica Maximo",
+     "country": "POR",
+     "score": 8.6
+    }
+   },
+   "checked": "2026-12-08T05:14:15Z"
+  },
+  "qs-536": {
+   "wsl_id": "536",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Ballito Open",
+   "location": "Ballito, KwaZulu-Natal, South Africa",
+   "start": "2026-07-09",
+   "end": "2026-07-11",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/536/ballito-open",
+   "results": {
+    "men_champ": {
+     "name": "Winter Vincent",
+     "country": "AUS",
+     "score": 14.33
+    },
+    "men_runner": {
+     "name": "Adin Masencamp",
+     "country": "RSA",
+     "score": 14.0
+    },
+    "women_champ": {
+     "name": "Kirra Pinkerton",
+     "country": "USA",
+     "score": 13.17
+    },
+    "women_runner": {
+     "name": "Bella Kenworthy",
+     "country": "USA",
+     "score": 7.2
+    }
+   },
+   "checked": "2026-12-08T05:14:22Z"
+  },
+  "cs-473": {
+   "wsl_id": "473",
+   "tour": "cs",
+   "tour_name": "Challenger Series",
+   "tier": "Event 01",
+   "name": "Ballito Pro",
+   "location": "Ballito, KwaZulu-Natal, South Africa",
+   "start": "2026-07-12",
+   "end": "2026-07-18",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/cs/473/ballito-pro",
+   "results": {
+    "men_champ": {
+     "name": "Cole Houshmand",
+     "country": "USA",
+     "score": 13.23
+    },
+    "men_runner": {
+     "name": "Weslley Dantas",
+     "country": "BRA",
+     "score": 12.53
+    },
+    "women_champ": {
+     "name": "Teresa Bonvalot",
+     "country": "POR",
+     "score": 10.33
+    },
+    "women_runner": {
+     "name": "Francisca Veselko",
+     "country": "POR",
+     "score": 9.1
+    }
+   },
+   "checked": "2026-12-08T05:14:29Z"
+  },
+  "lt-507": {
+   "wsl_id": "507",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "Event 01",
+   "name": "Lexus US Open of Surfing",
+   "location": "Huntington Beach, California, United States",
+   "start": "2026-07-25",
+   "end": "2026-07-28",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/507/lexus-us-open-of-surfing",
+   "results": {
+    "men_champ": {
+     "name": "Tommy Coleman",
+     "country": "USA",
+     "score": 14.0
+    },
+    "men_runner": {
+     "name": "Declan Wyton",
+     "country": "AUS",
+     "score": 11.33
+    },
+    "women_champ": {
+     "name": "Avalon Gall",
+     "country": "USA",
+     "score": 13.83
+    },
+    "women_runner": {
+     "name": "Hiroka Yoshikawa",
+     "country": "JPN",
+     "score": 11.5
+    }
+   },
+   "checked": "2026-12-08T05:14:36Z"
+  },
+  "cs-503": {
+   "wsl_id": "503",
+   "tour": "cs",
+   "tour_name": "Challenger Series",
+   "tier": "Event 02",
+   "name": "Lexus US Open of Surfing",
+   "location": "Huntington Beach, California, United States",
+   "start": "2026-07-25",
+   "end": "2026-08-02",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/cs/503/lexus-us-open-of-surfing",
+   "results": {
+    "men_champ": {
+     "name": "Jake Marshall",
+     "country": "USA",
+     "score": 14.77
+    },
+    "men_runner": {
+     "name": "Kanoa Igarashi",
+     "country": "JPN",
+     "score": 14.07
+    },
+    "women_champ": {
+     "name": "Sierra Kerr",
+     "country": "AUS",
+     "score": 12.5
+    },
+    "women_runner": {
+     "name": "Isla Huppatz",
+     "country": "AUS",
+     "score": 11.9
+    }
+   },
+   "checked": "2026-12-08T05:14:43Z"
+  },
+  "lt-535": {
+   "wsl_id": "535",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "Boardmasters Longboard Pro",
+   "location": "Fistral Beach, Cornwall, England",
+   "start": "2026-08-05",
+   "end": "2026-08-09",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/535/boardmasters-longboard-pro",
+   "results": {
+    "men_champ": {
+     "name": "Louis Marchiset",
+     "country": "FRA",
+     "score": 14.84
+    },
+    "men_runner": {
+     "name": "António Dantas",
+     "country": "POR",
+     "score": 14.16
+    },
+    "women_champ": {
+     "name": "Alice Lemoigne",
+     "country": "FRA",
+     "score": 14.5
+    },
+    "women_runner": {
+     "name": "Canelle Lebreton",
+     "country": "FRA",
+     "score": 13.04
+    }
+   },
+   "checked": "2026-12-08T05:14:49Z"
+  },
+  "qs-534": {
+   "wsl_id": "534",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "YETI Pro",
+   "location": "Fistral Beach, Cornwall, England",
+   "start": "2026-08-05",
+   "end": "2026-08-09",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/534/yeti-pro",
+   "results": {
+    "men_champ": {
+     "name": "Sam Piter",
+     "country": "FRA",
+     "score": 13.17
+    },
+    "men_runner": {
+     "name": "Lukas Skinner",
+     "country": "GBR",
+     "score": 12.83
+    },
+    "women_champ": {
+     "name": "Janire Gonzalez Etxabarri",
+     "country": "ESP",
+     "score": 12.1
+    },
+    "women_runner": {
+     "name": "Nahia Milhau",
+     "country": "FRA",
+     "score": 10.2
+    }
+   },
+   "checked": "2026-12-08T05:14:57Z"
+  },
+  "qs-550": {
+   "wsl_id": "550",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "Circuito Banco do Brasil de Surfe - Natal",
+   "location": "Natal, Rio Grande do Norte, Brazil",
+   "start": "2026-08-07",
+   "end": "2026-08-09",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/550/circuito-banco-do-brasil-de-surfe-natal",
+   "results": {
+    "men_champ": {
+     "name": "Douglas Silva",
+     "country": "BRA",
+     "score": 15.2
+    },
+    "men_runner": {
+     "name": "Luan Wood",
+     "country": "BRA",
+     "score": 14.57
+    },
+    "women_champ": {
+     "name": "Daniella Rosas",
+     "country": "PER",
+     "score": 12.5
+    },
+    "women_runner": {
+     "name": "Maria Eduarda Cesar",
+     "country": "BRA",
+     "score": 10.67
+    }
+   },
+   "checked": "2026-12-08T05:15:04Z"
+  },
+  "ct-441": {
+   "wsl_id": "441",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 07",
+   "name": "Outerknown Tahiti Pro",
+   "location": "Teahupoʻo, Tahiti, French Polynesia",
+   "start": "2026-08-08",
+   "end": "2026-08-18",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/441/outerknown-tahiti-pro",
+   "results": {
+    "men_champ": {
+     "name": "Seth Moniz",
+     "country": "HAW",
+     "score": 18.17
+    },
+    "men_runner": {
+     "name": "Griffin Colapinto",
+     "country": "USA",
+     "score": 14.67
+    },
+    "women_champ": {
+     "name": "Erin Brooks",
+     "country": "CAN",
+     "score": 17.2
+    },
+    "women_runner": {
+     "name": "Anat Lelior",
+     "country": "ISR",
+     "score": 16.33
+    }
+   },
+   "checked": "2026-12-08T05:15:11Z"
+  },
+  "qs-547": {
+   "wsl_id": "547",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 2,000 WQS 2,000 MJR 1,000 WJR 1,000",
+   "name": "Shore Temple Classic QS 2,000 & Pro Junior",
+   "location": "Mahabalipuram, Tamil Nadu, India",
+   "start": "2026-08-12",
+   "end": "2026-08-16",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/547/shore-temple-classic-qs-2000-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Ikko Watanabe",
+     "country": "JPN",
+     "score": 17.1
+    },
+    "men_runner": {
+     "name": "Tenshi Iwami",
+     "country": "JPN",
+     "score": 16.77
+    },
+    "women_champ": {
+     "name": "Mirai Ikeda",
+     "country": "JPN",
+     "score": 14.0
+    },
+    "women_runner": {
+     "name": "Isabel Higgs",
+     "country": "THA",
+     "score": 12.4
+    }
+   },
+   "checked": "2026-12-08T05:15:17Z"
+  },
+  "qs-541": {
+   "wsl_id": "541",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Garabito Surf City Pro",
+   "location": "Playa Hermosa, Garabito, Costa Rica",
+   "start": "2026-08-13",
+   "end": "2026-08-15",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/541/garabito-surf-city-pro",
+   "results": {
+    "men_champ": {
+     "name": "Hayden Rodgers",
+     "country": "USA",
+     "score": 18.6
+    },
+    "men_runner": {
+     "name": "Lucas Cassity",
+     "country": "MEX",
+     "score": 14.67
+    },
+    "women_champ": {
+     "name": "Alana Lopez",
+     "country": "USA",
+     "score": 15.17
+    },
+    "women_runner": {
+     "name": "Ella McCaffray",
+     "country": "USA",
+     "score": 14.03
+    }
+   },
+   "checked": "2026-12-08T05:15:24Z"
+  },
+  "jun-532": {
+   "wsl_id": "532",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "MURF Electric Bikes Tweed Coast Pro Junior",
+   "location": "New South Wales, New South Wales, Australia",
+   "start": "2026-08-22",
+   "end": "2026-08-23",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/532/murf-electric-bikes-tweed-coast-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Ocean Lancaster",
+     "country": "AUS",
+     "score": 13.93
+    },
+    "men_runner": {
+     "name": "Jesse Fergusson",
+     "country": "AUS",
+     "score": 12.87
+    },
+    "women_champ": {
+     "name": "Siqi Yang",
+     "country": "CHN",
+     "score": 13.16
+    },
+    "women_runner": {
+     "name": "Willow Hardy",
+     "country": "AUS",
+     "score": 10.44
+    }
+   },
+   "checked": "2026-12-08T05:15:29Z"
+  },
+  "ct-442": {
+   "wsl_id": "442",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 08",
+   "name": "Fiji Pro",
+   "location": "Cloudbreak, Fiji",
+   "start": "2026-08-25",
+   "end": "2026-09-04",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/442/fiji-pro",
+   "results": {
+    "men_champ": {
+     "name": "Cole Houshmand",
+     "country": "USA",
+     "score": 16.87
+    },
+    "men_runner": {
+     "name": "Gabriel Medina",
+     "country": "BRA",
+     "score": 15.17
+    },
+    "women_champ": {
+     "name": "Erin Brooks",
+     "country": "CAN",
+     "score": null
+    },
+    "women_runner": {
+     "name": "Isabella Nichols",
+     "country": "AUS",
+     "score": null
+    }
+   },
+   "checked": "2026-12-08T05:15:36Z"
+  },
+  "jun-546": {
+   "wsl_id": "546",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "MURF Electric Bikes Noosa Pro Junior",
+   "location": "Noosa, Queensland, Australia",
+   "start": "2026-08-25",
+   "end": "2026-08-26",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/546/murf-electric-bikes-noosa-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Willem Watson",
+     "country": "AUS",
+     "score": 13.27
+    },
+    "men_runner": {
+     "name": "Max McGillivray",
+     "country": "AUS",
+     "score": 10.76
+    },
+    "women_champ": {
+     "name": "Milla Coco Brown",
+     "country": "AUS",
+     "score": 13.83
+    },
+    "women_runner": {
+     "name": "Siqi Yang",
+     "country": "CHN",
+     "score": 12.4
+    }
+   },
+   "checked": "2026-12-08T05:15:43Z"
+  },
+  "qs-521": {
+   "wsl_id": "521",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "Virginia Beach Pro",
+   "location": "Virginia Beach, Virginia, United States",
+   "start": "2026-08-25",
+   "end": "2026-08-30",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/521/virginia-beach-pro",
+   "results": {
+    "men_champ": {
+     "name": "Kyan Yang",
+     "country": "USA",
+     "score": 11.34
+    },
+    "men_runner": {
+     "name": "Cannon Carr",
+     "country": "USA",
+     "score": 10.9
+    },
+    "women_champ": {
+     "name": "Talia Swindal",
+     "country": "USA",
+     "score": 14.0
+    },
+    "women_runner": {
+     "name": "Chelsea Tuach",
+     "country": "BAR",
+     "score": 10.9
+    }
+   },
+   "checked": "2026-12-08T05:15:50Z"
+  },
+  "qs-539": {
+   "wsl_id": "539",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "International QS 6,000",
+   "name": "ABANCA Pantin Classic Galicia Pro",
+   "location": "Playa Pantin, Valdoviño, Galicia, Spain",
+   "start": "2026-08-25",
+   "end": "2026-08-30",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/539/abanca-pantin-classic-galicia-pro",
+   "results": {
+    "men_champ": {
+     "name": "Ryan Kainalo",
+     "country": "BRA",
+     "score": 13.94
+    },
+    "men_runner": {
+     "name": "Kobi Clements",
+     "country": "AUS",
+     "score": 13.84
+    },
+    "women_champ": {
+     "name": "Sierra Kerr",
+     "country": "AUS",
+     "score": 13.1
+    },
+    "women_runner": {
+     "name": "Maria Salgado",
+     "country": "POR",
+     "score": 5.17
+    }
+   },
+   "checked": "2026-12-08T05:15:57Z"
+  },
+  "jun-554": {
+   "wsl_id": "554",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Atlantic Park Surf Pro Junior",
+   "location": "Atlantic Park Surf, Virginia Beach, VA",
+   "start": "2026-08-31",
+   "end": "2026-08-31",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/554/atlantic-park-surf-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Teo Gale Grani",
+     "country": "PAN",
+     "score": 18.03
+    },
+    "men_runner": {
+     "name": "Cose Stoyanoff",
+     "country": "USA",
+     "score": 17.63
+    },
+    "women_champ": {
+     "name": "Lanea Mons",
+     "country": "USA",
+     "score": 18.1
+    },
+    "women_runner": {
+     "name": "Reid Van Wagoner",
+     "country": "USA",
+     "score": 16.86
+    }
+   },
+   "checked": "2026-12-08T05:16:03Z"
+  },
+  "qs-540": {
+   "wsl_id": "540",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "International QS 6,000",
+   "name": "Xacobeo Norte Surf Fest",
+   "location": "Matosinhos, Leça da Palmeira, Portugal",
+   "start": "2026-09-01",
+   "end": "2026-09-06",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/540/xacobeo-norte-surf-fest",
+   "results": {
+    "men_champ": {
+     "name": "Weslley Dantas",
+     "country": "BRA",
+     "score": 19.23
+    },
+    "men_runner": {
+     "name": "Justin Becret",
+     "country": "FRA",
+     "score": 12.6
+    },
+    "women_champ": {
+     "name": "Ellie Harrison",
+     "country": "AUS",
+     "score": 14.07
+    },
+    "women_runner": {
+     "name": "Maria Salgado",
+     "country": "POR",
+     "score": 13.17
+    }
+   },
+   "checked": "2026-12-08T05:16:12Z"
+  },
+  "qs-555": {
+   "wsl_id": "555",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "Circuito Banco do Brasil de Surfe - Guarapari",
+   "location": "Praia D'Ulé, Espírito Santo, Brazil",
+   "start": "2026-09-04",
+   "end": "2026-09-06",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/555/circuito-banco-do-brasil-de-surfe-guarapari",
+   "results": {
+    "men_champ": {
+     "name": "Jadson Andre",
+     "country": "BRA",
+     "score": 13.33
+    },
+    "men_runner": {
+     "name": "Luan Wood",
+     "country": "BRA",
+     "score": 12.6
+    },
+    "women_champ": {
+     "name": "Taina Hinckel",
+     "country": "BRA",
+     "score": 15.5
+    },
+    "women_runner": {
+     "name": "Daniella Rosas",
+     "country": "PER",
+     "score": 11.0
+    }
+   },
+   "checked": "2026-12-08T05:16:18Z"
+  },
+  "ct-443": {
+   "wsl_id": "443",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 09",
+   "name": "Lexus Trestles Pro",
+   "location": "Lower Trestles, San Clemente, California, United States",
+   "start": "2026-09-11",
+   "end": "2026-09-20",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/443/lexus-trestles-pro",
+   "results": {
+    "men_champ": {
+     "name": "Miguel Pupo",
+     "country": "BRA",
+     "score": 14.77
+    },
+    "men_runner": {
+     "name": "Kanoa Igarashi",
+     "country": "JPN",
+     "score": 14.4
+    },
+    "women_champ": {
+     "name": "Erin Brooks",
+     "country": "CAN",
+     "score": 13.0
+    },
+    "women_runner": {
+     "name": "Gabriela Bryan",
+     "country": "HAW",
+     "score": 11.9
+    }
+   },
+   "checked": "2026-12-08T05:16:26Z"
+  },
+  "qs-504": {
+   "wsl_id": "504",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "International QS 6,000",
+   "name": "REMA Saquarema Surf Festival",
+   "location": "Saquarema, Rio de Janeiro, Brazil",
+   "start": "2026-09-14",
+   "end": "2026-09-20",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/504/rema-saquarema-surf-festival",
+   "results": {
+    "men_champ": {
+     "name": "Jackson Bunch",
+     "country": "HAW",
+     "score": 15.74
+    },
+    "men_runner": {
+     "name": "Luke Tema",
+     "country": "HAW",
+     "score": 11.34
+    },
+    "women_champ": {
+     "name": "Alyssa Spencer",
+     "country": "USA",
+     "score": 14.13
+    },
+    "women_runner": {
+     "name": "Ariane Ochoa",
+     "country": "ESP",
+     "score": 10.06
+    }
+   },
+   "checked": "2026-12-08T05:16:34Z"
+  },
+  "cs-502": {
+   "wsl_id": "502",
+   "tour": "cs",
+   "tour_name": "Challenger Series",
+   "tier": "Event 03",
+   "name": "Banco do Brasil São Sebastião Pro",
+   "location": "São Sebastião, São Paulo, Brazil",
+   "start": "2026-09-26",
+   "end": "2026-10-03",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/cs/502/banco-do-brasil-so-sebastio-pro",
+   "results": {
+    "men_champ": {
+     "name": "Ryan Kainalo",
+     "country": "BRA",
+     "score": 14.5
+    },
+    "men_runner": {
+     "name": "Alister Reginato",
+     "country": "AUS",
+     "score": 5.83
+    },
+    "women_champ": {
+     "name": "Charli Hately",
+     "country": "AUS",
+     "score": 14.33
+    },
+    "women_runner": {
+     "name": "Francisca Veselko",
+     "country": "POR",
+     "score": 10.67
+    }
+   },
+   "checked": "2026-12-08T05:16:42Z"
+  },
+  "cs-500": {
+   "wsl_id": "500",
+   "tour": "cs",
+   "tour_name": "Challenger Series",
+   "tier": "Event 04",
+   "name": "EDP Ericeira Pro",
+   "location": "Ribeira D'Ilhas, Ericeira, Portugal",
+   "start": "2026-10-06",
+   "end": "2026-10-12",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/cs/500/edp-ericeira-pro",
+   "results": {
+    "men_champ": {
+     "name": "Crosby Colapinto",
+     "country": "USA",
+     "score": 14.1
+    },
+    "men_runner": {
+     "name": "Joel Vaughan",
+     "country": "AUS",
+     "score": 12.17
+    },
+    "women_champ": {
+     "name": "Brisa Hennessy",
+     "country": "CRC",
+     "score": 13.17
+    },
+    "women_runner": {
+     "name": "Lucy Darragh",
+     "country": "AUS",
+     "score": 10.3
+    }
+   },
+   "checked": "2026-12-08T05:16:48Z"
+  },
+  "qs-551": {
+   "wsl_id": "551",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Tokunoshima Town Pro QS 2,000",
+   "location": "Kedokubama Beach, Tokunoshima, Japan",
+   "start": "2026-10-08",
+   "end": "2026-10-10",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/551/tokunoshima-town-pro-qs-2000",
+   "results": {
+    "men_champ": {
+     "name": "Joh Azuchi",
+     "country": "JPN",
+     "score": 10.83
+    },
+    "men_runner": {
+     "name": "Yuji Nishi",
+     "country": "JPN",
+     "score": 10.5
+    },
+    "women_champ": {
+     "name": "Sumomo Sato",
+     "country": "JPN",
+     "score": 9.53
+    },
+    "women_runner": {
+     "name": "Hana Bakker",
+     "country": "JPN",
+     "score": 7.77
+    }
+   },
+   "checked": "2026-12-08T05:16:53Z"
+  },
+  "lt-558": {
+   "wsl_id": "558",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "Surfing For Hope Longboard Classic",
+   "location": "Pismo Beach,California, United States",
+   "start": "2026-10-09",
+   "end": "2026-10-11",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/558/surfing-for-hope-longboard-classic",
+   "results": {
+    "men_champ": {
+     "name": "Cole Robbins",
+     "country": "USA",
+     "score": 13.84
+    },
+    "men_runner": {
+     "name": "Jonathan Melendres",
+     "country": "MEX",
+     "score": 12.57
+    },
+    "women_champ": {
+     "name": "Chloe Coleman",
+     "country": "USA",
+     "score": 14.17
+    },
+    "women_runner": {
+     "name": "Malia Ilagan",
+     "country": "USA",
+     "score": 11.37
+    }
+   },
+   "checked": "2026-12-08T05:16:59Z"
+  },
+  "qs-553": {
+   "wsl_id": "553",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 4,000",
+   "name": "La Marginal Surfing Pro",
+   "location": "La Marginal, Arecibo, Puerto Rico",
+   "start": "2026-10-14",
+   "end": "2026-10-18",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/553/la-marginal-surfing-pro",
+   "results": {
+    "men_champ": {
+     "name": "Blayr Barton",
+     "country": "USA",
+     "score": 13.0
+    },
+    "men_runner": {
+     "name": "Jett Schilling",
+     "country": "USA",
+     "score": 11.83
+    },
+    "women_champ": {
+     "name": "Reid Van Wagoner",
+     "country": "USA",
+     "score": 9.0
+    },
+    "women_runner": {
+     "name": "Lanea Mons",
+     "country": "USA",
+     "score": 8.5
+    }
+   },
+   "checked": "2026-12-08T05:17:06Z"
+  },
+  "qs-542": {
+   "wsl_id": "542",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Edommo Surf Pro Razo",
+   "location": "Coruña, Galicia, Spain",
+   "start": "2026-10-15",
+   "end": "2026-10-18",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/542/edommo-surf-pro-razo",
+   "results": {
+    "men_champ": {
+     "name": "Yago Dominguez",
+     "country": "ESP",
+     "score": 14.17
+    },
+    "men_runner": {
+     "name": "Thomas Debierre",
+     "country": "FRA",
+     "score": 12.17
+    },
+    "women_champ": {
+     "name": "Ariane Ochoa",
+     "country": "ESP",
+     "score": 11.83
+    },
+    "women_runner": {
+     "name": "Janire Gonzalez Etxabarri",
+     "country": "ESP",
+     "score": 11.44
+    }
+   },
+   "checked": "2026-12-08T05:17:13Z"
+  },
+  "ct-445": {
+   "wsl_id": "445",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 10",
+   "name": "MEO Rip Curl Pro Portugal",
+   "location": "Supertubos, Peniche, Portugal",
+   "start": "2026-10-16",
+   "end": "2026-10-25",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/445/meo-rip-curl-pro-portugal",
+   "results": {
+    "men_champ": {
+     "name": "Griffin Colapinto",
+     "country": "USA",
+     "score": 17.6
+    },
+    "men_runner": {
+     "name": "Gabriel Medina",
+     "country": "BRA",
+     "score": 16.77
+    },
+    "women_champ": {
+     "name": "Molly Picklum",
+     "country": "AUS",
+     "score": 13.33
+    },
+    "women_runner": {
+     "name": "Caitlin Simmers",
+     "country": "USA",
+     "score": 12.84
+    }
+   },
+   "checked": "2026-12-08T05:17:20Z"
+  },
+  "qs-560": {
+   "wsl_id": "560",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "HTA Sunset Pro",
+   "location": "Sunset Beach, Oahu, Hawaii",
+   "start": "2026-10-26",
+   "end": "2026-11-02",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/560/hta-sunset-pro",
+   "results": {
+    "men_champ": {
+     "name": "Levi Young",
+     "country": "HAW",
+     "score": 16.4
+    },
+    "men_runner": {
+     "name": "Shion Crawford",
+     "country": "HAW",
+     "score": 12.4
+    },
+    "women_champ": {
+     "name": "Zoie Zietz",
+     "country": "NED",
+     "score": 12.5
+    },
+    "women_runner": {
+     "name": "Zoe McDougall",
+     "country": "HAW",
+     "score": 8.1
+    }
+   },
+   "checked": "2026-12-08T05:17:26Z"
+  },
+  "qs-552": {
+   "wsl_id": "552",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 2,000 WQS 2,000 MJR 1,000 WJR 1,000",
+   "name": "whitebuffalo OMAEZAKI PRO",
+   "location": "Omaezaki City, Shizuoka, Japan",
+   "start": "2026-10-28",
+   "end": "2026-11-01",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/552/whitebuffalo-omaezaki-pro",
+   "results": {
+    "men_champ": {
+     "name": "Hiroto Arai",
+     "country": "JPN",
+     "score": 10.84
+    },
+    "men_runner": {
+     "name": "Raimu Yamamoto",
+     "country": "JPN",
+     "score": 4.13
+    },
+    "women_champ": {
+     "name": "Kana Nakashio",
+     "country": "JPN",
+     "score": 12.5
+    },
+    "women_runner": {
+     "name": "Anon Matsuoka",
+     "country": "JPN",
+     "score": 12.17
+    }
+   },
+   "checked": "2026-12-08T05:17:32Z"
+  },
+  "ct-543": {
+   "wsl_id": "543",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 11",
+   "name": "Philippines Pro",
+   "location": "Cloud 9, Siargao Island, Philippines",
+   "start": "2026-10-31",
+   "end": "2026-11-10",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/543/philippines-pro",
+   "results": {
+    "men_champ": {
+     "name": "Gabriel Medina",
+     "country": "BRA",
+     "score": 16.93
+    },
+    "men_runner": {
+     "name": "Jack Robinson",
+     "country": "AUS",
+     "score": 14.5
+    },
+    "women_champ": {
+     "name": "Caitlin Simmers",
+     "country": "USA",
+     "score": 12.0
+    },
+    "women_runner": {
+     "name": "Isabella Nichols",
+     "country": "AUS",
+     "score": 10.77
+    }
+   },
+   "checked": "2026-12-08T05:17:39Z"
+  },
+  "jun-557": {
+   "wsl_id": "557",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Miyazaki series Hyuga Pro Junior",
+   "location": "Okuragahama Beach, Hyuga, Japan",
+   "start": "2026-11-03",
+   "end": "2026-11-04",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/557/miyazaki-series-hyuga-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Taro Takai",
+     "country": "JPN",
+     "score": 16.4
+    },
+    "men_runner": {
+     "name": "Yuma Nagasawa",
+     "country": "JPN",
+     "score": 13.03
+    },
+    "women_champ": {
+     "name": "Arisa Ishii",
+     "country": "JPN",
+     "score": 13.67
+    },
+    "women_runner": {
+     "name": "Rita Suzuki",
+     "country": "JPN",
+     "score": 10.83
+    }
+   },
+   "checked": "2026-12-08T05:17:45Z"
+  },
+  "lt-562": {
+   "wsl_id": "562",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "LQS 1,000",
+   "name": "HTA Haleʻiwa Pro Longboard",
+   "location": "Haleiwa,Oahu, United States",
+   "start": "2026-11-05",
+   "end": "2026-11-14",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/562/hta-haleiwa-pro-longboard",
+   "results": {
+    "men_champ": {
+     "name": "Kai Sallas",
+     "country": "HAW",
+     "score": 14.53
+    },
+    "men_runner": {
+     "name": "Kaniela Stewart",
+     "country": "HAW",
+     "score": 13.67
+    },
+    "women_champ": {
+     "name": "Honolua Blomfield",
+     "country": "HAW",
+     "score": 13.33
+    },
+    "women_runner": {
+     "name": "Sophia Culhane",
+     "country": "HAW",
+     "score": 10.57
+    }
+   },
+   "checked": "2026-12-08T05:17:50Z"
+  },
+  "jun-573": {
+   "wsl_id": "573",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "EDP Junior Pro Gijon",
+   "location": "Gijón, Principality of Asturias , Spain",
+   "start": "2026-11-05",
+   "end": "2026-11-08",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/573/edp-junior-pro-gijon",
+   "results": {
+    "men_champ": {
+     "name": "Joshua Karbus",
+     "country": "IRL",
+     "score": 10.0
+    },
+    "men_runner": {
+     "name": "Fernando Ibarra",
+     "country": "ESP",
+     "score": 9.17
+    },
+    "women_champ": {
+     "name": "Sara Romeo Astiazaran",
+     "country": "EUS",
+     "score": 9.03
+    },
+    "women_runner": {
+     "name": "Tiara Van Der Huls",
+     "country": "NED",
+     "score": 8.77
+    }
+   },
+   "checked": "2026-12-08T05:17:58Z"
+  },
+  "qs-561": {
+   "wsl_id": "561",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "HTA Haleʻiwa Pro",
+   "location": "Haleiwa, Oahu, Hawaii",
+   "start": "2026-11-05",
+   "end": "2026-11-14",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/561/hta-haleiwa-pro",
+   "results": {
+    "men_champ": {
+     "name": "Barron Mamiya",
+     "country": "HAW",
+     "score": 17.25
+    },
+    "men_runner": {
+     "name": "Nalu Deodato",
+     "country": "HAW",
+     "score": 16.9
+    },
+    "women_champ": {
+     "name": "Vaihitimahana Inso",
+     "country": "HAW",
+     "score": 12.5
+    },
+    "women_runner": {
+     "name": "Miliani Simon",
+     "country": "TAH",
+     "score": 12.0
+    }
+   },
+   "checked": "2026-12-08T05:18:06Z"
+  },
+  "qs-556": {
+   "wsl_id": "556",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Miyazaki series Miyazaki Pro QS2000",
+   "location": "Kisakihama Beach, Miyazaki, Japan",
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/556/miyazaki-series-miyazaki-pro-qs2000",
+   "results": {
+    "men_champ": {
+     "name": "Jin Suzuki",
+     "country": "JPN",
+     "score": 9.74
+    },
+    "men_runner": {
+     "name": "Ikko Watanabe",
+     "country": "JPN",
+     "score": 8.13
+    },
+    "women_champ": {
+     "name": "Kokoro Baba",
+     "country": "JPN",
+     "score": 10.53
+    },
+    "women_runner": {
+     "name": "Nanaho Tsuzuki",
+     "country": "JPN",
+     "score": 10.1
+    }
+   },
+   "checked": "2026-12-08T05:18:13Z"
+  },
+  "jun-559": {
+   "wsl_id": "559",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "Junior Pro Taghazout Bay",
+   "location": "Anchor Point, Taghazout Bay, Morocco",
+   "start": "2026-11-11",
+   "end": "2026-11-15",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/559/junior-pro-taghazout-bay",
+   "results": {
+    "men_champ": {
+     "name": "Jaime Veselko",
+     "country": "POR",
+     "score": 13.47
+    },
+    "men_runner": {
+     "name": "Mário Leopoldo",
+     "country": "POR",
+     "score": 12.1
+    },
+    "women_champ": {
+     "name": "Sol Borelli",
+     "country": "ESP",
+     "score": 15.73
+    },
+    "women_runner": {
+     "name": "Tiara Van Der Huls",
+     "country": "NED",
+     "score": 14.9
+    }
+   },
+   "checked": "2026-12-08T05:18:20Z"
+  },
+  "qs-565": {
+   "wsl_id": "565",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "Circuito Banco do Brasil de Surfe - Guarujá",
+   "location": "Guaruja, Sao Paulo, Brazil",
+   "start": "2026-11-13",
+   "end": "2026-11-15",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/565/circuito-banco-do-brasil-de-surfe-guaruj",
+   "results": {
+    "men_champ": {
+     "name": "Weslley Dantas",
+     "country": "BRA",
+     "score": 13.5
+    },
+    "men_runner": {
+     "name": "Bryan Almeida",
+     "country": "BRA",
+     "score": 11.67
+    },
+    "women_champ": {
+     "name": "Kemily Sampaio",
+     "country": "BRA",
+     "score": 10.0
+    },
+    "women_runner": {
+     "name": "Alexia Monteiro",
+     "country": "BRA",
+     "score": 6.6
+    }
+   },
+   "checked": "2026-12-08T05:18:25Z"
+  },
+  "qs-506": {
+   "wsl_id": "506",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "International QS 6,000",
+   "name": "Taiwan Open of Surfing",
+   "location": "Jinzun Harbor, Taitung County, Taiwan",
+   "start": "2026-11-14",
+   "end": "2026-11-22",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/506/taiwan-open-of-surfing",
+   "results": {
+    "men_champ": {
+     "name": "Jarvis Earle",
+     "country": "AUS",
+     "score": 13.17
+    },
+    "men_runner": {
+     "name": "Mateus Herdy",
+     "country": "BRA",
+     "score": 10.76
+    },
+    "women_champ": {
+     "name": "Sophie McCulloch",
+     "country": "AUS",
+     "score": 10.26
+    },
+    "women_runner": {
+     "name": "Alana Lopez",
+     "country": "USA",
+     "score": 10.0
+    }
+   },
+   "checked": "2026-12-08T05:18:32Z"
+  },
+  "jun-524": {
+   "wsl_id": "524",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR CHAMPIONSHIP",
+   "name": "Surf City El Salvador World Junior Championships",
+   "location": "La Bocana, La Libertad, El Salvador",
+   "start": "2026-11-25",
+   "end": "2026-11-29",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/524/surf-city-el-salvador-world-junior-championships",
+   "results": {
+    "men_champ": {
+     "name": "Lucas Cassity",
+     "country": "MEX",
+     "score": 14.5
+    },
+    "men_runner": {
+     "name": "Ryan Kainalo",
+     "country": "BRA",
+     "score": 10.33
+    },
+    "women_champ": {
+     "name": "Alana Lopez",
+     "country": "USA",
+     "score": 12.0
+    },
+    "women_runner": {
+     "name": "Lucy Darragh",
+     "country": "AUS",
+     "score": 8.34
+    }
+   },
+   "checked": "2026-12-08T05:18:38Z"
+  },
+  "lt-481": {
+   "wsl_id": "481",
+   "tour": "lt",
+   "tour_name": "Longboard Tour",
+   "tier": "Event 02",
+   "name": "Bioglan Bells Beach Longboard Classic",
+   "location": "Bells Beach, Victoria, Australia",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/lt/481/bioglan-bells-beach-longboard-classic",
+   "results": {
+    "men_champ": {
+     "name": "Taylor Jensen",
+     "country": "USA",
+     "score": 17.37
+    },
+    "men_runner": {
+     "name": "Tony Silvagni",
+     "country": "USA",
+     "score": 16.97
+    },
+    "women_champ": {
+     "name": "Rachael Tilly",
+     "country": "USA",
+     "score": 13.83
+    },
+    "women_runner": {
+     "name": "Honolua Blomfield",
+     "country": "HAW",
+     "score": 11.26
+    }
+   },
+   "checked": "2026-12-08T05:18:43Z"
+  },
+  "qs-590": {
+   "wsl_id": "590",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "QS 2,000",
+   "name": "SLO CAL Open Morro Bay",
+   "location": "Morro Bay, California, United States",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/590/slo-cal-open-morro-bay",
+   "results": {
+    "men_champ": {
+     "name": "Luke Wyler",
+     "country": "USA",
+     "score": 14.03
+    },
+    "men_runner": {
+     "name": "Owen Moss",
+     "country": "USA",
+     "score": 13.27
+    },
+    "women_champ": {
+     "name": "Kirra Pinkerton",
+     "country": "USA",
+     "score": 14.9
+    },
+    "women_runner": {
+     "name": "Sanoa Dempfle-Olin",
+     "country": "CAN",
+     "score": 12.5
+    }
+   },
+   "checked": "2026-12-08T05:18:49Z"
+  }
+ }
+}

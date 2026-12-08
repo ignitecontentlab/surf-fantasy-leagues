@@ -244,7 +244,9 @@ def describe(old, new):
             msgs.append(f"**{new['name']}**: {label} changed from `{old.get(k) or '-'}` to `{new.get(k) or '-'}`")
     ow, nw = old.get("results") or {}, new.get("results") or {}
     for k, v in nw.items():
-        if (ow.get(k) or {}).get("name") != v.get("name"):
+        if not isinstance(v, dict) or k not in ("men_champ", "women_champ", "men_runner", "women_runner"):
+            continue
+        if ((ow.get(k) or {}) if isinstance(ow.get(k), dict) else {}).get("name") != v.get("name"):
             label = {"men_champ": "Men's winner", "women_champ": "Women's winner",
                      "men_runner": "Men's runner-up", "women_runner": "Women's runner-up"}[k]
             msgs.append(f"**{new['name']}**: {label} posted: {v['name']}")
@@ -273,6 +275,14 @@ def main():
 
     ids = {e["id"] for e in events}
     events += [dict(e) for e in seed if e["id"] not in ids]
+
+    # Winners for WSL events we track, from the official WSL results (collector/results_hist.py)
+    hist = load(os.path.join(ROOT, "data", "results_hist.json"), {}).get("events", {})
+    for ev in events:
+        h = hist.get(ev.get("wsl") or "")
+        if h and h.get("results") and not (ev.get("results") or {}).get("men_champ"):
+            ev["results"] = {k: {"name": v["name"], "country": v["country"]} for k, v in h["results"].items() if isinstance(v, dict)}
+            ev["results"]["source"] = h["url"] + "/results"
 
     for ev in events:
         old = prev_ev.get(ev["id"], {})

@@ -15,7 +15,27 @@
    "official": "https://isasurf.org/",
    "news": "ISA World Surfing Games",
    "host": "ISA",
-   "partner": "Peruvian Surfing Federation (FENTA) and the Peruvian Institute of Sport (IPD)"
+   "partner": "Peruvian Surfing Federation (FENTA) and the Peruvian Institute of Sport (IPD)",
+   "results": {
+    "men_champ": {
+     "name": "Ethan Ewing",
+     "country": "AUS"
+    },
+    "men_runner": {
+     "name": "Lucca Mesinas",
+     "country": "PER"
+    },
+    "women_champ": {
+     "name": "Leihani Zoric",
+     "country": "AUS"
+    },
+    "women_runner": {
+     "name": "Johanne Defay",
+     "country": "FRA"
+    },
+    "team": "AUS",
+    "source": "https://isasurf.org/australia-sweeps-2026-isa-world-surfing-games-claims-gold-across-the-board-womens-la28-olympic-slot/"
+   }
   },
   {
    "id": "vans-triple-crown-2026",
@@ -375,7 +395,8 @@
    "pool": "",
    "official": "https://www.worldsurfleague.com/",
    "news": "Taiwan Open of Surfing",
-   "host": "WSL"
+   "host": "WSL",
+   "wsl": "qs-506"
   },
   {
    "id": "qs-pipe-2027",
@@ -458,7 +479,211 @@
    "watch": "https://isasurf.org/",
    "news": "ISA World Para Surfing Championship",
    "facts": "Opening ceremony Nov 19 at DSRT Surf. Competition Nov 20-22. Live stream on isasurf.org.",
-   "source": "https://isasurf.org/info-for-event-participants-2026-wpsc/"
+   "source": "https://isasurf.org/info-for-event-participants-2026-wpsc/",
+   "results": {
+    "team": "FRA",
+    "divisions": [
+     {
+      "label": "Stand 1 Men",
+      "champ": {
+       "name": "Antony Smyth",
+       "country": "RSA"
+      },
+      "runner": {
+       "name": "Shingo Kato",
+       "country": "JPN"
+      }
+     },
+     {
+      "label": "Stand 1 Women",
+      "champ": {
+       "name": "Saioa Huarte",
+       "country": "ESP"
+      },
+      "runner": {
+       "name": "Lara Llanos Alfonso",
+       "country": "ARG"
+      }
+     },
+     {
+      "label": "Stand 2 Men",
+      "champ": {
+       "name": "Morgan Galeffi",
+       "country": "ITA"
+      },
+      "runner": {
+       "name": "Kenjiro Ito",
+       "country": "JPN"
+      }
+     },
+     {
+      "label": "Stand 2 Women",
+      "champ": {
+       "name": "Zoe Smith",
+       "country": "ENG"
+      },
+      "runner": {
+       "name": "Laurie Phipps",
+       "country": "FRA"
+      }
+     },
+     {
+      "label": "Stand 3 Men",
+      "champ": {
+       "name": "Eric Dargent",
+       "country": "FRA"
+      },
+      "runner": {
+       "name": "Luciano Silveira",
+       "country": "BRA"
+      }
+     },
+     {
+      "label": "Stand 3 Women",
+      "champ": {
+       "name": "Mireia Cabañes",
+       "country": "ESP"
+      },
+      "runner": {
+       "name": "Stella Papetti",
+       "country": "ITA"
+      }
+     },
+     {
+      "label": "Kneel Men",
+      "champ": {
+       "name": "Dijackson dos Santos",
+       "country": "BRA"
+      },
+      "runner": {
+       "name": "Alcino Neto",
+       "country": "HAW"
+      }
+     },
+     {
+      "label": "Kneel Women",
+      "champ": {
+       "name": "Victoria Feige",
+       "country": "CAN"
+      },
+      "runner": {
+       "name": "Audrey Pascual",
+       "country": "ESP"
+      }
+     },
+     {
+      "label": "Sit Men",
+      "champ": {
+       "name": "Felipe Lima",
+       "country": "BRA"
+      },
+      "runner": {
+       "name": "Chris Oberle",
+       "country": "USA"
+      }
+     },
+     {
+      "label": "Sit Women",
+      "champ": {
+       "name": "Alana Nichols",
+       "country": "USA"
+      },
+      "runner": {
+       "name": "Lisa Franks",
+       "country": "CAN"
+      }
+     },
+     {
+      "label": "Prone 1 Men",
+      "champ": {
+       "name": "Kai Colless",
+       "country": "AUS"
+      },
+      "runner": {
+       "name": "Joel Taylor",
+       "country": "AUS"
+      }
+     },
+     {
+      "label": "Prone 1 Women",
+      "champ": {
+       "name": "Sarah Bettencourt",
+       "country": "USA"
+      },
+      "runner": {
+       "name": "Paloma Onate",
+       "country": "ESP"
+      }
+     },
+     {
+      "label": "Prone 2 Men",
+      "champ": {
+       "name": "Freddy Marimon",
+       "country": "COL"
+      },
+      "runner": {
+       "name": "Jose Martinez",
+       "country": "USA"
+      }
+     },
+     {
+      "label": "Prone 2 Women",
+      "champ": {
+       "name": "Sarah Almagro",
+       "country": "ESP"
+      },
+      "runner": {
+       "name": "Beatrice Durand",
+       "country": "FRA"
+      }
+     },
+     {
+      "label": "VI 1 Men",
+      "champ": {
+       "name": "Ben Neumann",
+       "country": "GER"
+      },
+      "runner": {
+       "name": "Aitor Francesena",
+       "country": "ESP"
+      }
+     },
+     {
+      "label": "VI 1 Women",
+      "champ": {
+       "name": "Marta Paço",
+       "country": "POR"
+      },
+      "runner": {
+       "name": "Ingrid Medina",
+       "country": "BRA"
+      }
+     },
+     {
+      "label": "VI 2 Men",
+      "champ": {
+       "name": "Finn Banks",
+       "country": "AUS"
+      },
+      "runner": {
+       "name": "Luis Nicolás Medina",
+       "country": "CHI"
+      }
+     },
+     {
+      "label": "VI 2 Women",
+      "champ": {
+       "name": "Alelí Medina",
+       "country": "PUR"
+      },
+      "runner": {
+       "name": "Elizabeth Murray",
+       "country": "USA"
+      }
+     }
+    ],
+    "source": "https://isasurf.org/france-claims-fourth-consecutive-team-world-title-at-the-2026-isa-world-para-surfing-championship/"
+   }
   },
   {
    "id": "isa-wlc-2026",
@@ -506,7 +731,53 @@
    "news": "ISA World Junior Surfing Championship",
    "status_override": "completed",
    "facts": "Team USA won the team silver medal.",
-   "source": "https://www.usasurfing.org/usa-surfing-news/team-usa-earns-silver-at-2026-surf-city-el-salvador-at-isa-world-junior-surfing-championships"
+   "source": "https://www.usasurfing.org/usa-surfing-news/team-usa-earns-silver-at-2026-surf-city-el-salvador-at-isa-world-junior-surfing-championships",
+   "results": {
+    "men_champ": {
+     "name": "Jett Maughan",
+     "country": "USA"
+    },
+    "men_runner": {
+     "name": "Ben Zanatta Creagh",
+     "country": "AUS"
+    },
+    "women_champ": {
+     "name": "Leihani Zoric",
+     "country": "AUS"
+    },
+    "women_runner": {
+     "name": "Zoie Zietz",
+     "country": "NED"
+    },
+    "men_label": "Boys U18",
+    "women_label": "Girls U18",
+    "team": "AUS",
+    "divisions": [
+     {
+      "label": "Boys U16",
+      "champ": {
+       "name": "Locana Cullen",
+       "country": "AUS"
+      },
+      "runner": {
+       "name": "Taro Matsuno",
+       "country": "JPN"
+      }
+     },
+     {
+      "label": "Girls U16",
+      "champ": {
+       "name": "Lucy Darragh",
+       "country": "AUS"
+      },
+      "runner": {
+       "name": "Zoë Panettiere",
+       "country": "USA"
+      }
+     }
+    ],
+    "source": "https://isasurf.org/australia-makes-history-with-10th-title-at-2026-surf-city-el-salvador-isa-world-junior-surfing-championship/"
+   }
   },
   {
    "id": "isa-wlc-2027",
@@ -542,7 +813,8 @@
    "watch": "https://www.youtube.com/@wsl/streams",
    "news": "WSL World Junior Championships",
    "host": "WSL",
-   "partner": "Surf City El Salvador"
+   "partner": "Surf City El Salvador",
+   "wsl": "jun-524"
   },
   {
    "id": "wsl-lt-bells-2026",
@@ -559,7 +831,8 @@
    "watch": "https://www.youtube.com/@wsl/streams",
    "news": "Bells Beach Longboard Classic",
    "host": "WSL",
-   "partner": "Bioglan"
+   "partner": "Bioglan",
+   "wsl": "lt-481"
   }
  ]
 }
