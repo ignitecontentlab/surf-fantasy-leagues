@@ -1,18 +1,39 @@
 {
-"updated_at": "2026-12-09T16:18:36+00:00",
+"updated_at": "2026-12-09T18:01:53+00:00",
 "sources": {
-"Surfer": 32,
+"Surfer": 31,
 "ISA": 0,
 "Stab": 11,
-"Surfline": 4,
-"The Inertia": 33,
-"BeachGrit": 17,
-"Tracks": 3,
+"Surfline": 5,
+"The Inertia": 32,
+"BeachGrit": 16,
+"Tracks": "failed: HTTPError",
 "World Surf League": 30,
 "Surfertoday": 7,
-"In the news": 19
+"In the news": "failed: HTTPError"
 },
 "items": [
+{
+"title": "El Niño Kelvin Wave Targets California as Christmas King Tides Poised to Pummel the Coast",
+"link": "https://www.surfer.com/news/el-nino-kelvin-wave-christmas-tides",
+"source": "Surfer",
+"at": "2026-12-09T17:27+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0Mzcx/kelvin-wave-laguna-beach.jpg?profile=rss&x=69&y=32",
+"desc": "A new El Niño-fueled Kelvin wave is lining up with Christmas king tides, raising the stakes for more flooding, erosion, and damage along California’s coast.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "feeder Archives",
+"link": "https://stabmag.com/tag/feeder/",
+"source": "Stab",
+"at": "2026-12-09T15:41+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pbVBDQUNCT1pmVnhOSUp4T1lPdkMySmFLOEkteld3emFaYXZLa1NvZ1ZVVm1VUWxTbDYtbXBmZHVSbk5LVkE?oc=5"
+},
 {
 "title": "Erin Brooks Wins Three Straight World Surf League Contests to Climb From 18th",
 "link": "https://wisevoter.com/world/2026/12/09/erin-brooks-three-straight-wsl-wins",
@@ -27,17 +48,6 @@
 "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93ZUxlMGowbU5Vb2NvMlUtNnJVNUg0WERkUXRIa214MXZDYzdtWmxtZ0Jvd242X1IxWHFZOHdsaEtSRnFfOTJ4N0RiY2lLVlZuMFhsUXBVQlFoNWtWNnM0M2N1cGdieEZwYXlFOEY1YlpYUmhxbWVtVHJVT0dkeUE?oc=5"
 },
 {
-"title": "Oahu big waves: 40 rescued as surfers brave Waimea Bay",
-"link": "https://weather.com/2026/12/09/news/trending/video/oahu-north-shore-surf-rescues-waimea-bay",
-"source": "The Weather Channel",
-"at": "2026-12-09T12:11+00:00",
-"img": "https://s.w-x.co/wxnext/img/6-surfers-historic-oahu-swell-12-9-26-91b881.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUW5hUVk3dG91Yjl5cnNqaVBuekJRRWg2aVQ5RzQ2QjFUc2xUMGt3Y2ptS2d5dFJNZWhpNmI0cUdxSVJIYzdIZmRFOEJsQ2x2TEdlQXFsdVdHQVZIb3ZYTDgxcDRMemlpWXNwR09tMGFoVFZqTm9hVWtMcXZoWjEtUWo5UkJxbzVTcXRxY09yS0lTRXpHX2c?oc=5"
-},
-{
 "title": "Meet Volcom’s Newest Recruit: Bodhi Leigh-Jones",
 "link": "https://stabmag.com/elsewhere/meet-volcoms-newest-recruit-bodhi-leigh-jones/",
 "source": "Stab",
@@ -49,6 +59,17 @@
 "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3hxOWNVeTI2REppclZianhhekU0d096aDI3Q3MtQUk5bDJ2QkQteW9rSHJobVRPLWJvN0ZCZXBKSUk3MWNWV1U0N2JpUUNIaEszWElLUFUyejRpeWxLdkFLcU1CTklFcnNhcGdQamFOQ3gtWFRhT1lzTWhaeEZqT01n?oc=5"
 },
 {
+"title": "Global Wave Height Forecast Chart",
+"link": "https://www.surfline.com/surf-charts/@38.242,-150.942,3.54z?type=wave-height&layerTypes=currents,wind-and-ocean-currents&time=2026-12-05T00:00Z",
+"source": "Surfline",
+"at": "2026-12-09T08:09+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYVJ5anY0dnAzcVJTWTFWQ2JkdTN0RXFubWRMaVowS3NjNXIzbjFoVHR3YTREX0FLbG5ZUkNaMmRlY1lxQnpLcjFhZW50XzF5WU5rSlc3UUhjaEdQUDNjV2RYMnNwWXdya0pFMl9wbkFyTjA1MHlRbTZfYmRHWXBPM294cWIwR19YUzVfaDhxQ251RGFOQ3pOVVRwcTFyNjJVMTlOX2liZzRwUHVRZUhpbkpha0FwRzNLSkQ3TUw5eU1aNXNRNDd5OEkyZXZud1B1dW93N1BRNVhZdms?oc=5"
+},
+{
 "title": "Slater, Occy, Parko, And More Predict The 2026 World Champions",
 "link": "https://stabmag.com/news/slater-occy-parko-and-more-predict-the-2026-world-champions/",
 "source": "Stab",
@@ -58,6 +79,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVW9LUDRoMHRzbU9wMDdoblRkWkU4dzJLYXdYYkg0N3NXaW5Jb20xWV94c0RoSTBoWXFNdGcyV1lpcDhFdmJqWTlRNXRkQTFoQl9CQjRMSU82cC1EMm9aMEV3TW9Lb281MHRpeWZ4ODBPT0VKS3U0UF9HR0NIcnVrdktxNnV4TUNDbEFuLXRR?oc=5"
+},
+{
+"title": "OCEARCH tags record-setting male white shark Magnus off Surf City",
+"link": "https://wcti12.com/news/local/ocearch-tags-record-setting-male-white-shark-magnus-off-surf-city",
+"source": "WCTI",
+"at": "2026-12-09T04:44+00:00",
+"img": "https://wcti12.com/resources/media2/16x9/1280/1320/center/90/50cdd1cd-0538-42e7-8245-3f410c12ecb0-OCEARCH.png",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTFkVWxHblkxaWNOQTlEendiNXJJRkJBdGFxaGJUcnNpSnh1UXJ5YjF2ejVqbmZTZXlZQ09NWF9vRFkwV0tteGxvaWVuQkZsNnNsd09PRUxNX3c4MDZWSWluV1prWVNiTklBQTFRWWJUaldmWHpCS3pUMjNsbkJ3TjRCTlNKT29BYzNFZ3R2dXA4VGxIQlZiV2kzWQ?oc=5"
 },
 {
 "title": "Watch: 15-Foot Great White Shark Drags Surfer Underwater By His Leash (Video)",
@@ -115,28 +147,6 @@
 "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3J1NnVwX1QtbTBxOHRnV3pRMGs4MlN4cS1GYjVieFNsVUFNdl80bzRFQjdjMEc4UkVFT05sUTZlMmlaU0FtQ1Vob1NHV2tiLVFqWVdHcnlNbmNOQWQyY1dJRnF3WFI2NUFPdHRtbWxDT0JWRW9pdEk0djlReU5kM0Vqa1ZtMkJ6QXRpQ1lEMWI5bXJ1QXc?oc=5"
 },
 {
-"title": "Maddix Alotis Rides Wave of the Day at Waimea Bay in Historic Dec. 7 Session",
-"link": "https://wisevoter.com/world/us/hi/2026/12/09/maddix-alotis-wave-of-the-day-waimea",
-"source": "Wisevoter",
-"at": "2026-12-09T00:35+00:00",
-"img": "https://images.highwise.com/stories/524457-1796776560614.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmxMNXRqWmZWcHRQQkpXeXk3c3lYcDl4QUF0RDVybVRSeExrOWw1ZE85ajA3SWhMdHZ2QnVlOEZyalVfQzBJTDN0UTg4YXpkaTVKSGNHRExERkJvWVRobkVMR1poaEQyWlFZbEZUOTgxOE5QRmNGV1ExeTdnWkVxelNoMFBHdjR2?oc=5"
-},
-{
-"title": "Watch: Massive afternoon yesterday at Waimea! Some of the best big wave surfers in the world all over it",
-"link": "https://www.yardbarker.com/surfing/articles/watch_massive_afternoon_yesterday_at_waimea_some_of_the_best_big_wave_surfers_in_the_world_all_over_it/s1_15176_44685052",
-"source": "Yardbarker",
-"at": "2026-12-09T00:19+00:00",
-"img": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT2lCdE5fbWllT2lLYkpxNXpaODhkeW9Nc2NqaW54R050YmFuLTJDbEp2Y2k0SDhsVjliekFsZU9XaFVmLUU5QlNqYk5qTHdnbHVkUXk2WERHRkJDMG10amNJWHpvSVVtRUV5X3J3b0xVNGZvLTBHTTlwRVJkVEpDSTZCN3AzMDJ6enJZZmo1RDJfOTE4V2dqRlhEb1ZVZmJva29jb3VHNDN4SGE2d3p0emlWOVVCMzBHWjN0djhhc2dpRE1fVUFLSklDbmI4STFQeDdycW9SNnh6Tm85YXpEMzJXNm8zVHMxVGhaa2JOZzdsZE82NEZR?oc=5"
-},
-{
 "title": "Watch: Maddix Alotis Rides 50-Foot Waimea Bay Bomb John John Florence Called the Biggest He’s Ever Seen",
 "link": "https://www.surfer.com/news/maddix-alotis-50-foot-waimea-bay-el-nino-john-john-florence",
 "source": "Surfer",
@@ -147,19 +157,6 @@
 "john-john-florence"
 ],
 "kind": "outlet"
-},
-{
-"title": "John John Florence Called This 50-Foot Waimea Bomb the Biggest Wave He’s Ever Seen Ridden There",
-"link": "https://www.surfer.com/news/maddix-alotis-50-foot-waimea-bay-el-nino-john-john-florence",
-"source": "SURFER Magazine",
-"at": "2026-12-08T23:35+00:00",
-"img": null,
-"desc": "",
-"surfers": [
-"john-john-florence"
-],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTBUSlpzbVVLTVU5R3pra1l6QktmVXR3U1NPOURDdVUzU2NBdV9hNmNuZmN2d20zSmVvS3JTT0FCajRDc25UTTJCbXlZOW04dFV5LXpXRndYckZzcjBZSmRrQmE2dW02U2c0NER4a01OZVRtS1puYVc3bGo5bEJzM1IwcGRuMDBlbkdVcGNwVjY?oc=5"
 },
 {
 "title": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family",
@@ -230,17 +227,6 @@
 "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamsxb2dXeFMwY2FaZmlKUndEMjV6amsxWFpONEEtRUFlRVFpbVVMeVRiQ3haekNYOVBDV3BoZ3YySXNXbVM0TXFSclZiWHpjcFg3RUlLWjJ6cHVDdXhEU21raTgxQmZPQmlUNTIwM1FRREREalFSZWwyVHZocWtCZXlmRTYzWkpZc0lBZWNEUTFsMjBaT0RiQ3owSmE4SS1ZcW9FU2RydHpRc3lQa0dkaW1HRS0?oc=5"
 },
 {
-"title": "OCEARCH tags record-setting male white shark Magnus off Surf City",
-"link": "https://wcti12.com/news/local/ocearch-tags-record-setting-male-white-shark-magnus-off-surf-city",
-"source": "WCTI",
-"at": "2026-12-08T21:40+00:00",
-"img": "https://wcti12.com/resources/media2/16x9/1280/1320/center/90/50cdd1cd-0538-42e7-8245-3f410c12ecb0-OCEARCH.png",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTFkVWxHblkxaWNOQTlEendiNXJJRkJBdGFxaGJUcnNpSnh1UXJ5YjF2ejVqbmZTZXlZQ09NWF9vRFkwV0tteGxvaWVuQkZsNnNsd09PRUxNX3c4MDZWSWluV1prWVNiTklBQTFRWWJUaldmWHpCS3pUMjNsbkJ3TjRCTlNKT29BYzNFZ3R2dXA4VGxIQlZiV2kzWQ?oc=5"
-},
-{
 "title": "30-Foot Waves Just Detonated at Waimea Bay—See the Wildest Photos and Clips",
 "link": "https://www.surfer.com/news/waimea-bay-30-foot-waves-hawaii-el-nino-swell",
 "source": "SURFER Magazine",
@@ -293,17 +279,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmxyZE1RMFhaM3piUWNvek5mVGxfZGtycmxqTmF6N0pUTFNLbFlaTVRWd2tZOE1iVlhzQTJVSnRrUi1ackxtdEpxOVMxd1NabVZmSFB6NGhuQ3dIdjNxNml6VWIwUzYyX01RZTFkTjlZY2VIOC02Z2M1ZGJtMkp3VGlXaGxQRFJTOGY2MkdmYkVRdw?oc=5"
-},
-{
-"title": "The Wave Project raises £153,900 for 181 more children to surf in 2027",
-"link": "https://cornishstuff.com/newquay/the-wave-project-raises-153900-for-181-more-children-to-surf-in-2027/",
-"source": "CornishStuff",
-"at": "2026-12-08T20:51+00:00",
-"img": "https://cornishstuff.com/wp-content/uploads/2026/12/wave-project-153900_social.png",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWE9FS21fYXFxM29aLW5ibmNLb3pMVV92NFp1U0hZQU1DSXczbWI2ZnhuRldjU0Rhb2drcHdCVXFRVkhBV29fdUh3Sk9pam1qZVVWUVlJUFdOeThvc21rT2Z3Z1p2cXJGeEg2U1pQMFMxbWQyOERGQ1lsSU9xVWlIdGhoVXlrbll4TUpiT25VYmZJdzNQMGpLUkdMdmh0WVVEYmhkMA?oc=5"
 },
 {
 "title": "A Popular La Jolla Surf Spot Is the Latest Victim of El Niño Erosion",
@@ -429,19 +404,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk94NW5DOHpRZEEtUnAweVZXUzdRck42X2FDbGVsMnFrTENOV2hVLUxiQ0syeVNsSzdDcWdVV21nQWZzdG1EcHVBRjNvWHFJYVVob0R6WkVzYWJZSVU1ZDJtM1A4Z1JoNmVzMDkxUnVzZ3djWjdaOTFHSjdCVW1DQ2ItUHBPRFhxblN5VTVzZ2lsLU0wX3lScW9lQlNHYThFSEV5YnFfdFZaYVA1WWtWTm1PYi1neG1vaTNBcllSQlU2a0k?oc=5"
 },
 {
-"title": "Pipeline is for the F'in girls, Vaihitimahana Inso & Bella Kenworthy break it down | The Lineup",
-"link": "https://www.worldsurfleague.com/posts/564108/lineup-with-dave-prodan-282-bella-kenworthy-vaihitimahana-inso",
-"source": "World Surf League",
-"at": "2026-12-08T15:07+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/cebd52d8993a921e5ecc358f076ac7cd.png?&x=1280&y=720&icq=74&sig=00dada37d631534492c6b57424828dde",
-"desc": "",
-"surfers": [
-"bella-kenworthy"
-],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFl3TVNjRFRmUE9PTjF5V0N2X2xDcVVlMlZ1WnY1aHdxbkJCVEpCY2F5SnF3aGRid1JYWW9GYlNmSFRlSmFmbFlwUkVqN1hnTTYzMVRZTnRmOWpSMnRWMmdsZnBOU1F4V182QVV4WUhIVHFuVXdzeGktSHB1bVU0Xzc1d0JPU2RDR2N5NTVQM1Qwa25raEVjUm5sV3RQdGlKUkRHWVVEZ3p5Yzg?oc=5"
-},
-{
 "title": "Matt Shaw - BeachGrit",
 "link": "https://beachgrit.com/author/matt-shaw/",
 "source": "BeachGrit",
@@ -451,17 +413,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85UzhVa2ctLWlsOGdrcE9kTG5RbXVnWmk5ZmpCUWVjUmtudlROS1NXR0tLU3JuQzZJMDl6Ung3UlE0bEl6d0tYU2tLal9tNDFL?oc=5"
-},
-{
-"title": "High surf sparks erosion concerns on Oahu’s north shore",
-"link": "https://www.hawaiinewsnow.com/2026/12/08/high-surf-sparks-erosion-concerns-oahus-north-shore/",
-"source": "Hawaii News Now",
-"at": "2026-12-08T09:04+00:00",
-"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/HK6XNEHILRDSTHMISFI32NZWJ4.png?auth=5c10e3342694e6f096b815034496600cd454957cbdce3efaa0174ef4e0182514&width=1200&height=600&smart=true",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0U5RE0xRVFBRWM1SHdqT1dtdlZISjZDNU9WRUs5UUt2R2JMcEM4c0V3LWF6emZ5dVY3SEtvVTI1NHVwRmk2NmJGWkt0c0hFTC1KYlVMQW1LM2QyUGFlZ0dJa0hKaDJiUi1Hd29FOHpPVHljWjdadDJJd2Y5M0J4U0FVaGRoYkhTcFpoWTRwLURMVml4SWdOYtIBrAFBVV95cUxQZjhpbEZjWkpCeW94YWJOX000QkZrRnlDcTVMeTdodjZzcEQ4dEhyS0lHZTJoUkYwdFBzaTVuQlhlbEhJcVNNNDFaUVA3MXRxZ2ZmQ2lNRzgwN3FXQWRweHFIYzhhVndQZE03a3BIZGVrbXl1N0pFZTZ6dHNjT015VWJ5UVJpUVV5RUxnYTg3aVVYdGl4Z05sM3N5bU5MYzFJMFhKaXBUOWJxalV4?oc=5"
 },
 {
 "title": "Far North Coast para surfers win world championship medals with Australian team",
@@ -484,17 +435,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5T0Q3cXltejBOejJZUEtLT2VrekJOaUYwWjFORjZnaWZIUERSX1hYQy1FOWNBeHpLYVFEWk1WVnR3UmxyTGlQWUh4WEQ4YU1mWkdoMkRLc3AtMHFheDB1MGRnRFV0T0lRcnl2SkVFNEw4OGxJZFNsag?oc=5"
-},
-{
-"title": "Ocean Safety Reports 40 Rescues on North Shore",
-"link": "https://wisevoter.com/world/us/hi/2026/12/08/ocean-safety-rescues-north-shore-swell",
-"source": "Wisevoter",
-"at": "2026-12-08T07:24+00:00",
-"img": "https://images.highwise.com/stories/515625-1796714679436.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1NaT2V4X0RfYWpEcWVZYXJEb25HY3dVVkVFU3BWOTMwMlhmbGVjVVNNS0xhbWVQWS1XLUJ6VTg0WHdzRkN1WFF0blFlZ1VXcTMwWUhyQmpYRGh1a3ptelJjX2ZsRnJkdkpOTncyRnhXZXVoUzJjdTlWOVgyMFV4RVhOa2RXYkFnN3N3?oc=5"
 },
 {
 "title": "At least 40 rescued as massive swells hit Oahu’s North Shore",
@@ -527,28 +467,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1VjUFIwNkw4NkxySXdVdnk4TzZYY2ZWcndLOVFya0dCQUN0MndvRC1WNEFQN1RVSUZ2UTRFR1J5OGFvUE5uRTlDM2J0Mk9xYXJNazR5aWpRVmZvTzJoOWQxN21XeGEtWjRXN1M2bTg0VEdDbWg1bDQzYm1QV2FCaGVGTVRYM0s4TXRFRHB2cXdUMU04VEVkNGRyckNZQlRnWHMzQVVhUUxiTmFrdDhSMDNUTjZTU2RUQWZhZTVZSEVoT1U?oc=5"
-},
-{
-"title": "Cold weather, big surf and minor flooding expected this week",
-"link": "https://www.smdailyjournal.com/news/local/cold-weather-big-surf-and-minor-flooding-expected-this-week/article_0abe5227-4b44-4c59-aad0-56e38c39d10c.html",
-"source": "San Mateo Daily Journal",
-"at": "2026-12-08T01:37+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ2hha2NsRnFXTVVzSDBabG1KTU0zNEZ0M2lCTFBkME16dkIteVVQN2t3QWh5VndUbC04Y2hWbjZSSUpoUmN4ZkpRRDRQM0NCVjJJS2ZxWmlmNklnX2I3R3l5NnI0Vk50VjlYRnpjdEFYVkozSVJyUGxkSml4c3gwQk1oNG5lVjVFRHV4Q2E2ZUFQNFpPcXJPUWtMUm8tdU5YY0tFUy1qSk13VFhwVUxnTGVua19LYW40NUROeEl2UTV0djBuU1BjZlZuc0FYcHRldVhnYVFsbjhrOHU0Njc4T2hzV2RvQQ?oc=5"
-},
-{
-"title": "First Alert Forecast: Big winds, big surf",
-"link": "https://www.hawaiinewsnow.com/2026/12/08/first-alert-forecast-big-winds-big-surf/",
-"source": "Hawaii News Now",
-"at": "2026-12-08T01:30+00:00",
-"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/EF7JY3OORVAWRHN2WCBHABCDKM.png?auth=3501c081d85787e1d943f212df51f2d5f79c5c00aa03a1087657b29e76a127ef&width=1200&height=600&smart=true",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHNtRHJiWk0zaVgzWW45UEs1SWpqQVZaTndRdWY3c3lMZERVX2J5OXF6NkVRbElHZW91dllNTG9paUJCOGVDUnFodktpVGt6clNFcEFhSlFRcGFONFdaR2tmQnFJMWpuQ25RLWJ6UXNEYkIyNWZjODVIMldhcE5mZlk5NlpnX29t0gGcAUFVX3lxTE1uODdYUkRGRl9odnNrZl80eGY3Y1Qzb3FFSG5pV1NRZkpHb0F4Zjl0d0dzVzZhWkJVTEhkMVM5S0ZBelBBZW5yaVJLU1lKekpCVzYyVnNwMW1TUzkxUVlhbjFXRjhYeXVvTTA0aWx0UnJZM2hMMm53aXVTdkI0b1VtbDdzTVZfREdfWnJpdU91NHNlMmZWNklLZGRXYg?oc=5"
 },
 {
 "title": "Women's World Surf Title to Be Decided at Pipeline",
@@ -734,6 +652,17 @@
 "kind": "outlet"
 },
 {
+"title": "Pro Surfer Alana Blanchard Sends Fans Into Frenzy With Swimsuit Photo",
+"link": "https://thespun.com/trending/pro-surfer-alana-blanchard-sends-fans-into-frenzy-with-swimsuit-photo",
+"source": "The Spun",
+"at": "2026-12-07T18:35+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkJvSE5DaHlNbHVYQktjNmVQQXNUaVNkc0hUd3hhNFNxMEtCTHJEaDdtemFJaVlIVzhQRkVzUjRyNk1aczQwdGg4cXdXcGI4aExKYVE2cHJIblEyYjRHUXVpTl9Bd0RPNmRYOTZUYm5FNTFmbnM0c0t4cDFXRGxOTHFuQW0xbmxGWDdqR3VFemc5b2JwdndrbEhrZG5STG8?oc=5"
+},
+{
 "title": "For the First Time, Women’s World Title Comes Down to Pipeline",
 "link": "https://www.surfer.com/news/first-time-women-world-title-wsl-championship-tour-pipeline",
 "source": "Surfer",
@@ -797,39 +726,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnpfQnNCT1FBOWlQaWZ0ZzljNTdTWkJUTE9LZzVxUWl2anVpc2QtLUtCMkZsWGZnb2JNM0RYdlk1WHktNk4tVFFRUkphZG81NFktNFNzSHU1d0t1cUdDZWhvbTFjakhMSWZwY000YkJFZUJycjIzM0puRkZfbHduWXBFd2VuY2NsSFlIcEw1QQ?oc=5"
-},
-{
-"title": "Gabriel Vargas broke the record for the most maneuvers performed on an ocean wave",
-"link": "https://dukesurf.com/en/Gabriel-Vargas-broke-the-Guinness-World-Record-for-the-most-maneuvers-performed-on-an-ocean-wave./",
-"source": "dukesurf.com",
-"at": "2026-12-07T16:11+00:00",
-"img": "https://dukesurf.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-11.13.13-AM.jpeg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlB2VEpic256OWtZME1US3gyRm9MQ1RTMGVwUDFQTEpiWlRuRDE4aXRnLTBkRU5yU3NnLWY4X0NUQmh1Wm9ldzdyVlJPLWpOWFRGcnlVR2ZnTE8xclo2dE9lWVc4U3lrT3g5UWhQYmdRVjFYdTF1R1BUdkktNmNtZGpNbUROdHM1d3VhM0dqX3JOVXVCRVk3Q2RrMklTYWlfbDJabWZKYjZuMzVkNmpLRXVFWjRhWlgyU09MSF9udw?oc=5"
-},
-{
-"title": "Jesse Reiblich joins international call for surf conservation – Rhody Today",
-"link": "https://www.uri.edu/news/2026/12/jesse-reiblich-joins-international-call-for-surf-conservation/",
-"source": "The University of Rhode Island",
-"at": "2026-12-07T14:07+00:00",
-"img": "https://www.uri.edu/news/wp-content/uploads/news/sites/16/2026/12/preferred-deep-hole.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzFYZHUwNHVjSThBWXdGbjJEUUFGZjUySjBHWU9XbHZkdkhRaW1RNDBxTlFKUE4xZ0RqanluRlFXcVhqMnQtRE4tdjlwV3ZDRHRjSzRqa20xNF8xSzE2SlhuWUN6ZjRXWTdMR1o5cG9ZOHdhR2Q0UUpXX1FRR0hBMnVOR3UyQUtIbXJlZi05SjZJc2ZJZ3BiSVQzQQ?oc=5"
-},
-{
-"title": "How Big Will Hawaii Waves Get Dec. 7? Up to 40 Feet, NWS Says",
-"link": "https://deeparrival.com/news/hawaii-xl-swell-40-foot-waves-december-7-8-2026/",
-"source": "deeparrival.com",
-"at": "2026-12-07T11:42+00:00",
-"img": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-1d6c2b87af3851c2e55cd37c30a46430fcbe96805fe421569c89c9a77ea7d527-3ad8657eec89c00c.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1ctLXJOT2gwMTJIN2NFTDRXZV82aFhFSnJOUGpwbjIwdGtRMGRyT0lna0Z6UUd1WG84WmZaczNzMzZKTkU0cTZWN3BQam41Y1Npb3NaUTZnRlR1bVgxUWZILUxGS3o1QnVkTWRiaUwwZTE1ZHZ1MjJsaS03ZmJYMkRlRQ?oc=5"
 },
 {
 "title": "Indialantic surfer Daya McCart wins Super Girl title in Jacksonville",
@@ -1010,6 +906,17 @@
 "gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUo4ZDFRYVlNeFlmaWRzbGlIeUZ6ajQ5MFdlVER5OEtyR21aU0RoeXJhb0s3NUs4X0VVbS1HdmJacUx3UlREOFBRM2JqenVkalkya0pLdUg5Tk1NTGNNSHU1TFRzVGtwS1Bvd25XMGxPOFdVR1dLTl9zaGthWllOd3V0S0pZd3FaMDdYN3ZhMkp3MU9rVFozbUttbGkxMnVHdVUtOXJTOTRVa09sbGJCYU1SSXVTZ9IBuwFBVV95cUxONkFxX3ZYT0UzQ2xLWU0tOUhiSFp6Ni1NaVFmX1NzZnFRNk1YTnJkNldVeXlnek85b1ZyeUhDSk85WEdoRE10MnM4SlBXNjhibm5VV3dMUjZDWE43RlBGMVpHNnJ3RnZtV215ZjNnOEcyWTRmX1EyMmpTbTRPNnAyWkl0ajRoeV9DZ3FHV2h0c0R5cVF6SkVVRXlhVVBNS0ZaNGZ1eXZ6SG80djM4QmtiMks3S28xc25SV2Y0?oc=5"
 },
 {
+"title": "The girls have gone Feral: Local teen’s perspective on evolving surf culture",
+"link": "https://thebuglenews.com.au/NewsStory/the-girls-have-gone-feral-local-teens-perspective-on-evolving-surf-culture/6b109c57a38ea3002dc9c326",
+"source": "The Bugle app",
+"at": "2026-12-06T23:40+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTFNTaHYyOFg5UDNrWXVZd3NmazFienpCWEtiNTlwZE93UDBOV0xLUElYSGh1SGxCWGpiUnhMRHN6bVNYdDltbnFzaWQ1YkRkMDBWazJPWFh5Q2RmTlRnaVRGeXhyOWNhRU56Ni1qOGEtazZCNFBOZnFtUjBkMmhiRzA3MXoxUVc4czItV0RJMWdPVm1Say1BOWhBZklkQU1ZOVFkMmRWU2JSeHdIaGdDRWlrYXd1NU5mbW5UNUtINjNmOXVPRkpLZ29aWUp5QXZjdnJZ?oc=5"
+},
+{
 "title": "Acclaimed Surf Coast hinterland retreat The Wensley listed for sale",
 "link": "https://www.realestate.com.au/news/acclaimed-surf-coast-hinterland-retreat-the-wensley-listed-for-sale/",
 "source": "Real Estate",
@@ -1072,17 +979,6 @@
 "desc": "A historic atmospheric river flooded freeways and shattered rainfall records, then flipped the switch on a surreal run of spitting beachbreak barrels across Southern California.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "'Day of the Decade': Southern California Surf Goes Absolutely Mental Following Historic El Niño Storm (Video)",
-"link": "https://www.surfer.com/news/day-of-decade-el-nino-socal-surf-video",
-"source": "SURFER Magazine",
-"at": "2026-12-06T16:31+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wRTNYaXpiTW91dVRMSTlIY2pzdzBlSFdleTRuMkY1MVJwU0JadjZGc19GLUMtUko5WXJIS2NwWTduWUowbU9JNXUxeWRVeTRXZXBBTWUtZ3AxTFNRYUY4RFZpZWxKOHlPMldQTlBGdkRyOXlk?oc=5"
 },
 {
 "title": "Lexus Pipe Masters Official Forecast",
@@ -1184,17 +1080,6 @@
 "gn": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdkZVcmhhQU1GMUVYNUt5cVB2Ylc0bEI3eXpfUUttbWhmeTV2SHlfUVphT2poVjdZVW9RUXd3VXI4TlIxbXhiUVJYaE1lLUFkYk51YUYwX0lBVGE5VW1FNjQ1ak1QSDhseDJzaXpKV2pGV0RrYzYzSUtHTzN5dlVDVzdpMVJlYlJIRnB6eHRPNm80LUJnVmN5eFFGbmtLTG9fS2ZUZmJUSkVhMUV0QVRZWjExRUI2RTNKTVNkZlYycExOOW00TjNvZVFMY0U?oc=5"
 },
 {
-"title": "Eightfold Cord Walkshort - Ocean",
-"link": "https://shop.tracksmag.com.au/collections/shorts/products/eightfold-cord-walkshort-ocean",
-"source": "Tracks",
-"at": "2026-12-06T03:05+00:00",
-"img": "http://shop.tracksmag.com.au/cdn/shop/files/WT26030-OCEEIGHTFOLDCORDWALKSHORT_2300_a150af1c-f7ef-422f-86f9-c0a8ff9de468.jpg?crop=center&height=1200&v=1796537757&width=1200",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNUxlbG1xS1BsOFE0aS1QLV9GOC1fR3llM0tVcHFDTW00QlBGaVhGbWFtQWIxaXRTLUE5eVpncy1jMExiSVE3U2tnRjlvNC1HaDFqbUM0dFNkeW85QkFGWWd0ZF9oV190N3JCbW1mQWlGeTVqUXI2U09MOVRjeFhXQVhFLW1RdVFDY1JSVWt5UmxxUQ?oc=5"
-},
-{
 "title": "Semifinals: Excellence down to the wire sends Rachael Tilly to the Bioglan Bells Beach Longboard Classic Final",
 "link": "https://www.worldsurfleague.com/posts/564061/excellence-down-to-the-wire-sends-rachael-tilly-to-the-bioglan-bells-beach-longboard-classic-final",
 "source": "World Surf League",
@@ -1274,17 +1159,6 @@
 "gn": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeUFEWnFMa2FpMDF3aVZfblJsY3Z4UGtBUWlNMzhNNVNJcDN2YVpnTF9zODZZUmNqU0FHY3k3bGhDUlU1U2hRczR2a0k4aFFBd0pOV1habXFfOFVFS0p5RmhpbXZnSkxNUFdBMGhjLXRBOEl6QjQ5Qktzc2gwR095MHVXcFlmdU1xZFhKX3JUM0JQamw4OF90NW1PY3ltV0xGYjFrTXNrRlgzeUxtU2VBNHBfeU4tWUFDNjQyTnJsdUE0RlVpdElYcnpVYjRnT1NpOTl2Ng?oc=5"
 },
 {
-"title": "Community Tee",
-"link": "https://shop.tracksmag.com.au/products/community-tee",
-"source": "Tracks",
-"at": "2026-12-05T08:12+00:00",
-"img": "http://shop.tracksmag.com.au/cdn/shop/files/community-tee-atmosea-1257063448.jpg?crop=center&height=1200&v=1796259898&width=1200",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45REl3aFpfTEhqTV9WcTFwMThsMGxOUjBPQ01HOVY1R0xTX3JFc3pjZC1VdC1ib0lGRHlrREVVS0F5dF9hVjdybll3UjlEeFFydjhqT284NkpLVWdaOUJXMWlB?oc=5"
-},
-{
 "title": "Quarterfinals: Another Bell within reach for 4x World Champ Taylor Jensen after all-star showdown",
 "link": "https://www.worldsurfleague.com/posts/564008/another-bell-within-reach-for-4x-world-champion-taylor-jensen-bioglan-bells-beach-longboard-classic",
 "source": "World Surf League",
@@ -1338,6 +1212,131 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWGJlbzc2dGY3S1RKX1NWajBXbl93bmtoRmJteHBCY1RRZWNRUk5HT2g4QktDcnR4ZHRoU1J2ZHZocTVYQXpVajIxdmVidVZ4S0hXcjMxYXZaMGdlaExuVjJid1JDMzBjTjRpeWhpak5YMUVOYmlraVBmM3VxVnFpdEpfV0dvYmoxSmFSZzJvQ1cyZlVadjczN3NCSzVuTDVRMXBOYk9oMDIxVTdjMzBOcFhnWmxWN3RBcEVFRzBxN19hMlF6bUNkQ0luc1Z2Rml3a2JBUmd1Vi1hZw?oc=5"
+},
+{
+"title": "Round of 16: Tully White delivers absolute magnificence with a 17.50 heat total in all-time Bells Beach",
+"link": "https://www.worldsurfleague.com/posts/563986/tully-white-delivers-absolute-magnificence-bioglan-bells-beach-longboard-classic",
+"source": "World Surf League",
+"at": "2026-12-05T01:11+00:00",
+"img": "https://d3qf8nvav5av0u.cloudfront.net/image/d334cf878714babd2eb6cafd20cc3e72.jpg?&x=1280&y=720&cx=847&cy=1025&cw=4587&ch=2579&icq=74&sig=e843fb40f42e4bc7285fb9c597cd8e2d",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlZkMEJZR1FSMHhpaXU5dmVwSFBUY2JmTFc5RE9DMEhTbjJQelE4RUcwUkVoZVBGLU42RlFPVk8ydEdkRVRibi0zZzZBYXdOWi1BZ0JlQ0ZjQ3pVRU1BMFBScG5GeW5LbGpQaVF6OGFTUkdJVXJxTEd3MC1EMXBYSG5WMWVQMTNXSk9feXlwVHBGWWRMWms5aW9OREt3Q0pZeEZRYllPd3lqaHR2WHJnTXlQTDZlYmc5cVpQaHdZcThQSU0?oc=5"
+},
+{
+"title": "2026/27 Eddie Aikau Big Wave Invitational Opens at Waimea Bay",
+"link": "https://www.surfer.com/news/eddie-aikau-2026-27-opening-ceremony-heat-draw",
+"source": "Surfer",
+"at": "2026-12-05T00:34+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MTEx/26_hawaii_openingceremony_brentbielmann_7.jpg?profile=rss",
+"desc": "With a massive El Niño fueling hopes for another shot, some of the world’s best big wave surfers gathered to kick off the waiting period.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "“Totally out of control” John John Florence and family almost lost at sea during Panama to Galapagos Islands crossing",
+"link": "https://beachgrit.com/video/totally-out-of-control-john-john-florence-and-family-almost-lost-at-sea-during-panama-to-galapagos-islands-crossing/",
+"source": "BeachGrit",
+"at": "2026-12-04T23:58+00:00",
+"img": "https://beachgrit.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=84843&type=play&hash=1a08897d0f01985c2d8b40a407c7fe24",
+"desc": "",
+"surfers": [
+"john-john-florence"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWkxuRHRKWTkzTWpQRVNhSkdEeUhlMnFEdXB6Mm9LRG1lN201cm83NnhIQmFYOEVCcDJOWW0zSk1fbVZBdmt5Q0pIVTFMNXBpZnpvbENUaVFnODMyRzViRHN2bUFRU0ExR19GWXRpZWNjdjhaT1ZpVjdZVk9NZENHYmh5aXZXOWh4QnJ5Tm15UmZ5OHU2dzUtTjNBbGVkOXA3dmI3VTM1TGJQeTQyTmliWjVfbDJGdE9EV2RmN2xLM3BKWUVGZDZDeVFIZmVVX0RoS2NIdVVVVkR5ZU0t?oc=5"
+},
+{
+"title": "Tahiti Pro Sexual Assault Allegations: Who Knew What, and When?",
+"link": "https://www.theinertia.com/surf/tahiti-pro-sexual-assault-allegations-who-knew-what-and-when/",
+"source": "The Inertia",
+"at": "2026-12-04T22:47+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlljS09FdlhGcnl1WmFwdzJOc1NlbVQ2U0tOZ1pPcUdzdW0yaU5OMURRVlMyS0ZSRHVNMktqZXVkTHdGcU9oOXE3S1pkZG5hRjBKcVQ2Yng0S2tPQjktY3AyVWJOQ3M0RFEzdTdQbGtJUGVKZEhxYS16MU54MFl0YkRlWk5sUTVocVBWN3RyLXNzQk92ek1vOA?oc=5"
+},
+{
+"title": "John John Florence Finds Mythic Galápagos Lineup After 457 Days at Sea (Video)",
+"link": "https://www.surfer.com/news/john-john-florence-surfs-galapagos-video",
+"source": "Surfer",
+"at": "2026-12-04T22:29+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MDk3/john-john-darwin.png?profile=rss&x=49&y=46",
+"desc": "Sailing Vela into a “mythical” Pacific archipelago, Florence links up with local surfers, discovers a rare volcanic setup and shares a wave with young Darwin.",
+"surfers": [
+"john-john-florence"
+],
+"kind": "outlet"
+},
+{
+"title": "Viral L.A. River ‘Rafter’ Arrested by ICE",
+"link": "https://www.theinertia.com/surf/viral-l-a-river-rafter-arrested-by-ice/",
+"source": "The Inertia",
+"at": "2026-12-04T22:10+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwZ1RyaHhnc2NycjJsNXZyZmFkbXlrNXZCS1RmOU9uMmo5T1NJTHRULVFkZk1zUjVqb28xcVgwYnVpNUR6U1FDbDRZdVJ2Z2o4U2M5Xy1pVzdCQXZoTzl6Q19TVzg3TEZydkg1bU16XzQ3YzhndlB6blRVQQ?oc=5"
+},
+{
+"title": "Round of 16: Edouard Delpero delivers iconic performance in macking Bells Beach",
+"link": "https://www.worldsurfleague.com/posts/563968/edouard-delpero-delivers-iconic-performance-bioglan-bells-beach-longboard-classic",
+"source": "World Surf League",
+"at": "2026-12-04T22:10+00:00",
+"img": "https://d3qf8nvav5av0u.cloudfront.net/image/2eed77d47c4b4a6f4d9ddf9e429c465c.jpg?&x=1280&y=720&icq=74&sig=0cec069c895faaac3cd26ab6f68ee418",
+"desc": "",
+"surfers": [
+"edouard-delpero"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUpOV0YzR1ZXdU5meE1tVF9HeDRsemVqcjB6d0MxWnNycVpFLVZvbmpSLWhrRmllTG5PRVExbWhqYmxiN2o4WHk5ZVo1Y1J3SG1TeDRPb1U5dVhSek9UdHhyZXhHQ2t1VVFmVV92LW0xNmFnWWVacHdQNVFQQ1dSMFI3OUlkU2g2WDI3Ynh6bDJaN2RPck1XT0JFdkYwTktleTByZjFDY25UMkpzcHotVFBia1V0SzZCZURHOXBsMm1uWXlh?oc=5"
+},
+{
+"title": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’",
+"link": "https://www.theinertia.com/mountain/quiksilver-brings-back-young-guns-ski-and-snowboard-competition-as-king-of-the-groms/",
+"source": "The Inertia",
+"at": "2026-12-04T22:01+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0hiajFXUlZFVWFhTGhkYmVFUHBSNExhV1JFa2diTVdsWFI0dG9hTUo0MmV1X2V4QzhJR3l6MWtwTUVyalZtQk9oWklUd2RpWWhWVVRpOUduRE5hU0NiNGZYVWNrdEdnTXNUeVdxZ3EzaXBKc2wtcTVtakNjNGJIM1JoMzAzRHIxMURyRU5ENzQ0UXV4TlBfV3QwX09hYVRRd1M4MkVyS3FxOEljQV9QUXd2VmVuS0FlX2RZZ09R?oc=5"
+},
+{
+"title": "The Imua Triple Crown: A Surf Contest for Moms Who Rip",
+"link": "https://www.theinertia.com/features/the-imua-moms-triple-crown-a-surf-contest-for-mothers/",
+"source": "The Inertia",
+"at": "2026-12-04T21:15+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEdfMndMS3EwNExMV250ZHppbDdpV1dtNFVRY1hSYU5Wb1AyUUpudjgtZ0xBajdpc0FkTTEtUzY4NVdtTDRRVkxYZnJBaFhLalF2RG1fNy1Na2MxODFrNVlaZU9fbjRIVnVHT25wck1SbUFMWjlJSEV0c2R6eVFvV1JCaTBxUDhldXhsWFEtbnQwQV9H?oc=5"
+},
+{
+"title": "Malibu Shuttered After Nearby Sewage Plant Pumps Millions Of Gallons Of Funk Into Pacific",
+"link": "https://beachgrit.com/2026/12/malibu-shuttered-after-nearby-sewage-plant-pumps-millions-of-gallons-of-funk-into-pacific/",
+"source": "BeachGrit",
+"at": "2026-12-04T19:50+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-11.48.29-AM.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUm9QSjF3VDFQWS1Ua2R1N0gyQ1BkUmh1TjdxUHNMYjRDcy1FcGQyT0JsWmtvY0l2dzZoUzdFMmUzY2NhYy1LSlNkazFRWGE0SHdSTWp2RTE0WHY1bGlDWjJuaXo2TE5RU0Fuek02UXg1RVY1bzBNRlA2OEgtb3YyNnB6OHFvMW5MN25ERXdPS3pRR1dNcVV0RFVSaDFOSVg2ZmhHbTN2R0hGMWc4djFMV3dRd05OSG44b3NEcA?oc=5"
+},
+{
+"title": "Limited Drop: FERAL x Stab 4/3/2 In Navy Blue",
+"link": "https://stabmag.com/premium/limited-drop-feral-x-stab-4-3-2-in-navy-blue/",
+"source": "Stab",
+"at": "2026-12-04T18:42+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/R1-03205-008A-scaled.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTbzdacG82UmowVGdwRGRQc0E1SWZrWEFRcTE2bVp2anZFT3ozZGRfZmFqNmE3dzFnRlE1YXNXNUZtVTFrYVBsaHJiSlRUa2xOY182RTMzX3V4MWZhNkk5SnIwbEhUamFCQ3lLV3V3YlVLU1IwMW1lRXZ1bTJYQQ?oc=5"
 }
 ]
 }
