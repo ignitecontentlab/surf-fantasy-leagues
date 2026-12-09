@@ -1147,6 +1147,11 @@
 "wikidata": "Q107650772"
 },
 "leonardo-fioravanti": {
+"photo": {
+"credit": "Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Leonardo_Fioravanti_2.JPG",
+"src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20Fioravanti%202.JPG?width=400"
+},
 "socials": {
 "facebook": "https://www.facebook.com/leofioravanti",
 "instagram": "https://www.instagram.com/lfioravanti/",
@@ -1805,9 +1810,9 @@
 },
 "stats": {
 "manual": 0,
-"photos": 34,
+"photos": 35,
 "search": 123,
 "wikidata": 100
 },
-"updated_at": "2026-12-08T10:06:23+00:00"
+"updated_at": "2026-12-09T10:44:51+00:00"
 }
