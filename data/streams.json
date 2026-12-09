@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T22:36:11+00:00",
+ "updated": "2026-12-09T23:39:46+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-09T22:36:11+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-09T22:36:11+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-09T22:36:11+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-09T22:36:11+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-09T23:39:46+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-09T23:39:46+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-09T23:39:46+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-09T23:39:46+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -79,6 +79,20 @@
      "was_live": false,
      "org": "WSL",
      "seen": "2026-12-09T21:29:45+00:00"
+    },
+    {
+     "id": "2rigUu7Z6BI",
+     "title": "John John Florence vs. Pang vs. Gentil vs. Crawford I Lexus Pipe Masters - Trials 2026",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-09T23:39:46+00:00"
     },
     {
      "id": "fLnjpV28Z10",
