@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T21:29:45+00:00",
+ "updated": "2026-12-09T22:36:11+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-09T21:29:45+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-09T21:29:45+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-09T21:29:45+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-09T21:29:45+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-09T22:36:11+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-09T22:36:11+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-09T22:36:11+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-09T22:36:11+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -54,15 +54,15 @@
     },
     {
      "id": "W8xBf9R75og",
-     "title": "PIPE MASTERS LIVE WITH JAMIE O'BRIEN",
+     "title": "LEXUS PIPE MASTERS LIVE WITH JAMIE O'BRIEN",
      "kind": "webcast",
      "lang": "en",
      "day": null,
      "round": null,
-     "live": false,
-     "upcoming": true,
-     "scheduled": "12/9/26, 11:30 AM",
-     "was_live": false,
+     "live": true,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": true,
      "org": "WSL",
      "seen": "2026-12-09T19:07:35+00:00"
     },
@@ -115,10 +115,10 @@
      "lang": "en",
      "day": 1,
      "round": null,
-     "live": false,
-     "upcoming": true,
-     "scheduled": "12/9/26, 11:30 AM",
-     "was_live": false,
+     "live": true,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": true,
      "org": "WSL",
      "seen": "2026-12-08T18:29:10+00:00"
     },
@@ -129,10 +129,10 @@
      "lang": "pt",
      "day": 1,
      "round": null,
-     "live": false,
-     "upcoming": true,
-     "scheduled": "12/9/26, 11:30 AM",
-     "was_live": false,
+     "live": true,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": true,
      "org": "WSL",
      "seen": "2026-12-08T18:29:10+00:00"
     }
