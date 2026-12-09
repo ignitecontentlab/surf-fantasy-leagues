@@ -1,18 +1,42 @@
 {
-"updated_at": "2026-12-09T12:12:38+00:00",
+"updated_at": "2026-12-09T14:29:34+00:00",
 "sources": {
 "Surfer": 32,
 "ISA": 0,
-"Stab": 10,
+"Stab": 11,
 "Surfline": 5,
-"The Inertia": 33,
+"The Inertia": 32,
 "BeachGrit": 17,
 "Tracks": 3,
 "World Surf League": 29,
 "Surfertoday": 7,
-"In the news": 27
+"In the news": 25
 },
 "items": [
+{
+"title": "Erin Brooks Wins Three Straight World Surf League Contests to Climb From 18th",
+"link": "https://wisevoter.com/world/2026/12/09/erin-brooks-three-straight-wsl-wins",
+"source": "Wisevoter",
+"at": "2026-12-09T14:07+00:00",
+"img": "https://images.highwise.com/stories/528880-1796825266023.jpg",
+"desc": "",
+"surfers": [
+"erin-brooks"
+],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93ZUxlMGowbU5Vb2NvMlUtNnJVNUg0WERkUXRIa214MXZDYzdtWmxtZ0Jvd242X1IxWHFZOHdsaEtSRnFfOTJ4N0RiY2lLVlZuMFhsUXBVQlFoNWtWNnM0M2N1cGdieEZwYXlFOEY1YlpYUmhxbWVtVHJVT0dkeUE?oc=5"
+},
+{
+"title": "Oahu big waves: 40 rescued as surfers brave Waimea Bay",
+"link": "https://weather.com/2026/12/09/news/trending/video/oahu-north-shore-surf-rescues-waimea-bay",
+"source": "The Weather Channel",
+"at": "2026-12-09T12:11+00:00",
+"img": "https://s.w-x.co/wxnext/img/6-surfers-historic-oahu-swell-12-9-26-91b881.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUW5hUVk3dG91Yjl5cnNqaVBuekJRRWg2aVQ5RzQ2QjFUc2xUMGt3Y2ptS2d5dFJNZWhpNmI0cUdxSVJIYzdIZmRFOEJsQ2x2TEdlQXFsdVdHQVZIb3ZYTDgxcDRMemlpWXNwR09tMGFoVFZqTm9hVWtMcXZoWjEtUWo5UkJxbzVTcXRxY09yS0lTRXpHX2c?oc=5"
+},
 {
 "title": "Global Wave Height Forecast Chart",
 "link": "https://www.surfline.com/surf-charts/@38.242,-150.942,3.54z?type=wave-height&layerTypes=currents,wind-and-ocean-currents&time=2026-12-05T00:00Z",
@@ -98,7 +122,7 @@
 "img": null,
 "desc": "",
 "surfers": [],
-"kind": "media",
+"kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3J1NnVwX1QtbTBxOHRnV3pRMGs4MlN4cS1GYjVieFNsVUFNdl80bzRFQjdjMEc4UkVFT05sUTZlMmlaU0FtQ1Vob1NHV2tiLVFqWVdHcnlNbmNOQWQyY1dJRnF3WFI2NUFPdHRtbWxDT0JWRW9pdEk0djlReU5kM0Vqa1ZtMkJ6QXRpQ1lEMWI5bXJ1QXc?oc=5"
 },
 {
@@ -425,17 +449,6 @@
 "kind": "outlet"
 },
 {
-"title": "The Deer Surfer of Nazaré",
-"link": "https://www.theportugalnews.com/news/2026-12-08/the-deer-surfer-of-nazare/1128078",
-"source": "The Portugal News",
-"at": "2026-12-08T15:12+00:00",
-"img": "https://d1mnxluw9mpf9w.cloudfront.net/media/1796667471/cover-The-Deer-Surfer.0000000.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWRlMGlyRTlIZzZFVENjM3MyZWpsa0RUdGxrV1hPT2hXY3ZNU1RvdnRjeEE4UGw1SzRjOXl4NVkxbUtaSXVYYVlIWUNod0pyT0NJYUZ5b0g5VW96eU5vQ29mcGIzQUt2MGx1OW1WR1Z4VlhJbTRUWjhoSGVKMWpFMzdQOFJQaWpB?oc=5"
-},
-{
 "title": "Pipeline is for the F'in girls, Vahihitmahana Inso & Bella Kenworthy break it down | The Lineup",
 "link": "https://www.worldsurfleague.com/posts/564108/lineup-with-dave-prodan-282-bella-kenworthy-vaihitimahana-inso?playlistId=431187",
 "source": "World Surf League",
@@ -635,17 +648,6 @@
 "kind": "outlet"
 },
 {
-"title": "Surfing Articles: Latest Surf News, Videos, & Photos at Surfline",
-"link": "https://www.surfline.com/category/live-surf-cam",
-"source": "Surfline",
-"at": "2026-12-07T23:38+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aUXRGclR1Q0VVUmswZk1JVDRKaWwxVGpKU3VxaHNqQ19TVmNTdmUzc1FWNXplYWhNakluM2Z1YVVfNy1XVEgxdXNkdU1tamJUQlZVQWhDYXdmcDg?oc=5"
-},
-{
 "title": "Jacob Szekely Says His Latest Wave Pool Air Was His Biggest Ever",
 "link": "https://www.theinertia.com/surf/jacob-szekely-latest-wave-pool-air-was-biggest-ever/",
 "source": "The Inertia",
@@ -688,17 +690,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uc2lMZTFOX0ZaZnNyZmZ4VzJGd3k0QkNxUUFyY2FsZXhRalZNODhaZ2h5NmRvS2FOemUzSWVxSWdiYkJIOUVMSFYydGVYVWYxSl82WGFndUZlbkI0cV9DY21OaGs?oc=5"
-},
-{
-"title": "Watch: Tim Bonython // Titans Of Mavericks",
-"link": "https://www.swellnet.com/news/reels/2026/12/08/watch-tim-bonython-titans-mavericks",
-"source": "Swellnet",
-"at": "2026-12-07T21:17+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXdkWW53bkd0bGVxZUZaNFZxczF4cnQ3dVNIcXd4U01YaFZvVWMyUWF0blJmbTl6R2JKZjUzMkIzb0NuMVdpR2dRWTlUSjA0QWxJVEl3NHU4anFrZWlRclFEbXFnLVlQa0FUMEZYQUZHMjdiNnRmMHM5TkhnSElZdUxtdU5BUEFjSmc?oc=5"
 },
 {
 "title": "The World Title Showdown Is Here, And Pipeline's Going To Be Giant",
@@ -766,6 +757,17 @@
 "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2RSejIxM2toX1o0eUFvTkU3QVA1M2FEUDhkSHVWMjJXWmZhS24tSXc1aHJSY0JJLVVHck0zemZJcHMzSHlDY2F5SEVicEhiYWdBRDN6M05ORFFvUXk2dW1KbEs0dko5TGY4UTlqMWktZklZamdvbF9vMHZiLTltMWxuX3VITEk?oc=5"
 },
 {
+"title": "How JJF Will Spoil The Title Race",
+"link": "https://stabmag.com/stabcinema/how-jjf-will-spoil-the-title-race/",
+"source": "Stab",
+"at": "2026-12-07T20:36+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/PIPE.00_32_09_07.Still014.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xNS04S2Q1U01nS0ZScTFlbHNoY01GbmpoOVMxZjlraGFRR3JXTTNVVEEtd1Z0a0xKakNDWGtodUVRRnhyQzNoaC1zSUtIZC1UaHlZd2ZESkJyYkNWRDBYV21aV19IS2JGbXptYWpual9tTGc?oc=5"
+},
+{
 "title": "Lexus Drive to the Title Kicks Off Lexus Pipe Masters World Title Showdown",
 "link": "https://www.worldsurfleague.com/posts/564116/lexus-drive-to-the-title-kicks-off-lexus-pipe-masters-world-title-showdown",
 "source": "World Surf League",
@@ -785,6 +787,17 @@
 "desc": "23-year-old Dominique Charrier trained like hell to gain the confidence to surf hallowed Nazaré only to have AI-twisted footage go viral instead.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "Pro Surfer Alana Blanchard Sends Fans Into Frenzy With Swimsuit Photo",
+"link": "https://thespun.com/trending/pro-surfer-alana-blanchard-sends-fans-into-frenzy-with-swimsuit-photo",
+"source": "The Spun",
+"at": "2026-12-07T18:35+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkJvSE5DaHlNbHVYQktjNmVQQXNUaVNkc0hUd3hhNFNxMEtCTHJEaDdtemFJaVlIVzhQRkVzUjRyNk1aczQwdGg4cXdXcGI4aExKYVE2cHJIblEyYjRHUXVpTl9Bd0RPNmRYOTZUYm5FNTFmbnM0c0t4cDFXRGxOTHFuQW0xbmxGWDdqR3VFemc5b2JwdndrbEhrZG5STG8?oc=5"
 },
 {
 "title": "For the First Time, Women’s World Title Comes Down to Pipeline",
@@ -1137,17 +1150,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMl9EaVVPZmIwc3g1VE93a0JsUG5WWVc2a28xSDRvb1FpTFlqVWM2U1BNV2xrUW9ReURvZ2pPbVJtUWFIWXRqRkM0cmk4UzJNazFOMWdwYzBrVmo0NG9EWjluYU1mVTh0amdNSjNXNmc0YzdTTUs0a01PV1ZlbG5wMEZKRE8zcll4eWRpOUpFck0?oc=5"
-},
-{
-"title": "Southern California Surf Hits Epic Levels After Record Storm",
-"link": "https://wisevoter.com/world/us/ca/2026/12/06/southern-california-epic-beachbreak-surf",
-"source": "Wisevoter",
-"at": "2026-12-06T17:24+00:00",
-"img": "https://images.highwise.com/stories/503947-1796577870673.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWHhrMUIzSVE0WGx6MWp5UVJTZ211N211cVN0azdNNjNneE9Ic3BsVVRvUmFRMmxYd1NMNUYtVmVELU5ZS2RTY1ZpeTRsMGVyUEx0bVJZX2REZ25VYTlsRUtJTVIzUF9yV3pYNDc0dE53cFRRYi1GZ281MTJMc0FkclZlUHBnNUpzVEotSkxR?oc=5"
 },
 {
 "title": "Racist OC surfers buy tents, sleeping bags in preparation for camping trips to brand new John Wayne National Forest",
