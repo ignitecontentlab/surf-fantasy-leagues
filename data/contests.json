@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T21:27:08+00:00",
+ "updated_at": "2026-12-09T21:46:15+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-meoripcurlproportugal",
@@ -7644,78 +7644,6 @@
       "country": "Australia",
       "rank": 35,
       "wsl_id": "14270"
-     },
-     {
-      "key": "benji-brand",
-      "name": "Benji Brand",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "2358",
-      "trial_status": "pending",
-      "rank": 36
-     },
-     {
-      "key": "ezekiel-lau",
-      "name": "Ezekiel Lau",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "1957",
-      "trial_status": "pending",
-      "rank": 37
-     },
-     {
-      "key": "ian-gentil",
-      "name": "Ian Gentil",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "2618",
-      "trial_status": "pending",
-      "rank": 38
-     },
-     {
-      "key": "jackson-bunch",
-      "name": "Jackson Bunch",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "8907",
-      "trial_status": "pending",
-      "rank": 39
-     },
-     {
-      "key": "john-john-florence",
-      "name": "John John Florence",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "199",
-      "trial_status": "pending",
-      "rank": 40
-     },
-     {
-      "key": "luke-tema",
-      "name": "Luke Tema",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "12921",
-      "trial_status": "pending",
-      "rank": 41
-     },
-     {
-      "key": "makana-pang",
-      "name": "Makana Pang",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "6456",
-      "trial_status": "pending",
-      "rank": 42
-     },
-     {
-      "key": "shion-crawford",
-      "name": "Shion Crawford",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "14110",
-      "trial_status": "pending",
-      "rank": 43
      }
     ],
     "women": [
@@ -7874,45 +7802,54 @@
       "wsl_id": "10096"
      },
      {
-      "key": "chesney-guinotte",
-      "name": "Chesney Guinotte",
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
       "country": "Hawaii",
       "trials": true,
-      "wsl_id": "16347",
-      "trial_status": "pending",
+      "wsl_id": "10786",
+      "trial_status": "qualified",
       "rank": 24
      },
      {
-      "key": "eweleiula-wong",
-      "name": "Eweleiula Wong",
-      "country": "Hawaii",
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
       "trials": true,
-      "wsl_id": "16373",
-      "trial_status": "pending",
+      "wsl_id": "10988",
+      "trial_status": "qualified",
       "rank": 25
      },
      {
-      "key": "moana-jones-wong",
-      "name": "Moana Jones Wong",
-      "country": "Hawaii",
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
       "trials": true,
-      "wsl_id": "3969",
-      "trial_status": "pending",
+      "wsl_id": "12466",
+      "trial_status": "qualified",
       "rank": 26
      },
      {
-      "key": "vaihitimahana-inso",
-      "name": "Vaihitimahana Inso",
-      "country": "Hawaii",
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
       "trials": true,
-      "wsl_id": "14330",
-      "trial_status": "pending",
+      "wsl_id": "3737",
+      "trial_status": "qualified",
       "rank": 27
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "trials": true,
+      "wsl_id": "14270",
+      "trial_status": "qualified",
+      "rank": 28
      }
     ]
    },
    "roster_source": "WSL tour list + Wikipedia check",
-   "roster_note": "Championship Tour field plus 12 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials, once they run.",
+   "roster_note": "Championship Tour field plus 5 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials, once they run.",
    "conflicts": [],
    "results": null,
    "wsl_url": "https://www.worldsurfleague.com/events/2026/ct/446/lexus-pipe-masters",
