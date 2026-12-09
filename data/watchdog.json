@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T09:13:54+00:00",
+ "checked_at": "2026-12-09T11:01:31+00:00",
  "ok": true,
  "checks": {
   "site": {
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 23 min ago, 0 of last 3 failed"
+   "detail": "last success 31 min ago, 0 of last 3 failed"
   },
   "events": {
    "ok": true,
-   "detail": "last success 60 min ago"
+   "detail": "last success 49 min ago"
   },
   "media": {
    "ok": true,
-   "detail": "news and videos last refreshed 29 min ago"
+   "detail": "news and videos last refreshed 16 min ago"
   },
   "pages": {
    "ok": true,
