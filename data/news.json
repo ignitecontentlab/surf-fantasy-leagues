@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-10T12:16:29+00:00",
+"updated_at": "2026-12-10T14:37:28+00:00",
 "sources": {
 "Surfer": 32,
 "ISA": 0,
@@ -7,22 +7,26 @@
 "Surfline": 5,
 "The Inertia": 36,
 "BeachGrit": 18,
-"Tracks": 1,
+"Tracks": 2,
 "World Surf League": 36,
 "Surfertoday": 6,
 "In the news": 20
 },
 "items": [
 {
-"title": "Lexus Pipe Masters Official Forecast (Wed. Update)",
-"link": "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event/5PqmV75zmYczqFfRhXgxob",
-"source": "Surfline",
-"at": "2026-12-10T10:46+00:00",
-"img": null,
+"title": "Meet Brazil’s Surf Gods: Yago Dora, Gabriel Medina, and Ítalo Ferreira",
+"link": "https://www.interviewmagazine.com/culture/meet-brazils-surf-gods-yago-dora-gabriel-medina-and-italo-ferreira",
+"source": "Interview Magazine",
+"at": "2026-12-10T14:05+00:00",
+"img": "https://www.interviewmagazine.com/wp-content/uploads/2026/12/00_INT_GROUP1-2-scaled.jpg",
 "desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
+"surfers": [
+"yago-dora",
+"gabriel-medina",
+"italo-ferreira"
+],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDhXMm53OWNtY2FYeWF3d0dlV2JXN3RtMHpQTUtFU0NtREpWdDk1a2tSeWFLNmJuM2h1RkxlSlp4WC1WR2ZjTG9VNGVqYWRqaHl2X3RPaFhwZVpuVTZLZzV5MzA2X1BhNVRxZ2NuZ0lrUmlTYkR0cnBMUnQ2VE9vMF9ma0dDYVRabFpkb0V6eTZBWmZ3T1NFUkVlYm1lMWxxUG5aaXdISHNDUDNm?oc=5"
 },
 {
 "title": "What Does A Life In Surfing Look Like in Senegal?",
@@ -320,17 +324,6 @@
 "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2RGSUtUSFZ4S0pfWV9wWFlreEtXUFhuVFhsVjFrMjZkay01aGhNWFo1ZllBZkVNVEJQY0JRdVMxNG15WWJRRThZTFBjSGN1Vm5kcHpwSHJWclkxU014RDlqYnNhclRHcGlIdjZjRmVmMFlSN3J3Y0lad2VSNENHbDhCR0JRSUlfZXRHVi1wRlg1TzcxQm9iWTA5dw?oc=5"
 },
 {
-"title": "Hawaii's biggest waves in years force 120 rescues, delay Pipe Masters",
-"link": "https://www.upi.com/amp/Top_News/US/2026/12/09/hawaii-waves-weather/3671796849603/",
-"source": "upi",
-"at": "2026-12-09T20:55+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3U1RE5ScXFDQ21hME5HMmNJOWRYVGZITEJCS2I2ekEtTXpJOVBvaFlkVTZkSlhnSGk3RHFRRVk0cUFPMk5CMEtDeTQwYktObFl0OTByTlo3MnFFOTk3QWEzU29OLXBnOVJYQ0piLXZEcHNTbzZWbWNrZXpOdEg3NDdaREdBQVdBdXfSAYoBQVVfeXFMTkN1NUROUnFxQ0NtYTBORzJjSTlkWFRmSExCQktiNnpBLU16STlQb2hZZFU2ZEpYZ0hpN0RxUUVZNHFBTzJOQjBLQ3k0MGJLTmxZdDkwck5aNzJxRTk5N0FhM1NvTi1wZzlSWENKYi12RHBzU282Vm1ja2V6TnRINzQ3WkRHQUFXQXV3?oc=5"
-},
-{
 "title": "Lexus Pipe Masters Explained - Sportsball",
 "link": "https://www.worldsurfleague.com/posts/564119/lexus-pipe-masters-explained-sportsball-2026?playlistId=563635",
 "source": "World Surf League",
@@ -454,6 +447,17 @@
 "kind": "outlet"
 },
 {
+"title": "Hawaii’s biggest waves in years force 120 rescues, delay Pipe Masters",
+"link": "https://www.accuweather.com/en/weather-news/hawaiis-biggest-waves-in-years-force-120-rescues-delay-pipe-masters/1971190",
+"source": "AccuWeather",
+"at": "2026-12-09T18:07+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3BKZmNjU2VXSnRQUGtNWWljMUlEekFCNDdYTjdwOTRPMWNGSjB5allJdnZHVzVmUHUxOU4zS2ZFQk1hellpYTFQalhpRXg4TURaY2pObmxELVZWdU5VYTlQZ2FJSFlDQkt0bDdvRGVXOGFETVJBaGNETm00RmpxSHROVndyNURyNURQTG15emxLOUM3MXVFRHRxQVdBcDZ3OUtsV255Y3cxUk54LTV5dng4MHVta01yb19R?oc=5"
+},
+{
 "title": "El Niño Kelvin Wave Targets California as Christmas King Tides Poised to Pummel the Coast",
 "link": "https://www.surfer.com/news/el-nino-kelvin-wave-christmas-tides",
 "source": "Surfer",
@@ -530,6 +534,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYVJ5anY0dnAzcVJTWTFWQ2JkdTN0RXFubWRMaVowS3NjNXIzbjFoVHR3YTREX0FLbG5ZUkNaMmRlY1lxQnpLcjFhZW50XzF5WU5rSlc3UUhjaEdQUDNjV2RYMnNwWXdya0pFMl9wbkFyTjA1MHlRbTZfYmRHWXBPM294cWIwR19YUzVfaDhxQ251RGFOQ3pOVVRwcTFyNjJVMTlOX2liZzRwUHVRZUhpbkpha0FwRzNLSkQ3TUw5eU1aNXNRNDd5OEkyZXZud1B1dW93N1BRNVhZdms?oc=5"
+},
+{
+"title": "Lexus Pipe Masters Official Forecast (Wed. Update)",
+"link": "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event/5PqmV75zmYczqFfRhXgxob",
+"source": "Surfline",
+"at": "2026-12-09T08:00+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
 },
 {
 "title": "Oahu lifeguards perform 120 rescues amid high surf warning",
@@ -702,6 +717,17 @@
 "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3hxOWNVeTI2REppclZianhhekU0d096aDI3Q3MtQUk5bDJ2QkQteW9rSHJobVRPLWJvN0ZCZXBKSUk3MWNWV1U0N2JpUUNIaEszWElLUFUyejRpeWxLdkFLcU1CTklFcnNhcGdQamFOQ3gtWFRhT1lzTWhaeEZqT01n?oc=5"
 },
 {
+"title": "Award-Winning Surf Documentary 'The Sea & She' Continues Its International Festival Run in Anchorage",
+"link": "https://www.elpasotimes.com/press-release/story/237365/award-winning-surf-documentary-the-sea-she-continues-its-international-festival-run-in-anchorage/",
+"source": "El Paso Times",
+"at": "2026-12-08T22:13+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUNmdHRfQl9zZlFGOTRuN05SWDFGUm1VSVdLNE5mU1p3ZlVtS3hLT1gtOGNfT00wb054VWhZdkUtd1kyQk1iV0NyRjR3NEtrOVdIUklPeG9PNV9fVmpDWDFycnBFOHdJOFo5Vml2d0tVSlNkbWNyNm5YVVo4NWVHRXc3N1ptVVc4ZkhlMzMwdEYzTlBKdGNBemlnRFAwNDVHc3l2UmFFcjlFM2Q1VXBqLWttWVQ0NV9sX0hTR0s5bXM3bW5icl85SkVWenU2ckR4LTNTdXdpU2Z4QXFxdkRTQS0wNko2RHc?oc=5"
+},
+{
 "title": "This Surfboard Can Help Map the Ocean Floor",
 "link": "https://www.theinertia.com/surf/this-surfboard-can-help-map-the-ocean-floor/",
 "source": "The Inertia",
@@ -731,17 +757,6 @@
 "desc": "Yes, king tides make for higher high tides, but also lower lows. Here's a good all-around reminder that there is, and always has been, life in those tide pools.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "Award-Winning Surf Documentary 'The Sea & She' Continues Its International Festival Run in Anchorage",
-"link": "https://www.starnewsonline.com/press-release/story/155633/award-winning-surf-documentary-the-sea-she-continues-its-international-festival-run-in-anchorage/",
-"source": "Wilmington Star-News",
-"at": "2026-12-08T21:59+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNODY0ckRBekotbEo0ZEM0eC05bTBDMkFSb0t1V3BKcHVfbTBYX2FaeHBtOVhrMXl4N0s2UEY0a2lhWEdWZXpaR0hVR1lrNW9SVlJEYldPLWxJbGIwVFNqNjFvNVhld3pyRGtLZ1lpVlpFNmZPNE9kYjAyTzhoQzQ0bWU5ZVd1eEdGVy0tMkp1UnRvb2czQkpDSmE3RzhfMlZ5S2NRZFd6MVY4RFE1aGdwQzBUMFVPUjhFSlRQaEhNTUJGVG8xdk51LWJqYklUVEJMd1VEcnJMRG1ja09uZHNCNTJqME12S2x3NlRv?oc=5"
 },
 {
 "title": "Griffin Colapinto Embarked on a 2-Week Training Program Ahead of the Pipe Masters",
@@ -934,30 +949,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk94NW5DOHpRZEEtUnAweVZXUzdRck42X2FDbGVsMnFrTENOV2hVLUxiQ0syeVNsSzdDcWdVV21nQWZzdG1EcHVBRjNvWHFJYVVob0R6WkVzYWJZSVU1ZDJtM1A4Z1JoNmVzMDkxUnVzZ3djWjdaOTFHSjdCVW1DQ2ItUHBPRFhxblN5VTVzZ2lsLU0wX3lScW9lQlNHYThFSEV5YnFfdFZaYVA1WWtWTm1PYi1neG1vaTNBcllSQlU2a0k?oc=5"
 },
 {
-"title": "Pipeline is for the F'in girls, Vaihitimahana Inso & Bella Kenworthy break it down | The Lineup",
-"link": "https://www.worldsurfleague.com/posts/564108/lineup-with-dave-prodan-282-bella-kenworthy-vaihitimahana-inso",
-"source": "World Surf League",
-"at": "2026-12-08T15:07+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/cebd52d8993a921e5ecc358f076ac7cd.png?&x=1280&y=720&icq=74&sig=00dada37d631534492c6b57424828dde",
-"desc": "",
-"surfers": [
-"bella-kenworthy"
-],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFl3TVNjRFRmUE9PTjF5V0N2X2xDcVVlMlZ1WnY1aHdxbkJCVEpCY2F5SnF3aGRid1JYWW9GYlNmSFRlSmFmbFlwUkVqN1hnTTYzMVRZTnRmOWpSMnRWMmdsZnBOU1F4V182QVV4WUhIVHFuVXdzeGktSHB1bVU0Xzc1d0JPU2RDR2N5NTVQM1Qwa25raEVjUm5sV3RQdGlKUkRHWVVEZ3p5Yzg?oc=5"
-},
-{
-"title": "🏄‍♀️Find Your Stoke: Sisters of the Sea and the welcoming surf culture of Jacksonville",
-"link": "https://www.clickorlando.com/insider/2026/12/08/find-your-stoke-sisters-of-the-sea-and-the-welcoming-surf-culture-of-jacksonville/",
-"source": "WKMG",
-"at": "2026-12-08T14:56+00:00",
-"img": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/wkmg/32cfad47-340b-45e7-b034-d0f93d6f726f/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTnN1RGtCc3dtVEs5MG9TcVU4d0IweFBIUlp1ejVkdlU0V2Y3RVEzclV3TkQ3Z1E5ZHQ4cUpQdHo0M2lRbmlwYWpnbzJYRm83Rk8xX0I1VVhiSGNxWWFodlpEUERERmZuM0FFOTZWRFRkejlMR09TREJVbVZWcGZDZFF1RVBuQk5rc1A2b3YtZVBtLTdfUktqeFdoU0dTQU5aaVk2ejdIMlV3bXNoSnc1NTBaS0IzQU5VaVMyYk9VQnF1bkcySy1sd1l3?oc=5"
-},
-{
 "title": "Matt Shaw - BeachGrit",
 "link": "https://beachgrit.com/author/matt-shaw/",
 "source": "BeachGrit",
@@ -1045,17 +1036,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1VjUFIwNkw4NkxySXdVdnk4TzZYY2ZWcndLOVFya0dCQUN0MndvRC1WNEFQN1RVSUZ2UTRFR1J5OGFvUE5uRTlDM2J0Mk9xYXJNazR5aWpRVmZvTzJoOWQxN21XeGEtWjRXN1M2bTg0VEdDbWg1bDQzYm1QV2FCaGVGTVRYM0s4TXRFRHB2cXdUMU04VEVkNGRyckNZQlRnWHMzQVVhUUxiTmFrdDhSMDNUTjZTU2RUQWZhZTVZSEVoT1U?oc=5"
 },
 {
-"title": "Cold weather, big surf and minor flooding expected this week",
-"link": "https://www.smdailyjournal.com/news/local/cold-weather-big-surf-and-minor-flooding-expected-this-week/article_0abe5227-4b44-4c59-aad0-56e38c39d10c.html",
-"source": "San Mateo Daily Journal",
-"at": "2026-12-08T01:37+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ2hha2NsRnFXTVVzSDBabG1KTU0zNEZ0M2lCTFBkME16dkIteVVQN2t3QWh5VndUbC04Y2hWbjZSSUpoUmN4ZkpRRDRQM0NCVjJJS2ZxWmlmNklnX2I3R3l5NnI0Vk50VjlYRnpjdEFYVkozSVJyUGxkSml4c3gwQk1oNG5lVjVFRHV4Q2E2ZUFQNFpPcXJPUWtMUm8tdU5YY0tFUy1qSk13VFhwVUxnTGVua19LYW40NUROeEl2UTV0djBuU1BjZlZuc0FYcHRldVhnYVFsbjhrOHU0Njc4T2hzV2RvQQ?oc=5"
-},
-{
 "title": "First Alert Forecast: Big winds, big surf",
 "link": "https://www.hawaiinewsnow.com/2026/12/08/first-alert-forecast-big-winds-big-surf/",
 "source": "Hawaii News Now",
@@ -1065,6 +1045,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHNtRHJiWk0zaVgzWW45UEs1SWpqQVZaTndRdWY3c3lMZERVX2J5OXF6NkVRbElHZW91dllNTG9paUJCOGVDUnFodktpVGt6clNFcEFhSlFRcGFONFdaR2tmQnFJMWpuQ25RLWJ6UXNEYkIyNWZjODVIMldhcE5mZlk5NlpnX29t0gGcAUFVX3lxTE1uODdYUkRGRl9odnNrZl80eGY3Y1Qzb3FFSG5pV1NRZkpHb0F4Zjl0d0dzVzZhWkJVTEhkMVM5S0ZBelBBZW5yaVJLU1lKekpCVzYyVnNwMW1TUzkxUVlhbjFXRjhYeXVvTTA0aWx0UnJZM2hMMm53aXVTdkI0b1VtbDdzTVZfREdfWnJpdU91NHNlMmZWNklLZGRXYg?oc=5"
+},
+{
+"title": "Women's World Surf Title to Be Decided at Pipeline",
+"link": "https://wisevoter.com/world/2026/12/08/womens-world-surf-title-pipeline",
+"source": "Wisevoter",
+"at": "2026-12-08T00:33+00:00",
+"img": "https://images.highwise.com/stories/513961-1796690055959.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2bTBBN1dCUVdqdkRuUFFkblBCZFlKUUZYRnB3bnN5NWZYVktaY1MwUVlWeWlKR29pRGE4OW96VVBFb3lWWHExdEtOMVJLbTBFWUU0UjBreXRJSlpZckgzR3dZck5kR3JiRHpFZmpSWTIwOTYwU0dtWmw4WQ?oc=5"
 },
 {
 "title": "Terrifying 'Underwater Tornado' Rip Current Erupts Off La Jolla Shores (Video)",
@@ -1346,6 +1337,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEpYRGlzNDR3Ti1mX1BlNGFsc3NnVS1tbXI5MEVpUnVrcDJha2JxQVZjTUxLbGtJQl9WU2NtMGR1YnRiclFzUmZQUm1zU2s4NU1XZHZIUkJuVnFOc1lwdHdXNTlaRG0ybklobHBzMDVXcXFkZ3JVemU1NUFGbzdPeEd3QmJINGxRWjVzNHAxVGdKNTIwQkpkWnhlYmZ4NkE3V09mS24tSnExZEUxcWEzNEd1N1hQWDJLR2xrbGx3?oc=5"
+},
+{
+"title": "738 sharks killed, no one attacked in seven years: What Australia can learn from Reunion Island",
+"link": "https://beachgrit.com/2026/12/738-sharks-killed-no-one-attacked-in-seven-years-what-australia-can-learn-from-reunion-island/",
+"source": "BeachGrit",
+"at": "2026-12-07T06:24+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/12/112939751-16349977-image-a-17_1796609237987.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONXg4bVZncXhEVXVWR2RjMW1qLUhWNHY1b3dIZndoWS1oMXQ0ekxwLWhpRF9TMXlfVTg2VzFteVhQbDIyYmlSdGNwV05mYWo1cUVPRG1ndzZrbFRPME5XSGt5TkI3d05YSlZXNVV1VlI0c05KeW5UVkJJbGRCaThPeDIzVUV2M0E3LXJVSnJiZzRxVHhkQVA5WFY5MnF0eUJuRWFmWTVodWhzTkx6UF9EdlRtOHFoTW1nSngwNjhtOG9zZw?oc=5"
 }
 ]
 }
