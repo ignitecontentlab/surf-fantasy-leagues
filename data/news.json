@@ -1,18 +1,110 @@
 {
-"updated_at": "2026-12-10T18:09:26+00:00",
+"updated_at": "2026-12-10T20:08:55+00:00",
 "sources": {
-"Surfer": 32,
+"Surfer": 34,
 "ISA": 0,
 "Stab": 12,
 "Surfline": 5,
-"The Inertia": 35,
+"The Inertia": 37,
 "BeachGrit": 17,
-"Tracks": 1,
+"Tracks": 0,
 "World Surf League": 36,
 "Surfertoday": 6,
-"In the news": 22
+"In the news": 21
 },
 "items": [
+{
+"title": "Italo Ferreira Has a Chance at a World Title, but 2026 Has Already Been a Victory",
+"link": "https://www.theinertia.com/surf/italo-ferreira-has-a-chance-at-a-world-title-but-2026-has-already-been-a-victory/",
+"source": "The Inertia",
+"at": "2026-12-10T20:01+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"italo-ferreira"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVkwYld1LVFTN0V1cTN4UVdEX3M1ejlJMjJOTjdPQWhQNFI0SzVxMWtPTzd0bEg0bDFSTFZtVGJfZVhjQUFiZjJ1U0dURnNHUHBHUTJLMllaX1FYMHQ2ZTNma0Z3N2VlODl0ZFFOM01pQ1FlUkg3ZDRETFJzRk1MYzJUMVdqZVJKNnFEdHRCbEpJM09WeGs4X0ZOd0RHZTBkS0NTZ01BWE5sMDZZMmtEeHY3VQ?oc=5"
+},
+{
+"title": "Why your old wetsuit doesn't keep you warm anymore",
+"link": "https://www.surfertoday.com/surfing/why-old-wetsuits-lose-warmth",
+"source": "Surfertoday",
+"at": "2026-12-10T19:29+00:00",
+"img": "https://www.surfertoday.com/images/stories/wetsuit-warmth-loss.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CVmNoeEdmT3hYeElNbmZteUFxWHNCSTB3Vlo0Zzg3b0NHeHkyM01uVTNJQWs2QVVNTzBPTHNfelAyaVJiLWk1eXlGOWR1ME5DYnVJdGJYNG41NjhvQ001clFYRGJBdmdQcDJrVVRYU1dVUQ?oc=5"
+},
+{
+"title": "He Traveled to 6 Remote Pacific Islands on a Legendary Flight Route: Inside Michael Kew’s Xanatollu",
+"link": "https://www.surfer.com/culture/xanatollu-book-review-michael-kew-air-mike-remote-pacific-islands",
+"source": "Surfer",
+"at": "2026-12-10T19:07+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0NDY5/majujro_kew-0356-copy.jpg?profile=rss",
+"desc": "In his new book Xanatollu, Michael Kew packs a surfboard and rides the fabled \"Air Mike\" to the Pacific’s most isolated specks.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "He Traveled to 6 Remote Pacific Islands on a Legendary Flight Route In Search of Ancient Ruins and Secret Surf",
+"link": "https://www.surfer.com/culture/xanatollu-book-review-michael-kew-air-mike-remote-pacific-islands",
+"source": "SURFER Magazine",
+"at": "2026-12-10T19:07+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenFHRFBIeTFqV0sxNlByU2JHdTBDdGRBdUlJS0xWRkZpN3RYTUpOMVJjRzdoNUFIaWhjSWs2OHlidmRZb242ZG5Ua1gxLWJPTjFNcGJYYk1oY2NvZ21HWGxkcmJwbXV2WU1VM0FQRkVtZDNpOHh5bk1ENzc2T3I5S0xPU05zcjNWZnFZTmZTd3pvdFJmcGZ3MmtPblQ?oc=5"
+},
+{
+"title": "What Happens When A Cargo Ship Loses A Container?",
+"link": "https://www.surfer.com/news/what-happens-when-a-cargo-ship-loses-a-container",
+"source": "Surfer",
+"at": "2026-12-10T18:43+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0NDYz/britain-environment-maritime-accident-bananas.jpg?profile=rss&x=29&y=23",
+"desc": "Hundreds of shipping containers are lost at sea annually, and while they poison our seas, they also create artificial reefs.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Canadian phenom Erin Brooks chasing 4th surfing tour win",
+"link": "https://www.cbc.ca/sports/olympics/summer/surfing/erin-brooks-surfer-chasing-4th-tour-win-9.7455806",
+"source": "CBC",
+"at": "2026-12-10T18:35+00:00",
+"img": "https://i.cbc.ca/ais/49b29b7d-a0d1-4616-a6ba-462a816ce226,1796918921166/full/max/0/default.jpg?im=Crop%2Crect%3D%28185%2C443%2C2540%2C1428%29%3BResize%3D620",
+"desc": "",
+"surfers": [
+"erin-brooks"
+],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOU9NZ09CUFVaWklYakZxemxFYUN0QUI1U2haQ3pvNEQ1SUVsaEZoa2EwVEJZdWNoTm4wOERXS09pd2ZNbF9vWnd6c29pOVFlLTBPVnpHSksyT00waTdGZUl6NXpZajhtdlhCc2xVTURLR1hkOEJYcjNhMnRrT3NnMDZsaFYtMDJRYW1sVlZTb29xS0pJd0tiLS0zNndDY3lH?oc=5"
+},
+{
+"title": "John John Florence Talked Playing Title Spoiler at the Pipe Masters",
+"link": "https://www.theinertia.com/surf/john-john-florence-talked-playing-title-spoiler-pipe-masters/",
+"source": "The Inertia",
+"at": "2026-12-10T18:10+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"john-john-florence"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDJ0V1RQOE9WMTdTa0w1Vi1EWXk5SUtsV1VWUTN2OU1QN00wYTFpWmVfQ2pOa3hGUHFRZHp0SkxwWkpaUEpub3N4aXJkRzVnTENuUU8wb3FGSmJaOHZOa3dDVElGUU1jNm0wQU5kbmRwVmNDNjYxWWc4U0NGbmVXMUpReVJ0LUlSQlVoQkhlZ2pYTVV6ZUs0cQ?oc=5"
+},
+{
+"title": "These Team Canada surfers are winning big",
+"link": "https://www.cbc.ca/player/play/video/9.7455905",
+"source": "CBC",
+"at": "2026-12-10T17:58+00:00",
+"img": "https://i.cbc.ca/ais/cc619dc0-22f1-4c75-aee0-bed18b9074e7,1796920878874/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C870%2C1546%29%3B",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXM0t6eGk3dXlUYV9yYzJxRHM4cmZBRC1xTXN1VGtKNHBsUUVRMFlPZmdXc2FtYk9UQUE3V2pEWXlCRlBCc1pKZEg1QkxlWGR6RGpKU1ZBTHVkQQ?oc=5"
+},
 {
 "title": "Alan Cleland Jr. Wins Mexico Surf Contest Amidst Sexual Assault Investigation in Tahiti (Video)",
 "link": "https://www.surfer.com/news/alan-cleland-jr-surf-contest-mexico-tahiti-investigation",
@@ -37,30 +129,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUV9sMHFaemk1bWdtYUxOSHVlTTVqWnpvQ3o4VTF0dTRiLUg1a0dwdGNEQ0toc19QLUFxejNha0syR2ZyVkpzZlNqaEgzOFRDemdzR04zaF9VSFo1aERkYkFTdk03S3BqbHBvREg3bDJUVlNGTkFUa0xZcDNDNmtZSnp5S0JvVUdDSTlZQy1VakVOYVlXZDRMVUdZRHVJUXZ3c3pF?oc=5"
 },
 {
-"title": "Canadian phenom Erin Brooks chasing 4th consecutive surfing tour win",
-"link": "https://www.cbc.ca/sports/olympics/summer/surfing/erin-brooks-surfer-chasing-4th-straight-tour-win-9.7455806",
-"source": "CBC",
-"at": "2026-12-10T16:56+00:00",
-"img": "https://i.cbc.ca/ais/49b29b7d-a0d1-4616-a6ba-462a816ce226,1796918921166/full/max/0/default.jpg?im=Crop%2Crect%3D%28185%2C443%2C2540%2C1428%29%3BResize%3D620",
-"desc": "",
-"surfers": [
-"erin-brooks"
-],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmFXWUZxV2t3NGZvUi1YazROZGNiaW01S2NOU2FWc3dlaFBEOFNvOVlkdVRDWWxieWxJelhlb0h5dXJNZWs4NDhSWHJFZDlPdXZKQm9RLU02U1IwS0taWFJLQTVkNHdmdUgwLXlTZHpnNFRaN2I5b2JyUnp2SWpQNzdLOFZKeGR1cmdQZk0xQmRDemJESU5PR25aenQ4U3hRanA3blpnT0hlYjl1?oc=5"
-},
-{
-"title": "These Canadian women surfers are winning big",
-"link": "https://www.cbc.ca/player/play/video/9.7455905",
-"source": "CBC",
-"at": "2026-12-10T16:42+00:00",
-"img": "https://i.cbc.ca/ais/cc619dc0-22f1-4c75-aee0-bed18b9074e7,1796920878874/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C870%2C1546%29%3B",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXM0t6eGk3dXlUYV9yYzJxRHM4cmZBRC1xTXN1VGtKNHBsUUVRMFlPZmdXc2FtYk9UQUE3V2pEWXlCRlBCc1pKZEg1QkxlWGR6RGpKU1ZBTHVkQQ?oc=5"
-},
-{
 "title": "Monster waves hit Hawaii, canceling surf competition amid rescues",
 "link": "https://www.krem.com/video/weather/severe-weather/monster-waves-hit-hawaii-canceling-surf-competition-amid-rescues/293-affbfd72-b5b6-4c27-abf2-da03590fb0c6",
 "source": "KREM",
@@ -72,21 +140,10 @@
 "gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWFFST1RhejctRVY5VnVyeVlEQ3hRZGZublZZYUVXemVVZUJuMlVWZDRDWWdza19MUU1IWlEtaEVlb1RpUFpJMmR5alVTNmZabkstNDdMdmlickxPeGJ6ZVRoa0hhSnhLbnBidTdhbkVIMEEwTzFTczNpRDY5UGl4bV85YXBHQTFkVUU1aW5EbU1vQTRoMTJlLU1lNmx6bFdUVTVCUUlfS2NtUHYtcVdzWWc3emkya1E5N0NhRFpVYTVwZWljWUtoQzhBSnhKTFRCYnpWVzlnMVg0OVhtd0tnNk54VmZ3d1NDZ2dN?oc=5"
 },
 {
-"title": "San Diego Surfers Freak Out After Ultra-rare Venomous Sea Snake Washes Ashore",
-"link": "https://beachgrit.com/2026/12/san-diego-surfers-freak-out-after-ultra-rare-venomous-sea-snake-washes-ashore/",
-"source": "BeachGrit",
-"at": "2026-12-10T14:13+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-2.06.55-PM.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTRITDFzb0ZvaXljdXh2enNYVE13QXlHbVVSUks0bkNfR29rZnB1ancyQWk1VE8tUE9VaS1qZWhSaWV2SkhUREdxcGFOZDlaVVhSajVjVlhDRjJZRjFRU3dYZ0puV0k2STZMVi1zbW9MQjFFQ2xmQlFlZzU4dkpqeGhhTGNYbllsamNvbjZrRkxULWpPb2tOQUI1Y2pFa2stN2NtYm05d0pwQS1V?oc=5"
-},
-{
 "title": "Meet Brazil’s Surf Gods: Yago Dora, Gabriel Medina, and Ítalo Ferreira",
 "link": "https://www.interviewmagazine.com/culture/meet-brazils-surf-gods-yago-dora-gabriel-medina-and-italo-ferreira",
 "source": "Interview Magazine",
-"at": "2026-12-10T14:05+00:00",
+"at": "2026-12-10T14:15+00:00",
 "img": "https://www.interviewmagazine.com/wp-content/uploads/2026/12/00_INT_GROUP1-2-scaled.jpg",
 "desc": "",
 "surfers": [
@@ -96,6 +153,17 @@
 ],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDhXMm53OWNtY2FYeWF3d0dlV2JXN3RtMHpQTUtFU0NtREpWdDk1a2tSeWFLNmJuM2h1RkxlSlp4WC1WR2ZjTG9VNGVqYWRqaHl2X3RPaFhwZVpuVTZLZzV5MzA2X1BhNVRxZ2NuZ0lrUmlTYkR0cnBMUnQ2VE9vMF9ma0dDYVRabFpkb0V6eTZBWmZ3T1NFUkVlYm1lMWxxUG5aaXdISHNDUDNm?oc=5"
+},
+{
+"title": "San Diego Surfers Freak Out After Ultra-rare Venomous Sea Snake Washes Ashore",
+"link": "https://beachgrit.com/2026/12/san-diego-surfers-freak-out-after-ultra-rare-venomous-sea-snake-washes-ashore/",
+"source": "BeachGrit",
+"at": "2026-12-10T14:13+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-2.06.55-PM.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTRITDFzb0ZvaXljdXh2enNYVE13QXlHbVVSUks0bkNfR29rZnB1ancyQWk1VE8tUE9VaS1qZWhSaWV2SkhUREdxcGFOZDlaVVhSajVjVlhDRjJZRjFRU3dYZ0puV0k2STZMVi1zbW9MQjFFQ2xmQlFlZzU4dkpqeGhhTGNYbllsamNvbjZrRkxULWpPb2tOQUI1Y2pFa2stN2NtYm05d0pwQS1V?oc=5"
 },
 {
 "title": "What Does A Life In Surfing Look Like in Senegal?",
@@ -605,17 +673,6 @@
 "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
 },
 {
-"title": "Oahu lifeguards perform 120 rescues amid high surf warning",
-"link": "https://www.hawaiinewsnow.com/2026/12/09/oahu-lifeguards-perform-120-rescues-amid-high-surf-warning/",
-"source": "Hawaii News Now",
-"at": "2026-12-09T07:54+00:00",
-"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/EKHS6ZZDTZEWPGD347VBWNJD3U.jpg?auth=39f88c9877e800c50b5c345e6aee06fdd707faa5d5ea7edbc0fb901679424787&width=1200&height=600&smart=true",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJ5WXgyTUF2UTJ5MlJWTTRycTBnTDRXaVU5S1pwcDl6Mk5qV2dwdXlnRm1FV25MZGJmZ0VRTzBhRkwxdFhBNzhRRUJZSTYzSjB6dHFYRG85YTYwRHFHWEstVV9KNGtQSGVjMUtpc0Y1OV9kNnlOMndXMkhKTU9lM09kWFM0VUZzRm4xd1lKdDhPTnc4WkVxeF9GbTNEQk9XYUHSAbYBQVVfeXFMT0VCQXdld0JxU0R5SjEtZUl5WkRMX0p0UDdMSEpkR0hrUXlLbFItUko5YXZWeDFqSFB5TEhyMUZjWDhZNGVKYnpaQ2lwcmQ2UXNGWnB1Wjl2d01vNXNzRDRzNUtCRTF3RTNCSllDa3NGSGk2eGFaOGJxcENRZW1ZQjBWSFc3dW1PWGloRWhnblBYZUtfU2NxREVCNmVkemM3bDNLaDFqd055YlEyRXU5cGxwOVVLeEE?oc=5"
-},
-{
 "title": "Friend who witnessed Narooma shark attack reveals final moments of surfer Phillip Davies",
 "link": "https://7news.com.au/news/shark-attack/friend-who-witnessed-narooma-shark-attack-reveals-final-moments-of-surfer-phillip-davies-c-23276066",
 "source": "7NEWS",
@@ -1094,17 +1151,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHNtRHJiWk0zaVgzWW45UEs1SWpqQVZaTndRdWY3c3lMZERVX2J5OXF6NkVRbElHZW91dllNTG9paUJCOGVDUnFodktpVGt6clNFcEFhSlFRcGFONFdaR2tmQnFJMWpuQ25RLWJ6UXNEYkIyNWZjODVIMldhcE5mZlk5NlpnX29t0gGcAUFVX3lxTE1uODdYUkRGRl9odnNrZl80eGY3Y1Qzb3FFSG5pV1NRZkpHb0F4Zjl0d0dzVzZhWkJVTEhkMVM5S0ZBelBBZW5yaVJLU1lKekpCVzYyVnNwMW1TUzkxUVlhbjFXRjhYeXVvTTA0aWx0UnJZM2hMMm53aXVTdkI0b1VtbDdzTVZfREdfWnJpdU91NHNlMmZWNklLZGRXYg?oc=5"
 },
 {
-"title": "Women's World Surf Title to Be Decided at Pipeline",
-"link": "https://wisevoter.com/world/2026/12/08/womens-world-surf-title-pipeline",
-"source": "Wisevoter",
-"at": "2026-12-08T00:33+00:00",
-"img": "https://images.highwise.com/stories/513961-1796690055959.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2bTBBN1dCUVdqdkRuUFFkblBCZFlKUUZYRnB3bnN5NWZYVktaY1MwUVlWeWlKR29pRGE4OW96VVBFb3lWWHExdEtOMVJLbTBFWUU0UjBreXRJSlpZckgzR3dZck5kR3JiRHpFZmpSWTIwOTYwU0dtWmw4WQ?oc=5"
-},
-{
 "title": "Terrifying 'Underwater Tornado' Rip Current Erupts Off La Jolla Shores (Video)",
 "link": "https://www.surfer.com/news/underwater-tornado-rip-current-lajolla-video",
 "source": "Surfer",
@@ -1233,17 +1279,6 @@
 "kind": "outlet"
 },
 {
-"title": "Pro Surfer Alana Blanchard Sends Fans Into Frenzy With Swimsuit Photo",
-"link": "https://thespun.com/trending/pro-surfer-alana-blanchard-sends-fans-into-frenzy-with-swimsuit-photo",
-"source": "The Spun",
-"at": "2026-12-07T18:35+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkJvSE5DaHlNbHVYQktjNmVQQXNUaVNkc0hUd3hhNFNxMEtCTHJEaDdtemFJaVlIVzhQRkVzUjRyNk1aczQwdGg4cXdXcGI4aExKYVE2cHJIblEyYjRHUXVpTl9Bd0RPNmRYOTZUYm5FNTFmbnM0c0t4cDFXRGxOTHFuQW0xbmxGWDdqR3VFemc5b2JwdndrbEhrZG5STG8?oc=5"
-},
-{
 "title": "For the First Time, Women’s World Title Comes Down to Pipeline",
 "link": "https://www.surfer.com/news/first-time-women-world-title-wsl-championship-tour-pipeline",
 "source": "Surfer",
@@ -1318,39 +1353,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVG04TkJIRTNjbktqdHVOckQtSzFzQTNMaHkyQ0tvQ3JCaUxzMEl6NGJTc1NaYTdWUUVTazRHajJXX1NZcXZRdk9xczlpdC1oMGNPMG5IT2Mtall2OWtRX1ZRSEVOZGNzOUF1Tl90RXBheE9vVUNZYklsVHJ5NTJVOUNQWnh1WWVMM3YyWDMyRjF1dVg1R05ZVFZ6QWxHQ2VGSFpIaHVlSWkzYnA0RjFUNmdjbkRjeHBmQmFqcDQ5ZDFZMHJKS1J0NWlhRkVuN0QzdTJic3ZqWVk?oc=5"
-},
-{
-"title": "Bioglan Bells Beach Longboard Classic - Women's Quarterfinals heat 2 - Condensed",
-"link": "https://www.worldsurfleague.com/posts/564031/bioglan-bells-beach-longboard-classic-womens-quarterfinals-heat-2-condensed?statEventId=5344",
-"source": "World Surf League",
-"at": "2026-12-07T07:59+00:00",
-"img": "https://img.youtube.com/vi/f14a193f-0e68-4a15-9c4d-8c9c9ed44c84/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZHNPYVl6dUhzS0dXMnh1S2JVYi1FN0NPUG5WYVd2R1hYeDNHQ1djWEt0Nzgyb1RhaEktNF8zRUVCOG55cWV4dUxUVVlxVDdrbFlXZGFlbkpsUXdOYkNkc3Jtcm1pVFhFYWd4Z0RFeXdhQjJCeUNKSXhrMWRsUktxN2R0NnFybHZ1SXp2RlZIZE5MTmNjQzhiS0xQeVdfT0ZKSHhxQzlxd2RsZHJybk9TaEJhZDVnOWVFdmFWRF9FZTVnTHl6WVFvM2wyMzhncTZ4SGRj?oc=5"
-},
-{
-"title": "Bioglan Bells Beach Longboard Classic",
-"link": "https://www.worldsurfleague.com/posts/564075/bioglan-bells-beach-longboard-classic-womens-final-heat-1-condensed?statEventId=5344",
-"source": "World Surf League",
-"at": "2026-12-07T07:59+00:00",
-"img": "https://img.youtube.com/vi/280f3395-9432-45d6-948d-e9188c6ec2bd/hqdefault.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT3NjX3BfSGZkOHQ3bVBRa1FBRzFab0VhYkVObHdibjZoZlp5RHFDZFctWVBJX195WnBZSngtODVoRC01aXVFekRPdzNZLUJyWERZaVVsUTF3WF8wdGhHYjB4MUNUUGMtcmVKemNBX3hvMUpZOU9XR1lzODRtQ1dlX0hmb3dVUllBSjZYaUNfZFE5UGhUWW80dWJNcWtPcjdfV1Z2b1djbGFtSU1SLUpjOXZyQkRuVU9aT3N2MmpsNkRMekk3MUxiZw?oc=5"
-},
-{
-"title": "And So This Is Christmas: Martin Lynes On His First Festive Season Behind Bars. Part 7 Of 23",
-"link": "https://beachgrit.com/2026/12/and-so-this-is-christmas-martin-lynes-on-his-first-festive-season-behind-bars-part-7-of-23/",
-"source": "BeachGrit",
-"at": "2026-12-07T06:26+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-16.08.06.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEpYRGlzNDR3Ti1mX1BlNGFsc3NnVS1tbXI5MEVpUnVrcDJha2JxQVZjTUxLbGtJQl9WU2NtMGR1YnRiclFzUmZQUm1zU2s4NU1XZHZIUkJuVnFOc1lwdHdXNTlaRG0ybklobHBzMDVXcXFkZ3JVemU1NUFGbzdPeEd3QmJINGxRWjVzNHAxVGdKNTIwQkpkWnhlYmZ4NkE3V09mS24tSnExZEUxcWEzNEd1N1hQWDJLR2xrbGx3?oc=5"
 }
 ]
 }
