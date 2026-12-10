@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T00:43:53+00:00",
+ "updated": "2026-12-10T02:33:28+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-10T00:43:53+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-10T00:43:53+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-10T00:43:53+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-10T00:43:53+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-10T02:33:28+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-10T02:33:28+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-10T02:33:28+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-10T02:33:28+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -59,7 +59,7 @@
      "lang": "en",
      "day": null,
      "round": null,
-     "live": true,
+     "live": false,
      "upcoming": false,
      "scheduled": null,
      "was_live": true,
@@ -82,7 +82,7 @@
     },
     {
      "id": "2rigUu7Z6BI",
-     "title": "John John Florence vs. Pang vs. Gentil vs. Crawford I Lexus Pipe Masters 2026 - Trials",
+     "title": "John John Florence, Pang, Gentil, Crawford I Lexus Pipe Masters 2026 - Trials",
      "kind": "heat",
      "lang": "en",
      "day": null,
@@ -96,7 +96,7 @@
     },
     {
      "id": "NDG7fqRpdVs",
-     "title": "Matthew McGillivray vs. John John Florence I Lexus Pipe Masters 2026 - Round 1",
+     "title": "John John Florence vs Matthew McGillivray  I Lexus Pipe Masters 2026 - Round 1",
      "kind": "heat",
      "lang": "en",
      "day": null,
@@ -107,6 +107,62 @@
      "was_live": false,
      "org": "WSL",
      "seen": "2026-12-10T00:43:53+00:00"
+    },
+    {
+     "id": "q1dMd956BPA",
+     "title": "Barron Mamiya vs Rio Waida I Lexus Pipe Masters 2026 - Round 2",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 2",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-10T02:33:28+00:00"
+    },
+    {
+     "id": "KGKK2Rf4H10",
+     "title": "Joel Vaughan vs. Luke Tema I Lexus Pipe Masters 2026 - Round 1",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 1",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-10T02:33:28+00:00"
+    },
+    {
+     "id": "jdWwqG20Mlo",
+     "title": "Eli Hanneman vs. Ian Gentil I Lexus Pipe Masters 2026 - Round 1",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 1",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-10T02:33:28+00:00"
+    },
+    {
+     "id": "a7mNQTtWq28",
+     "title": "Luke Thompson vs Oscar Berry I Lexus Pipe Masters 2026 - Round 1",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 1",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-10T02:33:28+00:00"
     },
     {
      "id": "fLnjpV28Z10",
@@ -143,7 +199,7 @@
      "lang": "en",
      "day": 1,
      "round": null,
-     "live": true,
+     "live": false,
      "upcoming": false,
      "scheduled": null,
      "was_live": true,
@@ -157,12 +213,26 @@
      "lang": "pt",
      "day": 1,
      "round": null,
-     "live": true,
+     "live": false,
      "upcoming": false,
      "scheduled": null,
      "was_live": true,
      "org": "WSL",
      "seen": "2026-12-08T18:29:10+00:00"
+    },
+    {
+     "id": "qjhxX0Ynb4w",
+     "title": "Pipeline specialists take over wild Lexus Pipe Masters start I 805 Post Show Day 1",
+     "kind": "show",
+     "lang": "en",
+     "day": 1,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-10T02:33:28+00:00"
     }
    ]
   },
