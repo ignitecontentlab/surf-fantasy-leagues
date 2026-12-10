@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T12:50:45+00:00",
- "content_hash": "effa05485bc2",
+ "updated_at": "2026-12-10T15:07:05+00:00",
+ "content_hash": "b7c6c206a267",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -11,7 +11,8 @@
    "note": "season page not published yet"
   },
   "news": {
-   "ok": true
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bells+Beach+Longboard+Classic+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
   },
   "eddie": {
    "ok": true
@@ -39,7 +40,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-10T12:50:45+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "wsl-ct-2026-lexuspipemasters",
@@ -63,7 +64,7 @@
    "headlines": [
     {
      "title": "Lexus Pipe Masters Official Forecast (Wed. Update)",
-     "date": "2026-12-10",
+     "date": "2026-12-09",
      "source": "Surfline",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
     },
@@ -86,7 +87,7 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaU1oNUlLN043bjBLTlVISTRKTWJiaHVaek95dlBWSUlCcGM1aUs4M1ZQaVBFdjhmNlg0SXFaVVprS2lMY1c2Unh6SHRfY3lqZkR3YkQtRld5UkpxVV82cG1sbDkyV1RhdmpCZnR4R3ZMd0xlRHNiUGIzNHAxek94VkR0UG01WHo5M0p4Rkc1cFBKXzdSNGttcFBzeEVTcnBvcFdRUHZGdjlDTkFBaXowUlFDWmdWRFF2?oc=5"
     }
    ],
-   "news_at": "2026-12-10T12:50:45+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -123,10 +124,10 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHhhcFN6RE5NbURJVXprRW14REVSSnRoOEl4MFVQaVZJR1pySGJjcTQxcTVQTkI4ZXE2RHQ0NE5NTG9kV0pfWlBYVHNOTWRwMDlzMjc3ZXlKX1EzNmR4WVZieHloZUUxVHhHWWN0TlN3ak9wb3ZBckhNUWdsOTY2NUVHN3ZsNWs?oc=5"
     },
     {
-     "title": "TUDOR kicks off Nazaré season as the 2026/2027 Big Wave Challenge competition window officially opens",
-     "date": "2026-12-04",
-     "source": "SENATUS",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HUmpPTkRueUZIRlFXMTBiNlBvNHlXQmJFenZFMEdXNmc0dUlEckdDZzVMLURtQTBNMWh2bmZnekh2OWdDY3dsaWt1Zk9feVptcFZOd3RvU0d4aUR3OHpMRkVneFJTWDhZVmdzbDFiVVdmOXZuLTd6TFN1c2xxQQ?oc=5"
+     "title": "Psychos and Freaks hoping beyond hope that Super El Niño will green light Eddie Aikau Big Wave Invitational",
+     "date": "2026-12-05",
+     "source": "BeachGrit.com",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeUFEWnFMa2FpMDF3aVZfblJsY3Z4UGtBUWlNMzhNNVNJcDN2YVpnTF9zODZZUmNqU0FHY3k3bGhDUlU1U2hRczR2a0k4aFFBd0pOV1habXFfOFVFS0p5RmhpbXZnSkxNUFdBMGhjLXRBOEl6QjQ5Qktzc2gwR095MHVXcFlmdU1xZFhKX3JUM0JQamw4OF90NW1PY3ltV0xGYjFrTXNrRlgzeUxtU2VBNHBfeU4tWUFDNjQyTnJsdUE0RlVpdElYcnpVYjRnT1NpOTl2Ng?oc=5"
     },
     {
      "title": "Chilean surfer conquers monster wave only to have fake AI footage of her ride go viral | OutKick",
@@ -135,7 +136,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjhQWm5hQTVDOUVibFVPUm00NERaeEdXYkJfeVFNY21nVGZKRWFHbFFTaEhGZjlxVTFqNnVPXzhzWTRZX2FnRVAzTzhTOEdLWTBFdkk3WDdNd016SDBPRTdUQlZYTTNET1c3QTd2NUdjRGhsbDRlclFVOWNvTFllcWRvbFRsdE5RRDFXQzBERGNKZGV2YnB3bzVrMTNLQUhYVzR0dXNSUWk?oc=5"
     }
    ],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -493,7 +494,7 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVY4RmRqUmMzZlJLVm9KeWJQYXZjeDZnUW02WmEzQTFzVE1Cb05DOWNFeV9saEdPQjFMYVN5R1hUM29uUzN5dTBld1dzZC01dUl4MW9BMy1mX1RMWFp0WDQ0aW1CelN4b3pMT3B6eWJQdGNrLXhRelM0UTUzOUlJR29fbkIzWWN6cDBmVnFNTFRuUV9oVXdESXNFdE5YZWtMUmlQdFlXLTJCVENuYXZvUXdn?oc=5"
     }
    ],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -512,7 +513,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -530,7 +531,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "la28-surfing",
@@ -551,19 +552,19 @@
    "status": "upcoming",
    "headlines": [
     {
+     "title": "Mexico's Sebastian Williams: A surfer from birth",
+     "date": "2026-12-10",
+     "source": "olympics.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDJMWkljWks1QzBRR3RQWGdMOFZuQ0E3UC1tTEphSjk0UldqTEpDTHg3cFFhdF9wWGwwOXBCalBFMU1ZVDJaUEdJRllTeEtENF9JU0liMTlYeWxhME5lbk5pX1paVjAwbGx1NnZnQ0dpb2FoQkx4bDRLT2ZHRTZNcC1qY2Jnb1ZnOC1BRXhtNDVaaVNQOWd1MXBnVmgtclV0ampUSktB?oc=5"
+    },
+    {
      "title": "LA28 in pictures: Venues of the next Olympic Games",
      "date": "2026-12-09",
      "source": "Olympics",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8td0xsTTRqeVhGTkp5OFliSlVhNEUtemF0RW9xTWY1dnZ1U3B2dHpGSmFRN2NKV3RBdXlJOVFubzAycVVkem85SDVSeTc0MGN2bUVSVnRyenNGWkY2cHp1TVBValljX3M?oc=5"
-    },
-    {
-     "title": "Pau Gasol exclusive: Why volunteers are the heartbeat of LA28 Olympics",
-     "date": "2026-12-09",
-     "source": "Olympic Channel",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkREeXUwY0RVU2pjdDRYdnN6cDAzb1pwR1h6bkNhNkhUQnd4eWRnUkFGUmRZOXJxaWktOENHYzZkRlNpM1d4N25UZEttRWV2TlR3ajV6TzdOVEF4TE1wT3NqU3MwQlpJSTRWMDFrN3Q3cnNaRlJuWnRGdFlaT0N3RG00alZPMHo5SmhXOVZqc256RXZReWNyS2pEQjVDSlpLemY4NXY3ejY4UHFBT2c?oc=5"
     }
    ],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1258,8 +1259,15 @@
     "source": "https://www.worldsurfleague.com/events/2026/qs/506/taiwan-open-of-surfing/results"
    },
    "status": "completed",
-   "headlines": [],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "headlines": [
+    {
+     "title": "Find out why the coastline of T'ai-tung county in Taiwan is an ideal destination for the open surfing competition",
+     "date": "2026-12-06",
+     "source": "Britannica",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWpFN0xXSTB5d2IwdWo4V21QVlh6UjZ2SUNBRkV1a0UwUXRXV0IwR1EzMEdVSmtfeEFuOWJaQ1Q4eW5vS1RtWGdzY1psUlphSnZVaURiRFgzRGFYbkxTbEhWcURUYjNoWlNhS1JIZEVYMFh2VEFJai1hbEN6SndZMXJsUQ?oc=5"
+    }
+   ],
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "wsl-wjc-2026",
@@ -1300,16 +1308,16 @@
    "status": "completed",
    "headlines": [
     {
-     "title": "Florida native makes surfing history at World Junior Championship in El Salvador",
-     "date": "2026-12-02",
-     "source": "WFTV",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREp1WDRPcnRmbHNRU3BGWDlwRVRteS1xU3F0R2VsMzU4SGxQN3BtT0hTem1oT08tdzJGMkp3OGlfMVNXOWRmbzNVeDkwWkVucXZZblJnRGk2SXZ5eUs0U1BNNTdHdGhyeHpLOHlPZUppdnoxYm9YQTdfVUM0dHZMN0NEOEFueXhZeUV4R2ladVgwMWJwYjdzUGgtMlU1YXNUUUhPV3lTYW1Ua1V3QWdJaWR5RzI5dUtxbmZjYnZzNERPVkJldzZ3WGZQR2V0N2_SAeMBQVVfeXFMTVNhVEFVOTFMTU5oMHpQRzZMdS1BZEY4OUZYdHhxdHlNM1FrVDYzY084dUFoZlFPMVY4OWR4RzVac080UTRaSEIzd1JXRzBCNmhzdTlQRTJwWnVvdnVHSE1HREc2UXd6UUxwVTlhOWZUNk1rTDFTUlh6bldQcmpITFpqNTR2Z1Y3dlNOb0g3N1NLUjJsS1VDUkNYUG1VUk42V0s0djI3UUJ5dTgxNm5JQk1mMExmWk1UV3RWc2FiYmwwREpIWWN1TXdXZ2l3Y0UwZ1JGQm5UT1Q4aVhqRE81N09HT0k?oc=5"
-    },
-    {
      "title": "Alana Lopez and Lucas Cassity Win 2026 Surf City El Salvador World Junior Championships",
      "date": "2026-11-29",
      "source": "Surf News Network",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMW5JQzExWEljOVQ2cW1sWG9ZTXJyU1dwdWVicm1vVDV0a2NFVU04Vy10TGxueEpnNks1VHJzSV9nVGtZUmZCN1FlUjJGZzV3eDFaRm9WWG1iVFFsZ09nWEF4dVlPRjU4QXhiSDBRQ3FHdlZJOXpRT3NZUEQ1amhrcHhLaUZXekt1WTZ2U0hhbHlGcmFuTDdSWmxkdzhnV2VURk5qMFVn?oc=5"
+    },
+    {
+     "title": "Lopez, Cassity make history at Surf City El Salvador World Junior Championships I Finals Day Post Show",
+     "date": "2026-11-29",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSjJ4akRsYlpLOHVwak95dmhJMWI1ZHY4NFBMVE54Rk9CWDBRUzBlOVFNY2luVDlqUTAxdE93ejRRX3JkRVFTa1liWFlWbWhuMjhnTHV4ME9BWXg1aXdGOTQxQktpRG9GdGNBc2hSVjdnc3BTRWhJdi0tMjdCYmJUZktlY01telA5QXFpYjZ1NnRjazRnSUFCT21OSnA4Z2U5aUtubHJ4cjdlMlJZeFplRzdsTlI3d1RQeGwwUkdUenNiNTZrMkJZWVBfVmlqcTZ0WUJydGZuVWlIQ21vQWMyR3g0RWNOMURKMWZpWmZJSUFyeEtHNElROHV1c1BNVXlKR3lHMlh5ZTIyYUpuS0tBWU9GeXd2WVpJZG1ua1hn?oc=5"
     },
     {
      "title": "Highlights: Surf City El Salvador World Junior Championships 2026 - Day 3",
@@ -1324,7 +1332,7 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckU1aGg5ZlZlTG5jMjExSS00aHAwLUtXZ0FXVGJJaTJ1NUlIYXhFbVVacFRHSExXdjktRml3amR4VUdqdkNhQm5uUHBDa1VwNE5YRnRYX2JoSVVrNm5ENUdiSXp3c05Ld2F5ZGNFbTZDZ2tmZXg0azRXSlNaZzlnRlhhUFBTUERMR0RCS0tpTHpyOU43bW1UVDA0RllXRVhGaFl1UDAzYzhlM1JVdHc?oc=5"
     }
    ],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "news_at": "2026-12-10T15:07:05+00:00"
   },
   {
    "id": "wsl-lt-bells-2026",
@@ -1649,5 +1657,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-10T12:50:45+00:00"
+ "checked_at": "2026-12-10T15:07:05+00:00"
 }
