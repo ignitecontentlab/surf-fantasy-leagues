@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T15:07:05+00:00",
- "content_hash": "b7c6c206a267",
+ "updated_at": "2026-12-10T16:54:39+00:00",
+ "content_hash": "d3b3b7e118b3",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -11,8 +11,7 @@
    "note": "season page not published yet"
   },
   "news": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bells+Beach+Longboard+Classic+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -40,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-10T15:07:05+00:00"
+   "news_at": "2026-12-10T16:54:39+00:00"
   },
   {
    "id": "wsl-ct-2026-lexuspipemasters",
@@ -87,7 +86,7 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaU1oNUlLN043bjBLTlVISTRKTWJiaHVaek95dlBWSUlCcGM1aUs4M1ZQaVBFdjhmNlg0SXFaVVprS2lMY1c2Unh6SHRfY3lqZkR3YkQtRld5UkpxVV82cG1sbDkyV1RhdmpCZnR4R3ZMd0xlRHNiUGIzNHAxek94VkR0UG01WHo5M0p4Rkc1cFBKXzdSNGttcFBzeEVTcnBvcFdRUHZGdjlDTkFBaXowUlFDWmdWRFF2?oc=5"
     }
    ],
-   "news_at": "2026-12-10T15:07:05+00:00"
+   "news_at": "2026-12-10T16:54:39+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -1397,7 +1396,7 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUF0WjF3U0hDTl9JWFhoMnU4UTY1UkE0a0FMVUh4NVBHTXBrQ0lPVjdIdDNXMHJQU2pOWTB5ckozbGxKU2JwWl91ZGVwNkpGaUJiSEpfX2RGZjJyOVF4X0M4VUlHejJLWnJ6Q2dlQkJZWm5hSmZpangtLWdudkJ0a1NhMDFIUTRMWW5Jdlh3SmtWdHhyS00xSU03OFdOVC13ZDlXaU1mVjE3V0tGb2diNkpHejY5Mjk0S0E?oc=5"
     }
    ],
-   "news_at": "2026-12-10T10:58:11+00:00"
+   "news_at": "2026-12-10T16:54:39+00:00"
   },
   {
    "id": "isa-wpsc-2026",
@@ -1657,5 +1656,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-10T15:07:05+00:00"
+ "checked_at": "2026-12-10T16:54:39+00:00"
 }
