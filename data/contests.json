@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-10T18:34:54+00:00",
+ "updated_at": "2026-12-10T18:44:07+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -7410,6 +7410,22 @@
    "roster_note": "Championship Tour field plus 9 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials, once they run. Picks closed when the main event heats started.",
    "conflicts": [],
    "results": {
+    "rio-waida": {
+     "place": 25,
+     "points": 1330
+    },
+    "joel-vaughan": {
+     "place": 33,
+     "points": 265
+    },
+    "eli-hanneman": {
+     "place": 33,
+     "points": 265
+    },
+    "luke-thompson": {
+     "place": 33,
+     "points": 265
+    },
     "matthew-mcgillivray": {
      "place": 33,
      "points": 265
