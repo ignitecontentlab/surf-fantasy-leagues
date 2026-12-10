@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T16:14:00+00:00",
+ "updated": "2026-12-10T17:47:49+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-10T16:14:00+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-10T16:14:00+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-10T16:14:00+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-10T16:14:00+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-10T17:47:49+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-10T17:47:49+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-10T17:47:49+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-10T17:47:49+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -261,6 +261,34 @@
      "was_live": true,
      "org": "WSL",
      "seen": "2026-12-10T05:55:07+00:00"
+    },
+    {
+     "id": "uBkk_qnTFDw",
+     "title": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Day 2",
+     "kind": "webcast",
+     "lang": "en",
+     "day": 2,
+     "round": null,
+     "live": false,
+     "upcoming": true,
+     "scheduled": "12/10/26, 10:00 AM",
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-10T17:47:49+00:00"
+    },
+    {
+     "id": "NHpHPZPv2jY",
+     "title": "🔴 AO VIVO Lexus Pipe Masters 2026- Dia 2",
+     "kind": "webcast",
+     "lang": "pt",
+     "day": 2,
+     "round": null,
+     "live": false,
+     "upcoming": true,
+     "scheduled": "12/10/26, 10:00 AM",
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-10T17:47:49+00:00"
     }
    ]
   },
