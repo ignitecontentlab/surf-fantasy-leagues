@@ -93,7 +93,7 @@ def tz_of(location):
     return next((h for k, h in TZ if k in loc), 0)
 
 
-def ct_extras(e, start, c, old, today):
+def _ct_extras(e, start, c, old, today):
     """CT events: confirmed withdrawals, the official heat draw (event wildcards, who has surfed, who is out)
     and the local trials. Trialists are pickable from day one and only score if they qualify. (v2.24)"""
     R = c["roster"]
@@ -168,6 +168,21 @@ def ct_extras(e, start, c, old, today):
     nt = sum(1 for d in R for s in R[d] if s.get("trials"))
     c["roster_note"] = (f"Championship Tour field plus {nt} Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. "
                         "Teams can be changed until the end of the day after the Trials" + (" (" + done_on + ")." if done_on else ", once they run."))
+
+
+def ct_extras(e, start, c, old, today):
+    """Wraps the CT roster step and closes picks once the main event heats start (v2.28.2).
+    The moment is stored on the first run that sees a main-event surfer in the water, so it never moves later."""
+    _ct_extras(e, start, c, old, today)
+    if c.get("status") == "finished":
+        return
+    o = old.get(e["id"]) or {}
+    started = any(s.get("started") for d in c["roster"] for s in c["roster"][d])
+    stamp = o.get("picks_closed_at") or (int(dt.datetime.now(dt.timezone.utc).timestamp() * 1000) if started else None)
+    if stamp:
+        c["picks_closed_at"] = stamp
+        c["picks_until"] = min(int(c.get("picks_until") or stamp), stamp)
+        c["roster_note"] = (c.get("roster_note") or "").rstrip() + " Picks closed when the main event heats started."
 
 
 def wsl_roster(e, start, c, old):
