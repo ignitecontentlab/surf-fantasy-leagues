@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T23:27:19+00:00",
- "content_hash": "98f3e588cd9f",
+ "updated_at": "2026-12-10T02:04:41+00:00",
+ "content_hash": "4eb8908a2238",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,7 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-09T23:27:19+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "wsl-ct-2026-lexuspipemasters",
@@ -63,9 +63,15 @@
    "headlines": [
     {
      "title": "Lexus Pipe Masters Official Forecast (Wed. Update)",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "source": "Surfline",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
+    },
+    {
+     "title": "Lexus Pipe Masters Trials Heat 1: John John Florence is officially in to play ultimate spoiler at Pipeline",
+     "date": "2026-12-09",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTF1ZW9pQmZoSXlBSjlrNTRpVTktOHVkcTBCbE5aWEVyQmJzRHB2enJzTzkydGMzM2JiMEVxdWY1MlFHZ3F4M3gzRWIxNW8wc2NYLUE5U3BZQ1QzcUJvZFlMcmtoNGZqMXBmdlZHS200LV83ZFJKamlIdzdUZ01KT3pJMGVFV1hmVXdMVlc2SUxXTC1pcDRiOHc4OXBqMnJ4bXR0OXNDLVVZMDdObnRkNk1WLTNGNjItLTZCSUJ5ZC1CcDJjMEJxd2NYdw?oc=5"
     },
     {
      "title": "2026 Lexus Pipe Masters Preview: World Title Showdown at Pipeline",
@@ -74,19 +80,13 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmxYV1IxQW1Wbmxodk1VbnEtUHA3UzAxN2pSQWF3NnJWZm1XTFJQSG0tN0hsVG5kTGF6ek8tdG5iVjJoOWdXZFcwQUdOV3BWYW50WFZxRlJLaVIwTk9vYlgyS081ODNIZHFSdDMxSnRfWDBPLWpNWGVsRWJ2RG5MNHVBbUF6SkFOamtRWVBYWC1WelU5YWRoZURIeVpUTEhKYVJhN0RvYXpUMVE?oc=5"
     },
     {
-     "title": "Free surf - Lexus Pipe Masters 2026",
-     "date": "2026-12-07",
-     "source": "World Surf League",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGh3bzZKeDNtVVF0NGtsdnlDNm90RHROUFY2Wm81T0UxNXJENDZhRHBfTWVsOFpGaXROOFBWaHNPWWZINjA4Tk05RTgtSEl1UDZVQzdRdVVmWE91bVdlTUhVcHhLZlRXU2t1aW1aMGZ2X05qLVhIZXlKY0h5bmJvZU9BcW0?oc=5"
-    },
-    {
      "title": "Pipeline to Crown 2026 World Champions as Title Races Head to the Lexus Pipe Masters",
      "date": "2026-12-03",
      "source": "Surf News Network",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaU1oNUlLN043bjBLTlVISTRKTWJiaHVaek95dlBWSUlCcGM1aUs4M1ZQaVBFdjhmNlg0SXFaVVprS2lMY1c2Unh6SHRfY3lqZkR3YkQtRld5UkpxVV82cG1sbDkyV1RhdmpCZnR4R3ZMd0xlRHNiUGIzNHAxek94VkR0UG01WHo5M0p4Rkc1cFBKXzdSNGttcFBzeEVTcnBvcFdRUHZGdjlDTkFBaXowUlFDWmdWRFF2?oc=5"
     }
    ],
-   "news_at": "2026-12-09T23:27:19+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -135,7 +135,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjhQWm5hQTVDOUVibFVPUm00NERaeEdXYkJfeVFNY21nVGZKRWFHbFFTaEhGZjlxVTFqNnVPXzhzWTRZX2FnRVAzTzhTOEdLWTBFdkk3WDdNd016SDBPRTdUQlZYTTNET1c3QTd2NUdjRGhsbDRlclFVOWNvTFllcWRvbFRsdE5RRDFXQzBERGNKZGV2YnB3bzVrMTNLQUhYVzR0dXNSUWk?oc=5"
     }
    ],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -450,7 +450,7 @@
      "title": "Big wave surfing’s best gather for The Rip Curl Eddie Aikau Big Wave Invitational opening ceremony",
      "date": "2026-12-03",
      "url": "https://www.ripcurl.com/blogs/events/the-eddie-aikau-big-wave-invitational-opening-ceremony",
-     "age": 5
+     "age": 6
     },
     {
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
@@ -493,7 +493,7 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVY4RmRqUmMzZlJLVm9KeWJQYXZjeDZnUW02WmEzQTFzVE1Cb05DOWNFeV9saEdPQjFMYVN5R1hUM29uUzN5dTBld1dzZC01dUl4MW9BMy1mX1RMWFp0WDQ0aW1CelN4b3pMT3B6eWJQdGNrLXhRelM0UTUzOUlJR29fbkIzWWN6cDBmVnFNTFRuUV9oVXdESXNFdE5YZWtMUmlQdFlXLTJCVENuYXZvUXdn?oc=5"
     }
    ],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -512,7 +512,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -530,7 +530,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "la28-surfing",
@@ -549,8 +549,15 @@
    "host": "LA28 / IOC",
    "partner": "ISA runs the surfing competition",
    "status": "upcoming",
-   "headlines": [],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "headlines": [
+    {
+     "title": "LA28 in pictures: Venues of the next Olympic Games",
+     "date": "2026-12-09",
+     "source": "Olympics",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8td0xsTTRqeVhGTkp5OFliSlVhNEUtemF0RW9xTWY1dnZ1U3B2dHpGSmFRN2NKV3RBdXlJOVFubzAycVVkem85SDVSeTc0MGN2bUVSVnRyenNGWkY2cHp1TVBValljX3M?oc=5"
+    }
+   ],
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1253,7 +1260,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdldjTFRjZGV2LVBhZmVXbGJPcmxIZHdYaE81N0VOTGhuS2x3MmN6TW93cHF0RmE4VXFUZ1NWWW5BSGNHLWxDRFkySFlYYlNkaS1LUF92NG1TUEl0Q09mY1lKTURnQmo0R2U2OE1oaE8wam1GQ1JIVl9wUk45M05ILXlBeU9zeUFTeXpFVVRJa2xCejBJaXM3VWk3bVcyT3hKYnQ3T0NURlg?oc=5"
     }
    ],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "wsl-wjc-2026",
@@ -1300,16 +1307,16 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREp1WDRPcnRmbHNRU3BGWDlwRVRteS1xU3F0R2VsMzU4SGxQN3BtT0hTem1oT08tdzJGMkp3OGlfMVNXOWRmbzNVeDkwWkVucXZZblJnRGk2SXZ5eUs0U1BNNTdHdGhyeHpLOHlPZUppdnoxYm9YQTdfVUM0dHZMN0NEOEFueXhZeUV4R2ladVgwMWJwYjdzUGgtMlU1YXNUUUhPV3lTYW1Ua1V3QWdJaWR5RzI5dUtxbmZjYnZzNERPVkJldzZ3WGZQR2V0N2_SAeMBQVVfeXFMTVNhVEFVOTFMTU5oMHpQRzZMdS1BZEY4OUZYdHhxdHlNM1FrVDYzY084dUFoZlFPMVY4OWR4RzVac080UTRaSEIzd1JXRzBCNmhzdTlQRTJwWnVvdnVHSE1HREc2UXd6UUxwVTlhOWZUNk1rTDFTUlh6bldQcmpITFpqNTR2Z1Y3dlNOb0g3N1NLUjJsS1VDUkNYUG1VUk42V0s0djI3UUJ5dTgxNm5JQk1mMExmWk1UV3RWc2FiYmwwREpIWWN1TXdXZ2l3Y0UwZ1JGQm5UT1Q4aVhqRE81N09HT0k?oc=5"
     },
     {
-     "title": "Mexican Surfer Wins World Junior Title On Medina Trade-In",
-     "date": "2026-12-02",
-     "source": "STAB",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnVLQ1JnSl9KOWZXcFdHTFI3ZGpKQkxfTGpNelRVbjc4enJQVDE1aWhZLVZ0RGFiYmZ0WXN4M2wtYzcxcWNiTnBwNDVoWl96MG5qMzdhbWpjdmd2cTZJRHNCbmNqNndPdWVJOWhaVU1XaTVKaWNnY21yQTNpN2FzWjh1R1lmQmpKSnNKalN3R2E?oc=5"
-    },
-    {
      "title": "Lopez, Cassity make history at Surf City El Salvador World Junior Championships I Finals Day Post Show",
      "date": "2026-11-29",
      "source": "World Surf League",
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSjJ4akRsYlpLOHVwak95dmhJMWI1ZHY4NFBMVE54Rk9CWDBRUzBlOVFNY2luVDlqUTAxdE93ejRRX3JkRVFTa1liWFlWbWhuMjhnTHV4ME9BWXg1aXdGOTQxQktpRG9GdGNBc2hSVjdnc3BTRWhJdi0tMjdCYmJUZktlY01telA5QXFpYjZ1NnRjazRnSUFCT21OSnA4Z2U5aUtubHJ4cjdlMlJZeFplRzdsTlI3d1RQeGwwUkdUenNiNTZrMkJZWVBfVmlqcTZ0WUJydGZuVWlIQ21vQWMyR3g0RWNOMURKMWZpWmZJSUFyeEtHNElROHV1c1BNVXlKR3lHMlh5ZTIyYUpuS0tBWU9GeXd2WVpJZG1ua1hn?oc=5"
+    },
+    {
+     "title": "Alana Lopez and Lucas Cassity Win 2026 Surf City El Salvador World Junior Championships",
+     "date": "2026-11-29",
+     "source": "Surf News Network",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMW5JQzExWEljOVQ2cW1sWG9ZTXJyU1dwdWVicm1vVDV0a2NFVU04Vy10TGxueEpnNks1VHJzSV9nVGtZUmZCN1FlUjJGZzV3eDFaRm9WWG1iVFFsZ09nWEF4dVlPRjU4QXhiSDBRQ3FHdlZJOXpRT3NZUEQ1amhrcHhLaUZXekt1WTZ2U0hhbHlGcmFuTDdSWmxkdzhnV2VURk5qMFVn?oc=5"
     },
     {
      "title": "Photos from day 4 of the Surf City El Salvador WSL World Junior Surfing Championships",
@@ -1318,7 +1325,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS1NyRWlfeWgwN18teUVrRU93V2VpQmp1T1lQNGJKTkFvZXhvc1RNX08yam4xUTlYSWVIcUZ1QmR5V1FfUlAxWldYYzgyZTVmOXY2clZZRzBTdFd4SjU2S0tPWUVCM1RwYU1qaHk4TndTZmZmTjFBWnJZV0duMmt3MnRWOHc0ZnRyVk1jaEs1ZnhhLXVSRVhDU2NUcnNCVERYS2FBVFR5QlVKQQ?oc=5"
     }
    ],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "wsl-lt-bells-2026",
@@ -1365,12 +1372,6 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82OTBOSnQ4YXg4SWltZWE1akJOUUxDRUluWDlEYmxGMWlraUJsTXljNDJ0SkJ1bFB5azNTaXJXTWFxdG1rOWNRSmMxSnR4UnpMWHdDTnQ4T2xvTVlYbFJHSDhOUDRHVWw3ZlR4LWlWc0FFd3Q5R0ZLNzBn0gF_QVVfeXFMTWg2eF9lSG5jNjRwSC1Rb2pVdnc3ZjBuTzI4QXI4T1RzSE5JczNHTUlzYUUyZDZuaTdsUXRwYkpSemwyWXdFSmthb0ItNDRWSXdWUjlPOC1PYkFxeHZSWmRWRS1LMmNrekFmb0J6WS05MWdRWnN6Q0NidlYtSGZoOA?oc=5"
     },
     {
-     "title": "Highlights: Bioglan Bells Beach Longboard Classic Presented by Bonsoy 2026 - Finals Day",
-     "date": "2026-12-06",
-     "source": "World Surf League",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUFd4bVFRQkNEbXItXzRqLUR4UnBOM1BhWTZQOHlEOFNxaGVaNUt6V0lBdWQ3MEZ6d3pSN2dzQkZHTXl1R24wTk0tWS1YWUFIUjdpcVFzSlgyNW9mcEU1OV9tbm1YeEdtbVBJZHhOYUZUaGhmOWE4Vl9iV3U0c0xvUXF0a0gzbHpQV3FNaGc1VWx1b0I5dnJoNVY1Q3ZQUXA2TF9ZZVFmb2hOVjhqUF9EU3kyaVoxZjVfdTRnX1dtSzNqVi1qUmJjZQ?oc=5"
-    },
-    {
      "title": "Californian Duo Taylor Jensen and Rachael Tilly Win 2026 Bioglan Bells Beach Longboard Classic Presented by Bonsoy",
      "date": "2026-12-05",
      "source": "Surf News Network",
@@ -1381,9 +1382,15 @@
      "date": "2026-12-01",
      "source": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tWE5aNmJJdUtlUTFSTzVnV3pqMVpENHV0a2Z1UE9DUmRmYjdsdE42Z3c0Mk1aa2tyWGVxT056VmZiN1hEd01MNnJBZ1JfenM?oc=5"
+    },
+    {
+     "title": "Longboard Tour Rankings Update: Gall's back-to-back US Open glory and Wyton's Final showing enter Bells as No. 1s",
+     "date": "2026-11-30",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNd04tM1Exb2RrTm1zQS1hamFTekVFV1hxOHdNSTV5TlNMV0sxemJmbzI1eHY1dkl0bmRNYU4zWk1MYV9MX3BPRFBNSkZXb0NQaEcxdWlaVXlxT19HdTJBdEV6YXh3NVg0a081RU9hazl1MDZmV0lsYnBZb20xRU1SbkZSZ0xEZG5zWWpVTjdTdHVEclJkVVFjd0JLVThHSlJuZldwQXdFSHljRERHNkdxMFJxdkRfVFRsTHRIUzBLdUppcTZld1kyU0Y5d21sOTB2Smd4S3JSY1gtcU8yMVRDWHRYYjVUZ0FpQ3pkaWV6aG9RUDFnTUdVRFNBd1R5bThYWDJVcjVyQzBDcVNsV3VKaUtSdXhCdmR4TWgtTQ?oc=5"
     }
    ],
-   "news_at": "2026-12-09T21:26:15+00:00"
+   "news_at": "2026-12-10T02:04:41+00:00"
   },
   {
    "id": "isa-wpsc-2026",
@@ -1643,5 +1650,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-09T23:27:19+00:00"
+ "checked_at": "2026-12-10T02:04:41+00:00"
 }
