@@ -1,16 +1,16 @@
 {
-"updated_at": "2026-12-11T08:37:32+00:00",
+"updated_at": "2026-12-11T10:21:05+00:00",
 "sources": {
 "Surfer": 32,
 "ISA": 1,
-"Stab": 16,
+"Stab": 15,
 "Surfline": 5,
 "The Inertia": 40,
 "BeachGrit": 17,
 "Tracks": 2,
-"World Surf League": 33,
-"Surfertoday": 6,
-"In the news": 21
+"World Surf League": 36,
+"Surfertoday": 7,
+"In the news": 22
 },
 "items": [
 {
@@ -58,17 +58,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2FfUmEwNG5iRnBXb3loUGFtQVFpQU40eUQxcEFiUk0zVVZYT19FQkhFUUdBVVVBUW9Ha0dTS212TEVFcFdQX1dJWGQ5c18yYXFEUGRBdzI4dUJfc2tZZEJFZ09tYm5SZlZKaHVRb3hXZ1hSQTRveUpLeXJLSjlHUWItM2JtbmVnUERfVjZVcUFzcmZ6YlVjazA2T3JpTzh0TW1BaHNrdlNOdlp3OEItdUwxTVU3OWVNaUU3ZXZOMW52VVVWU3ctVNIBzgFBVV95cUxPZEQ2WEtHakpuQzdUendEaGdLdWVfQ3Q0eGttdzhabFloSHN4U3Y0RFpPOHdLakNhN2QzY21hbVp5eU8xdkZ3TkJPZVdpN0ltQndWNEc1M3BDQlhTeTZreHNZek1HZWFYaVhVMXhuem8yNERubFpBZndvcW1BLVd0R0dNZ1ZRM3U0c1BTSm9VVGV6TFA2VExkZVVTV3ZpcGJtbVBIQkpfUHNVdjdCNVhMcU1Bc1lJcnRBenZDWFFRWXFKenZINndISEdzdmcwUQ?oc=5"
 },
 {
-"title": "turtlebox Archives",
-"link": "https://stabmag.com/tag/turtlebox/",
-"source": "Stab",
-"at": "2026-12-11T02:44+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5YdWY3d09PbHJjR25aSWNOSE9tSXVzZmVkNWF5WGR0R2hpMmZxV3AzNjlzXzdqeTFCS25JLWl0WmpiVHdrOGVkLVdn?oc=5"
-},
-{
 "title": "TLW2026: 25th Infantry Division Soldiers Compete in Division Surf Competition [Image 13 of 13]",
 "link": "https://www.dvidshub.net/image/10150837/tlw2026-25th-infantry-division-soldiers-compete-division-surf-competition",
 "source": "DVIDS",
@@ -78,6 +67,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFlPN2Z0V3pVUkVNejJjYm9ycjNtdEFaWTRIdlZ1aENESmNGU3FBZjg5V0F0SE9ZdW5yc1ZKQVpkaHBYREtrc2NWMDZza3ZvQUZJTGlnbzlKd05YUWhTZzZyS2R1TE5Va1Z6YjljWm13LThEbE1GdFI1VTF1WjlmN0tVTkktOEdaZnZscm1abG01YUgxUW9zLVlha2NWSXZ0eGlZV1dRQXpQV2dQZHhLVEVYTQ?oc=5"
+},
+{
+"title": "The Women Who Changed Teahupo’o",
+"link": "https://adventuremagazine.co.nz/the-women-who-changed-teahupoo/",
+"source": "Adventure Magazine",
+"at": "2026-12-11T01:20+00:00",
+"img": "https://adventuremagazine.co.nz/wp-content/uploads/2026/12/Erin-Brooks_26Tahiti_HAN01757_Hannah-Anderson.jpeg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OLWxYNTZQak9oZ0hTSVF2OU16Zk53MEtUblJMTzk2SmY3Zk5QYkdvSHZuNnAxYVNRWkh4RFQzNTZ1VTFSZDM4NjdNODZaOWtZQU1FSzV4eEg0dU5QYlBCMERieC1zaDZxYzZLaGFodjU?oc=5"
 },
 {
 "title": "Canadian phenom Erin Brooks chasing 4th surfing tour win",
@@ -482,6 +482,19 @@
 "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzg4dUVmSWlvTEpETjNZSmZjMGtkbS1LTFk2UjhwSlFCU0JMa3dFamFOTEVOZk9yTE0xRDBielpJU0lWLU9pZFByME9XM2NRMlV5V1RaTUs3TjBObXJ0aGVaMWU3ZThndjJpNWd4bnJQQnY1OTdFdzlfYTNSNDhsTFQ2bi1kdnlrRGhOaEZRcjI?oc=5"
 },
 {
+"title": "Results for Xavier Huxtable at WSL Hainan Corona Cero Pro QS 6000 2026",
+"link": "https://www.worldsurfleague.com/athletes/10781/xavier-huxtable/eventresults?eventId=5324",
+"source": "World Surf League",
+"at": "2026-12-10T12:02+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"xavier-huxtable"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcVJWbmJHMmw0Ym02cm1UcUMyOVNrYzlVblVKcnp2eGVCbUs1d0R6d1did2NHWXVPQjBUdWpyblFweFFNVWV1YnNGQUNIb2s2bFg0TG02N1R0WVVlY2YzRGM2YU4zcG0wUXByQU9lbnpaZ3RKdXVENFNkOTZzdUlzNU8tRXBERzI5dTVtTGVDb3lYQQ?oc=5"
+},
+{
 "title": "What Does A Life In Surfing Look Like in Senegal?",
 "link": "https://stabmag.com/stabcinema/what-does-a-life-in-surfing-look-like-in-senegal/",
 "source": "Stab",
@@ -491,6 +504,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjVRNmRpS3JGVEJmZTIySjNtYW96endjc3ZHSmJBb0NLR2FvdXlmUC11U3lIakRJZzNKUmFsQ3lNTlEzM3M5WEZDeHV2b2o3eTBfeUVsdUhKZGFKRHZFZlZMLUF4YTlkazdiUy1Ja1Z0NzFaeHdDQ21VeGJPUnlaYkdzb0dkWXc?oc=5"
+},
+{
+"title": "6 Caribbean Beaches for Active Travelers: Surfing, Diving and More",
+"link": "https://www.nytimes.com/2026/12/10/travel/caribbean-beachs-for-sports.html",
+"source": "The New York Times",
+"at": "2026-12-10T10:00+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iYjRzUHpSTWcyUjhBXzE3Rk9PSno2c1Z1WTdielZoVlVVRkdobldhWnVkYklHWWthcGF4dG5EYlJhdFpVOVVDbzI2NTZmbzNuRHZlRThwaHRDYjhVNkpwbFhoY0drZHp5enRzYU1RelozNllhMFNwQnBPZ0l0VXM?oc=5"
 },
 {
 "title": "Seven USVI surfers to compete in Josiah’s Bay Surf Classic",
@@ -989,6 +1013,17 @@
 "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
 },
 {
+"title": "Surf Air Mobility’s SurfOS Software Adds Customers",
+"link": "https://www.ainonline.com/aviation-news/futureflight/2026-12-09/surf-air-mobility-paddles-toward-software-revenue",
+"source": "Aviation International News",
+"at": "2026-12-09T07:04+00:00",
+"img": "https://www.ainonline.com/cdn-cgi/image/width=1200,format=webp,quality=85/https://backend.ainonline.com/sites/default/files/styles/original/public/2026-10/MOKU-IN-FLIGHT-3.jpg?itok=qua9FgN5",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPby1ieXMzeEFvZHlqZDh6MkNidERrZ09wTmVQNDFPU29LT1RYMEtQSHVxdnRBX2RpY19BRGNuckdmQXlRX3RMU1dqbnFQci05a1paMko4UWpSSGN3WURkeEM5MjVyZGtzejBhSWthc2JDQVdmS3VYRnFIZURzaGd3LW9saTc1dktURDRpNzNwV1p0dVhPVVFuMGdEMUQ5Umc3R1ctWlJZYzdXWFFBaUwxNnZ1WQ?oc=5"
+},
+{
 "title": "Friend who witnessed Narooma shark attack reveals final moments of surfer Phillip Davies",
 "link": "https://7news.com.au/news/shark-attack/friend-who-witnessed-narooma-shark-attack-reveals-final-moments-of-surfer-phillip-davies-c-23276066",
 "source": "7NEWS",
@@ -1137,17 +1172,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3hxOWNVeTI2REppclZianhhekU0d096aDI3Q3MtQUk5bDJ2QkQteW9rSHJobVRPLWJvN0ZCZXBKSUk3MWNWV1U0N2JpUUNIaEszWElLUFUyejRpeWxLdkFLcU1CTklFcnNhcGdQamFOQ3gtWFRhT1lzTWhaeEZqT01n?oc=5"
 },
 {
-"title": "Award-Winning Surf Documentary 'The Sea & She' Continues Its International Festival Run in Anchorage",
-"link": "https://www.elpasotimes.com/press-release/story/237365/award-winning-surf-documentary-the-sea-she-continues-its-international-festival-run-in-anchorage/",
-"source": "El Paso Times",
-"at": "2026-12-08T22:13+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUNmdHRfQl9zZlFGOTRuN05SWDFGUm1VSVdLNE5mU1p3ZlVtS3hLT1gtOGNfT00wb054VWhZdkUtd1kyQk1iV0NyRjR3NEtrOVdIUklPeG9PNV9fVmpDWDFycnBFOHdJOFo5Vml2d0tVSlNkbWNyNm5YVVo4NWVHRXc3N1ptVVc4ZkhlMzMwdEYzTlBKdGNBemlnRFAwNDVHc3l2UmFFcjlFM2Q1VXBqLWttWVQ0NV9sX0hTR0s5bXM3bW5icl85SkVWenU2ckR4LTNTdXdpU2Z4QXFxdkRTQS0wNko2RHc?oc=5"
-},
-{
 "title": "This Surfboard Can Help Map the Ocean Floor",
 "link": "https://www.theinertia.com/surf/this-surfboard-can-help-map-the-ocean-floor/",
 "source": "The Inertia",
@@ -1177,6 +1201,17 @@
 "desc": "Yes, king tides make for higher high tides, but also lower lows. Here's a good all-around reminder that there is, and always has been, life in those tide pools.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "Award-Winning Surf Documentary 'The Sea & She' Continues Its International Festival Run in Anchorage",
+"link": "https://www.starnewsonline.com/press-release/story/155633/award-winning-surf-documentary-the-sea-she-continues-its-international-festival-run-in-anchorage/",
+"source": "Wilmington Star-News",
+"at": "2026-12-08T21:59+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNODY0ckRBekotbEo0ZEM0eC05bTBDMkFSb0t1V3BKcHVfbTBYX2FaeHBtOVhrMXl4N0s2UEY0a2lhWEdWZXpaR0hVR1lrNW9SVlJEYldPLWxJbGIwVFNqNjFvNVhld3pyRGtLZ1lpVlpFNmZPNE9kYjAyTzhoQzQ0bWU5ZVd1eEdGVy0tMkp1UnRvb2czQkpDSmE3RzhfMlZ5S2NRZFd6MVY4RFE1aGdwQzBUMFVPUjhFSlRQaEhNTUJGVG8xdk51LWJqYklUVEJMd1VEcnJMRG1ja09uZHNCNTJqME12S2x3NlRv?oc=5"
 },
 {
 "title": "Griffin Colapinto Embarked on a 2-Week Training Program Ahead of the Pipe Masters",
@@ -1244,6 +1279,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmxyZE1RMFhaM3piUWNvek5mVGxfZGtycmxqTmF6N0pUTFNLbFlaTVRWd2tZOE1iVlhzQTJVSnRrUi1ackxtdEpxOVMxd1NabVZmSFB6NGhuQ3dIdjNxNml6VWIwUzYyX01RZTFkTjlZY2VIOC02Z2M1ZGJtMkp3VGlXaGxQRFJTOGY2MkdmYkVRdw?oc=5"
+},
+{
+"title": "The Wave Project raises £153,900 for 181 more children to surf in 2027",
+"link": "https://cornishstuff.com/newquay/the-wave-project-raises-153900-for-181-more-children-to-surf-in-2027/",
+"source": "CornishStuff",
+"at": "2026-12-08T20:51+00:00",
+"img": "https://cornishstuff.com/wp-content/uploads/2026/12/wave-project-153900_social.png",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWE9FS21fYXFxM29aLW5ibmNLb3pMVV92NFp1U0hZQU1DSXczbWI2ZnhuRldjU0Rhb2drcHdCVXFRVkhBV29fdUh3Sk9pam1qZVVWUVlJUFdOeThvc21rT2Z3Z1p2cXJGeEg2U1pQMFMxbWQyOERGQ1lsSU9xVWlIdGhoVXlrbll4TUpiT25VYmZJdzNQMGpLUkdMdmh0WVVEYmhkMA?oc=5"
 },
 {
 "title": "A Popular La Jolla Surf Spot Is the Latest Victim of El Niño Erosion",
@@ -1322,51 +1368,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTRZSjNreDlzTFBWTUNnWVJYS0FQcVhQUVBlaFBWZkw1MEpMaENENVdaLXRMRW50V0pEV2N0TlRqc0V3RlJjbDZERFdEc21NbFRZbHR2SElrT3E1TU9lWHU3VDNVeEc2bUd2TktlY2NHcDZmN0xoa3NEZElDOV9jeld0SnRLckZJS3d1V2ZVUjlPQ0Y1Nkk3Rnd3N3JlWU1ka1YxSEJmODQ1WGYwUTNWZVY1SVhYaDdNMkhwbjNRZVRYNUVkcGJKcFByRm1zNlAyODhyZG1R?oc=5"
-},
-{
-"title": "San Diego Photographer Mark Johnson Is an Underground Icon",
-"link": "https://www.theinertia.com/features/san-diego-photographer-mark-johnson-is-an-underground-icon/",
-"source": "The Inertia",
-"at": "2026-12-08T17:23+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk9rRFhkMmNlQWhSSk1aaHBuMUY3NXVPRHJmYmh3Qjd1M0FYbGliR0R0N2hwU3dTU3R2TlJoNmtBN0ZiSW5TSHhwZ0k3eE1JZlRmVDZ0OUt4RDlaV3NYLVJEUFpyLTFiZTNKbkhIR1JWVHpncDgzQ1dUc2tic0ZpOERuZktLa0d3N1FPbXBUQURfc0VzamZXNWtxNA?oc=5"
-},
-{
-"title": "Lorenzo Casati and Mikaili Sol win 2026 Red Bull King of the Air",
-"link": "https://www.surfertoday.com/kiteboarding/lorenzo-casati-mikaili-sol-win-red-bull-king-of-the-air-2026",
-"source": "Surfertoday",
-"at": "2026-12-08T17:04+00:00",
-"img": "https://www.surfertoday.com/images/stories/lorenzo-casati-rbkota26.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajE5aTREVlpyaTBCeENOc25EZjZhLVFtSXV6NXhCc1NRX0RUMTVzVS1tNTY0MXByMmxZcUdiMFhyRzlzb01xQm1GZWtGZXNXQW0xXzJsNWpNVDJPcXIyQTd2blFJbEVCQmF4TUg1djhzeVdFbkp4YzlBanNZY3Y2T3NWYW9jTXd3dV9iRjRybTFuWEd2MWZtLXNCQVlGbXN4aThr?oc=5"
-},
-{
-"title": "15-Foot Great White Shark Attack on California Bodyboarder Caught on Camera: ‘Lucky to Be Alive’ (Video)",
-"link": "https://www.surfer.com/news/great-white-shark-carmel-bodyboarder-video",
-"source": "Surfer",
-"at": "2026-12-08T16:34+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MjY4/shark-attack-carmel.png?profile=rss&x=41&y=37",
-"desc": "Harrowing footage from Carmel Beach shows the moment an enormous shark struck a bodyboarder, leaving its owner scrambling toward shore.",
-"surfers": [],
-"kind": "outlet"
-},
-{
-"title": "Pipeline is for the F'in girls, Vahihitmahana Inso & Bella Kenworthy break it down | The Lineup",
-"link": "https://www.worldsurfleague.com/posts/564108/lineup-with-dave-prodan-282-bella-kenworthy-vaihitimahana-inso?playlistId=431187",
-"source": "World Surf League",
-"at": "2026-12-08T15:07+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/cebd52d8993a921e5ecc358f076ac7cd.png?&x=1280&y=720&icq=74&sig=00dada37d631534492c6b57424828dde",
-"desc": "",
-"surfers": [
-"bella-kenworthy"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk94NW5DOHpRZEEtUnAweVZXUzdRck42X2FDbGVsMnFrTENOV2hVLUxiQ0syeVNsSzdDcWdVV21nQWZzdG1EcHVBRjNvWHFJYVVob0R6WkVzYWJZSVU1ZDJtM1A4Z1JoNmVzMDkxUnVzZ3djWjdaOTFHSjdCVW1DQ2ItUHBPRFhxblN5VTVzZ2lsLU0wX3lScW9lQlNHYThFSEV5YnFfdFZaYVA1WWtWTm1PYi1neG1vaTNBcllSQlU2a0k?oc=5"
 }
 ]
 }
