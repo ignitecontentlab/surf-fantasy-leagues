@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-11T10:40:19+00:00",
+"updated_at": "2026-12-11T12:02:46+00:00",
 "sources": {
 "Surfer": 32,
 "ISA": 1,
@@ -7,22 +7,32 @@
 "Surfline": 7,
 "The Inertia": 40,
 "BeachGrit": 17,
-"Tracks": 2,
-"World Surf League": 36,
-"Surfertoday": 7,
-"In the news": 21
+"Tracks": 3,
+"World Surf League": 35,
+"Surfertoday": 6,
+"In the news": 22
 },
 "items": [
 {
-"title": "Stab’s 2026 Holiday Gift Guide",
-"link": "https://stabmag.com/hardware/stabs-2026-holiday-gift-guide/",
-"source": "Stab",
-"at": "2026-12-11T06:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2019/12/Holiday-gift-guide.gif",
+"title": "Ditching Fiberglass for Silk: Inside Funner Surf Craft’s Latest Sustainable Surfboard Breakthrough",
+"link": "https://www.surfer.com/news/silk-laminated-surfboards-funner-surf-craft-fiberglass-alternative",
+"source": "Surfer",
+"at": "2026-12-11T12:00+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0NDg0/dsc01262.jpg?profile=rss&x=54&y=42",
+"desc": "Funner Surf Craft is replacing traditional fiberglass with organic, regenerative silk for his hollow 3D-printed wooden boards.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "Big wave surfer Andrew Cotton on chasing the perfect ride | Psyche Portraits",
+"link": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+"source": "Psyche",
+"at": "2026-12-11T11:00+00:00",
+"img": "https://images.aeonmedia.co/images/c74235f9-f64f-446b-8b3d-30bb730712ed/main-cotty_psych-1-2.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=jpeg",
 "desc": "",
 "surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VXzdGX0VxLXM0ODYzUFdEMGotN3I1Q0Q5eVFDWENaNks1R2tWTHdvUG9SdTlndDJpZF9wZFVzSHN1SFduSzRDaHVpOEpsNTViYU1IeVBvbkUwcmxtNzRCV2xDVGxCeXRfRmlr?oc=5"
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTDM5OEczTldxcjd1Tm9Dbnc3X2FHTWVrWEJtRmU3T1F2UC1telI2Q3ZEZ20xakdtVGp2TzZBWFNtZHlIb0NZekxTMkl3MWlMaXdmbEtjbzd0cFpyUDZMTzRTQnhDWERuclczektoMzFNTjEwNThvNXc5TFVGZUNDeWxFZ1daUWJUWlBiUnpn?oc=5"
 },
 {
 "title": "“The foreshore is the natural habitat of the human being” Viral designer James Howe nukes shark apologists",
@@ -67,17 +77,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFlPN2Z0V3pVUkVNejJjYm9ycjNtdEFaWTRIdlZ1aENESmNGU3FBZjg5V0F0SE9ZdW5yc1ZKQVpkaHBYREtrc2NWMDZza3ZvQUZJTGlnbzlKd05YUWhTZzZyS2R1TE5Va1Z6YjljWm13LThEbE1GdFI1VTF1WjlmN0tVTkktOEdaZnZscm1abG01YUgxUW9zLVlha2NWSXZ0eGlZV1dRQXpQV2dQZHhLVEVYTQ?oc=5"
-},
-{
-"title": "The Women Who Changed Teahupo’o",
-"link": "https://adventuremagazine.co.nz/the-women-who-changed-teahupoo/",
-"source": "Adventure Magazine",
-"at": "2026-12-11T01:20+00:00",
-"img": "https://adventuremagazine.co.nz/wp-content/uploads/2026/12/Erin-Brooks_26Tahiti_HAN01757_Hannah-Anderson.jpeg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OLWxYNTZQak9oZ0hTSVF2OU16Zk53MEtUblJMTzk2SmY3Zk5QYkdvSHZuNnAxYVNRWkh4RFQzNTZ1VTFSZDM4NjdNODZaOWtZQU1FSzV4eEg0dU5QYlBCMERieC1zaDZxYzZLaGFodjU?oc=5"
 },
 {
 "title": "Canadian phenom Erin Brooks chasing 4th surfing tour win",
@@ -243,19 +242,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRzd3N0tFYTRhLUJwQkRsWjZlejFYNEdiajFQeENMdVZabnlnVHdzTjE1UnVXWmRQX0Q0VFFtQzhtYW9KRjljMGd0R2kyLUFJSFotMURYc0ZlbzlwZjc5SDJwZ2p3b2hWUzZ1Q1g3S1pxVkp6NU5ndk5MU0Jmc2VrREtNUXY5aGtVN29lS1Vvb2FVTTc5bWZGS2pPbTQ0RmJoZExDRURLYmU5cmlHMm9WZkhDVHRTN3Vwa0FJ?oc=5"
 },
 {
-"title": "Results for Lukas McMahon at Pacifico Surf Open Cerritos 2026",
-"link": "https://www.worldsurfleague.com/athletes/17789/lukas-mcmahon/eventresults?eventId=5311",
-"source": "World Surf League",
-"at": "2026-12-10T21:18+00:00",
-"img": null,
-"desc": "",
-"surfers": [
-"lukas-mcmahon"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejRhQkJ3X1B4clhZaHEzU0tFNHliNUVtbWswUE16RU8zN182RUxVVVJYd1dIYl9LeG03ZFpxRkJzbVB3RHF1XzJEdTVpVDAwMkJjS3p6M3pBSG93RmVBOVFIbFpUMkpoYXZXNHJBS0hyTkFUaTlFZmpidkhQUHVLSTNxd213ZXNVeXB5cnhmUQ?oc=5"
-},
-{
 "title": "Win the ultimate 10-night Indo surf trip to Macaronis",
 "link": "https://tracksmag.com.au/win-the-ultimate-10-night-indo-surf-trip-to-macaronis",
 "source": "Tracks",
@@ -286,6 +272,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0dfUmtUSXM5elNSVVVCV2JBY3huLU9hbC1peGJRcU5Rclc3dER3WC1qY0daMGNIQTB5Q1FKcHl2NkNqNldIVE0zN1JGWjR5UHRsRkdjYmNaOTdTaTRwbjNid0Z4Q2NGU05LMzl2cGY0dkhTSjQyR1pidWZYMjBHeEpmaVNwRmQ1aS1xSk94ZFluekhvb3U4OWlaVF9LaWZSXzNLQlNIRzlMS0hSeUE?oc=5"
+},
+{
+"title": "Lexus Pipe Masters: Ultimate World Title spoilers are ready and waiting",
+"link": "https://www.worldsurfleague.com/posts/564166/lexus-pipe-masters-ultimate-world-title-spoilers-are-ready-and-waiting",
+"source": "World Surf League",
+"at": "2026-12-10T20:40+00:00",
+"img": "https://d3qf8nvav5av0u.cloudfront.net/image/7b81d072bfc7f72ed628c474cd9381bc.jpg?&x=1280&y=720&icq=74&sig=664b8d15bb76e412eb3b9c639e4900de",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSndMeGp3VzhWRVg2NW93OTFUUVVENkhkWDVkM1p2dC04V2M0bkdWSkpSMG1zSWVtbWJmR1FGYkFKYno5Q0E1UE9pUnlFWmh1cGNFbWs4ZnJKWnhqcVJWUjlDb3JDZVV6VFRrblpFZTA0NzZUWmZFU3JzUjhPOHZVNGpTSHFzdnluczJtZ09kQWhza3kzS0FrZmlaSjAyT1lyUmNVYTNMT05wOFg4djVwY1JnSEtvUQ?oc=5"
 },
 {
 "title": "Convicted Killer Charged With 1977 Murder of Huntington Beach Surfer",
@@ -352,6 +349,17 @@
 "desc": "Hundreds of shipping containers are lost at sea annually, and while they poison our seas, they also create artificial reefs.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "UPDATE: High surf advisory for Garden Island extended overnight",
+"link": "https://kauainownews.com/2026/12/10/surf-is-up-on-kaua%CA%BBi-warning-heights-for-north-west-shores-advisory-level-for-east-shores/",
+"source": "Kauai Now",
+"at": "2026-12-10T18:16+00:00",
+"img": "https://media.kauainownews.com/file/kauainow/2026/07/1785337794441571.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDE1bGZjdDROeGU5aXNfckdFSE1nbUVtdy1SX3VUX1pJWHF1QW52ZjA2MFRRUEZjUnRaYV9PcW82ZUl2YTdLLVJfc2UtaG1WbUZITHFyMllVTVBjUVRaZVVyX3JxTzNGd1BfeFhfcXZwS3liZDZnTXBrMTU2V1Q1QV9tY2RtWUJkUElxY2ZfUEYxX0l0YWF4alQyRGlHMXY0R0ZENDByc3NwZUl2a09VMlY5ZjJUajE1b3ExdVQ0eEVCbnE5dVpSckl5aw?oc=5"
 },
 {
 "title": "John John Florence Talked Playing Title Spoiler at the Pipe Masters",
@@ -506,15 +514,15 @@
 "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjVRNmRpS3JGVEJmZTIySjNtYW96endjc3ZHSmJBb0NLR2FvdXlmUC11U3lIakRJZzNKUmFsQ3lNTlEzM3M5WEZDeHV2b2o3eTBfeUVsdUhKZGFKRHZFZlZMLUF4YTlkazdiUy1Ja1Z0NzFaeHdDQ21VeGJPUnlaYkdzb0dkWXc?oc=5"
 },
 {
-"title": "6 Caribbean Beaches for Active Travelers: Surfing, Diving and More",
-"link": "https://www.nytimes.com/2026/12/10/travel/caribbean-beachs-for-sports.html",
-"source": "The New York Times",
-"at": "2026-12-10T10:00+00:00",
-"img": null,
+"title": "Stab’s 2026 Holiday Gift Guide",
+"link": "https://stabmag.com/hardware/stabs-2026-holiday-gift-guide/",
+"source": "Stab",
+"at": "2026-12-10T08:00+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2019/12/Holiday-gift-guide.gif",
 "desc": "",
 "surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iYjRzUHpSTWcyUjhBXzE3Rk9PSno2c1Z1WTdielZoVlVVRkdobldhWnVkYklHWWthcGF4dG5EYlJhdFpVOVVDbzI2NTZmbzNuRHZlRThwaHRDYjhVNkpwbFhoY0drZHp5enRzYU1RelozNllhMFNwQnBPZ0l0VXM?oc=5"
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VXzdGX0VxLXM0ODYzUFdEMGotN3I1Q0Q5eVFDWENaNks1R2tWTHdvUG9SdTlndDJpZF9wZFVzSHN1SFduSzRDaHVpOEpsNTViYU1IeVBvbkUwcmxtNzRCV2xDVGxCeXRfRmlr?oc=5"
 },
 {
 "title": "Seven USVI surfers to compete in Josiah’s Bay Surf Classic",
@@ -616,6 +624,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMml2NVRONkloaXJmX1UyRlVTZGdiYkNLSnJZa01zRzNHLWo4bTdwQ2VqengxbG5tZElBMWJxR3BwVm1SQmZ0Q1JYR3dEMDRYclVrNHRiaHJaYllmek16LW1xSGllSkgwaDJYX3ZLblQ4S0pQMF9pMDN3ZDNSWTAtTG5FMXVhZktIQi1LSXpDdkFXV0YyRWs0TkZSRE43T2Z6U3FmN1lMWk0xT2dhOXEtQ09Eelc1ZElEWlp4MnFvUGw3V00zRTR6c0VhYUxzNl9YalFJdDE3MHhseG9jZFBoZm1YT1dyQmZ1N01aWjNQZjA?oc=5"
+},
+{
+"title": "Waves of inspiration",
+"link": "https://www.onkaparinganow.com/News-listing/waves-of-inspiration",
+"source": "Onkaparinga Now",
+"at": "2026-12-10T03:00+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMickFVX3lxTE93RHpkVzY0VU52SFFEdWRESUJaZE9jYUY5MmtUZkRqS1A1RS1pbWw3SU1ha1F4MTMtV3kxOGxEbGVPd1ZZN1l1WXJYR1BySWJCVFRCYWFoX3UyY1lqcnhpcDZPdEc1YVBWMDYtNGlUQS1tZw?oc=5"
 },
 {
 "title": "Highlights: Lexus Pipe Masters 2026 - Day 1",
@@ -1024,6 +1043,17 @@
 "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
 },
 {
+"title": "Surfing - Professional, Competitions, Waves",
+"link": "https://www.britannica.com/sports/surfing/Professional-surfing",
+"source": "Britannica",
+"at": "2026-12-09T08:00+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ub2VkaGN5aGJ5UjFHdkFwV2hjSDJWaklmM0VWRWFZUjFQcHJucVU3STI2YlBaVjY3OFpoQ1dGUjlDZmxqWFMyQ0N3UG5NZFhCMU93S0Z1blNta0tBVWh4b3Nkd0doQzdNR1Y1NDNPSQ?oc=5"
+},
+{
 "title": "Friend who witnessed Narooma shark attack reveals final moments of surfer Phillip Davies",
 "link": "https://7news.com.au/news/shark-attack/friend-who-witnessed-narooma-shark-attack-reveals-final-moments-of-surfer-phillip-davies-c-23276066",
 "source": "7NEWS",
@@ -1148,19 +1178,6 @@
 "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTBUSlpzbVVLTVU5R3pra1l6QktmVXR3U1NPOURDdVUzU2NBdV9hNmNuZmN2d20zSmVvS3JTT0FCajRDc25UTTJCbXlZOW04dFV5LXpXRndYckZzcjBZSmRrQmE2dW02U2c0NER4a01OZVRtS1puYVc3bGo5bEJzM1IwcGRuMDBlbkdVcGNwVjY?oc=5"
 },
 {
-"title": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family",
-"link": "https://www.forbes.com/sites/timgenske/2026/12/08/surf-champion-carissa-moore-is-finding-new-purpose-in-her-family/",
-"source": "Forbes",
-"at": "2026-12-08T22:29+00:00",
-"img": null,
-"desc": "",
-"surfers": [
-"carissa-moore"
-],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjA1TVd1NjJfZHd6bTVTcmRqcnhIUm9mYjdNUW5wVm03RUtuNTdGd2JZSm12cTY5ZElndld1ejdyZktoc0pVZjRlU2s2VWlzQXdWMU1VSTFTMldWa0VXNVp1ZEV4M1FwWjBNTXdWWmROdlVfYVVzeG40a1ljMkVZLVNQRUliX2pOVDBYX3ZsNzhtM3k3eTZjcEh2WGxnWWVFdkVxVW94UGloaFp3UGdNeXFKRFhLdw?oc=5"
-},
-{
 "title": "Meet Volcom’s Newest Recruit: Bodhi Leigh-Jones",
 "link": "https://stabmag.com/elsewhere/meet-volcoms-newest-recruit-bodhi-leigh-jones/",
 "source": "Stab",
@@ -1170,6 +1187,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3hxOWNVeTI2REppclZianhhekU0d096aDI3Q3MtQUk5bDJ2QkQteW9rSHJobVRPLWJvN0ZCZXBKSUk3MWNWV1U0N2JpUUNIaEszWElLUFUyejRpeWxLdkFLcU1CTklFcnNhcGdQamFOQ3gtWFRhT1lzTWhaeEZqT01n?oc=5"
+},
+{
+"title": "Award-Winning Surf Documentary 'The Sea & She' Continues Its International Festival Run in Anchorage",
+"link": "https://www.elpasotimes.com/press-release/story/237365/award-winning-surf-documentary-the-sea-she-continues-its-international-festival-run-in-anchorage/",
+"source": "El Paso Times",
+"at": "2026-12-08T22:13+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUNmdHRfQl9zZlFGOTRuN05SWDFGUm1VSVdLNE5mU1p3ZlVtS3hLT1gtOGNfT00wb054VWhZdkUtd1kyQk1iV0NyRjR3NEtrOVdIUklPeG9PNV9fVmpDWDFycnBFOHdJOFo5Vml2d0tVSlNkbWNyNm5YVVo4NWVHRXc3N1ptVVc4ZkhlMzMwdEYzTlBKdGNBemlnRFAwNDVHc3l2UmFFcjlFM2Q1VXBqLWttWVQ0NV9sX0hTR0s5bXM3bW5icl85SkVWenU2ckR4LTNTdXdpU2Z4QXFxdkRTQS0wNko2RHc?oc=5"
 },
 {
 "title": "This Surfboard Can Help Map the Ocean Floor",
@@ -1201,17 +1229,6 @@
 "desc": "Yes, king tides make for higher high tides, but also lower lows. Here's a good all-around reminder that there is, and always has been, life in those tide pools.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "Award-Winning Surf Documentary 'The Sea & She' Continues Its International Festival Run in Anchorage",
-"link": "https://www.starnewsonline.com/press-release/story/155633/award-winning-surf-documentary-the-sea-she-continues-its-international-festival-run-in-anchorage/",
-"source": "Wilmington Star-News",
-"at": "2026-12-08T21:59+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNODY0ckRBekotbEo0ZEM0eC05bTBDMkFSb0t1V3BKcHVfbTBYX2FaeHBtOVhrMXl4N0s2UEY0a2lhWEdWZXpaR0hVR1lrNW9SVlJEYldPLWxJbGIwVFNqNjFvNVhld3pyRGtLZ1lpVlpFNmZPNE9kYjAyTzhoQzQ0bWU5ZVd1eEdGVy0tMkp1UnRvb2czQkpDSmE3RzhfMlZ5S2NRZFd6MVY4RFE1aGdwQzBUMFVPUjhFSlRQaEhNTUJGVG8xdk51LWJqYklUVEJMd1VEcnJMRG1ja09uZHNCNTJqME12S2x3NlRv?oc=5"
 },
 {
 "title": "Griffin Colapinto Embarked on a 2-Week Training Program Ahead of the Pipe Masters",
@@ -1346,28 +1363,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXdvVTBQUGI3b1ZKbUhhV1pua1ZhQWpFVkdlZXVGNngwb09kN1o4RzItZGsySl9ONFhLNmlJbEFGdGliYTJBSWg4aE1yWmZhTlBZbUViY2RLdjJSRWpIXzJYTnNsLXdBbzFvQXhVd053aXBVaEdLY0lKU0VkaVZMUmVYSQ?oc=5"
-},
-{
-"title": "Live Chat Day 1 of Pipeline Masters: “Power does not corrupt. Fear corrupts… perhaps the fear of a loss of power”",
-"link": "https://beachgrit.com/2026/12/live-chat-day-1-of-pipeline-masters-power-does-not-corrupt-fear-corrupts-perhaps-the-fear-of-a-loss-of-power/",
-"source": "BeachGrit",
-"at": "2026-12-08T17:27+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Vintagent-black-rain-1.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTRZSjNreDlzTFBWTUNnWVJYS0FQcVhQUVBlaFBWZkw1MEpMaENENVdaLXRMRW50V0pEV2N0TlRqc0V3RlJjbDZERFdEc21NbFRZbHR2SElrT3E1TU9lWHU3VDNVeEc2bUd2TktlY2NHcDZmN0xoa3NEZElDOV9jeld0SnRLckZJS3d1V2ZVUjlPQ0Y1Nkk3Rnd3N3JlWU1ka1YxSEJmODQ1WGYwUTNWZVY1SVhYaDdNMkhwbjNRZVRYNUVkcGJKcFByRm1zNlAyODhyZG1R?oc=5"
-},
-{
-"title": "San Diego Photographer Mark Johnson Is an Underground Icon",
-"link": "https://www.theinertia.com/features/san-diego-photographer-mark-johnson-is-an-underground-icon/",
-"source": "The Inertia",
-"at": "2026-12-08T17:23+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk9rRFhkMmNlQWhSSk1aaHBuMUY3NXVPRHJmYmh3Qjd1M0FYbGliR0R0N2hwU3dTU3R2TlJoNmtBN0ZiSW5TSHhwZ0k3eE1JZlRmVDZ0OUt4RDlaV3NYLVJEUFpyLTFiZTNKbkhIR1JWVHpncDgzQ1dUc2tic0ZpOERuZktLa0d3N1FPbXBUQURfc0VzamZXNWtxNA?oc=5"
 }
 ]
 }
