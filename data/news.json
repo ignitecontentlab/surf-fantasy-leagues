@@ -1,16 +1,16 @@
 {
-"updated_at": "2026-12-11T10:21:05+00:00",
+"updated_at": "2026-12-11T10:40:19+00:00",
 "sources": {
 "Surfer": 32,
 "ISA": 1,
 "Stab": 15,
-"Surfline": 5,
+"Surfline": 7,
 "The Inertia": 40,
 "BeachGrit": 17,
 "Tracks": 2,
 "World Surf League": 36,
 "Surfertoday": 7,
-"In the news": 22
+"In the news": 21
 },
 "items": [
 {
@@ -980,6 +980,17 @@
 "gn": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UNlVDemlHLUw2WFhRdjNKRVFuVmNmUzNyS3M0TmowZVRNd2ViV1NCckx1VFBNSTdEc0RKZlg0RVNWX1FzaGFwNjROZjY1MGM?oc=5"
 },
 {
+"title": "Surfing Series Articles: Latest Surf Series News, Videos, & Photos at Surfline",
+"link": "https://www.surfline.com/series/seasonal-outlooks",
+"source": "Surfline",
+"at": "2026-12-09T10:37+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95NC1YQmFMX1F2MDZDblFIamIzVGdXTWV5Zm9Ib2poSTFxbHdHeHB4U1I3WEYzQng4RXVrUHJucDFFRVB3N0xvd1pFa2UzSFhaQ1FqRWQ3azFYRjZPb2c?oc=5"
+},
+{
 "title": "Global Wave Height Forecast Chart",
 "link": "https://www.surfline.com/surf-charts/@38.242,-150.942,3.54z?type=wave-height&layerTypes=currents,wind-and-ocean-currents&time=2026-12-05T00:00Z",
 "source": "Surfline",
@@ -1011,17 +1022,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
-},
-{
-"title": "Surf Air Mobility’s SurfOS Software Adds Customers",
-"link": "https://www.ainonline.com/aviation-news/futureflight/2026-12-09/surf-air-mobility-paddles-toward-software-revenue",
-"source": "Aviation International News",
-"at": "2026-12-09T07:04+00:00",
-"img": "https://www.ainonline.com/cdn-cgi/image/width=1200,format=webp,quality=85/https://backend.ainonline.com/sites/default/files/styles/original/public/2026-10/MOKU-IN-FLIGHT-3.jpg?itok=qua9FgN5",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPby1ieXMzeEFvZHlqZDh6MkNidERrZ09wTmVQNDFPU29LT1RYMEtQSHVxdnRBX2RpY19BRGNuckdmQXlRX3RMU1dqbnFQci05a1paMko4UWpSSGN3WURkeEM5MjVyZGtzejBhSWthc2JDQVdmS3VYRnFIZURzaGd3LW9saTc1dktURDRpNzNwV1p0dVhPVVFuMGdEMUQ5Umc3R1ctWlJZYzdXWFFBaUwxNnZ1WQ?oc=5"
 },
 {
 "title": "Friend who witnessed Narooma shark attack reveals final moments of surfer Phillip Davies",
@@ -1281,17 +1281,6 @@
 "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmxyZE1RMFhaM3piUWNvek5mVGxfZGtycmxqTmF6N0pUTFNLbFlaTVRWd2tZOE1iVlhzQTJVSnRrUi1ackxtdEpxOVMxd1NabVZmSFB6NGhuQ3dIdjNxNml6VWIwUzYyX01RZTFkTjlZY2VIOC02Z2M1ZGJtMkp3VGlXaGxQRFJTOGY2MkdmYkVRdw?oc=5"
 },
 {
-"title": "The Wave Project raises £153,900 for 181 more children to surf in 2027",
-"link": "https://cornishstuff.com/newquay/the-wave-project-raises-153900-for-181-more-children-to-surf-in-2027/",
-"source": "CornishStuff",
-"at": "2026-12-08T20:51+00:00",
-"img": "https://cornishstuff.com/wp-content/uploads/2026/12/wave-project-153900_social.png",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWE9FS21fYXFxM29aLW5ibmNLb3pMVV92NFp1U0hZQU1DSXczbWI2ZnhuRldjU0Rhb2drcHdCVXFRVkhBV29fdUh3Sk9pam1qZVVWUVlJUFdOeThvc21rT2Z3Z1p2cXJGeEg2U1pQMFMxbWQyOERGQ1lsSU9xVWlIdGhoVXlrbll4TUpiT25VYmZJdzNQMGpLUkdMdmh0WVVEYmhkMA?oc=5"
-},
-{
 "title": "A Popular La Jolla Surf Spot Is the Latest Victim of El Niño Erosion",
 "link": "https://www.theinertia.com/surf/popular-la-jolla-surf-spot-latest-victim-el-nino-erosion/",
 "source": "The Inertia",
@@ -1368,6 +1357,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTRZSjNreDlzTFBWTUNnWVJYS0FQcVhQUVBlaFBWZkw1MEpMaENENVdaLXRMRW50V0pEV2N0TlRqc0V3RlJjbDZERFdEc21NbFRZbHR2SElrT3E1TU9lWHU3VDNVeEc2bUd2TktlY2NHcDZmN0xoa3NEZElDOV9jeld0SnRLckZJS3d1V2ZVUjlPQ0Y1Nkk3Rnd3N3JlWU1ka1YxSEJmODQ1WGYwUTNWZVY1SVhYaDdNMkhwbjNRZVRYNUVkcGJKcFByRm1zNlAyODhyZG1R?oc=5"
+},
+{
+"title": "San Diego Photographer Mark Johnson Is an Underground Icon",
+"link": "https://www.theinertia.com/features/san-diego-photographer-mark-johnson-is-an-underground-icon/",
+"source": "The Inertia",
+"at": "2026-12-08T17:23+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk9rRFhkMmNlQWhSSk1aaHBuMUY3NXVPRHJmYmh3Qjd1M0FYbGliR0R0N2hwU3dTU3R2TlJoNmtBN0ZiSW5TSHhwZ0k3eE1JZlRmVDZ0OUt4RDlaV3NYLVJEUFpyLTFiZTNKbkhIR1JWVHpncDgzQ1dUc2tic0ZpOERuZktLa0d3N1FPbXBUQURfc0VzamZXNWtxNA?oc=5"
 }
 ]
 }
