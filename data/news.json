@@ -1,7 +1,7 @@
 {
-"updated_at": "2026-12-13T04:54:09+00:00",
+"updated_at": "2026-12-13T16:25:31+00:00",
 "sources": {
-"Surfer": 32,
+"Surfer": 30,
 "ISA": 1,
 "Stab": "failed: HTTPError",
 "Surfline": "failed: HTTPError",
@@ -331,26 +331,6 @@
 "at": "2026-12-06T16:31+00:00",
 "img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MTY2/el-porto-thanksgiving.jpg?profile=rss&x=49&y=55",
 "desc": "A historic atmospheric river flooded freeways and shattered rainfall records, then flipped the switch on a surreal run of spitting beachbreak barrels across Southern California.",
-"surfers": [],
-"kind": "outlet"
-},
-{
-"title": "7 Surf Movies Perfect for Movie Night That May Have Escaped Your Watch List",
-"link": "https://www.surfer.com/culture/7-surf-movies-that-may-have-escaped-your-watch-list",
-"source": "Surfer",
-"at": "2026-12-06T14:00+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MDUw/0008_mattyhannon-34-jpg.jpg?profile=rss",
-"desc": "A few to settle down with when the weather goes sideways.",
-"surfers": [],
-"kind": "outlet"
-},
-{
-"title": "22-Year-Old Surfer Killed in Australia Shark Attack",
-"link": "https://www.surfer.com/news/22-year-old-surfer-killed-in-shark-attack-in-australia",
-"source": "Surfer",
-"at": "2026-12-06T09:47+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc0MTUx/phillip.jpg?profile=rss",
-"desc": "Sending shockwaves through local community.",
 "surfers": [],
 "kind": "outlet"
 }
