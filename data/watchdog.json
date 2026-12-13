@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T02:23:20+00:00",
+ "checked_at": "2026-12-13T16:25:09+00:00",
  "ok": false,
  "checks": {
   "site": {
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 25 min ago, 0 of last 3 failed"
+   "detail": "last success 58 min ago, 0 of last 3 failed"
   },
   "events": {
    "ok": true,
-   "detail": "last success 19 min ago"
+   "detail": "last success 18 min ago"
   },
   "media": {
    "ok": false,
-   "detail": "news and videos last refreshed 939 min ago"
+   "detail": "news and videos last refreshed 691 min ago"
   },
   "pages": {
    "ok": true,
@@ -39,7 +39,9 @@
    "detail": "all sources answering"
   }
  },
- "open_issues": {},
+ "open_issues": {
+  "media": "https://github.com/ignitecontentlab/surf-fantasy-leagues/issues/35"
+ },
  "fail_counts": {
   "site": 0,
   "data_worker": 0,
@@ -49,11 +51,11 @@
   "pages": 0,
   "event_sources": 0,
   "events": 0,
-  "media": 1
+  "media": 2
  },
  "last_actions": [
+  "Re-ran the **media** workflow because news and videos were last refreshed 691 minutes ago.",
   "Re-ran the **media** workflow because news and videos were last refreshed 939 minutes ago.",
-  "Re-ran the **pages** workflow because the last site deploys failed.",
   "Re-ran the **pages** workflow because the last site deploys failed.",
   "Re-ran the **pages** workflow because the last site deploys failed.",
   "Re-ran the **pages** workflow because the last site deploys failed.",
@@ -73,6 +75,6 @@
   "Re-ran the **pages** workflow because the last site deploys failed.",
   "Re-ran the **pages** workflow because the last site deploys failed."
  ],
- "last_action_at": "2026-12-13T02:23:20+00:00",
+ "last_action_at": "2026-12-13T16:25:09+00:00",
  "heartbeat": ""
 }
