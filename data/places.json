@@ -288,7 +288,7 @@
 },
 "places": {
 "bells-beach": {
-"checked_at": "2026-12-07T09:47:53+00:00",
+"checked_at": "2026-12-14T10:33:30+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -501,7 +501,7 @@
 }
 },
 "cloud-9": {
-"checked_at": "2026-12-07T09:47:54+00:00",
+"checked_at": "2026-12-14T10:33:31+00:00",
 "country_name": "Philippines",
 "guessed": false,
 "guide": {
@@ -612,7 +612,7 @@
 }
 },
 "cloudbreak": {
-"checked_at": "2026-12-07T09:47:55+00:00",
+"checked_at": "2026-12-14T10:33:32+00:00",
 "country_name": "Fiji",
 "guessed": false,
 "guide": {
@@ -728,7 +728,7 @@
 "town": null
 },
 "dsrt-surf": {
-"checked_at": "2026-12-07T09:47:56+00:00",
+"checked_at": "2026-12-14T10:33:33+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -965,7 +965,7 @@
 }
 },
 "el-salvador-expected": {
-"checked_at": "2026-12-07T09:47:58+00:00",
+"checked_at": "2026-12-14T10:33:35+00:00",
 "country_name": "El Salvador",
 "guessed": true,
 "guide": {
@@ -1206,7 +1206,7 @@
 }
 },
 "el-sunzal": {
-"checked_at": "2026-12-07T09:47:59+00:00",
+"checked_at": "2026-12-14T10:33:36+00:00",
 "country_name": "El Salvador",
 "guessed": false,
 "guide": {
@@ -1308,7 +1308,7 @@
 }
 },
 "hudayriat": {
-"checked_at": "2026-12-07T09:48:00+00:00",
+"checked_at": "2026-12-14T10:33:37+00:00",
 "country_name": "United Arab Emirates",
 "guessed": false,
 "guide": {
@@ -1626,7 +1626,7 @@
 }
 },
 "jinzun": {
-"checked_at": "2026-12-07T09:48:01+00:00",
+"checked_at": "2026-12-14T10:33:38+00:00",
 "country_name": "Taiwan",
 "guessed": false,
 "guide": {
@@ -1802,7 +1802,7 @@
 }
 },
 "margaret-river": {
-"checked_at": "2026-12-07T09:48:02+00:00",
+"checked_at": "2026-12-14T10:33:39+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -2001,7 +2001,7 @@
 "town": null
 },
 "nazare": {
-"checked_at": "2026-12-07T09:48:03+00:00",
+"checked_at": "2026-12-14T10:33:41+00:00",
 "country_name": "Portugal",
 "guessed": false,
 "guide": {
@@ -2213,7 +2213,7 @@
 }
 },
 "newcastle": {
-"checked_at": "2026-12-07T09:48:05+00:00",
+"checked_at": "2026-12-14T10:33:43+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -2490,7 +2490,7 @@
 }
 },
 "north-shore-oahu": {
-"checked_at": "2026-12-07T09:48:06+00:00",
+"checked_at": "2026-12-14T10:33:44+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -2546,12 +2546,12 @@
 "name": "North Shore of Oahu",
 "nearby": [
 {
-"desc": "Beach on the North Shore of Oahu in Hawaii",
+"desc": "Beach on the North Shore of Oʻahu in Hawaii",
 "km": 0.3,
-"summary": "Sunset Beach is on the North Shore of Oahu in Hawaii and known for big wave surfing during the winter season. The original Hawaiian name for this place is Paumalū.",
+"summary": "Sunset Beach is on the North Shore of Oʻahu in Hawaii and known for big wave surfing during the winter season. The original Hawaiian name for this place is Paumalū.",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sunset_at_Sunset_Beach%2C_Pupukea%2C_Oahu%2C_Hawaii.jpg/330px-Sunset_at_Sunset_Beach%2C_Pupukea%2C_Oahu%2C_Hawaii.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-"title": "Sunset Beach (Oahu)",
-"url": "https://en.wikipedia.org/wiki/Sunset_Beach_(Oahu)"
+"title": "Sunset Beach (Oʻahu)",
+"url": "https://en.wikipedia.org/wiki/Sunset_Beach_(Oʻahu)"
 },
 {
 "desc": "United States historic place",
@@ -2597,7 +2597,7 @@
 "desc": "Wind farm in Hawaii, United States",
 "km": 5.5,
 "summary": "Kawailoa Wind Farm is a wind farm near the Waimea Valley, on the North Shore of Oahu. Commissioned in 2011, it comprises 30 wind turbines.",
-"thumb": null,
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kawaiola_wind_Farm.jpg/330px-Kawaiola_wind_Farm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Kawailoa Wind Farm",
 "url": "https://en.wikipedia.org/wiki/Kawailoa_Wind_Farm"
 },
@@ -2704,7 +2704,7 @@
 }
 },
 "punta-roca-sv": {
-"checked_at": "2026-12-07T09:48:07+00:00",
+"checked_at": "2026-12-14T10:33:45+00:00",
 "country_name": "El Salvador",
 "guessed": false,
 "guide": {
@@ -2810,7 +2810,7 @@
 }
 },
 "punta-rocas": {
-"checked_at": "2026-12-07T09:48:08+00:00",
+"checked_at": "2026-12-14T10:33:47+00:00",
 "country_name": "Peru",
 "guessed": false,
 "guide": {
@@ -3025,7 +3025,7 @@
 }
 },
 "raglan": {
-"checked_at": "2026-12-07T09:48:09+00:00",
+"checked_at": "2026-12-14T10:33:48+00:00",
 "country_name": "New Zealand",
 "guessed": false,
 "guide": null,
@@ -3112,7 +3112,7 @@
 "town": null
 },
 "saquarema": {
-"checked_at": "2026-12-07T09:48:10+00:00",
+"checked_at": "2026-12-14T10:33:49+00:00",
 "country_name": "Brazil",
 "guessed": false,
 "guide": {
@@ -3165,7 +3165,7 @@
 "town": null
 },
 "snapper-rocks": {
-"checked_at": "2026-12-07T09:48:11+00:00",
+"checked_at": "2026-12-14T10:33:50+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -3456,7 +3456,7 @@
 }
 },
 "supertubos": {
-"checked_at": "2026-12-07T09:48:12+00:00",
+"checked_at": "2026-12-14T10:33:51+00:00",
 "country_name": "Portugal",
 "guessed": false,
 "guide": {
@@ -3652,7 +3652,7 @@
 }
 },
 "teahupoo": {
-"checked_at": "2026-12-07T09:48:13+00:00",
+"checked_at": "2026-12-14T10:33:52+00:00",
 "country_name": "French Polynesia",
 "guessed": false,
 "guide": {
@@ -3813,7 +3813,7 @@
 "town": null
 },
 "trestles": {
-"checked_at": "2026-12-07T09:48:14+00:00",
+"checked_at": "2026-12-14T10:33:55+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -3929,7 +3929,7 @@
 {
 "desc": "State park in California, United States",
 "km": 2.2,
-"summary": "San Clemente State Beach is a public beach that is located in the southern end of the city of San Clemente, California, United States. The beach is located at around the halfway point between the cities of Los Angeles and San Diego on the on I-5 Basilone Road.",
+"summary": "San Clemente State Beach is a public beach that is located in the southern end of the city of San Clemente, California, United States.",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/San_Clemente_State_Beach.jpg/330px-San_Clemente_State_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "San Clemente State Beach",
 "url": "https://en.wikipedia.org/wiki/San_Clemente_State_Beach"
@@ -4045,7 +4045,7 @@
 }
 },
 "waimea-bay": {
-"checked_at": "2026-12-07T09:48:15+00:00",
+"checked_at": "2026-12-14T10:33:57+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -4133,18 +4133,18 @@
 "url": "https://en.wikipedia.org/wiki/Banzai_Pipeline"
 },
 {
-"desc": "Beach on the North Shore of Oahu in Hawaii",
+"desc": "Beach on the North Shore of Oʻahu in Hawaii",
 "km": 3.0,
-"summary": "Sunset Beach is on the North Shore of Oahu in Hawaii and known for big wave surfing during the winter season. The original Hawaiian name for this place is Paumalū.",
+"summary": "Sunset Beach is on the North Shore of Oʻahu in Hawaii and known for big wave surfing during the winter season. The original Hawaiian name for this place is Paumalū.",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sunset_at_Sunset_Beach%2C_Pupukea%2C_Oahu%2C_Hawaii.jpg/330px-Sunset_at_Sunset_Beach%2C_Pupukea%2C_Oahu%2C_Hawaii.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-"title": "Sunset Beach (Oahu)",
-"url": "https://en.wikipedia.org/wiki/Sunset_Beach_(Oahu)"
+"title": "Sunset Beach (Oʻahu)",
+"url": "https://en.wikipedia.org/wiki/Sunset_Beach_(Oʻahu)"
 },
 {
 "desc": "Wind farm in Hawaii, United States",
 "km": 3.1,
 "summary": "Kawailoa Wind Farm is a wind farm near the Waimea Valley, on the North Shore of Oahu. Commissioned in 2011, it comprises 30 wind turbines.",
-"thumb": null,
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kawaiola_wind_Farm.jpg/330px-Kawaiola_wind_Farm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "Kawailoa Wind Farm",
 "url": "https://en.wikipedia.org/wiki/Kawailoa_Wind_Farm"
 },
@@ -4259,5 +4259,5 @@
 }
 }
 },
-"updated_at": "2026-12-14T06:30:54+00:00"
+"updated_at": "2026-12-14T10:34:07+00:00"
 }
