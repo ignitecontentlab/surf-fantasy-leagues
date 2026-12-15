@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-15T22:39:07+00:00",
+ "updated_at": "2026-12-15T23:33:58+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -233,51 +233,51 @@
       "rank": 1
      },
      {
-      "key": "caitlin-simmers",
-      "name": "Caitlin Simmers",
-      "country": "United States",
-      "rank": 2
-     },
-     {
       "key": "molly-picklum",
       "name": "Molly Picklum",
       "country": "Australia",
-      "rank": 3
+      "rank": 2
      },
      {
-      "key": "gabriela-bryan",
-      "name": "Gabriela Bryan",
-      "country": "Hawaii",
-      "rank": 4
-     },
-     {
-      "key": "erin-brooks",
-      "name": "Erin Brooks",
-      "country": "Canada",
-      "rank": 5
-     },
-     {
-      "key": "sawyer-lindblad",
-      "name": "Sawyer Lindblad",
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
       "country": "United States",
-      "rank": 6
+      "rank": 3
      },
      {
       "key": "luana-silva",
       "name": "Luana Silva",
       "country": "Brazil",
-      "rank": 7
+      "rank": 4
      },
      {
-      "key": "lakey-peterson",
-      "name": "Lakey Peterson",
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
       "country": "United States",
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "isabella-nichols",
       "name": "Isabella Nichols",
       "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
       "rank": 9
      },
      {
@@ -7221,54 +7221,54 @@
       "rank": 1
      },
      {
-      "key": "caitlin-simmers",
-      "name": "Caitlin Simmers",
-      "country": "United States",
-      "rank": 2
-     },
-     {
       "key": "molly-picklum",
       "name": "Molly Picklum",
       "country": "Australia",
-      "rank": 3
+      "rank": 2
      },
      {
-      "key": "gabriela-bryan",
-      "name": "Gabriela Bryan",
-      "country": "Hawaii",
-      "rank": 4
-     },
-     {
-      "key": "erin-brooks",
-      "name": "Erin Brooks",
-      "country": "Canada",
-      "rank": 5
-     },
-     {
-      "key": "sawyer-lindblad",
-      "name": "Sawyer Lindblad",
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
       "country": "United States",
-      "rank": 6
+      "rank": 3
      },
      {
       "key": "luana-silva",
       "name": "Luana Silva",
       "country": "Brazil",
-      "rank": 7
+      "rank": 4
      },
      {
-      "key": "lakey-peterson",
-      "name": "Lakey Peterson",
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
       "country": "United States",
-      "rank": 8
+      "rank": 7
      },
      {
       "key": "isabella-nichols",
       "name": "Isabella Nichols",
       "country": "Australia",
-      "rank": 9,
+      "rank": 8,
       "wsl_id": "4307",
       "started": true
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
      },
      {
       "key": "caroline-marks",
