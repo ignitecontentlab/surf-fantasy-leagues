@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-15T03:46:49+00:00",
+ "updated_at": "2026-12-15T22:39:07+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -227,21 +227,21 @@
     ],
     "women": [
      {
-      "key": "molly-picklum",
-      "name": "Molly Picklum",
-      "country": "Australia",
-      "rank": 1
-     },
-     {
       "key": "carissa-moore",
       "name": "Carissa Moore",
       "country": "Hawaii",
-      "rank": 2
+      "rank": 1
      },
      {
       "key": "caitlin-simmers",
       "name": "Caitlin Simmers",
       "country": "United States",
+      "rank": 2
+     },
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
       "rank": 3
      },
      {
@@ -281,9 +281,9 @@
       "rank": 9
      },
      {
-      "key": "bettylou-sakura-johnson",
-      "name": "Bettylou Sakura Johnson",
-      "country": "Hawaii",
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
       "rank": 10
      },
      {
@@ -293,9 +293,9 @@
       "rank": 11
      },
      {
-      "key": "caroline-marks",
-      "name": "Caroline Marks",
-      "country": "United States",
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
       "rank": 12
      },
      {
@@ -311,38 +311,38 @@
       "rank": 14
      },
      {
-      "key": "anat-lelior",
-      "name": "Anat Lelior",
-      "country": "Israel",
-      "rank": 15
-     },
-     {
       "key": "alyssa-spencer",
       "name": "Alyssa Spencer",
       "country": "United States",
-      "rank": 16
+      "rank": 15
      },
      {
-      "key": "stephanie-gilmore",
-      "name": "Stephanie Gilmore",
-      "country": "Australia",
-      "rank": 17
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
      },
      {
       "key": "brisa-hennessy",
       "name": "Brisa Hennessy",
       "country": "Costa Rica",
-      "rank": 18
+      "rank": 17
      },
      {
-      "key": "tya-zebrowski",
-      "name": "Tya Zebrowski",
-      "country": "France",
-      "rank": 19
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
      },
      {
       "key": "vahine-fierro",
       "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
       "country": "France",
       "rank": 20
      },
@@ -7215,21 +7215,21 @@
     ],
     "women": [
      {
-      "key": "molly-picklum",
-      "name": "Molly Picklum",
-      "country": "Australia",
-      "rank": 1
-     },
-     {
       "key": "carissa-moore",
       "name": "Carissa Moore",
       "country": "Hawaii",
-      "rank": 2
+      "rank": 1
      },
      {
       "key": "caitlin-simmers",
       "name": "Caitlin Simmers",
       "country": "United States",
+      "rank": 2
+     },
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
       "rank": 3
      },
      {
@@ -7267,35 +7267,41 @@
       "name": "Isabella Nichols",
       "country": "Australia",
       "rank": 9,
-      "wsl_id": "4307"
+      "wsl_id": "4307",
+      "started": true
      },
      {
-      "key": "bettylou-sakura-johnson",
-      "name": "Bettylou Sakura Johnson",
-      "country": "Hawaii",
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
       "rank": 10,
-      "wsl_id": "14286"
+      "wsl_id": "4688",
+      "started": true
      },
      {
       "key": "nadia-erostarbe",
       "name": "Nadia Erostarbe",
       "country": "Spain",
       "rank": 11,
-      "wsl_id": "7288"
+      "wsl_id": "7288",
+      "started": true
      },
      {
-      "key": "caroline-marks",
-      "name": "Caroline Marks",
-      "country": "United States",
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
       "rank": 12,
-      "wsl_id": "4688"
+      "wsl_id": "14286",
+      "started": true,
+      "out": true
      },
      {
       "key": "tyler-wright",
       "name": "Tyler Wright",
       "country": "Australia",
       "rank": 13,
-      "wsl_id": "1433"
+      "wsl_id": "1433",
+      "started": true
      },
      {
       "key": "yolanda-hopkins",
@@ -7305,68 +7311,99 @@
       "wsl_id": "9193"
      },
      {
-      "key": "anat-lelior",
-      "name": "Anat Lelior",
-      "country": "Israel",
-      "rank": 15,
-      "wsl_id": "7491"
-     },
-     {
       "key": "alyssa-spencer",
       "name": "Alyssa Spencer",
       "country": "United States",
-      "rank": 16,
-      "wsl_id": "9137"
+      "rank": 15,
+      "wsl_id": "9137",
+      "started": true
      },
      {
-      "key": "stephanie-gilmore",
-      "name": "Stephanie Gilmore",
-      "country": "Australia",
-      "rank": 17,
-      "wsl_id": "389"
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16,
+      "wsl_id": "7491",
+      "started": true,
+      "out": true
      },
      {
       "key": "brisa-hennessy",
       "name": "Brisa Hennessy",
       "country": "Costa Rica",
-      "rank": 18,
-      "wsl_id": "3971"
+      "rank": 17,
+      "wsl_id": "3971",
+      "started": true
      },
      {
-      "key": "tya-zebrowski",
-      "name": "Tya Zebrowski",
-      "country": "France",
-      "rank": 19,
-      "out": true,
-      "out_reason": "Withdrew injured; her spot goes to the Pipe Trials"
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18,
+      "wsl_id": "389",
+      "started": true,
+      "out": true
      },
      {
       "key": "vahine-fierro",
       "name": "Vahine Fierro",
       "country": "France",
-      "rank": 20,
+      "rank": 19,
       "wsl_id": "4752"
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 20,
+      "out": true,
+      "out_reason": "Withdrew injured; her spot goes to the Pipe Trials"
      },
      {
       "key": "sally-fitzgibbons",
       "name": "Sally Fitzgibbons",
       "country": "Australia",
       "rank": 21,
-      "wsl_id": "321"
+      "wsl_id": "321",
+      "started": true,
+      "out": true
      },
      {
       "key": "bella-kenworthy",
       "name": "Bella Kenworthy",
       "country": "United States",
       "rank": 22,
-      "wsl_id": "12652"
+      "wsl_id": "12652",
+      "started": true,
+      "out": true
      },
      {
       "key": "francisca-veselko",
       "name": "Francisca Veselko",
       "country": "Portugal",
       "rank": 23,
-      "wsl_id": "10096"
+      "wsl_id": "10096",
+      "started": true,
+      "out": true
+     },
+     {
+      "key": "eweleiula-wong",
+      "name": "Eweleiula Wong",
+      "country": "Hawaii",
+      "wildcard": true,
+      "wsl_id": "16373",
+      "started": true,
+      "rank": 24
+     },
+     {
+      "key": "moana-jones-wong",
+      "name": "Moana Jones Wong",
+      "country": "Hawaii",
+      "wildcard": true,
+      "wsl_id": "3969",
+      "started": true,
+      "out": true,
+      "rank": 25
      },
      {
       "key": "chesney-guinotte",
@@ -7374,25 +7411,9 @@
       "country": "Hawaii",
       "trials": true,
       "wsl_id": "16347",
-      "trial_status": "pending",
-      "rank": 24
-     },
-     {
-      "key": "eweleiula-wong",
-      "name": "Eweleiula Wong",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "16373",
-      "trial_status": "pending",
-      "rank": 25
-     },
-     {
-      "key": "moana-jones-wong",
-      "name": "Moana Jones Wong",
-      "country": "Hawaii",
-      "trials": true,
-      "wsl_id": "3969",
-      "trial_status": "pending",
+      "trial_status": "out",
+      "out": true,
+      "out_reason": "Did not qualify through the trials",
       "rank": 26
      },
      {
@@ -7401,13 +7422,15 @@
       "country": "Hawaii",
       "trials": true,
       "wsl_id": "14330",
-      "trial_status": "pending",
+      "trial_status": "out",
+      "out": true,
+      "out_reason": "Did not qualify through the trials",
       "rank": 27
      }
     ]
    },
    "roster_source": "WSL tour list + Wikipedia check",
-   "roster_note": "Championship Tour field plus 9 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials, once they run. Picks closed when the main event heats started.",
+   "roster_note": "Championship Tour field plus 7 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials (2026-12-15). Picks closed when the main event heats started.",
    "conflicts": [],
    "results": {
     "rio-waida": {
@@ -7433,9 +7456,9 @@
    },
    "wsl_url": "https://www.worldsurfleague.com/events/2026/ct/446/lexus-pipe-masters",
    "trials_url": "https://www.worldsurfleague.com/events/2026/spec/5429/lexus-pipe-masters-trials",
-   "trials_done": null,
-   "picks_closed_at": 1796920848831,
+   "trials_done": "2026-12-15",
    "picks_until": 1796920848831,
+   "picks_closed_at": 1796920848831,
    "draftable": true
   },
   {
