@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T12:30:46+00:00",
+ "updated_at": "2026-12-16T19:51:17+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -466,17 +466,21 @@
      "place": 9,
      "points": 3320
     },
-    "molly-picklum": {
-     "place": 5,
-     "points": 4745
-    },
     "carissa-moore": {
      "place": 3,
      "points": 6085
     },
+    "molly-picklum": {
+     "place": 5,
+     "points": 4745
+    },
     "caitlin-simmers": {
      "place": 1,
      "points": 10000
+    },
+    "luana-silva": {
+     "place": 5,
+     "points": 4745
     },
     "gabriela-bryan": {
      "place": 9,
@@ -490,19 +494,11 @@
      "place": 9,
      "points": 3320
     },
-    "luana-silva": {
-     "place": 5,
-     "points": 4745
-    },
-    "lakey-peterson": {
-     "place": 9,
-     "points": 3320
-    },
     "isabella-nichols": {
      "place": 2,
      "points": 7800
     },
-    "bettylou-sakura-johnson": {
+    "lakey-peterson": {
      "place": 9,
      "points": 3320
     },
@@ -510,13 +506,17 @@
      "place": 5,
      "points": 4745
     },
+    "tyler-wright": {
+     "place": 3,
+     "points": 6085
+    },
     "caroline-marks": {
      "place": 9,
      "points": 3320
     },
-    "tyler-wright": {
-     "place": 3,
-     "points": 6085
+    "bettylou-sakura-johnson": {
+     "place": 9,
+     "points": 3320
     },
     "yolanda-hopkins": {
      "place": 5,
@@ -2659,6 +2659,10 @@
      "place": 17,
      "points": 1330
     },
+    "luana-silva": {
+     "place": 5,
+     "points": 4745
+    },
     "gabriela-bryan": {
      "place": 5,
      "points": 4745
@@ -2666,10 +2670,6 @@
     "sawyer-lindblad": {
      "place": 4,
      "points": 6085
-    },
-    "luana-silva": {
-     "place": 5,
-     "points": 4745
     },
     "nadia-erostarbe": {
      "place": 17,
@@ -7308,7 +7308,8 @@
       "name": "Yolanda Hopkins",
       "country": "Portugal",
       "rank": 14,
-      "wsl_id": "9193"
+      "wsl_id": "9193",
+      "started": true
      },
      {
       "key": "alyssa-spencer",
@@ -7349,7 +7350,8 @@
       "name": "Vahine Fierro",
       "country": "France",
       "rank": 19,
-      "wsl_id": "4752"
+      "wsl_id": "4752",
+      "started": true
      },
      {
       "key": "tya-zebrowski",
@@ -7452,6 +7454,94 @@
     "matthew-mcgillivray": {
      "place": 33,
      "points": 265
+    },
+    "caitlin-simmers": {
+     "place": 5,
+     "points": 4745
+    },
+    "luana-silva": {
+     "place": 3,
+     "points": 6085
+    },
+    "gabriela-bryan": {
+     "place": 9,
+     "points": 3320
+    },
+    "erin-brooks": {
+     "place": 9,
+     "points": 3320
+    },
+    "sawyer-lindblad": {
+     "place": 9,
+     "points": 3320
+    },
+    "isabella-nichols": {
+     "place": 5,
+     "points": 4745
+    },
+    "lakey-peterson": {
+     "place": 9,
+     "points": 3320
+    },
+    "nadia-erostarbe": {
+     "place": 5,
+     "points": 4745
+    },
+    "tyler-wright": {
+     "place": 3,
+     "points": 6085
+    },
+    "caroline-marks": {
+     "place": 5,
+     "points": 4745
+    },
+    "bettylou-sakura-johnson": {
+     "place": 17,
+     "points": 1330
+    },
+    "yolanda-hopkins": {
+     "place": 9,
+     "points": 3320
+    },
+    "alyssa-spencer": {
+     "place": 9,
+     "points": 3320
+    },
+    "anat-lelior": {
+     "place": 17,
+     "points": 1330
+    },
+    "brisa-hennessy": {
+     "place": 9,
+     "points": 3320
+    },
+    "stephanie-gilmore": {
+     "place": 17,
+     "points": 1330
+    },
+    "vahine-fierro": {
+     "place": 17,
+     "points": 1330
+    },
+    "sally-fitzgibbons": {
+     "place": 17,
+     "points": 1330
+    },
+    "bella-kenworthy": {
+     "place": 17,
+     "points": 1330
+    },
+    "francisca-veselko": {
+     "place": 17,
+     "points": 1330
+    },
+    "moana-jones-wong": {
+     "place": 17,
+     "points": 1330
+    },
+    "eweleiula-wong": {
+     "place": 9,
+     "points": 3320
     }
    },
    "wsl_url": "https://www.worldsurfleague.com/events/2026/ct/446/lexus-pipe-masters",
