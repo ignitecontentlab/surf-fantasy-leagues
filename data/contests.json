@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T00:29:40+00:00",
+ "updated_at": "2026-12-16T09:59:18+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -287,15 +287,15 @@
       "rank": 10
      },
      {
-      "key": "caroline-marks",
-      "name": "Caroline Marks",
-      "country": "United States",
-      "rank": 11
-     },
-     {
       "key": "tyler-wright",
       "name": "Tyler Wright",
       "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
       "rank": 12
      },
      {
@@ -335,14 +335,14 @@
       "rank": 18
      },
      {
-      "key": "tya-zebrowski",
-      "name": "Tya Zebrowski",
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
       "country": "France",
       "rank": 19
      },
      {
-      "key": "vahine-fierro",
-      "name": "Vahine Fierro",
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
       "country": "France",
       "rank": 20
      },
@@ -7279,19 +7279,19 @@
       "started": true
      },
      {
-      "key": "caroline-marks",
-      "name": "Caroline Marks",
-      "country": "United States",
-      "rank": 11,
-      "wsl_id": "4688",
-      "started": true
-     },
-     {
       "key": "tyler-wright",
       "name": "Tyler Wright",
       "country": "Australia",
-      "rank": 12,
+      "rank": 11,
       "wsl_id": "1433",
+      "started": true
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12,
+      "wsl_id": "4688",
       "started": true
      },
      {
@@ -7345,19 +7345,19 @@
       "out": true
      },
      {
-      "key": "tya-zebrowski",
-      "name": "Tya Zebrowski",
-      "country": "France",
-      "rank": 19,
-      "out": true,
-      "out_reason": "Withdrew injured; her spot goes to the Pipe Trials"
-     },
-     {
       "key": "vahine-fierro",
       "name": "Vahine Fierro",
       "country": "France",
-      "rank": 20,
+      "rank": 19,
       "wsl_id": "4752"
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 20,
+      "out": true,
+      "out_reason": "Withdrew injured; her spot goes to the Pipe Trials"
      },
      {
       "key": "sally-fitzgibbons",
