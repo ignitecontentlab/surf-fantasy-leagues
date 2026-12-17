@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T19:22:50+00:00",
+ "updated_at": "2026-12-17T21:18:56+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -135,33 +135,33 @@
       "rank": 20
      },
      {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
       "key": "barron-mamiya",
       "name": "Barron Mamiya",
       "country": "Hawaii",
-      "rank": 21
+      "rank": 22
      },
      {
       "key": "jake-marshall",
       "name": "Jake Marshall",
       "country": "United States",
-      "rank": 22
-     },
-     {
-      "key": "joao-chianca",
-      "name": "Joao Chianca",
-      "country": "Brazil",
       "rank": 23
-     },
-     {
-      "key": "alan-cleland",
-      "name": "Alan Cleland",
-      "country": "Mexico",
-      "rank": 24
      },
      {
       "key": "crosby-colapinto",
       "name": "Crosby Colapinto",
       "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
       "rank": 25
      },
      {
@@ -213,15 +213,15 @@
       "rank": 33
      },
      {
-      "key": "matthew-mcgillivray",
-      "name": "Matthew McGillivray",
-      "country": "South Africa",
-      "rank": 34
-     },
-     {
       "key": "oscar-berry",
       "name": "Oscar Berry",
       "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
       "rank": 35
      }
     ],
@@ -6941,14 +6941,16 @@
       "name": "George Pittar",
       "country": "Australia",
       "rank": 10,
-      "wsl_id": "10776"
+      "wsl_id": "10776",
+      "started": true
      },
      {
       "key": "kauli-vaast",
       "name": "Kauli Vaast",
       "country": "France",
       "rank": 11,
-      "wsl_id": "8990"
+      "wsl_id": "8990",
+      "started": true
      },
      {
       "key": "samuel-pupo",
@@ -6983,7 +6985,8 @@
       "name": "Cole Houshmand",
       "country": "United States",
       "rank": 16,
-      "wsl_id": "7012"
+      "wsl_id": "7012",
+      "started": true
      },
      {
       "key": "marco-mignot",
@@ -6999,60 +7002,67 @@
       "country": "Australia",
       "rank": 18,
       "wsl_id": "8801",
-      "started": true
+      "started": true,
+      "out": true
      },
      {
       "key": "filipe-toledo",
       "name": "Filipe Toledo",
       "country": "Brazil",
       "rank": 19,
-      "wsl_id": "1456"
+      "wsl_id": "1456",
+      "started": true,
+      "out": true
      },
      {
       "key": "callum-robson",
       "name": "Callum Robson",
       "country": "Australia",
       "rank": 20,
-      "wsl_id": "9654"
-     },
-     {
-      "key": "barron-mamiya",
-      "name": "Barron Mamiya",
-      "country": "Hawaii",
-      "rank": 21,
-      "wsl_id": "3962",
-      "started": true
-     },
-     {
-      "key": "jake-marshall",
-      "name": "Jake Marshall",
-      "country": "United States",
-      "rank": 22,
-      "wsl_id": "3122",
-      "started": true
+      "wsl_id": "9654",
+      "started": true,
+      "out": true
      },
      {
       "key": "joao-chianca",
       "name": "Joao Chianca",
       "country": "Brazil",
-      "rank": 23,
-      "wsl_id": "9167"
+      "rank": 21,
+      "wsl_id": "9167",
+      "started": true
      },
      {
-      "key": "alan-cleland",
-      "name": "Alan Cleland",
-      "country": "Mexico",
-      "rank": 24,
-      "out": true,
-      "out_reason": "Suspended by the WSL; his spot goes to the Pipe Trials"
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 22,
+      "wsl_id": "3962",
+      "started": true,
+      "out": true
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 23,
+      "wsl_id": "3122",
+      "started": true
      },
      {
       "key": "crosby-colapinto",
       "name": "Crosby Colapinto",
       "country": "United States",
-      "rank": 25,
+      "rank": 24,
       "wsl_id": "9853",
       "started": true
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25,
+      "out": true,
+      "out_reason": "Suspended by the WSL; his spot goes to the Pipe Trials"
      },
      {
       "key": "mateus-herdy",
@@ -7060,7 +7070,8 @@
       "country": "Brazil",
       "rank": 26,
       "wsl_id": "7551",
-      "started": true
+      "started": true,
+      "out": true
      },
      {
       "key": "alejo-muniz",
@@ -7085,7 +7096,9 @@
       "name": "Ramzi Boukhiam",
       "country": "Morocco",
       "rank": 29,
-      "wsl_id": "1349"
+      "wsl_id": "1349",
+      "started": true,
+      "out": true
      },
      {
       "key": "joel-vaughan",
@@ -7121,21 +7134,21 @@
       "rank": 33
      },
      {
-      "key": "matthew-mcgillivray",
-      "name": "Matthew McGillivray",
-      "country": "South Africa",
-      "rank": 34,
-      "wsl_id": "3737",
-      "started": true,
-      "out": true
-     },
-     {
       "key": "oscar-berry",
       "name": "Oscar Berry",
       "country": "Australia",
-      "rank": 35,
+      "rank": 34,
       "wsl_id": "14270",
       "started": true
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35,
+      "wsl_id": "3737",
+      "started": true,
+      "out": true
      },
      {
       "key": "ian-gentil",
