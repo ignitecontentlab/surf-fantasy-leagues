@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T21:18:56+00:00",
+ "updated_at": "2026-12-17T22:57:35+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -87,15 +87,15 @@
       "rank": 12
      },
      {
-      "key": "liam-o-brien",
-      "name": "Liam O'Brien",
-      "country": "Australia",
-      "rank": 13
-     },
-     {
       "key": "seth-moniz",
       "name": "Seth Moniz",
       "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "liam-o-brien",
+      "name": "Liam O'Brien",
+      "country": "Australia",
       "rank": 14
      },
      {
@@ -105,15 +105,15 @@
       "rank": 15
      },
      {
-      "key": "cole-houshmand",
-      "name": "Cole Houshmand",
-      "country": "United States",
-      "rank": 16
-     },
-     {
       "key": "marco-mignot",
       "name": "Marco Mignot",
       "country": "France",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
       "rank": 17
      },
      {
@@ -135,21 +135,21 @@
       "rank": 20
      },
      {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 21
+     },
+     {
       "key": "joao-chianca",
       "name": "Joao Chianca",
       "country": "Brazil",
-      "rank": 21
+      "rank": 22
      },
      {
       "key": "barron-mamiya",
       "name": "Barron Mamiya",
       "country": "Hawaii",
-      "rank": 22
-     },
-     {
-      "key": "jake-marshall",
-      "name": "Jake Marshall",
-      "country": "United States",
       "rank": 23
      },
      {
@@ -6934,7 +6934,8 @@
       "name": "Jack Robinson",
       "country": "Australia",
       "rank": 9,
-      "wsl_id": "3442"
+      "wsl_id": "3442",
+      "started": true
      },
      {
       "key": "george-pittar",
@@ -6942,7 +6943,8 @@
       "country": "Australia",
       "rank": 10,
       "wsl_id": "10776",
-      "started": true
+      "started": true,
+      "out": true
      },
      {
       "key": "kauli-vaast",
@@ -6957,44 +6959,49 @@
       "name": "Samuel Pupo",
       "country": "Brazil",
       "rank": 12,
-      "wsl_id": "8784"
-     },
-     {
-      "key": "liam-o-brien",
-      "name": "Liam O'Brien",
-      "country": "Australia",
-      "rank": 13,
-      "wsl_id": "6963"
+      "wsl_id": "8784",
+      "started": true
      },
      {
       "key": "seth-moniz",
       "name": "Seth Moniz",
       "country": "Hawaii",
+      "rank": 13,
+      "wsl_id": "3955",
+      "started": true
+     },
+     {
+      "key": "liam-o-brien",
+      "name": "Liam O'Brien",
+      "country": "Australia",
       "rank": 14,
-      "wsl_id": "3955"
+      "wsl_id": "6963",
+      "started": true
      },
      {
       "key": "connor-o-leary",
       "name": "Connor O'Leary",
       "country": "Japan",
       "rank": 15,
-      "wsl_id": "2838"
-     },
-     {
-      "key": "cole-houshmand",
-      "name": "Cole Houshmand",
-      "country": "United States",
-      "rank": 16,
-      "wsl_id": "7012",
+      "wsl_id": "2838",
       "started": true
      },
      {
       "key": "marco-mignot",
       "name": "Marco Mignot",
       "country": "France",
-      "rank": 17,
+      "rank": 16,
       "wsl_id": "3694",
       "started": true
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17,
+      "wsl_id": "7012",
+      "started": true,
+      "out": true
      },
      {
       "key": "morgan-cibilic",
@@ -7024,10 +7031,18 @@
       "out": true
      },
      {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 21,
+      "wsl_id": "3122",
+      "started": true
+     },
+     {
       "key": "joao-chianca",
       "name": "Joao Chianca",
       "country": "Brazil",
-      "rank": 21,
+      "rank": 22,
       "wsl_id": "9167",
       "started": true
      },
@@ -7035,18 +7050,10 @@
       "key": "barron-mamiya",
       "name": "Barron Mamiya",
       "country": "Hawaii",
-      "rank": 22,
+      "rank": 23,
       "wsl_id": "3962",
       "started": true,
       "out": true
-     },
-     {
-      "key": "jake-marshall",
-      "name": "Jake Marshall",
-      "country": "United States",
-      "rank": 23,
-      "wsl_id": "3122",
-      "started": true
      },
      {
       "key": "crosby-colapinto",
@@ -7054,7 +7061,8 @@
       "country": "United States",
       "rank": 24,
       "wsl_id": "9853",
-      "started": true
+      "started": true,
+      "out": true
      },
      {
       "key": "alan-cleland",
@@ -7139,7 +7147,8 @@
       "country": "Australia",
       "rank": 34,
       "wsl_id": "14270",
-      "started": true
+      "started": true,
+      "out": true
      },
      {
       "key": "matthew-mcgillivray",
@@ -7151,21 +7160,22 @@
       "out": true
      },
      {
-      "key": "ian-gentil",
-      "name": "Ian Gentil",
-      "country": "Hawaii",
-      "wildcard": true,
-      "wsl_id": "2618",
-      "started": true,
-      "rank": 36
-     },
-     {
       "key": "luke-tema",
       "name": "Luke Tema",
       "country": "Hawaii",
       "wildcard": true,
       "wsl_id": "12921",
       "started": true,
+      "rank": 36
+     },
+     {
+      "key": "ian-gentil",
+      "name": "Ian Gentil",
+      "country": "Hawaii",
+      "wildcard": true,
+      "wsl_id": "2618",
+      "started": true,
+      "out": true,
       "rank": 37
      },
      {
