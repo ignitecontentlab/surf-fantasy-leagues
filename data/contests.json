@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T16:40:55+00:00",
+ "updated_at": "2026-12-17T19:22:50+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -141,15 +141,15 @@
       "rank": 21
      },
      {
-      "key": "joao-chianca",
-      "name": "Joao Chianca",
-      "country": "Brazil",
-      "rank": 22
-     },
-     {
       "key": "jake-marshall",
       "name": "Jake Marshall",
       "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
       "rank": 23
      },
      {
@@ -6990,14 +6990,16 @@
       "name": "Marco Mignot",
       "country": "France",
       "rank": 17,
-      "wsl_id": "3694"
+      "wsl_id": "3694",
+      "started": true
      },
      {
       "key": "morgan-cibilic",
       "name": "Morgan Cibilic",
       "country": "Australia",
       "rank": 18,
-      "wsl_id": "8801"
+      "wsl_id": "8801",
+      "started": true
      },
      {
       "key": "filipe-toledo",
@@ -7022,18 +7024,19 @@
       "started": true
      },
      {
-      "key": "joao-chianca",
-      "name": "Joao Chianca",
-      "country": "Brazil",
-      "rank": 22,
-      "wsl_id": "9167"
-     },
-     {
       "key": "jake-marshall",
       "name": "Jake Marshall",
       "country": "United States",
+      "rank": 22,
+      "wsl_id": "3122",
+      "started": true
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
       "rank": 23,
-      "wsl_id": "3122"
+      "wsl_id": "9167"
      },
      {
       "key": "alan-cleland",
@@ -7048,21 +7051,25 @@
       "name": "Crosby Colapinto",
       "country": "United States",
       "rank": 25,
-      "wsl_id": "9853"
+      "wsl_id": "9853",
+      "started": true
      },
      {
       "key": "mateus-herdy",
       "name": "Mateus Herdy",
       "country": "Brazil",
       "rank": 26,
-      "wsl_id": "7551"
+      "wsl_id": "7551",
+      "started": true
      },
      {
       "key": "alejo-muniz",
       "name": "Alejo Muniz",
       "country": "Brazil",
       "rank": 27,
-      "wsl_id": "708"
+      "wsl_id": "708",
+      "started": true,
+      "out": true
      },
      {
       "key": "rio-waida",
@@ -7140,21 +7147,22 @@
       "rank": 36
      },
      {
-      "key": "john-john-florence",
-      "name": "John John Florence",
-      "country": "Hawaii",
-      "wildcard": true,
-      "wsl_id": "199",
-      "started": true,
-      "rank": 37
-     },
-     {
       "key": "luke-tema",
       "name": "Luke Tema",
       "country": "Hawaii",
       "wildcard": true,
       "wsl_id": "12921",
       "started": true,
+      "rank": 37
+     },
+     {
+      "key": "john-john-florence",
+      "name": "John John Florence",
+      "country": "Hawaii",
+      "wildcard": true,
+      "wsl_id": "199",
+      "started": true,
+      "out": true,
       "rank": 38
      },
      {
