@@ -1,18 +1,29 @@
 {
-"updated_at": "2026-12-17T13:46:20+00:00",
+"updated_at": "2026-12-17T15:41:53+00:00",
 "sources": {
 "Surfer": 29,
 "ISA": 1,
 "Stab": 15,
-"Surfline": 41,
+"Surfline": 45,
 "The Inertia": 38,
 "BeachGrit": 14,
 "Tracks": 3,
-"World Surf League": 35,
-"Surfertoday": "failed: HTTPError",
-"In the news": 32
+"World Surf League": 36,
+"Surfertoday": 3,
+"In the news": 30
 },
 "items": [
+{
+"title": "California beaches face dangerous surf ahead of holiday king tides and coastal flooding",
+"link": "https://nypost.com/2026/12/17/us-news/california-beaches-brace-for-holiday-surf-and-kelvin-wave/",
+"source": "New York Post",
+"at": "2026-12-17T14:30+00:00",
+"img": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152403168.jpg?quality=75&strip=all&w=1024",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUM5X1pibjhMbV81d2FuNEd4ck5TdjN1ODJOOUlJRHlLRU9HNHdEVkZScVVIa052cXhqN0JDcXV5ZjhwWG8yZC1JYjRFQTFsRFV2T0ZXd3BSQ3lrMkRoemctWjB4QWpsQ1RtU20wVlMxQkpqV3dzbnJ2TjVTTWVteXhPWmZ2YzNxbWcxRFdQUUUyYXNTUTB4cmtCczk?oc=5"
+},
 {
 "title": "'I Was Bloody Cleaning Toilets': Surfer Erika White Turns to OnlyFans to Afford £900-a-Week Rent",
 "link": "https://mx.ibtimes.com/erika-white-onlyfans-surfing-income-6428",
@@ -23,6 +34,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IUUxOdjNyOWdvVmdlbGdKaWUwQV8zdGRTTXVXOG5LdzdVeEpucjhFdjY4cDc4VVNGNHhoTVdlTFROS2tjVk5aV3lWZ1ZDWnVDdlZKMVlmQmdselI5bmRBOHRaYTZJNFViOHVKSXBNY3Y?oc=5"
+},
+{
+"title": "History Made as Wu Yaomei and Siqi Yang Set Up All-Chinese Semifinal at Hainan Corona Cero Pro QS 6000",
+"link": "https://www.worldsurfleague.com/posts/564379/history-made-as-wu-yaomei-and-siqi-yang-set-up-all-chinese-semifinal-at-hainan-corona-cero-pro-qs-6000",
+"source": "World Surf League",
+"at": "2026-12-17T11:56+00:00",
+"img": "https://d3qf8nvav5av0u.cloudfront.net/image/94a224a2eb219ec6b61636fca6f12bf9.jpg?&x=1280&y=720&icq=74&sig=96209ce86bba49d7b8ce9187d709ef0d",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNW1NSUJsUzAycWdMSkNzNlJLX2ptSVBLcXF6d195TjlkN3BBM1RncHhtWDc2R3VieUlXRVBLUlpJWXJ2MjhQTXA1QWh1NmNzVHRzZUx0cUJXRFljSHllTjF3TXU2MzJuTzY4bHZoSFVDa0p4aEZLdTBwUWNWMm5ZZ1h5aUtmMlgtRTlIRXlvclp6WHRFOEhBUE42QW9aWXh5UFExZVc4N0ZFRkxwbko1NVhFSDNuNnc2NElsR1g1S1JNYzFjSVlhakR0Tm5GYzNPSDVWUkhtWFhwQXh5UHVmVg?oc=5"
 },
 {
 "title": "World Surf League Announces 2027 Championship Tour Schedule",
@@ -45,6 +67,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51cGdHMk5wa2hxd0JaX0lZbGVaaGdkal9KT1ZscWNYQVZ4bW5MNnNlX2kza3JtZmlVMExHZlFRSGtvWEpQSmdqcU0wV1F3YnNuSTRJNHhsU2ZSODdCajF6VVdPb2hqQ2djWWR5ZndXUk1MN3hmOUNva1pvMlpoZw?oc=5"
+},
+{
+"title": "Sweetwater Surf Shop",
+"link": "https://www.surfline.com/local/sweetwater-surf-shop/6b04beb25a0b0c220833b497",
+"source": "Surfline",
+"at": "2026-12-17T08:17+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzk5LXFMSjZ4SXdMSjYtWHRRb3Q5S3FHRWM1aDUydWIyVVRIZXVuVnFFZ3R2dGZKUzhiUk9QWE9FNzlOQUd2cWlWVmU0eDhPb3RWRGNlVVcwRXVBc2ZGNkdpYjAyTlg1czFLelNUV3duMTA4UlVObXVoVGFJSkVCSnVn?oc=5"
 },
 {
 "title": "December 16, 2026 Hawaii weather and surf: Big waves and slightly wetter trades later this weekend; Jen Robbins",
@@ -190,17 +223,6 @@
 "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FdXV3V3U0akozbGhzakx0bVBRV1Q2bHJlR1lHVUtScG5XclhUY2xZMGlkcGlGZU85bkZNeXlLOFZvYWZsVVR2V3NZUXJTcGtBX05PRWlCemdBbzdTOVl2UnFHb0FwMC0wMThZZkpQLW5ma2hJMGN5VUFjNzc?oc=5"
 },
 {
-"title": "UPDATE: High surf warning for north, west shores of Kauaʻi and Niʻihau extended through Friday morning",
-"link": "https://kauainownews.com/2026/12/16/high-surf-warning-for-north-west-shores-of-kaua%CA%BBi-and-ni%CA%BBihau-wednesday-through-thursday-morning/",
-"source": "Kauai Now",
-"at": "2026-12-17T02:08+00:00",
-"img": "https://media.kauainownews.com/file/kauainow/2026/06/1780628625436431.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMy1UWWdmc2dIMmpQYUZZanp0MTE0TTNiNENQZXJiWDRaUTg1RVBRcldOc1BMWXJWRFBLV0k0VE1TQ180SDE2alFxNmJoYk1velMweC03c3lTaTE1ZDZETDA0NHBOUTJVSjhXNW56aVpKSV9OOThpWXNxb0pteU5sV1NacVNaMTdubXJlM3dOOGdfdzJoNlUtR1VxRGZhRl9xTE53WXEwVHVzc3FYbE9UdVZTT3ljN0pDQXJnS1J3WkpBdmNEV1RXQ2lhVmlCTW5ZdVJXYk1jV2NoSnc?oc=5"
-},
-{
 "title": "10 Best Surf Spots in Bali for Beginners to Experts",
 "link": "https://balinews.id/en/news/10-best-surf-spots-in-bali-from-first-lessons-to-big-barrels",
 "source": "BaliNews.id",
@@ -210,6 +232,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1dRVlF6d3EtdnNOUFg1ZjJRalZfUDNxeXI0REhlUnI3MnpJcXhFZlctaGxaQ3F3WEtwMjJZX1VoTXM1aUpkRmdlM2FEUjE1eHlwbkhLZXdudk9BVlc1TkpybVlUWENHenhJcWNYcWNUZ2xmTktqRngySUNSM2ljNi1YaFlIb05DSDdNdlVHZlFtQQ?oc=5"
+},
+{
+"title": "BC Surf & Sport",
+"link": "https://www.surfline.com/local/bc-surf-sport/6afe15c932d000f2fd558a7e",
+"source": "Surfline",
+"at": "2026-12-17T00:43+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pUHIzMl9wYVBhMzZTa0FwS3luSVNUTExuTFluZ3VPM0FZcmlweUJUOHJKbEpDcDRFU2htUmYxaGszRUd5SEZCMzRZZFJQVVdDb2pNVDVKa05wSC0waFNmUUh5aGw4bnNKS2E2MlF1RHR0Y1pyRTBxUw?oc=5"
 },
 {
 "title": "Dane Reynolds Grapples With Modern Masculinity in “Taro Watanabe makes me feel like a kook”",
@@ -264,6 +297,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHZmUFFEV0JoUF9WdjIzdjhwMHoxc0RjQk5kdjRwVzhYZ0lRMVE5TEhHUkZzNXRGUnlXZDJVSGQxUVpPVmZRRWhjQnpVUjdDWmJ1cUpRQWRzeC0tc2hRY1VibnozOEN2cm5HczlKYlBkLTh4MkxwOElpNjFtdEJyS0RyOEpmbUxiS3BIMEJ6RldFSFdG?oc=5"
+},
+{
+"title": "Strictly Surf",
+"link": "https://www.surfline.com/local/strictly-surf/6b008ad1de78c8f257575f8b",
+"source": "Surfline",
+"at": "2026-12-16T22:47+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1aFJ5SndxMzZXOHlFSTNRR0xEQ1l1dGVwYmdiT0FfRS1iTjVuSGZNdzE5NXc5bFo1NDI4M1owQmp0VVRsQlB5THVfSUhuNEdPWjgzRmxKdVdxcWNTMGpLaV82QlU5RGpTdzBhLWlYMDVGaWN0NXM0Sw?oc=5"
 },
 {
 "title": "Barry V Surfboards",
@@ -461,6 +505,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zaG02NjU2emFzcUFjaW44MDVWNENqX05BemtieXdBVkhPQUl6VHlIcjJIUkFsUVpNcVpsVWQzdU9FSUZvZThEMlhyRS1JMXUwYldIOWZGdG9IdnFSYVlaS2VWMTFBLUhlb3U2RW5oTlVUR1Z0b0pr?oc=5"
+},
+{
+"title": "Sunrise to Sunset",
+"link": "https://www.surfline.com/local/sunrise-to-sunset/6b00941459d1e0dd3a0a8d8d",
+"source": "Surfline",
+"at": "2026-12-16T19:22+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MYll5T3diN2dCT1N5SUJEVTdTLXlPN1J0LVBCZWY0TDZGZDVYZzIxLUpfTUVHYXphRHRGQkdPZnZod3V0OEpxc3FCbEZETXpoNFJwOTBYbGJJN0dLUXpaZDEtQW1Oa1VPa2dMM2dKUDRpSzRHbWJHZjl1RjcyZw?oc=5"
 },
 {
 "title": "Matunuck Surf Shop",
@@ -756,17 +811,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTMzMWZRQ0NpZDRTcnR2cEVlT1FNbm0zVUViMm92Tjd3QjZhNmlYY2M1bGtFZjA2ZEd0VTRJbHZoeU43QXI1MG94VDZfY01wcS1SYWZSSldwNHVlVFZHLVFRTEl4RzlfQWJfLXlYNnRsbUllSnhobG94OFpFbG5WUllmYw?oc=5"
-},
-{
-"title": "Surf through Winter At Europe’s Largest Wavepool",
-"link": "https://wavelengthmag.com/winter-festivities-at-europes-biggest-wavepool/",
-"source": "Wavelength Surf Magazine",
-"at": "2026-12-16T12:29+00:00",
-"img": "https://wavelengthmag.com/wp-content/uploads/2026/12/2025_10_07_Lost_Shore_Winter_007-scaled.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtaldrbDNwbS1qVUlMRFBoUVMwa1V1LV9sUEFVazVyaXU1SUxNajltZ1JvMFkyRV9kODc4OHpxNEo2OWdxYWxueUIzcl9qSDZnNUtXWkU3RDd2ZmEweDN5UW5JNy1QSng2d3p2WHpjQzdmSHBqZ0xFc3hkZldmZw?oc=5"
 },
 {
 "title": "Island Surf",
@@ -1290,50 +1334,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zcWc5WGJyOEhEUlVsU0l4RGdUMVI3Y0dfRkwtR3lnSTlVSW0xX25DSzJEUk9JSU5pMFowd1dHeHI1aTZRclRPeC1kVFBiZXRpanhocWpnaXBlOEJoVnoxU0c5OUxBM2ZKMnRlLWxERTV4eU1uaEhIVg?oc=5"
-},
-{
-"title": "Escape Watersports",
-"link": "https://www.surfline.com/local/escape-watersports/6b05be72506bbc02164c9f63",
-"source": "Surfline",
-"at": "2026-12-15T05:38+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vU0JjVUU5T2REV2Y2eXJHRjJwRkVfZHJsY1h5X3VteGxTNUNlSlJpRUFXMjVKbklweW96d1pGejJCUUpzMHBCR2hrcmU5N2xVLUFWem84TmtSTUliRGNMbmdrVDZLc3FQb0RhY0pxS3dRUTRUVkxyOXk1RjlLek0?oc=5"
-},
-{
-"title": "URT Santa Surf Salty Claus",
-"link": "https://coronadotimes.com/urt-santa-surf/",
-"source": "Coronado Times",
-"at": "2026-12-15T05:15+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54dklxaVFZMUlidHFPaUVVVmRQaFZ6SVJIby1UbXVua201LTl0R0dNLS01aThNbXVfT0xSZ0pWbnd2cVpadUczUUlvVnp3dXZOUllB?oc=5"
-},
-{
-"title": "First Alert Forecast: Wetter trades return this weekend plus big waves",
-"link": "https://www.hawaiinewsnow.com/2026/12/16/first-alert-forecast-wetter-trades-return-this-weekend-plus-big-waves/",
-"source": "Hawaii News Now",
-"at": "2026-12-15T05:04+00:00",
-"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/SRDA55MHENDN5KZECRWH3FGGOE.png?auth=7ade21359d98a56b61d78fd111c72a342d1e10cb92eb0d2643dbb7fa13195cbc&width=1200&height=600&smart=true",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUxONDR3bzFURzJMeks1UkpuYllQbmt2STduaGNKNnM2MG5fMG1CVFdkckxWT3VtQlh3Mml2bjBvMVNGN3gyc25QcG9pY1dYeHhhZkhGR1prVlpXal81ZVRPZ1BMaXA0Ul9EcnlONjJhcTA3SUhHOUJnSlN4WFNsT2lldG4yRGloaWtFUFJwbElJX3pKQlZQWDJQRl9DMm1CU05SY3huU3d3TUVLLWNDS9IBxAFBVV95cUxPYzNFWlYtSmZuQU1oRUp0QndCVkpvUmtpelFBNHdOYmU0ZlNvYWhYb0N1bHRHdkZlTWRNRkc4dmYyV2xJT3IzYWs1MVZrczJCVWdsektjWEcyRnpVUWhYY2h3OVlsYXQ1QlVlTTdyVGFRSWlva1hCbjFsRXMtSFMzNVpMRW1DSEJJNXBuM05JWjBxLXFHX2J6U2JVeHlxd2NhWWJPTWNINUJlTWlFUG1CN1BVYXEwa05LQnJVUzNBdUNnUjV5?oc=5"
-},
-{
-"title": "Tony Harrington Builds Career Across Surfing and Ski Photography",
-"link": "https://cwibc.co.id/en/tony-harrington-surf-ski-photography",
-"source": "cwibc.co.id",
-"at": "2026-12-15T04:12+00:00",
-"img": "https://cdn.cwibc.co.id/media/images/2026/12/cLgaRgAkEm.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56QWlET0otTUpXcnVqRkVUOGllSkpYVlo5dlFrR3lVUFYyNTRlMW9mOU1Ca1pxOXFZeWpZdjlWRHJWRzZHb0dVb2VoYVU2WnBKcnV2VXk3d0xjRnNCTlhESnhsWWZUNVJDdzNv?oc=5"
 }
 ]
 }
