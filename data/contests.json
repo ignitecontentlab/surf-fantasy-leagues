@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T02:14:49+00:00",
+ "updated_at": "2026-12-18T07:58:19+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -39,21 +39,21 @@
       "rank": 4
      },
      {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
       "key": "leonardo-fioravanti",
       "name": "Leonardo Fioravanti",
       "country": "Italy",
-      "rank": 5
+      "rank": 6
      },
      {
       "key": "ethan-ewing",
       "name": "Ethan Ewing",
       "country": "Australia",
-      "rank": 6
-     },
-     {
-      "key": "miguel-pupo",
-      "name": "Miguel Pupo",
-      "country": "Brazil",
       "rank": 7
      },
      {
@@ -370,13 +370,13 @@
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [],
    "results": {
-    "yago-dora": {
-     "place": 3,
-     "points": 6085
-    },
     "gabriel-medina": {
      "place": 1,
      "points": 10000
+    },
+    "yago-dora": {
+     "place": 3,
+     "points": 6085
     },
     "italo-ferreira": {
      "place": 9,
@@ -422,6 +422,10 @@
      "place": 17,
      "points": 1330
     },
+    "marco-mignot": {
+     "place": 17,
+     "points": 1330
+    },
     "seth-moniz": {
      "place": 5,
      "points": 4745
@@ -429,10 +433,6 @@
     "connor-o-leary": {
      "place": 9,
      "points": 3320
-    },
-    "marco-mignot": {
-     "place": 17,
-     "points": 1330
     },
     "cole-houshmand": {
      "place": 17,
@@ -2195,13 +2195,13 @@
      "place": 13,
      "points": 3320
     },
-    "connor-o-leary": {
-     "place": 21,
-     "points": 1330
-    },
     "marco-mignot": {
      "place": 33,
      "points": 265
+    },
+    "connor-o-leary": {
+     "place": 21,
+     "points": 1330
     },
     "cole-houshmand": {
      "place": 19,
@@ -6906,21 +6906,21 @@
       "rank": 4
      },
      {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
       "key": "leonardo-fioravanti",
       "name": "Leonardo Fioravanti",
       "country": "Italy",
-      "rank": 5
+      "rank": 6
      },
      {
       "key": "ethan-ewing",
       "name": "Ethan Ewing",
       "country": "Australia",
-      "rank": 6
-     },
-     {
-      "key": "miguel-pupo",
-      "name": "Miguel Pupo",
-      "country": "Brazil",
       "rank": 7
      },
      {
@@ -7466,6 +7466,14 @@
    "roster_note": "Championship Tour field plus 7 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials (2026-12-15). Picks closed when the main event heats started.",
    "conflicts": [],
    "results": {
+    "yago-dora": {
+     "place": 9,
+     "points": 3320
+    },
+    "kanoa-igarashi": {
+     "place": 9,
+     "points": 3320
+    },
     "george-pittar": {
      "place": 17,
      "points": 1330
@@ -7474,9 +7482,17 @@
      "place": 9,
      "points": 3320
     },
+    "liam-o-brien": {
+     "place": 9,
+     "points": 3320
+    },
     "samuel-pupo": {
      "place": 17,
      "points": 1330
+    },
+    "seth-moniz": {
+     "place": 9,
+     "points": 3320
     },
     "connor-o-leary": {
      "place": 9,
@@ -7497,6 +7513,10 @@
     "callum-robson": {
      "place": 25,
      "points": 1330
+    },
+    "joao-chianca": {
+     "place": 9,
+     "points": 3320
     },
     "jake-marshall": {
      "place": 9,
