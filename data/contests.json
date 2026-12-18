@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T01:33:00+00:00",
+ "updated_at": "2026-12-18T02:14:49+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -335,14 +335,14 @@
       "rank": 18
      },
      {
-      "key": "vahine-fierro",
-      "name": "Vahine Fierro",
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
       "country": "France",
       "rank": 19
      },
      {
-      "key": "tya-zebrowski",
-      "name": "Tya Zebrowski",
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
       "country": "France",
       "rank": 20
      },
@@ -7379,20 +7379,18 @@
       "out": true
      },
      {
-      "key": "vahine-fierro",
-      "name": "Vahine Fierro",
-      "country": "France",
-      "rank": 19,
-      "wsl_id": "4752",
-      "started": true
-     },
-     {
       "key": "tya-zebrowski",
       "name": "Tya Zebrowski",
       "country": "France",
-      "rank": 20,
+      "rank": 19,
       "out": true,
       "out_reason": "Withdrew injured; her spot goes to the Pipe Trials"
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
      },
      {
       "key": "sally-fitzgibbons",
