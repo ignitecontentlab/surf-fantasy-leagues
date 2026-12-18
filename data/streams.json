@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T01:29:26+00:00",
+ "updated": "2026-12-18T06:57:24+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-18T01:29:26+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-18T01:29:26+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-18T01:29:26+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-18T01:29:26+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-18T06:57:24+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-18T06:57:24+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-18T06:57:24+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-18T06:57:24+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -627,6 +627,90 @@
      "seen": "2026-12-18T01:29:26+00:00"
     },
     {
+     "id": "HyPnIp34QIA",
+     "title": "RE-AIR Lexus Pipe Masters 2026",
+     "kind": "other",
+     "lang": "en",
+     "day": null,
+     "round": null,
+     "live": true,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": true,
+     "org": "WSL",
+     "seen": "2026-12-18T06:57:24+00:00"
+    },
+    {
+     "id": "iXoh2k-ORJo",
+     "title": "Joao Chianca vs Miguel Pupo | Lexus Pipe Masters 2026 - Round 4",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 4",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-18T06:57:24+00:00"
+    },
+    {
+     "id": "gerobjdlZnI",
+     "title": "Griffin Colapinto vs Liam O'Brien | Lexus Pipe Masters 2026 - Round 4",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 4",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-18T06:57:24+00:00"
+    },
+    {
+     "id": "UV423vmGvx8",
+     "title": "Yago Dora vs Marco Mignot | Lexus Pipe Masters 2026 - Round 4",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 4",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-18T06:57:24+00:00"
+    },
+    {
+     "id": "Wjx_XcwfvZI",
+     "title": "Jack Robinson vs Kanoa Igarashi | Lexus Pipe Masters 2026 - Round 4",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 4",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-18T06:57:24+00:00"
+    },
+    {
+     "id": "qX6Vjb4v4sQ",
+     "title": "Italo Ferreira vs Seth Moniz | Lexus Pipe Masters 2026 - Round 4",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Round 4",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-18T06:57:24+00:00"
+    },
+    {
      "id": "fLnjpV28Z10",
      "title": "Dawn Patrol em português | Lexus Pipe Masters 2026",
      "kind": "webcast",
@@ -885,7 +969,7 @@
      "lang": "pt",
      "day": 3,
      "round": null,
-     "live": true,
+     "live": false,
      "upcoming": false,
      "scheduled": null,
      "was_live": true,
@@ -899,12 +983,26 @@
      "lang": "en",
      "day": 3,
      "round": null,
-     "live": true,
+     "live": false,
      "upcoming": false,
      "scheduled": null,
      "was_live": true,
      "org": "WSL",
      "seen": "2026-12-17T18:20:06+00:00"
+    },
+    {
+     "id": "BO8LP8lMVzA",
+     "title": "Highlights: Lexus Pipe Masters 2026 - Day 3",
+     "kind": "highlights",
+     "lang": "en",
+     "day": 3,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-18T06:57:24+00:00"
     }
    ]
   },
