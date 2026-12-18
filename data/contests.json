@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T22:57:35+00:00",
+ "updated_at": "2026-12-18T01:33:00+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -39,21 +39,21 @@
       "rank": 4
      },
      {
-      "key": "miguel-pupo",
-      "name": "Miguel Pupo",
-      "country": "Brazil",
-      "rank": 5
-     },
-     {
       "key": "leonardo-fioravanti",
       "name": "Leonardo Fioravanti",
       "country": "Italy",
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "ethan-ewing",
       "name": "Ethan Ewing",
       "country": "Australia",
+      "rank": 6
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
       "rank": 7
      },
      {
@@ -81,33 +81,33 @@
       "rank": 11
      },
      {
-      "key": "samuel-pupo",
-      "name": "Samuel Pupo",
-      "country": "Brazil",
-      "rank": 12
-     },
-     {
-      "key": "seth-moniz",
-      "name": "Seth Moniz",
-      "country": "Hawaii",
-      "rank": 13
-     },
-     {
       "key": "liam-o-brien",
       "name": "Liam O'Brien",
       "country": "Australia",
-      "rank": 14
+      "rank": 12
      },
      {
-      "key": "connor-o-leary",
-      "name": "Connor O'Leary",
-      "country": "Japan",
-      "rank": 15
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 13
      },
      {
       "key": "marco-mignot",
       "name": "Marco Mignot",
       "country": "France",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-leary",
+      "name": "Connor O'Leary",
+      "country": "Japan",
       "rank": 16
      },
      {
@@ -135,15 +135,15 @@
       "rank": 20
      },
      {
-      "key": "jake-marshall",
-      "name": "Jake Marshall",
-      "country": "United States",
-      "rank": 21
-     },
-     {
       "key": "joao-chianca",
       "name": "Joao Chianca",
       "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
       "rank": 22
      },
      {
@@ -414,13 +414,13 @@
      "place": 17,
      "points": 1330
     },
-    "samuel-pupo": {
-     "place": 17,
-     "points": 1330
-    },
     "liam-o-brien": {
      "place": 9,
      "points": 3320
+    },
+    "samuel-pupo": {
+     "place": 17,
+     "points": 1330
     },
     "seth-moniz": {
      "place": 5,
@@ -430,11 +430,11 @@
      "place": 9,
      "points": 3320
     },
-    "cole-houshmand": {
+    "marco-mignot": {
      "place": 17,
      "points": 1330
     },
-    "marco-mignot": {
+    "cole-houshmand": {
      "place": 17,
      "points": 1330
     },
@@ -2199,13 +2199,13 @@
      "place": 21,
      "points": 1330
     },
-    "cole-houshmand": {
-     "place": 19,
-     "points": 1330
-    },
     "marco-mignot": {
      "place": 33,
      "points": 265
+    },
+    "cole-houshmand": {
+     "place": 19,
+     "points": 1330
     },
     "crosby-colapinto": {
      "place": 9,
@@ -6906,21 +6906,21 @@
       "rank": 4
      },
      {
-      "key": "miguel-pupo",
-      "name": "Miguel Pupo",
-      "country": "Brazil",
-      "rank": 5
-     },
-     {
       "key": "leonardo-fioravanti",
       "name": "Leonardo Fioravanti",
       "country": "Italy",
-      "rank": 6
+      "rank": 5
      },
      {
       "key": "ethan-ewing",
       "name": "Ethan Ewing",
       "country": "Australia",
+      "rank": 6
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
       "rank": 7
      },
      {
@@ -6955,43 +6955,44 @@
       "started": true
      },
      {
+      "key": "liam-o-brien",
+      "name": "Liam O'Brien",
+      "country": "Australia",
+      "rank": 12,
+      "wsl_id": "6963",
+      "started": true
+     },
+     {
       "key": "samuel-pupo",
       "name": "Samuel Pupo",
       "country": "Brazil",
-      "rank": 12,
+      "rank": 13,
       "wsl_id": "8784",
+      "started": true,
+      "out": true
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 14,
+      "wsl_id": "3694",
       "started": true
      },
      {
       "key": "seth-moniz",
       "name": "Seth Moniz",
       "country": "Hawaii",
-      "rank": 13,
+      "rank": 15,
       "wsl_id": "3955",
-      "started": true
-     },
-     {
-      "key": "liam-o-brien",
-      "name": "Liam O'Brien",
-      "country": "Australia",
-      "rank": 14,
-      "wsl_id": "6963",
       "started": true
      },
      {
       "key": "connor-o-leary",
       "name": "Connor O'Leary",
       "country": "Japan",
-      "rank": 15,
-      "wsl_id": "2838",
-      "started": true
-     },
-     {
-      "key": "marco-mignot",
-      "name": "Marco Mignot",
-      "country": "France",
       "rank": 16,
-      "wsl_id": "3694",
+      "wsl_id": "2838",
       "started": true
      },
      {
@@ -7031,19 +7032,19 @@
       "out": true
      },
      {
-      "key": "jake-marshall",
-      "name": "Jake Marshall",
-      "country": "United States",
-      "rank": 21,
-      "wsl_id": "3122",
-      "started": true
-     },
-     {
       "key": "joao-chianca",
       "name": "Joao Chianca",
       "country": "Brazil",
-      "rank": 22,
+      "rank": 21,
       "wsl_id": "9167",
+      "started": true
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22,
+      "wsl_id": "3122",
       "started": true
      },
      {
@@ -7160,15 +7161,6 @@
       "out": true
      },
      {
-      "key": "luke-tema",
-      "name": "Luke Tema",
-      "country": "Hawaii",
-      "wildcard": true,
-      "wsl_id": "12921",
-      "started": true,
-      "rank": 36
-     },
-     {
       "key": "ian-gentil",
       "name": "Ian Gentil",
       "country": "Hawaii",
@@ -7176,7 +7168,7 @@
       "wsl_id": "2618",
       "started": true,
       "out": true,
-      "rank": 37
+      "rank": 36
      },
      {
       "key": "john-john-florence",
@@ -7184,6 +7176,16 @@
       "country": "Hawaii",
       "wildcard": true,
       "wsl_id": "199",
+      "started": true,
+      "out": true,
+      "rank": 37
+     },
+     {
+      "key": "luke-tema",
+      "name": "Luke Tema",
+      "country": "Hawaii",
+      "wildcard": true,
+      "wsl_id": "12921",
       "started": true,
       "out": true,
       "rank": 38
@@ -7466,7 +7468,63 @@
    "roster_note": "Championship Tour field plus 7 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials (2026-12-15). Picks closed when the main event heats started.",
    "conflicts": [],
    "results": {
+    "george-pittar": {
+     "place": 17,
+     "points": 1330
+    },
+    "kauli-vaast": {
+     "place": 9,
+     "points": 3320
+    },
+    "samuel-pupo": {
+     "place": 17,
+     "points": 1330
+    },
+    "connor-o-leary": {
+     "place": 9,
+     "points": 3320
+    },
+    "cole-houshmand": {
+     "place": 17,
+     "points": 1330
+    },
+    "morgan-cibilic": {
+     "place": 25,
+     "points": 1330
+    },
+    "filipe-toledo": {
+     "place": 25,
+     "points": 1330
+    },
+    "callum-robson": {
+     "place": 25,
+     "points": 1330
+    },
+    "jake-marshall": {
+     "place": 9,
+     "points": 3320
+    },
+    "barron-mamiya": {
+     "place": 17,
+     "points": 1330
+    },
+    "crosby-colapinto": {
+     "place": 17,
+     "points": 1330
+    },
+    "mateus-herdy": {
+     "place": 25,
+     "points": 1330
+    },
+    "alejo-muniz": {
+     "place": 25,
+     "points": 1330
+    },
     "rio-waida": {
+     "place": 25,
+     "points": 1330
+    },
+    "ramzi-boukhiam": {
      "place": 25,
      "points": 1330
     },
@@ -7482,9 +7540,25 @@
      "place": 33,
      "points": 265
     },
+    "oscar-berry": {
+     "place": 17,
+     "points": 1330
+    },
     "matthew-mcgillivray": {
      "place": 33,
      "points": 265
+    },
+    "john-john-florence": {
+     "place": 25,
+     "points": 1330
+    },
+    "ian-gentil": {
+     "place": 17,
+     "points": 1330
+    },
+    "luke-tema": {
+     "place": 17,
+     "points": 1330
     },
     "caitlin-simmers": {
      "place": 5,
