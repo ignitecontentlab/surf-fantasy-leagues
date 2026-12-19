@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T19:45:13+00:00",
+ "updated": "2026-12-19T22:33:53+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-19T19:45:13+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-19T19:45:13+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-19T19:45:13+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-19T19:45:13+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-19T22:33:53+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-19T22:33:53+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-19T22:33:53+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-19T22:33:53+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -723,6 +723,90 @@
      "was_live": false,
      "org": "WSL",
      "seen": "2026-12-19T19:45:13+00:00"
+    },
+    {
+     "id": "xq1nhYr0EAE",
+     "title": "Griffin Colapinto vs Marco Mignot | Lexus Pipe Masters 2026 - Semifinals",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Semifinals",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-19T22:33:53+00:00"
+    },
+    {
+     "id": "Y9vmPGx-9Hk",
+     "title": "Gabriel Medina vs Leonardo Fioravanti | Lexus Pipe Masters 2026 - Semifinal",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Semifinal",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-19T22:33:53+00:00"
+    },
+    {
+     "id": "55qcfjDGkto",
+     "title": "Griffin Colapinto vs Miguel Pupo | Lexus Pipe Masters 2026 - Quarterfinals",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Quarterfinals",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-19T22:33:53+00:00"
+    },
+    {
+     "id": "zXZ0tAkr6aU",
+     "title": "YETI Perfect 10: Marco Mignot at the Lexus Pipe Masters | LEXUS RIDE OF THE YEAR NOMINEE",
+     "kind": "other",
+     "lang": "en",
+     "day": null,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-19T22:33:53+00:00"
+    },
+    {
+     "id": "gWGtZ8VZvvs",
+     "title": "Marco Mignot vs Jack Robinson | Lexus Pipe Masters 2026 - Quarterfinals",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Quarterfinals",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-19T22:33:53+00:00"
+    },
+    {
+     "id": "FZ1V7ot66rk",
+     "title": "Italo Ferreira  vs Leonardo Fioravanti | Lexus Pipe Masters 2026 - Quarterfinals",
+     "kind": "heat",
+     "lang": "en",
+     "day": null,
+     "round": "Quarterfinals",
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-19T22:33:53+00:00"
     },
     {
      "id": "fLnjpV28Z10",
