@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T18:31:42+00:00",
+ "updated_at": "2026-12-19T18:58:31+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -45,15 +45,15 @@
       "rank": 5
      },
      {
-      "key": "leonardo-fioravanti",
-      "name": "Leonardo Fioravanti",
-      "country": "Italy",
-      "rank": 6
-     },
-     {
       "key": "ethan-ewing",
       "name": "Ethan Ewing",
       "country": "Australia",
+      "rank": 6
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
       "rank": 7
      },
      {
@@ -6912,15 +6912,15 @@
       "rank": 5
      },
      {
-      "key": "leonardo-fioravanti",
-      "name": "Leonardo Fioravanti",
-      "country": "Italy",
-      "rank": 6
-     },
-     {
       "key": "ethan-ewing",
       "name": "Ethan Ewing",
       "country": "Australia",
+      "rank": 6
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
       "rank": 7
      },
      {
