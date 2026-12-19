@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T18:58:31+00:00",
+ "updated_at": "2026-12-19T22:04:53+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -21,39 +21,39 @@
       "rank": 1
      },
      {
-      "key": "yago-dora",
-      "name": "Yago Dora",
-      "country": "Brazil",
-      "rank": 2
-     },
-     {
-      "key": "italo-ferreira",
-      "name": "Italo Ferreira",
-      "country": "Brazil",
-      "rank": 3
-     },
-     {
       "key": "griffin-colapinto",
       "name": "Griffin Colapinto",
       "country": "United States",
-      "rank": 4
+      "rank": 2
      },
      {
-      "key": "miguel-pupo",
-      "name": "Miguel Pupo",
+      "key": "yago-dora",
+      "name": "Yago Dora",
       "country": "Brazil",
-      "rank": 5
-     },
-     {
-      "key": "ethan-ewing",
-      "name": "Ethan Ewing",
-      "country": "Australia",
-      "rank": 6
+      "rank": 3
      },
      {
       "key": "leonardo-fioravanti",
       "name": "Leonardo Fioravanti",
       "country": "Italy",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
       "rank": 7
      },
      {
@@ -81,21 +81,21 @@
       "rank": 11
      },
      {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
       "key": "liam-o-brien",
       "name": "Liam O'Brien",
       "country": "Australia",
-      "rank": 12
+      "rank": 13
      },
      {
       "key": "samuel-pupo",
       "name": "Samuel Pupo",
       "country": "Brazil",
-      "rank": 13
-     },
-     {
-      "key": "marco-mignot",
-      "name": "Marco Mignot",
-      "country": "France",
       "rank": 14
      },
      {
@@ -6888,39 +6888,39 @@
       "rank": 1
      },
      {
-      "key": "yago-dora",
-      "name": "Yago Dora",
-      "country": "Brazil",
-      "rank": 2
-     },
-     {
-      "key": "italo-ferreira",
-      "name": "Italo Ferreira",
-      "country": "Brazil",
-      "rank": 3
-     },
-     {
       "key": "griffin-colapinto",
       "name": "Griffin Colapinto",
       "country": "United States",
-      "rank": 4
+      "rank": 2
      },
      {
-      "key": "miguel-pupo",
-      "name": "Miguel Pupo",
+      "key": "yago-dora",
+      "name": "Yago Dora",
       "country": "Brazil",
-      "rank": 5
-     },
-     {
-      "key": "ethan-ewing",
-      "name": "Ethan Ewing",
-      "country": "Australia",
-      "rank": 6
+      "rank": 3
      },
      {
       "key": "leonardo-fioravanti",
       "name": "Leonardo Fioravanti",
       "country": "Italy",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
       "rank": 7
      },
      {
@@ -6955,10 +6955,18 @@
       "started": true
      },
      {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12,
+      "wsl_id": "3694",
+      "started": true
+     },
+     {
       "key": "liam-o-brien",
       "name": "Liam O'Brien",
       "country": "Australia",
-      "rank": 12,
+      "rank": 13,
       "wsl_id": "6963",
       "started": true
      },
@@ -6966,18 +6974,10 @@
       "key": "samuel-pupo",
       "name": "Samuel Pupo",
       "country": "Brazil",
-      "rank": 13,
+      "rank": 14,
       "wsl_id": "8784",
       "started": true,
       "out": true
-     },
-     {
-      "key": "marco-mignot",
-      "name": "Marco Mignot",
-      "country": "France",
-      "rank": 14,
-      "wsl_id": "3694",
-      "started": true
      },
      {
       "key": "seth-moniz",
@@ -7469,6 +7469,14 @@
     "yago-dora": {
      "place": 9,
      "points": 3320
+    },
+    "italo-ferreira": {
+     "place": 5,
+     "points": 4745
+    },
+    "ethan-ewing": {
+     "place": 5,
+     "points": 4745
     },
     "kanoa-igarashi": {
      "place": 9,
