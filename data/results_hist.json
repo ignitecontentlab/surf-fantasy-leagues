@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:37:44Z",
+ "updated": "2026-12-19T06:23:23Z",
  "since": "2025-12-18",
  "source": "World Surf League official event results pages",
  "events": {
@@ -3152,6 +3152,76 @@
     }
    },
    "checked": "2026-12-08T05:18:49Z"
+  },
+  "qs-588": {
+   "wsl_id": "588",
+   "tour": "qs",
+   "tour_name": "Qualifying Series",
+   "tier": "MQS 6,000 WQS 6,000 MLT 1,000 WLT 1,000",
+   "name": "WSL Hainan Corona Cero Pro",
+   "location": "Wanning, Hainan Island, China",
+   "start": "2026-12-11",
+   "end": "2026-12-19",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/qs/588/wsl-hainan-corona-cero-pro",
+   "results": {
+    "men_champ": {
+     "name": "Winter Vincent",
+     "country": "AUS",
+     "score": 13.33
+    },
+    "men_runner": {
+     "name": "Xavier Huxtable",
+     "country": "AUS",
+     "score": 9.16
+    },
+    "women_champ": {
+     "name": "Gia Lorentson",
+     "country": "AUS",
+     "score": 12.26
+    },
+    "women_runner": {
+     "name": "Siqi Yang",
+     "country": "CHN",
+     "score": 11.77
+    }
+   },
+   "checked": "2026-12-19T06:23:16Z"
+  },
+  "jun-589": {
+   "wsl_id": "589",
+   "tour": "jun",
+   "tour_name": "Junior Tour",
+   "tier": "JR 1,000",
+   "name": "WSL Hainan Pro Junior",
+   "location": "Wanning, Hainan Island, China",
+   "start": "2026-12-11",
+   "end": "2026-12-19",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/jun/589/wsl-hainan-pro-junior",
+   "results": {
+    "men_champ": {
+     "name": "Ren Okano",
+     "country": "JPN",
+     "score": 12.77
+    },
+    "men_runner": {
+     "name": "Kaisei Adachi",
+     "country": "JPN",
+     "score": 12.07
+    },
+    "women_champ": {
+     "name": "Mirai Ikeda",
+     "country": "JPN",
+     "score": 14.57
+    },
+    "women_runner": {
+     "name": "Jingwei Wang",
+     "country": "CHN",
+     "score": 11.74
+    }
+   },
+   "checked": "2026-12-19T06:23:22Z"
   }
  }
 }
