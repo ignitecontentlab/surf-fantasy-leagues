@@ -1,7 +1,7 @@
 {
-"updated_at": "2026-12-19T14:55:14+00:00",
+"updated_at": "2026-12-19T18:48:29+00:00",
 "channels": {
-"World Surf League": 11,
+"World Surf League": 12,
 "ISA": 0,
 "Red Bull Surfing": 9,
 "Stab": 0,
@@ -19,7 +19,7 @@
 "Surf Simply": 3,
 "Jack Robinson": 7,
 "Kanoa Igarashi": 0,
-"Gabriel Medina": 2,
+"Gabriel Medina": 3,
 "Kelly Slater": 0,
 "Wavepool Mag": 2,
 "Brisa Hennessy": 0,
@@ -41,257 +41,335 @@
 "title": "They didn't expect that 😱",
 "channel": "Gabriel Medina",
 "at": "2026-12-11T20:23+00:00",
-"views": 399310,
-"per_day": 51378,
+"views": 399972,
+"per_day": 50413,
 "short": true,
 "link": "https://www.youtube.com/shorts/SJaR7hP2ALk",
 "surfers": [],
-"score": 77422
+"score": 76282
 },
 {
 "id": "WTjYqA_vGnE",
 "title": "The biggest waves in Waimea in 10 years!",
 "channel": "Red Bull Surfing",
 "at": "2026-12-09T15:20+00:00",
-"views": 203619,
-"per_day": 20398,
+"views": 203983,
+"per_day": 20108,
 "short": true,
 "link": "https://www.youtube.com/shorts/WTjYqA_vGnE",
 "surfers": [],
-"score": 32316
+"score": 31959
 },
 {
 "id": "1TnMzEHkzeU",
 "title": "The @lexususa #PipeMasters is OFF for the day. Next call tomorrow, Dec 18, at 7:30 AM HST",
 "channel": "World Surf League",
 "at": "2026-12-18T23:57+00:00",
-"views": 12140,
-"per_day": 19470,
+"views": 13474,
+"per_day": 17153,
 "short": true,
 "link": "https://www.youtube.com/shorts/1TnMzEHkzeU",
 "surfers": [],
-"score": 17709
+"score": 16340
 },
 {
 "id": "ieCvP2Lor2M",
 "title": "Being a good surfer doesn't automatically make you a good river surfer",
 "channel": "Red Bull Surfing",
 "at": "2026-11-30T08:09+00:00",
-"views": 142312,
-"per_day": 7381,
+"views": 142438,
+"per_day": 7326,
 "short": true,
 "link": "https://www.youtube.com/shorts/ieCvP2Lor2M",
 "surfers": [],
-"score": 13339
+"score": 13262
 },
 {
 "id": "djyfxO6OywA",
 "title": "That's why surfing in the pool is so good 🌊🥷🏻😮‍💨🇧🇷",
 "channel": "Gabriel Medina",
 "at": "2026-12-12T21:38+00:00",
-"views": 59898,
-"per_day": 8913,
+"views": 60059,
+"per_day": 8727,
 "short": true,
 "link": "https://www.youtube.com/shorts/djyfxO6OywA",
 "surfers": [],
-"score": 13047
+"score": 12835
 },
 {
 "id": "gTL5xRJZIO4",
 "title": "Two broken boards for the morning enough yea ?",
 "channel": "Jack Robinson",
 "at": "2026-12-16T04:44+00:00",
-"views": 31173,
-"per_day": 9104,
+"views": 31296,
+"per_day": 8727,
 "short": true,
 "link": "https://www.youtube.com/shorts/gTL5xRJZIO4",
 "surfers": [],
-"score": 11644
+"score": 11266
+},
+{
+"id": "AfOHjk2voKc",
+"title": "A heat that could decide the 2026 World Champion! 🏆👀 FINALS DAY ready at the @Lexususa #PipeMasters",
+"channel": "World Surf League",
+"at": "2026-12-19T16:18+00:00",
+"views": 2245,
+"per_day": 17960,
+"short": true,
+"link": "https://www.youtube.com/shorts/AfOHjk2voKc",
+"surfers": [],
+"score": 10241
 },
 {
 "id": "GJI0sSNAvn8",
 "title": "@griffin_cola is still in the fight for a World Title 🏆 @lexususa #PipeMasters",
 "channel": "World Surf League",
 "at": "2026-12-18T04:00+00:00",
-"views": 13083,
-"per_day": 8995,
+"views": 13455,
+"per_day": 8324,
 "short": true,
 "link": "https://www.youtube.com/shorts/GJI0sSNAvn8",
 "surfers": [
 "griffin-colapinto"
 ],
-"score": 9692
+"score": 9160
+},
+{
+"id": "sgKxFwCw2Wc",
+"title": "Se a WSL postou, tá repostado 🤷🏽‍♂️🥷🏻✍🏽🇧🇷",
+"channel": "Gabriel Medina",
+"at": "2026-12-19T15:03+00:00",
+"views": 1822,
+"per_day": 11668,
+"short": true,
+"link": "https://www.youtube.com/shorts/sgKxFwCw2Wc",
+"surfers": [],
+"score": 8030
 },
 {
 "id": "YVNDpkKTju8",
 "title": "Sent in by the Ocean",
 "channel": "Nathan Florence",
 "at": "2026-12-02T20:53+00:00",
-"views": 52495,
-"per_day": 3134,
+"views": 52506,
+"per_day": 3104,
 "short": true,
 "link": "https://www.youtube.com/shorts/YVNDpkKTju8",
 "surfers": [],
-"score": 5506
+"score": 5465
+},
+{
+"id": "NJgjKdtBiNw",
+"title": "TODAY IS THE DAY!! World Champions will be crowned and @lexusua #PipeMasters will be crowned. 🏆",
+"channel": "World Surf League",
+"at": "2026-12-19T17:30+00:00",
+"views": 1070,
+"per_day": 8560,
+"short": true,
+"link": "https://www.youtube.com/shorts/NJgjKdtBiNw",
+"surfers": [],
+"score": 4881
 },
 {
 "id": "z5S2GN1DdpQ",
 "title": "Which ones would you add to the list?",
 "channel": "Red Bull Surfing",
 "at": "2026-12-02T10:02+00:00",
-"views": 45853,
-"per_day": 2665,
+"views": 46205,
+"per_day": 2661,
 "short": true,
 "link": "https://www.youtube.com/shorts/z5S2GN1DdpQ",
 "surfers": [],
-"score": 4708
+"score": 4709
 },
 {
-"id": "qBuRmQ-FVRI",
-"title": "It all comes down to one last heat 🔥 Molly Picklum will face Carissa Moore for the world title 🏆",
-"channel": "Red Bull Surfing",
-"at": "2026-12-16T04:35+00:00",
-"views": 8227,
-"per_day": 2398,
+"id": "6I5QJyr3a_4",
+"title": "Legendary 🏆 @picklummolly with the first women's 10 at Pipeline in 24 and now chases a World Title",
+"channel": "World Surf League",
+"at": "2026-12-19T17:00+00:00",
+"views": 1016,
+"per_day": 8128,
 "short": true,
-"link": "https://www.youtube.com/shorts/qBuRmQ-FVRI",
+"link": "https://www.youtube.com/shorts/6I5QJyr3a_4",
 "surfers": [
-"carissa-moore",
 "molly-picklum"
 ],
-"score": 3069
+"score": 4635
 },
 {
 "id": "3oNV1WSwjqo",
 "title": "Mundaka had some dreamy lines today. Go give it a rewind and mind surf till dark 🛌",
 "channel": "Surfline",
 "at": "2026-12-16T17:28+00:00",
-"views": 7060,
-"per_day": 2440,
+"views": 7281,
+"per_day": 2383,
 "short": true,
 "link": "https://www.youtube.com/shorts/3oNV1WSwjqo",
 "surfers": [],
-"score": 3017
+"score": 2979
 },
 {
-"id": "z-YJGVkJrk8",
-"title": "Who knew you could score waves this good in Munich? 👀",
+"id": "qBuRmQ-FVRI",
+"title": "It all comes down to one last heat 🔥 Molly Picklum will face Carissa Moore for the world title 🏆",
 "channel": "Red Bull Surfing",
-"at": "2026-12-04T09:35+00:00",
-"views": 25561,
-"per_day": 1679,
+"at": "2026-12-16T04:35+00:00",
+"views": 8264,
+"per_day": 2300,
 "short": true,
-"link": "https://www.youtube.com/shorts/z-YJGVkJrk8",
-"surfers": [],
-"score": 2895
-},
-{
-"id": "HHY0VILVJ1o",
-"title": "Cold water and no people or warm and crowded?",
-"channel": "Red Bull Surfing",
-"at": "2026-11-21T22:47+00:00",
-"views": 40876,
-"per_day": 1477,
-"short": true,
-"link": "https://www.youtube.com/shorts/HHY0VILVJ1o",
-"surfers": [],
-"score": 2870
+"link": "https://www.youtube.com/shorts/qBuRmQ-FVRI",
+"surfers": [
+"carissa-moore",
+"molly-picklum"
+],
+"score": 2971
 },
 {
 "id": "vXSjfxCg5Fc",
 "title": "Struggling to generate speed?",
 "channel": "Surf Simply",
 "at": "2026-12-18T21:40+00:00",
-"views": 2194,
-"per_day": 3054,
+"views": 2633,
+"per_day": 2990,
 "short": true,
 "link": "https://www.youtube.com/shorts/vXSjfxCg5Fc",
 "surfers": [],
-"score": 2857
+"score": 2914
+},
+{
+"id": "z-YJGVkJrk8",
+"title": "Who knew you could score waves this good in Munich? 👀",
+"channel": "Red Bull Surfing",
+"at": "2026-12-04T09:35+00:00",
+"views": 25616,
+"per_day": 1665,
+"short": true,
+"link": "https://www.youtube.com/shorts/z-YJGVkJrk8",
+"surfers": [],
+"score": 2876
+},
+{
+"id": "HHY0VILVJ1o",
+"title": "Cold water and no people or warm and crowded?",
+"channel": "Red Bull Surfing",
+"at": "2026-11-21T22:47+00:00",
+"views": 40947,
+"per_day": 1471,
+"short": true,
+"link": "https://www.youtube.com/shorts/HHY0VILVJ1o",
+"surfers": [],
+"score": 2861
 },
 {
 "id": "7HdIuuJx4iw",
 "title": "A near-perfect heat to cap off a world title-winning season. 🏆",
 "channel": "Red Bull Surfing",
 "at": "2026-12-15T15:06+00:00",
-"views": 8634,
-"per_day": 2163,
+"views": 8709,
+"per_day": 2096,
 "short": true,
 "link": "https://www.youtube.com/shorts/7HdIuuJx4iw",
 "surfers": [],
-"score": 2852
+"score": 2787
 },
 {
 "id": "VqQ5uTV1OWE",
 "title": "This is what a 48h surftrip in Munich looks like",
 "channel": "Red Bull Surfing",
 "at": "2026-11-25T14:03+00:00",
-"views": 26551,
-"per_day": 1105,
+"views": 26587,
+"per_day": 1099,
 "short": true,
 "link": "https://www.youtube.com/shorts/VqQ5uTV1OWE",
 "surfers": [],
-"score": 2086
+"score": 2078
 },
 {
 "id": "fQwQZ5B5EjM",
 "title": "Candle wax to surf in the Galapagos",
 "channel": "John John Florence",
 "at": "2026-12-10T23:17+00:00",
-"views": 9753,
-"per_day": 1127,
+"views": 9762,
+"per_day": 1108,
 "short": true,
 "link": "https://www.youtube.com/shorts/fQwQZ5B5EjM",
 "surfers": [],
-"score": 1736
+"score": 1712
 },
 {
 "id": "SHBeXOUeeVA",
 "title": "The water may be dirty, but the waves were clean today. Newport today from the SurflineTV stream.",
 "channel": "Surfline",
 "at": "2026-12-02T22:30+00:00",
-"views": 15933,
-"per_day": 955,
+"views": 15936,
+"per_day": 946,
 "short": true,
 "link": "https://www.youtube.com/shorts/SHBeXOUeeVA",
 "surfers": [],
-"score": 1677
+"score": 1664
 },
 {
 "id": "rBQw5hw50ck",
 "title": "Pipe wave the other day 🙏",
 "channel": "Jack Robinson",
 "at": "2026-12-14T17:17+00:00",
-"views": 4801,
-"per_day": 980,
+"views": 4809,
+"per_day": 950,
 "short": true,
 "link": "https://www.youtube.com/shorts/rBQw5hw50ck",
 "surfers": [],
-"score": 1346
+"score": 1314
 },
 {
 "id": "dADq_uRp3V8",
 "title": "Pipeline today , blessed 🙏🤙",
 "channel": "Jack Robinson",
 "at": "2026-12-06T04:57+00:00",
-"views": 10234,
-"per_day": 763,
+"views": 10235,
+"per_day": 754,
 "short": true,
 "link": "https://www.youtube.com/shorts/dADq_uRp3V8",
 "surfers": [],
-"score": 1282
+"score": 1270
 },
 {
 "id": "at7V4zGP1BY",
 "title": "The waiting game is officially on.⁠",
 "channel": "Rip Curl",
 "at": "2026-12-07T07:20+00:00",
-"views": 8804,
-"per_day": 715,
+"views": 8818,
+"per_day": 707,
 "short": true,
 "link": "https://www.youtube.com/shorts/at7V4zGP1BY",
 "surfers": [],
-"score": 1181
+"score": 1171
+},
+{
+"id": "Q525_0gGbgQ",
+"title": "@gabrielmedina could be just 35 minutes away from his fourth World Title 🏆",
+"channel": "World Surf League",
+"at": "2026-12-19T18:17+00:00",
+"views": 255,
+"per_day": 2040,
+"short": true,
+"link": "https://www.youtube.com/shorts/Q525_0gGbgQ",
+"surfers": [
+"gabriel-medina"
+],
+"score": 1163
+},
+{
+"id": "c6WnIC0APaQ",
+"title": "Nerves of actual steel @gabrielmedina with his fourth World Title on the line leaving nothing behind",
+"channel": "World Surf League",
+"at": "2026-12-19T18:17+00:00",
+"views": 249,
+"per_day": 1992,
+"short": true,
+"link": "https://www.youtube.com/shorts/c6WnIC0APaQ",
+"surfers": [
+"gabriel-medina"
+],
+"score": 1136
 },
 {
 "id": "dGQwbcvzy68",
@@ -299,23 +377,11 @@
 "channel": "Quiksilver",
 "at": "2026-12-09T11:09+00:00",
 "views": 6720,
-"per_day": 662,
+"per_day": 651,
 "short": true,
 "link": "https://www.youtube.com/shorts/dGQwbcvzy68",
 "surfers": [],
-"score": 1052
-},
-{
-"id": "oD9coj4eNN4",
-"title": "Waimea Bay is XXL. Catch the last few hours of daylight and enjoy the carnage from behind a screen.",
-"channel": "Surfline",
-"at": "2026-12-08T03:39+00:00",
-"views": 5730,
-"per_day": 500,
-"short": true,
-"link": "https://www.youtube.com/shorts/oD9coj4eNN4",
-"surfers": [],
-"score": 814
+"score": 1039
 },
 {
 "id": "GOrYAzhumF4",
@@ -323,42 +389,54 @@
 "channel": "Surfline",
 "at": "2026-12-01T16:17+00:00",
 "views": 8188,
-"per_day": 456,
+"per_day": 452,
 "short": true,
 "link": "https://www.youtube.com/shorts/GOrYAzhumF4",
 "surfers": [],
-"score": 813
+"score": 807
+},
+{
+"id": "oD9coj4eNN4",
+"title": "Waimea Bay is XXL. Catch the last few hours of daylight and enjoy the carnage from behind a screen.",
+"channel": "Surfline",
+"at": "2026-12-08T03:39+00:00",
+"views": 5730,
+"per_day": 493,
+"short": true,
+"link": "https://www.youtube.com/shorts/oD9coj4eNN4",
+"surfers": [],
+"score": 805
 },
 {
 "id": "6zBg2D5Cb68",
 "title": "Pipeline 🙏❤️",
 "channel": "Jack Robinson",
 "at": "2026-12-06T01:11+00:00",
-"views": 4653,
-"per_day": 343,
+"views": 4656,
+"per_day": 339,
 "short": true,
 "link": "https://www.youtube.com/shorts/6zBg2D5Cb68",
 "surfers": [],
-"score": 578
+"score": 572
 },
 {
 "id": "YUn-yjFutZY",
 "title": "Step by step with Shaley Mercado",
 "channel": "Rip Curl",
 "at": "2026-12-10T19:10+00:00",
-"views": 2765,
-"per_day": 313,
+"views": 2766,
+"per_day": 308,
 "short": true,
 "link": "https://www.youtube.com/shorts/YUn-yjFutZY",
 "surfers": [],
-"score": 484
+"score": 478
 },
 {
 "id": "JyIaX5D5Q5Y",
 "title": "Trimming vs. Carving: What's the Difference?",
 "channel": "Surf Simply",
 "at": "2026-11-25T17:00+00:00",
-"views": 4287,
+"views": 4303,
 "per_day": 179,
 "short": true,
 "link": "https://www.youtube.com/shorts/JyIaX5D5Q5Y",
@@ -371,23 +449,11 @@
 "channel": "Quiksilver",
 "at": "2026-12-11T10:40+00:00",
 "views": 1764,
-"per_day": 216,
+"per_day": 212,
 "short": true,
 "link": "https://www.youtube.com/shorts/mSyoglrGj4Q",
 "surfers": [],
-"score": 328
-},
-{
-"id": "F2vbPIK1kTo",
-"title": "Ever wonder why waves sometimes end up in the parking lot?",
-"channel": "Surfline",
-"at": "2026-11-19T15:51+00:00",
-"views": 4502,
-"per_day": 150,
-"short": true,
-"link": "https://www.youtube.com/shorts/F2vbPIK1kTo",
-"surfers": [],
-"score": 297
+"score": 323
 },
 {
 "id": "h1-3rC8pF04",
@@ -395,11 +461,11 @@
 "channel": "Jack Robinson",
 "at": "2026-11-25T08:56+00:00",
 "views": 3711,
-"per_day": 153,
+"per_day": 152,
 "short": true,
 "link": "https://www.youtube.com/shorts/h1-3rC8pF04",
 "surfers": [],
-"score": 290
+"score": 288
 },
 {
 "id": "p2UrP6iCBfg",
@@ -407,11 +473,11 @@
 "channel": "Rip Curl",
 "at": "2026-12-09T00:35+00:00",
 "views": 1792,
-"per_day": 169,
+"per_day": 167,
 "short": true,
 "link": "https://www.youtube.com/shorts/p2UrP6iCBfg",
 "surfers": [],
-"score": 271
+"score": 268
 },
 {
 "id": "v-GI2kIJwXU",
@@ -419,11 +485,11 @@
 "channel": "Billabong",
 "at": "2026-12-07T04:45+00:00",
 "views": 1950,
-"per_day": 157,
+"per_day": 155,
 "short": true,
 "link": "https://www.youtube.com/shorts/v-GI2kIJwXU",
 "surfers": [],
-"score": 260
+"score": 257
 },
 {
 "id": "oMqCmwF8eHc",
@@ -431,11 +497,11 @@
 "channel": "Jack Robinson",
 "at": "2026-11-28T02:11+00:00",
 "views": 2743,
-"per_day": 127,
+"per_day": 126,
 "short": true,
 "link": "https://www.youtube.com/shorts/oMqCmwF8eHc",
 "surfers": [],
-"score": 235
+"score": 234
 },
 {
 "id": "0quBjhuwJgc",
@@ -443,23 +509,23 @@
 "channel": "Rip Curl",
 "at": "2026-11-26T22:00+00:00",
 "views": 2382,
-"per_day": 105,
+"per_day": 104,
 "short": true,
 "link": "https://www.youtube.com/shorts/0quBjhuwJgc",
 "surfers": [],
-"score": 196
+"score": 195
 },
 {
 "id": "ZwgfpWjiwxo",
 "title": "Willow Hardy finding a few worth the drive",
 "channel": "Rip Curl",
 "at": "2026-11-27T22:00+00:00",
-"views": 2194,
-"per_day": 101,
+"views": 2195,
+"per_day": 100,
 "short": true,
 "link": "https://www.youtube.com/shorts/ZwgfpWjiwxo",
 "surfers": [],
-"score": 187
+"score": 186
 },
 {
 "id": "tlczo6reWUs",
@@ -471,7 +537,7 @@
 "short": true,
 "link": "https://www.youtube.com/shorts/tlczo6reWUs",
 "surfers": [],
-"score": 170
+"score": 169
 },
 {
 "id": "kr9MbzTjkeU",
@@ -479,23 +545,23 @@
 "channel": "Jack Robinson",
 "at": "2026-11-26T07:36+00:00",
 "views": 2040,
-"per_day": 88,
+"per_day": 87,
 "short": true,
 "link": "https://www.youtube.com/shorts/kr9MbzTjkeU",
 "surfers": [],
-"score": 164
+"score": 163
 },
 {
 "id": "P47LQOQjZG4",
 "title": "a day at surf simply",
 "channel": "Surf Simply",
 "at": "2026-12-02T17:31+00:00",
-"views": 1493,
+"views": 1503,
 "per_day": 88,
 "short": true,
 "link": "https://www.youtube.com/shorts/P47LQOQjZG4",
 "surfers": [],
-"score": 156
+"score": 155
 },
 {
 "id": "2Mgmcgx-w-k",
@@ -503,18 +569,18 @@
 "channel": "Billabong",
 "at": "2026-12-07T04:45+00:00",
 "views": 681,
-"per_day": 55,
+"per_day": 54,
 "short": true,
 "link": "https://www.youtube.com/shorts/2Mgmcgx-w-k",
 "surfers": [],
-"score": 91
+"score": 90
 },
 {
 "id": "biLfruxNsaU",
 "title": "86 wetsuits. 3 days. A whole lot of repairs.",
 "channel": "Rip Curl",
 "at": "2026-11-23T10:35+00:00",
-"views": 846,
+"views": 847,
 "per_day": 32,
 "short": true,
 "link": "https://www.youtube.com/shorts/biLfruxNsaU",
@@ -527,11 +593,11 @@
 "channel": "Billabong",
 "at": "2026-12-07T04:45+00:00",
 "views": 432,
-"per_day": 35,
+"per_day": 34,
 "short": true,
 "link": "https://www.youtube.com/shorts/JhrVnzquih0",
 "surfers": [],
-"score": 58
+"score": 57
 },
 {
 "id": "JnME2z9zEfA",
@@ -539,7 +605,7 @@
 "channel": "Rip Curl",
 "at": "2026-11-30T00:48+00:00",
 "views": 463,
-"per_day": 24,
+"per_day": 23,
 "short": true,
 "link": "https://www.youtube.com/shorts/JnME2z9zEfA",
 "surfers": [],
@@ -551,71 +617,11 @@
 "channel": "Billabong",
 "at": "2026-12-07T04:45+00:00",
 "views": 308,
-"per_day": 25,
+"per_day": 24,
 "short": true,
 "link": "https://www.youtube.com/shorts/EDDT-YUThKo",
 "surfers": [],
 "score": 41
-},
-{
-"id": "EidDLEDj9Ck",
-"title": "In case you missed it...⁠",
-"channel": "Rip Curl",
-"at": "2026-11-20T09:25+00:00",
-"views": 465,
-"per_day": 16,
-"short": true,
-"link": "https://www.youtube.com/shorts/EidDLEDj9Ck",
-"surfers": [],
-"score": 31
-},
-{
-"id": "AgmH2Tf9-QQ",
-"title": "Wrap Season is Here! @flowstate_zone  2026 wrap for @WavePoolMag  editor",
-"channel": "Wavepool Mag",
-"at": "2026-12-14T15:35+00:00",
-"views": 97,
-"per_day": 20,
-"short": true,
-"link": "https://www.youtube.com/shorts/AgmH2Tf9-QQ",
-"surfers": [],
-"score": 27
-},
-{
-"id": "u8hyj-yvHC4",
-"title": "Lifes Better In Boardshorts - Groms | Billabong",
-"channel": "Billabong",
-"at": "2026-12-07T04:46+00:00",
-"views": 189,
-"per_day": 15,
-"short": true,
-"link": "https://www.youtube.com/shorts/u8hyj-yvHC4",
-"surfers": [],
-"score": 25
-},
-{
-"id": "ABGJ1PMd3TE",
-"title": "Lifes Better In Boardshorts - Tradie | Billabong",
-"channel": "Billabong",
-"at": "2026-12-07T04:46+00:00",
-"views": 170,
-"per_day": 14,
-"short": true,
-"link": "https://www.youtube.com/shorts/ABGJ1PMd3TE",
-"surfers": [],
-"score": 23
-},
-{
-"id": "z2jGQdiN08s",
-"title": "Lifes Better In Boardshorts - Groms | Billabong",
-"channel": "Billabong",
-"at": "2026-12-07T04:46+00:00",
-"views": 166,
-"per_day": 13,
-"short": true,
-"link": "https://www.youtube.com/shorts/z2jGQdiN08s",
-"surfers": [],
-"score": 22
 }
 ],
 "videos": [
@@ -624,328 +630,284 @@
 "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
 "channel": "Nathan Florence",
 "at": "2026-12-11T22:25+00:00",
-"views": 1957563,
-"per_day": 254645,
+"views": 1979926,
+"per_day": 252239,
 "short": false,
 "link": "https://www.youtube.com/watch?v=pOi--4-Rpz0",
 "surfers": [
 "nathan-florence"
 ],
-"score": 382895
+"score": 380863
 },
 {
 "id": "tY3BFsGJ-5w",
 "title": "PIPELINE BIGGEST SET OF THE DAY AND THIS HAPPENS! ",
 "channel": "Nathan Florence",
 "at": "2026-12-16T20:11+00:00",
-"views": 388056,
-"per_day": 139558,
+"views": 393224,
+"per_day": 133632,
 "short": false,
 "link": "https://www.youtube.com/watch?v=tY3BFsGJ-5w",
 "surfers": [
 "nathan-florence"
 ],
-"score": 171225
-},
-{
-"id": "EnYnhNjzBnY",
-"title": "RE-AIR Lexus Pipe Masters 2026 - DAY 3 PREVIOUSLY RECORDED",
-"channel": "World Surf League",
-"at": "2026-12-19T05:13+00:00",
-"views": 45293,
-"per_day": 112104,
-"short": false,
-"link": "https://www.youtube.com/watch?v=EnYnhNjzBnY",
-"surfers": [],
-"score": 93462
+"score": 165822
 },
 {
 "id": "gH-xW50rhCE",
 "title": "WAIMEA BAY BIGGEST SWELL IN 10 YEARS! ",
 "channel": "Nathan Florence",
 "at": "2026-12-09T01:56+00:00",
-"views": 582200,
-"per_day": 55234,
+"views": 582545,
+"per_day": 54430,
 "short": false,
 "link": "https://www.youtube.com/watch?v=gH-xW50rhCE",
 "surfers": [
 "nathan-florence"
 ],
-"score": 88463
+"score": 87442
 },
 {
 "id": "i84jk5edMI0",
 "title": "WSL Hainan Pro - Finals Day 2026",
 "channel": "World Surf League",
 "at": "2026-12-19T04:32+00:00",
-"views": 42974,
-"per_day": 99343,
+"views": 43949,
+"per_day": 73919,
 "short": false,
 "link": "https://www.youtube.com/watch?v=i84jk5edMI0",
 "surfers": [],
-"score": 83978
+"score": 66598
 },
 {
 "id": "xN4IV3gshSs",
 "title": "Official Surfline Update: World Champions ready to be crowned in more solid swell at Pipeline",
 "channel": "World Surf League",
 "at": "2026-12-18T23:55+00:00",
-"views": 20420,
-"per_day": 32696,
+"views": 22139,
+"per_day": 28148,
 "short": false,
 "link": "https://www.youtube.com/watch?v=xN4IV3gshSs",
 "surfers": [],
-"score": 29734
+"score": 26811
 },
 {
 "id": "kDvDGvcxla4",
 "title": "WORST PIPELINE PADDLE OUT ON THE BEST DAY OF THE SEASON SO FAR! ",
 "channel": "Nathan Florence",
 "at": "2026-11-29T19:33+00:00",
-"views": 286046,
-"per_day": 14442,
+"views": 286091,
+"per_day": 14327,
 "short": false,
 "link": "https://www.youtube.com/watch?v=kDvDGvcxla4",
 "surfers": [
 "nathan-florence"
 ],
-"score": 26241
-},
-{
-"id": "HPwEkS-oO68",
-"title": "Pipeline delivers for pivotal day of World Title and CT requalification stakes I 805 Post Show Day 3",
-"channel": "World Surf League",
-"at": "2026-12-18T03:22+00:00",
-"views": 34282,
-"per_day": 23145,
-"short": false,
-"link": "https://www.youtube.com/watch?v=HPwEkS-oO68",
-"surfers": [
-"gabriel-medina"
-],
-"score": 25034
+"score": 26075
 },
 {
 "id": "UaOL4cBTGzU",
 "title": "Rewatch - Waimea Bay is big again.",
 "channel": "Surfline",
 "at": "2026-12-17T01:16+00:00",
-"views": 51197,
-"per_day": 19931,
+"views": 51221,
+"per_day": 18758,
 "short": false,
 "link": "https://www.youtube.com/watch?v=UaOL4cBTGzU",
 "surfers": [],
-"score": 24068
-},
-{
-"id": "gerobjdlZnI",
-"title": "Griffin Colapinto vs Liam O'Brien | Lexus Pipe Masters 2026 - Round 4",
-"channel": "World Surf League",
-"at": "2026-12-18T03:16+00:00",
-"views": 32441,
-"per_day": 21847,
-"short": false,
-"link": "https://www.youtube.com/watch?v=gerobjdlZnI",
-"surfers": [
-"griffin-colapinto",
-"liam-obrien"
-],
-"score": 23636
+"score": 22930
 },
 {
 "id": "ArcPBpFytRY",
 "title": "We went for the left. Nobody saw the right coming.",
 "channel": "Surfline",
 "at": "2026-11-24T19:00+00:00",
-"views": 300081,
-"per_day": 12085,
+"views": 300167,
+"per_day": 12011,
 "short": false,
 "link": "https://www.youtube.com/watch?v=ArcPBpFytRY",
 "surfers": [],
-"score": 22975
+"score": 22862
 },
 {
 "id": "vAZ0GV_V0Yk",
 "title": "WSL Hainan Pro - Day 8 2026",
 "channel": "World Surf League",
 "at": "2026-12-18T10:14+00:00",
-"views": 24562,
-"per_day": 20549,
+"views": 24632,
+"per_day": 18148,
 "short": false,
 "link": "https://www.youtube.com/watch?v=vAZ0GV_V0Yk",
 "surfers": [],
-"score": 21295
-},
-{
-"id": "iXoh2k-ORJo",
-"title": "Joao Chianca vs Miguel Pupo | Lexus Pipe Masters 2026 - Round 4",
-"channel": "World Surf League",
-"at": "2026-12-18T03:22+00:00",
-"views": 25654,
-"per_day": 17318,
-"short": false,
-"link": "https://www.youtube.com/watch?v=iXoh2k-ORJo",
-"surfers": [
-"miguel-pupo",
-"joao-chianca"
-],
-"score": 18733
+"score": 19291
 },
 {
 "id": "sOn_y8IDZqE",
 "title": "PIPELINE OPENING DAY I PADDLE OUT ON MY 7’2! ",
 "channel": "Nathan Florence",
 "at": "2026-11-21T19:01+00:00",
-"views": 233260,
-"per_day": 8382,
+"views": 233276,
+"per_day": 8334,
 "short": false,
 "link": "https://www.youtube.com/watch?v=sOn_y8IDZqE",
 "surfers": [
 "nathan-florence"
 ],
-"score": 16302
+"score": 16227
 },
 {
 "id": "fr6YXoqVT0Q",
 "title": "The Catch Up Day 3: It’s Medina’s history to be made, plus Mignot’s magic and Robinson’s clinic",
 "channel": "World Surf League",
 "at": "2026-12-18T03:54+00:00",
-"views": 20660,
-"per_day": 14161,
+"views": 21518,
+"per_day": 13275,
 "short": false,
 "link": "https://www.youtube.com/watch?v=fr6YXoqVT0Q",
 "surfers": [],
-"score": 15270
+"score": 14620
 },
 {
 "id": "BO8LP8lMVzA",
 "title": "Highlights: Lexus Pipe Masters 2026 - Day 3",
 "channel": "World Surf League",
 "at": "2026-12-18T03:42+00:00",
-"views": 18535,
-"per_day": 12632,
+"views": 19495,
+"per_day": 11966,
 "short": false,
 "link": "https://www.youtube.com/watch?v=BO8LP8lMVzA",
 "surfers": [],
-"score": 13637
+"score": 13191
+},
+{
+"id": "tKrf4qOF-YQ",
+"title": "Giant NW swell hits Maverick’s",
+"channel": "Surfline",
+"at": "2026-12-19T14:58+00:00",
+"views": 2132,
+"per_day": 13353,
+"short": false,
+"link": "https://www.youtube.com/watch?v=tKrf4qOF-YQ",
+"surfers": [],
+"score": 9233
 },
 {
 "id": "U-m3QL6D7_4",
 "title": "The 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
 "channel": "Rip Curl",
 "at": "2026-12-02T23:21+00:00",
-"views": 36645,
-"per_day": 2201,
+"views": 36656,
+"per_day": 2181,
 "short": false,
 "link": "https://www.youtube.com/watch?v=U-m3QL6D7_4",
 "surfers": [],
-"score": 3863
+"score": 3834
 },
 {
 "id": "Yc2ZOH-1IKU",
 "title": "48 Hours Surfing Munich's Perfect Waves",
 "channel": "Red Bull Surfing",
 "at": "2026-11-24T15:00+00:00",
-"views": 40915,
-"per_day": 1637,
+"views": 40949,
+"per_day": 1628,
 "short": false,
 "link": "https://www.youtube.com/watch?v=Yc2ZOH-1IKU",
 "surfers": [],
-"score": 3116
+"score": 3102
 },
 {
 "id": "6UedLAlmGAQ",
 "title": "Banzai Pipeline raw session one week before the last event of the year",
 "channel": "Leonardo Fioravanti",
 "at": "2026-12-01T22:20+00:00",
-"views": 10824,
-"per_day": 612,
+"views": 10831,
+"per_day": 607,
 "short": false,
 "link": "https://www.youtube.com/watch?v=6UedLAlmGAQ",
 "surfers": [],
-"score": 1087
+"score": 1080
 },
 {
 "id": "YTevphr82KU",
 "title": "A Perfect 10 or a Heat Win? | Pro Surfing in Portugal",
 "channel": "Lakey Peterson",
 "at": "2026-12-04T15:00+00:00",
-"views": 9154,
-"per_day": 610,
+"views": 9160,
+"per_day": 604,
 "short": false,
 "link": "https://www.youtube.com/watch?v=YTevphr82KU",
 "surfers": [
 "lakey-peterson"
 ],
-"score": 1049
+"score": 1041
 },
 {
 "id": "kfNk51dU654",
 "title": "LONG WAVES AND LOWTIDE AQUASHOTS (With Jojo ep. 7)",
 "channel": "Johanne Defay",
 "at": "2026-12-10T09:41+00:00",
-"views": 5104,
-"per_day": 554,
+"views": 5114,
+"per_day": 545,
 "short": false,
 "link": "https://www.youtube.com/watch?v=kfNk51dU654",
 "surfers": [],
-"score": 863
+"score": 853
 },
 {
 "id": "r3iggt4QUVA",
 "title": "VLOG 22 // SURF DM 2026",
 "channel": "Tim Elter",
 "at": "2026-12-18T18:33+00:00",
-"views": 703,
-"per_day": 829,
+"views": 813,
+"per_day": 805,
 "short": false,
 "link": "https://www.youtube.com/watch?v=r3iggt4QUVA",
 "surfers": [],
-"score": 802
+"score": 806
 },
 {
 "id": "GCWO48fatLc",
 "title": "The Eddie 2026/27 | Opening Ceremony Highlights",
 "channel": "Rip Curl",
 "at": "2026-12-05T09:35+00:00",
-"views": 6475,
-"per_day": 455,
+"views": 6481,
+"per_day": 451,
 "short": false,
 "link": "https://www.youtube.com/watch?v=GCWO48fatLc",
 "surfers": [],
-"score": 774
+"score": 768
 },
 {
 "id": "BmvN75xA64Y",
 "title": "Phantom Max",
 "channel": "Hurley",
 "at": "2026-12-07T00:34+00:00",
-"views": 3799,
-"per_day": 302,
+"views": 3805,
+"per_day": 298,
 "short": false,
 "link": "https://www.youtube.com/watch?v=BmvN75xA64Y",
 "surfers": [],
-"score": 501
+"score": 496
 },
 {
 "id": "ejuNhSAuw5Q",
 "title": "THE UPS AND DOWNS OF PRO SURFING | With Jojo Ep.9",
 "channel": "Johanne Defay",
 "at": "2026-11-20T10:56+00:00",
-"views": 4410,
-"per_day": 151,
+"views": 4412,
+"per_day": 150,
 "short": false,
 "link": "https://www.youtube.com/watch?v=ejuNhSAuw5Q",
 "surfers": [],
-"score": 297
+"score": 296
 },
 {
 "id": "sJMvo_9bKZs",
 "title": "Perth Surf Park Construction Timelapse",
 "channel": "Wavepool Mag",
 "at": "2026-12-14T13:26+00:00",
-"views": 115,
-"per_day": 23,
+"views": 116,
+"per_day": 22,
 "short": false,
 "link": "https://www.youtube.com/watch?v=sJMvo_9bKZs",
 "surfers": [],
