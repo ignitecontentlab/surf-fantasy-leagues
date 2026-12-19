@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T22:04:53+00:00",
+ "updated_at": "2026-12-19T22:16:00+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -374,23 +374,23 @@
      "place": 1,
      "points": 10000
     },
+    "griffin-colapinto": {
+     "place": 9,
+     "points": 3320
+    },
     "yago-dora": {
      "place": 3,
      "points": 6085
+    },
+    "leonardo-fioravanti": {
+     "place": 9,
+     "points": 3320
     },
     "italo-ferreira": {
      "place": 9,
      "points": 3320
     },
-    "griffin-colapinto": {
-     "place": 9,
-     "points": 3320
-    },
     "miguel-pupo": {
-     "place": 9,
-     "points": 3320
-    },
-    "leonardo-fioravanti": {
      "place": 9,
      "points": 3320
     },
@@ -414,15 +414,15 @@
      "place": 17,
      "points": 1330
     },
+    "marco-mignot": {
+     "place": 17,
+     "points": 1330
+    },
     "liam-o-brien": {
      "place": 9,
      "points": 3320
     },
     "samuel-pupo": {
-     "place": 17,
-     "points": 1330
-    },
-    "marco-mignot": {
      "place": 17,
      "points": 1330
     },
@@ -2155,25 +2155,25 @@
    "roster_note": "Every surfer in the official ISA draw. Surfers already eliminated (121 men, 101 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
+    "griffin-colapinto": {
+     "place": 17,
+     "points": 1330
+    },
     "yago-dora": {
      "place": 7,
+     "points": 4745
+    },
+    "leonardo-fioravanti": {
+     "place": 5,
      "points": 4745
     },
     "italo-ferreira": {
      "place": 19,
      "points": 1330
     },
-    "griffin-colapinto": {
-     "place": 17,
-     "points": 1330
-    },
     "miguel-pupo": {
      "place": 41,
      "points": 265
-    },
-    "leonardo-fioravanti": {
-     "place": 5,
-     "points": 4745
     },
     "ethan-ewing": {
      "place": 1,
@@ -2191,13 +2191,13 @@
      "place": 11,
      "points": 3320
     },
-    "liam-o-brien": {
-     "place": 13,
-     "points": 3320
-    },
     "marco-mignot": {
      "place": 33,
      "points": 265
+    },
+    "liam-o-brien": {
+     "place": 13,
+     "points": 3320
     },
     "connor-o-leary": {
      "place": 21,
@@ -7466,11 +7466,19 @@
    "roster_note": "Championship Tour field plus 7 Trials surfers. Trials surfers can be picked now and only score if they win a spot in the main event. Teams can be changed until the end of the day after the Trials (2026-12-15). Picks closed when the main event heats started.",
    "conflicts": [],
    "results": {
+    "gabriel-medina": {
+     "place": 3,
+     "points": 6085
+    },
     "yago-dora": {
      "place": 9,
      "points": 3320
     },
     "italo-ferreira": {
+     "place": 5,
+     "points": 4745
+    },
+    "miguel-pupo": {
      "place": 5,
      "points": 4745
     },
@@ -7482,6 +7490,10 @@
      "place": 9,
      "points": 3320
     },
+    "jack-robinson": {
+     "place": 5,
+     "points": 4745
+    },
     "george-pittar": {
      "place": 17,
      "points": 1330
@@ -7489,6 +7501,10 @@
     "kauli-vaast": {
      "place": 9,
      "points": 3320
+    },
+    "marco-mignot": {
+     "place": 3,
+     "points": 6085
     },
     "liam-o-brien": {
      "place": 9,
