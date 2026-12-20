@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T22:16:00+00:00",
+ "updated_at": "2026-12-20T00:54:17+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -21,21 +21,21 @@
       "rank": 1
      },
      {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
       "key": "griffin-colapinto",
       "name": "Griffin Colapinto",
       "country": "United States",
-      "rank": 2
+      "rank": 3
      },
      {
       "key": "yago-dora",
       "name": "Yago Dora",
       "country": "Brazil",
-      "rank": 3
-     },
-     {
-      "key": "leonardo-fioravanti",
-      "name": "Leonardo Fioravanti",
-      "country": "Italy",
       "rank": 4
      },
      {
@@ -227,15 +227,15 @@
     ],
     "women": [
      {
-      "key": "carissa-moore",
-      "name": "Carissa Moore",
-      "country": "Hawaii",
-      "rank": 1
-     },
-     {
       "key": "molly-picklum",
       "name": "Molly Picklum",
       "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
       "rank": 2
      },
      {
@@ -6888,21 +6888,21 @@
       "rank": 1
      },
      {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
       "key": "griffin-colapinto",
       "name": "Griffin Colapinto",
       "country": "United States",
-      "rank": 2
+      "rank": 3
      },
      {
       "key": "yago-dora",
       "name": "Yago Dora",
       "country": "Brazil",
-      "rank": 3
-     },
-     {
-      "key": "leonardo-fioravanti",
-      "name": "Leonardo Fioravanti",
-      "country": "Italy",
       "rank": 4
      },
      {
@@ -7248,15 +7248,15 @@
     ],
     "women": [
      {
-      "key": "carissa-moore",
-      "name": "Carissa Moore",
-      "country": "Hawaii",
-      "rank": 1
-     },
-     {
       "key": "molly-picklum",
       "name": "Molly Picklum",
       "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
       "rank": 2
      },
      {
