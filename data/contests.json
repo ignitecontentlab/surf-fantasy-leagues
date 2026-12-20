@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T00:54:17+00:00",
+ "updated_at": "2026-12-20T01:08:58+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -374,6 +374,10 @@
      "place": 1,
      "points": 10000
     },
+    "leonardo-fioravanti": {
+     "place": 9,
+     "points": 3320
+    },
     "griffin-colapinto": {
      "place": 9,
      "points": 3320
@@ -381,10 +385,6 @@
     "yago-dora": {
      "place": 3,
      "points": 6085
-    },
-    "leonardo-fioravanti": {
-     "place": 9,
-     "points": 3320
     },
     "italo-ferreira": {
      "place": 9,
@@ -466,13 +466,13 @@
      "place": 9,
      "points": 3320
     },
-    "carissa-moore": {
-     "place": 3,
-     "points": 6085
-    },
     "molly-picklum": {
      "place": 5,
      "points": 4745
+    },
+    "carissa-moore": {
+     "place": 3,
+     "points": 6085
     },
     "caitlin-simmers": {
      "place": 1,
@@ -2155,16 +2155,16 @@
    "roster_note": "Every surfer in the official ISA draw. Surfers already eliminated (121 men, 101 women) stay listed but cannot be picked.",
    "conflicts": [],
    "results": {
+    "leonardo-fioravanti": {
+     "place": 5,
+     "points": 4745
+    },
     "griffin-colapinto": {
      "place": 17,
      "points": 1330
     },
     "yago-dora": {
      "place": 7,
-     "points": 4745
-    },
-    "leonardo-fioravanti": {
-     "place": 5,
      "points": 4745
     },
     "italo-ferreira": {
@@ -7470,6 +7470,14 @@
      "place": 3,
      "points": 6085
     },
+    "leonardo-fioravanti": {
+     "place": 1,
+     "points": 10000
+    },
+    "griffin-colapinto": {
+     "place": 2,
+     "points": 7800
+    },
     "yago-dora": {
      "place": 9,
      "points": 3320
@@ -7601,6 +7609,14 @@
     "luke-tema": {
      "place": 17,
      "points": 1330
+    },
+    "molly-picklum": {
+     "place": 1,
+     "points": 10000
+    },
+    "carissa-moore": {
+     "place": 2,
+     "points": 7800
     },
     "caitlin-simmers": {
      "place": 5,

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:15:05Z",
- "since": "2025-12-18",
+ "updated": "2026-12-20T01:08:13Z",
+ "since": "2025-12-19",
  "source": "World Surf League official event results pages",
  "events": {
   "lt-468": {
@@ -3222,6 +3222,41 @@
     }
    },
    "checked": "2026-12-19T06:23:22Z"
+  },
+  "ct-446": {
+   "wsl_id": "446",
+   "tour": "ct",
+   "tour_name": "Championship Tour",
+   "tier": "Event 12",
+   "name": "Lexus Pipe Masters",
+   "location": "Oahu, Hawaii, United States",
+   "start": "2026-12-08",
+   "end": "2026-12-20",
+   "status": "Completed",
+   "url": "https://www.worldsurfleague.com/events/2026/ct/446/lexus-pipe-masters",
+   "results": {
+    "men_champ": {
+     "name": "Leonardo Fioravanti",
+     "country": "ITA",
+     "score": 15.1
+    },
+    "men_runner": {
+     "name": "Griffin Colapinto",
+     "country": "USA",
+     "score": 15.1
+    },
+    "women_champ": {
+     "name": "Molly Picklum",
+     "country": "AUS",
+     "score": 8.93
+    },
+    "women_runner": {
+     "name": "Carissa Moore",
+     "country": "HAW",
+     "score": 3.4
+    }
+   },
+   "checked": "2026-12-20T01:08:12Z"
   }
  }
 }

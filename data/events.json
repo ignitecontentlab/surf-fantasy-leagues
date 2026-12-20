@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T22:15:05+00:00",
- "content_hash": "cdbff73e4d1f",
+ "updated_at": "2026-12-20T01:08:13+00:00",
+ "content_hash": "0e01fde6d3d7",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -39,54 +39,7 @@
    "partner": "Vans",
    "status": "live",
    "headlines": [],
-   "news_at": "2026-12-19T22:15:05+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-lexuspipemasters",
-   "name": "Lexus Pipe Masters",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "13",
-   "start": "2026-12-08",
-   "end": "2026-12-20",
-   "location": "Banzai Pipeline, Oahu, Hawaii",
-   "country": "HAW",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Best fit: same draft format as Peru. World titles decided here.",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Lexus Pipe Masters surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "status": "live",
-   "headlines": [
-    {
-     "title": "Lexus Pipe Masters Official Forecast (Fri PM Update)",
-     "date": "2026-12-12",
-     "source": "Surfline",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGQ0SGZiR0lhVHRubm9uZGFMRDhPaTYxZmVDdUZiSEFDdlJCd002OTRrUThzMnJlQ0ViTzAyQnZBcFZ0NzhFYVl5bGNZdkg2V1c1cEhmODBqZmsxQlRncjZMUHpiV013cGtDbDItSGZOQlFFLWJmUm14Q2Q4LVdjczZGTjRleV9tbGx2LXJUdGd6THc3bEQzS1pvbE1BY2phT1MtdjNpSl9qT0hiQjZ3c0ZTSGdFbjR4X1lmck15T00?oc=5"
-    },
-    {
-     "title": "This is it. The Lexus Pipe Masters will crown history | Dawn Patrol",
-     "date": "2026-12-08",
-     "source": "World Surf League",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlZJZ2p3YldldlNERnFZNUZ6MDVwRE9CMG92YXhGNDZrdm5ENkFoV0I3aXUwYkdHZFh1LVM3WkQxQkszQUEzN2NvRkNSQmRHQU9RNl85dnpFWXBBb2NrekdDMlhyT1c2Y0VpOVVzRmhDazkzY3lEd2pqQVpjTnVTUXVLb1IxR2xvSkJFdENFRVBSdkJwNTRCak9jNHdCSF9Fdk5ZV3c2S3ktclU5bWc?oc=5"
-    },
-    {
-     "title": "Free surf - Lexus Pipe Masters 2026",
-     "date": "2026-12-07",
-     "source": "World Surf League",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGh3bzZKeDNtVVF0NGtsdnlDNm90RHROUFY2Wm81T0UxNXJENDZhRHBfTWVsOFpGaXROOFBWaHNPWWZINjA4Tk05RTgtSEl1UDZVQzdRdVVmWE91bVdlTUhVcHhLZlRXU2t1aW1aMGZ2X05qLVhIZXlKY0h5bmJvZU9BcW0?oc=5"
-    },
-    {
-     "title": "2026 Lexus Pipe Masters Preview: World Title Showdown at Pipeline",
-     "date": "2026-12-07",
-     "source": "Monster Energy",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHZpcUpzUW43MWVwN25sRFg2VE01NnU3VVAxVHJEcWZPbW56dWJScUtKVmZpZk1iSE9WM2xZZF9OTkZsYWxmTWlRLURwaW1WSUp3UEJaalA5SzVBUm15clF0VDdpQ3F5X2dxQkxtVGZaVC1vaW5iZm9sLTFIcnJlb0NadGR2dnNEWXJxWXRiMjJOOWFPMHJrdjhzaUtVWU9pLWxQTHNVUk9yTDJFc0E?oc=5"
-    }
-   ],
-   "news_at": "2026-12-19T22:15:05+00:00"
+   "news_at": "2026-12-20T01:08:13+00:00"
   },
   {
    "id": "nazare-2026-27",
@@ -450,7 +403,7 @@
      "title": "Big wave surfing’s best gather for The Rip Curl Eddie Aikau Big Wave Invitational opening ceremony",
      "date": "2026-12-03",
      "url": "https://www.ripcurl.com/blogs/events/the-eddie-aikau-big-wave-invitational-opening-ceremony",
-     "age": 15
+     "age": 16
     },
     {
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
@@ -462,7 +415,7 @@
      "title": "Stories from the Eddie: Jack Soren",
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
-     "age": 297
+     "age": 298
     }
    ],
    "watch_note": "",
@@ -1411,6 +1364,71 @@
    "news_at": "2026-12-19T22:15:05+00:00"
   },
   {
+   "id": "wsl-ct-2026-lexuspipemasters",
+   "name": "Lexus Pipe Masters",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2026 Championship Tour",
+   "round": "13",
+   "start": "2026-12-08",
+   "end": "2026-12-20",
+   "location": "Banzai Pipeline, Oahu, Hawaii",
+   "country": "HAW",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Best fit: same draft format as Peru. World titles decided here.",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Lexus Pipe Masters surf",
+   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
+   "results": {
+    "men_champ": {
+     "name": "Leonardo Fioravanti",
+     "country": "ITA"
+    },
+    "men_runner": {
+     "name": "Griffin Colapinto",
+     "country": "USA"
+    },
+    "women_champ": {
+     "name": "Molly Picklum",
+     "country": "AUS"
+    },
+    "women_runner": {
+     "name": "Carissa Moore",
+     "country": "HAW"
+    }
+   },
+   "status": "completed",
+   "headlines": [
+    {
+     "title": "Lexus Pipe Masters Official Forecast (Fri PM Update)",
+     "date": "2026-12-12",
+     "source": "Surfline",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGQ0SGZiR0lhVHRubm9uZGFMRDhPaTYxZmVDdUZiSEFDdlJCd002OTRrUThzMnJlQ0ViTzAyQnZBcFZ0NzhFYVl5bGNZdkg2V1c1cEhmODBqZmsxQlRncjZMUHpiV013cGtDbDItSGZOQlFFLWJmUm14Q2Q4LVdjczZGTjRleV9tbGx2LXJUdGd6THc3bEQzS1pvbE1BY2phT1MtdjNpSl9qT0hiQjZ3c0ZTSGdFbjR4X1lmck15T00?oc=5"
+    },
+    {
+     "title": "This is it. The Lexus Pipe Masters will crown history | Dawn Patrol",
+     "date": "2026-12-08",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlZJZ2p3YldldlNERnFZNUZ6MDVwRE9CMG92YXhGNDZrdm5ENkFoV0I3aXUwYkdHZFh1LVM3WkQxQkszQUEzN2NvRkNSQmRHQU9RNl85dnpFWXBBb2NrekdDMlhyT1c2Y0VpOVVzRmhDazkzY3lEd2pqQVpjTnVTUXVLb1IxR2xvSkJFdENFRVBSdkJwNTRCak9jNHdCSF9Fdk5ZV3c2S3ktclU5bWc?oc=5"
+    },
+    {
+     "title": "Free surf - Lexus Pipe Masters 2026",
+     "date": "2026-12-07",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGh3bzZKeDNtVVF0NGtsdnlDNm90RHROUFY2Wm81T0UxNXJENDZhRHBfTWVsOFpGaXROOFBWaHNPWWZINjA4Tk05RTgtSEl1UDZVQzdRdVVmWE91bVdlTUhVcHhLZlRXU2t1aW1aMGZ2X05qLVhIZXlKY0h5bmJvZU9BcW0?oc=5"
+    },
+    {
+     "title": "2026 Lexus Pipe Masters Preview: World Title Showdown at Pipeline",
+     "date": "2026-12-07",
+     "source": "Monster Energy",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHZpcUpzUW43MWVwN25sRFg2VE01NnU3VVAxVHJEcWZPbW56dWJScUtKVmZpZk1iSE9WM2xZZF9OTkZsYWxmTWlRLURwaW1WSUp3UEJaalA5SzVBUm15clF0VDdpQ3F5X2dxQkxtVGZaVC1vaW5iZm9sLTFIcnJlb0NadGR2dnNEWXJxWXRiMjJOOWFPMHJrdjhzaUtVWU9pLWxQTHNVUk9yTDJFc0E?oc=5"
+    }
+   ],
+   "news_at": "2026-12-19T22:15:05+00:00"
+  },
+  {
    "id": "isa-wpsc-2026",
    "name": "ISA World Para Surfing Championship",
    "org": "ISA",
@@ -1668,5 +1686,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-19T22:15:05+00:00"
+ "checked_at": "2026-12-20T01:08:13+00:00"
 }

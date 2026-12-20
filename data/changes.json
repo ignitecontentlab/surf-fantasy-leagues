@@ -1,6 +1,36 @@
 {
  "changes": [
   {
+   "at": "2026-12-20T01:08:13+00:00",
+   "event": "wsl-ct-2026-lexuspipemasters",
+   "text": "**Lexus Pipe Masters**: status changed from `live` to `completed`",
+   "important": true
+  },
+  {
+   "at": "2026-12-20T01:08:13+00:00",
+   "event": "wsl-ct-2026-lexuspipemasters",
+   "text": "**Lexus Pipe Masters**: Men's winner posted: Leonardo Fioravanti",
+   "important": true
+  },
+  {
+   "at": "2026-12-20T01:08:13+00:00",
+   "event": "wsl-ct-2026-lexuspipemasters",
+   "text": "**Lexus Pipe Masters**: Men's runner-up posted: Griffin Colapinto",
+   "important": false
+  },
+  {
+   "at": "2026-12-20T01:08:13+00:00",
+   "event": "wsl-ct-2026-lexuspipemasters",
+   "text": "**Lexus Pipe Masters**: Women's winner posted: Molly Picklum",
+   "important": true
+  },
+  {
+   "at": "2026-12-20T01:08:13+00:00",
+   "event": "wsl-ct-2026-lexuspipemasters",
+   "text": "**Lexus Pipe Masters**: Women's runner-up posted: Carissa Moore",
+   "important": false
+  },
+  {
    "at": "2026-12-08T05:20:22+00:00",
    "event": "isa-wjsc-2026",
    "text": "**ISA World Junior Surfing Championship**: Men's winner posted: Jett Maughan",
