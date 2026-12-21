@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T17:16:18+00:00",
+ "updated_at": "2026-12-21T19:09:18+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -87,8 +87,8 @@
       "rank": 12
      },
      {
-      "key": "liam-o-brien",
-      "name": "Liam O'Brien",
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
       "country": "Australia",
       "rank": 13
      },
@@ -105,8 +105,8 @@
       "rank": 15
      },
      {
-      "key": "connor-o-leary",
-      "name": "Connor O'Leary",
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
       "country": "Japan",
       "rank": 16
      },
@@ -368,7 +368,12 @@
    },
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
-   "conflicts": [],
+   "conflicts": [
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
    "results": {
     "gabriel-medina": {
      "place": 1,
@@ -6954,8 +6959,8 @@
       "rank": 12
      },
      {
-      "key": "liam-o-brien",
-      "name": "Liam O'Brien",
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
       "country": "Australia",
       "rank": 13
      },
@@ -6972,8 +6977,8 @@
       "rank": 15
      },
      {
-      "key": "connor-o-leary",
-      "name": "Connor O'Leary",
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
       "country": "Japan",
       "rank": 16
      },
@@ -7239,7 +7244,12 @@
    },
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
-   "conflicts": [],
+   "conflicts": [
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
    "results": {
     "gabriel-medina": {
      "place": 3,
