@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T22:30:43+00:00",
- "content_hash": "76160236f2ac",
+ "updated_at": "2026-12-21T02:15:54+00:00",
+ "content_hash": "142462c3828e",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -21,26 +21,6 @@
   }
  },
  "events": [
-  {
-   "id": "vans-triple-crown-2026",
-   "name": "Vans Triple Crown of Surfing",
-   "org": "WSL / Vans",
-   "series": "North Shore",
-   "start": "2026-11-13",
-   "end": "2026-12-20",
-   "location": "Haleiwa, Sunset Beach and Pipeline, Oahu",
-   "kind": "series",
-   "live": "link",
-   "pool": "Season pool across 3 North Shore events",
-   "official": "https://www.worldsurfleague.com/",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Vans Triple Crown surfing",
-   "host": "WSL",
-   "partner": "Vans",
-   "status": "live",
-   "headlines": [],
-   "news_at": "2026-12-20T22:30:43+00:00"
-  },
   {
    "id": "nazare-2026-27",
    "name": "TUDOR Nazaré Big Wave Challenge",
@@ -70,16 +50,16 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOV8wWmZXTjUyQ2RBclRsWW05S0NjenRJamN2SngtSjMzMDhHcmhWX1ZvU3VGYTZ5NWlMWnRKejZXUW9MUnhNRnl1WTg1UFpkV3hfS0JZTlR4T1RuVG51OWlMSWg0ZTNYbE0zbHpaeGQ1UWl5QTlwaXBpVXBERVBxMlI0cXZtX2dQNkFCeVdldDZjSEJYOElER0Fjb0JVNUNVNTdydGJpbUE?oc=5"
     },
     {
-     "title": "Did anyone surf Nazaré during Storm Diane? Nic von Rupp caught a tow-in wave on Sunday",
-     "date": "2026-12-20",
-     "source": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamoyWU0wX056YUJ1Z2lER18wZWtiVmNERVZIU2JkRkNKRG4zM2F2ekdLRzVQbnlLTHZLSVFqODh6MmhaRWoyRGhrdzhUR1BnN3JQTUQwemdqdHZWbkRTZnpBSFpUSVY1c2paZm4xejgtVWpfSTVXd0paSnBzMXRUMDRLcG9kVXJ6dW1CRjJ3UkVCZUIxZmtNSnl1Um1FZw?oc=5"
-    },
-    {
      "title": "Who is Nic von Rupp? The Portuguese surfer who rode Nazaré in Storm Diane",
      "date": "2026-12-20",
      "source": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
+    },
+    {
+     "title": "Monster Nazare Swell Could See 100-Foot Waves This Weekend",
+     "date": "2026-12-16",
+     "source": "SURFER Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN3hfcXBadUhjMlRDei1nUUpoYkFwOXF0NTZrQXpNTHdtSlo5a191b3hDRERZdmtpbGJrTUtEWFJjbVc5UEFTN29tNnlGb3FPNFZzbE03cWhaZGlQUmlIU2tCS0EweFpCeDI3Skt2elIyRWtRYmJjTEZyVmdDQklMbTZB?oc=5"
     },
     {
      "title": "Chilean Big-Wave Charger Survived Nazaré, Then AI Footage Stole Her Moment",
@@ -88,7 +68,7 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQby1FTWpZbUV6cldOUEFKZ183WkNocjZVZXpmOHFHM0gwMVZaQVpZR2JEV1h1cWRYN292aE9CR0IzX3hqdHJMV1RiNHRTcml4cklVSER4TXVYOG9qeU1EanBuYVhMeUtQWm1RdzVDNEo5MWQyeGJ6Mmd1OVdJWEU5VmIweHd2MkhxRHRiRnRxcGY1QQ?oc=5"
     }
    ],
-   "news_at": "2026-12-20T22:30:43+00:00"
+   "news_at": "2026-12-21T02:15:54+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -403,7 +383,7 @@
      "title": "Big wave surfing’s best gather for The Rip Curl Eddie Aikau Big Wave Invitational opening ceremony",
      "date": "2026-12-03",
      "url": "https://www.ripcurl.com/blogs/events/the-eddie-aikau-big-wave-invitational-opening-ceremony",
-     "age": 16
+     "age": 17
     },
     {
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
@@ -446,7 +426,7 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTBUSlpzbVVLTVU5R3pra1l6QktmVXR3U1NPOURDdVUzU2NBdV9hNmNuZmN2d20zSmVvS3JTT0FCajRDc25UTTJCbXlZOW04dFV5LXpXRndYckZzcjBZSmRrQmE2dW02U2c0NER4a01OZVRtS1puYVc3bGo5bEJzM1IwcGRuMDBlbkdVcGNwVjY?oc=5"
     }
    ],
-   "news_at": "2026-12-20T22:30:43+00:00"
+   "news_at": "2026-12-21T02:15:54+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -483,7 +463,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-20T22:30:43+00:00"
+   "news_at": "2026-12-21T02:15:54+00:00"
   },
   {
    "id": "la28-surfing",
@@ -528,7 +508,7 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwNXhuaXVlMkJPVUx1UXduS1NiSE5mc3JjdDhTV0lmTlhFckhCWk12U2Z6WXJOcjRVNHl5Nmk2WFJndXpCRG9hQVVOYTF4em1peGV0c2l2UlctdzB6eFloWGJHc09IV0pPMHRia3ZB?oc=5"
     }
    ],
-   "news_at": "2026-12-20T22:30:43+00:00"
+   "news_at": "2026-12-21T02:15:54+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1426,6 +1406,26 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHZpcUpzUW43MWVwN25sRFg2VE01NnU3VVAxVHJEcWZPbW56dWJScUtKVmZpZk1iSE9WM2xZZF9OTkZsYWxmTWlRLURwaW1WSUp3UEJaalA5SzVBUm15clF0VDdpQ3F5X2dxQkxtVGZaVC1vaW5iZm9sLTFIcnJlb0NadGR2dnNEWXJxWXRiMjJOOWFPMHJrdjhzaUtVWU9pLWxQTHNVUk9yTDJFc0E?oc=5"
     }
    ],
+   "news_at": "2026-12-21T02:15:54+00:00"
+  },
+  {
+   "id": "vans-triple-crown-2026",
+   "name": "Vans Triple Crown of Surfing",
+   "org": "WSL / Vans",
+   "series": "North Shore",
+   "start": "2026-11-13",
+   "end": "2026-12-20",
+   "location": "Haleiwa, Sunset Beach and Pipeline, Oahu",
+   "kind": "series",
+   "live": "link",
+   "pool": "Season pool across 3 North Shore events",
+   "official": "https://www.worldsurfleague.com/",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Vans Triple Crown surfing",
+   "host": "WSL",
+   "partner": "Vans",
+   "status": "finished",
+   "headlines": [],
    "news_at": "2026-12-20T22:30:43+00:00"
   },
   {
@@ -1686,5 +1686,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-20T22:30:43+00:00"
+ "checked_at": "2026-12-21T02:15:54+00:00"
 }
