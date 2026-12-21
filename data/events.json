@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T07:43:22+00:00",
- "content_hash": "7d59bdb49e18",
+ "updated_at": "2026-12-21T17:15:13+00:00",
+ "content_hash": "25beec493a6c",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -9,6 +9,9 @@
   "wikipedia_2027": {
    "ok": true,
    "note": "season page not published yet"
+  },
+  "news": {
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -47,16 +50,16 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOV8wWmZXTjUyQ2RBclRsWW05S0NjenRJamN2SngtSjMzMDhHcmhWX1ZvU3VGYTZ5NWlMWnRKejZXUW9MUnhNRnl1WTg1UFpkV3hfS0JZTlR4T1RuVG51OWlMSWg0ZTNYbE0zbHpaeGQ1UWl5QTlwaXBpVXBERVBxMlI0cXZtX2dQNkFCeVdldDZjSEJYOElER0Fjb0JVNUNVNTdydGJpbUE?oc=5"
     },
     {
-     "title": "Who is Nic von Rupp? The Portuguese surfer who rode Nazaré in Storm Diane",
-     "date": "2026-12-20",
-     "source": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
-    },
-    {
      "title": "Why does Nazaré get such giant waves? An underwater canyon bends Storm Diane's swell onto one beach",
      "date": "2026-12-20",
      "source": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3ZCRzZxRjlfdEpLeTBIeDNHSEpXX0RqcFdRV1lnNVc4dU8xY3lWb2dET3g5MWZNWHZ3MEo2T3djRDdxY1V4d0RreDNWTnVwRUdCdDhWUXRzM2UwNmljUGxiVVFudEx1OEdtT0JMa2FqeTA3UmpBSGRBaEk0RHNNUHAtcjFTOGJvOVhjYndTMUQ1dHc5MkwxWWd4TkFxSmR5V2FV?oc=5"
+    },
+    {
+     "title": "Who is Nic von Rupp? The Portuguese surfer who rode Nazaré in Storm Diane",
+     "date": "2026-12-20",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     },
     {
      "title": "Who is Sebastian Steudtner? The German who surfed the biggest wave on record",
@@ -65,7 +68,7 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RJQk5fMjg4YjFQRHdZa3pYRWNKR1ZHdHdtcl9PeEtPM0RrY2FhZ1ZFeFVYRVIxcC15MjFSMU03TThpNEhGa2hrYmxpZDBCMkFlYnl2SUppQnRoWXFUVUk3T0pxN0ZQYUp2T3JpMFFoazVUS2w4bXotS1VFVXEzWVZuTlZlaWdjcjdGU1hmSTlYM0FIdExKeUMzTkZnamIzN0FhM1lR?oc=5"
     }
    ],
-   "news_at": "2026-12-21T07:43:22+00:00"
+   "news_at": "2026-12-21T17:15:13+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -423,7 +426,7 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTBUSlpzbVVLTVU5R3pra1l6QktmVXR3U1NPOURDdVUzU2NBdV9hNmNuZmN2d20zSmVvS3JTT0FCajRDc25UTTJCbXlZOW04dFV5LXpXRndYckZzcjBZSmRrQmE2dW02U2c0NER4a01OZVRtS1puYVc3bGo5bEJzM1IwcGRuMDBlbkdVcGNwVjY?oc=5"
     }
    ],
-   "news_at": "2026-12-21T07:43:22+00:00"
+   "news_at": "2026-12-21T17:15:13+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -442,7 +445,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-21T07:43:22+00:00"
+   "news_at": "2026-12-21T17:15:13+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -460,7 +463,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-21T07:43:22+00:00"
+   "news_at": "2026-12-21T17:15:13+00:00"
   },
   {
    "id": "la28-surfing",
@@ -505,7 +508,7 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwNXhuaXVlMkJPVUx1UXduS1NiSE5mc3JjdDhTV0lmTlhFckhCWk12U2Z6WXJOcjRVNHl5Nmk2WFJndXpCRG9hQVVOYTF4em1peGV0c2l2UlctdzB6eFloWGJHc09IV0pPMHRia3ZB?oc=5"
     }
    ],
-   "news_at": "2026-12-21T07:43:22+00:00"
+   "news_at": "2026-12-21T17:15:13+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1391,19 +1394,19 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGQ0SGZiR0lhVHRubm9uZGFMRDhPaTYxZmVDdUZiSEFDdlJCd002OTRrUThzMnJlQ0ViTzAyQnZBcFZ0NzhFYVl5bGNZdkg2V1c1cEhmODBqZmsxQlRncjZMUHpiV013cGtDbDItSGZOQlFFLWJmUm14Q2Q4LVdjczZGTjRleV9tbGx2LXJUdGd6THc3bEQzS1pvbE1BY2phT1MtdjNpSl9qT0hiQjZ3c0ZTSGdFbjR4X1lmck15T00?oc=5"
     },
     {
+     "title": "Lexus Pipe Masters: Ultimate World Title spoilers are ready and waiting",
+     "date": "2026-12-10",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSndMeGp3VzhWRVg2NW93OTFUUVVENkhkWDVkM1p2dC04V2M0bkdWSkpSMG1zSWVtbWJmR1FGYkFKYno5Q0E1UE9pUnlFWmh1cGNFbWs4ZnJKWnhqcVJWUjlDb3JDZVV6VFRrblpFZTA0NzZUWmZFU3JzUjhPOHZVNGpTSHFzdnluczJtZ09kQWhza3kzS0FrZmlaSjAyT1lyUmNVYTNMT05wOFg4djVwY1JnSEtvUQ?oc=5"
+    },
+    {
      "title": "This is it. The Lexus Pipe Masters will crown history | Dawn Patrol",
      "date": "2026-12-08",
      "source": "World Surf League",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlZJZ2p3YldldlNERnFZNUZ6MDVwRE9CMG92YXhGNDZrdm5ENkFoV0I3aXUwYkdHZFh1LVM3WkQxQkszQUEzN2NvRkNSQmRHQU9RNl85dnpFWXBBb2NrekdDMlhyT1c2Y0VpOVVzRmhDazkzY3lEd2pqQVpjTnVTUXVLb1IxR2xvSkJFdENFRVBSdkJwNTRCak9jNHdCSF9Fdk5ZV3c2S3ktclU5bWc?oc=5"
-    },
-    {
-     "title": "2026 Lexus Pipe Masters Preview: World Title Showdown at Pipeline",
-     "date": "2026-12-07",
-     "source": "Monster Energy",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHZpcUpzUW43MWVwN25sRFg2VE01NnU3VVAxVHJEcWZPbW56dWJScUtKVmZpZk1iSE9WM2xZZF9OTkZsYWxmTWlRLURwaW1WSUp3UEJaalA5SzVBUm15clF0VDdpQ3F5X2dxQkxtVGZaVC1vaW5iZm9sLTFIcnJlb0NadGR2dnNEWXJxWXRiMjJOOWFPMHJrdjhzaUtVWU9pLWxQTHNVUk9yTDJFc0E?oc=5"
     }
    ],
-   "news_at": "2026-12-21T07:43:22+00:00"
+   "news_at": "2026-12-21T17:15:13+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -1683,5 +1686,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-21T09:11:50+00:00"
+ "checked_at": "2026-12-21T17:15:13+00:00"
 }
