@@ -8,11 +8,11 @@
 "languages": "English",
 "population": 27614411
 },
-"history": "Indigenous Australians comprise two broad groups: Aboriginal Australians, who are the various Indigenous peoples of the Australian mainland and many of its islands, including Tasmania Torres Strait Islanders, who are a distinct Melanesian people of Torres Strait Islands",
+"history": "Indigenous Australians comprise two broad groups: Aboriginal Australians, who are the various Indigenous peoples of the Australian mainland and many of its islands, including Tasmania Torres Strait Islanders, who are a distinct Melanesian people of the Torres Strait Islands",
 "lat": -25,
 "lon": 133,
 "qid": "Q408",
-"summary": "Australia, officially the Commonwealth of Australia, is a country comprising the mainland of the Australian continent, the island of Tasmania and numerous smaller islands. It has a land area of 7,688,287 km2 (2,968,464 sq mi), making it the sixth-largest country in the world, and is the world's flattest and driest inhabited continent. It is a megadiverse country, and its size gives it a wide variety of landscapes and climates, including large deserts centrally and tropical rainforests along the coast. The ancestors of Aboriginal Australians began arriving from Southeast Asia 50,000 to 65,000 years ago, during the Last Glacial Period. By the time of British settlement, Aboriginal Australians spoke more than 250 distinct languages and had one of the oldest living cultures in the world. Australia's written history commenced with Dutch exploration of most of the coastline in the 17th century. British colonisation began in 1788 with the establishment of the penal colony of New South Wales.",
+"summary": "Australia, officially the Commonwealth of Australia, is a country comprising the mainland of the Australian continent, the island of Tasmania and numerous smaller islands. It has a land area of 7,688,287 km2 (2,968,464 sq mi), making it the sixth-largest country in the world. The Australian mainland is the world's flattest and driest inhabited continent. It is a megadiverse country, and its size gives it a wide variety of landscapes and climates, including large deserts in the interior and tropical rainforests along the coast. The ancestors of Aboriginal Australians began arriving from Southeast Asia 50,000 to 65,000 years ago, during the Last Glacial Period. By the time of British settlement, Aboriginal Australians spoke more than 250 distinct languages and had one of the oldest living cultures in the world. Australia's written history commenced with Dutch exploration of most of the coastline in the 17th century. British colonisation began in 1788 with the establishment of the penal colony of New South Wales.",
 "surfing": {
 "desc": "",
 "lat": null,
@@ -160,16 +160,11 @@
 },
 "Philippines": {
 "desc": "Archipelagic country in Southeast Asia",
-"facts": {
-"capital": "Manila",
-"currency": "Philippine peso",
-"languages": "English, Filipino, Taglish",
-"population": 112729484
-},
+"facts": {},
 "history": "There is evidence of early hominins living in what is now the Philippines as early as 709,000 years ago. Bones from Callao Cave potentially represent an otherwise unknown species, Homo luzonensis, who lived 50,000 to 67,000 years ago. The oldest modern human remains on the islands are from the Tabon Caves of Palawan, U/Th-dated to 47,000 ± 11–10,000 years ago. Tabon Man is presumably a Negrito, among the archipelago's earliest inhabitants descended from the first human migrations out of Africa via the coastal route along southern Asia to the now-sunken landmasses of Sundaland and Sahul. The first Austronesians reached the Philippines from Taiwan around 2200 BC, settling the Batanes Islands (where they built stone fortresses known as ijangs) and northern Luzon. Jade artifacts have been dated to 2000 BC, with lingling-o jade items made in Luzon with raw materials from Taiwan.",
 "lat": 13,
 "lon": 122,
-"qid": "Q928",
+"qid": null,
 "summary": "The Philippines, officially the Republic of the Philippines, is an archipelagic country in Southeast Asia. Located in the western Pacific Ocean, it consists of about 7,641 islands, with a total area of about 300,000 square kilometers. The islands are broadly categorized into three main geographical divisions: from north to south, Luzon, Visayas, and Mindanao. With a population of over 114 million, it is the world's thirteenth-most-populous country. The Philippines is bounded by the South China Sea to the west, the Philippine Sea to the east, and the Celebes Sea to the south. It shares maritime borders with Taiwan to the north, Japan to the northeast, Palau to southeast, Indonesia to the south, Malaysia to the southwest, Vietnam to the west, and China to the northwest. It has diverse ethnicities and a rich culture. Manila is the country's capital, and its most populated city is Quezon City. Both are within Metro Manila. Negritos, the archipelago's earliest inhabitants, were followed by waves of Austronesian peoples.",
 "surfing": null,
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/960px-Flag_of_the_Philippines.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -250,7 +245,7 @@
 "lat": 40,
 "lon": -100,
 "qid": "Q30",
-"summary": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America. It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C. The 48 contiguous states border Canada to the north and Mexico to the south, with the semi-exclave of Alaska in the northwest and the archipelago of Hawaii in the Pacific Ocean. The United States also asserts sovereignty over five major island territories and various uninhabited islands in Oceania and the Caribbean. It has the world's fourth-largest total area and third-largest population, exceeding 341 million. Paleo-Indians migrated from North Asia to North America at least 15,000 years ago and formed various civilizations. Beginning in 1607, British colonization established the Thirteen Colonies. The 18th-century American Enlightenment spread values of republicanism and liberalism there, and clashes with the British Crown over taxation without parliamentary representation, among other denied rights, sparked the American Revolution.",
+"summary": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America. It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C. The 48 contiguous states border Canada to the north and Mexico to the south, with the semi-exclave of Alaska in the northwest and the archipelago of Hawaii in the Pacific Ocean. The United States also asserts sovereignty over five major island territories and various uninhabited islands in Oceania and the Caribbean. It has the world's fourth-largest total area and third-largest population, exceeding 342 million. Paleo-Indians migrated from North Asia to North America at least 15,000 years ago and formed various civilizations. Beginning in 1607, British colonization established the Thirteen Colonies. The 18th-century American Enlightenment spread values of republicanism and liberalism there, and clashes with the British Crown over taxation without parliamentary representation, among other denied rights, sparked the American Revolution.",
 "surfing": null,
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/960px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "title": "United States",
@@ -288,7 +283,7 @@
 },
 "places": {
 "bells-beach": {
-"checked_at": "2026-12-14T10:33:30+00:00",
+"checked_at": "2026-12-21T18:02:16+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -501,7 +496,7 @@
 }
 },
 "cloud-9": {
-"checked_at": "2026-12-14T10:33:31+00:00",
+"checked_at": "2026-12-21T18:02:19+00:00",
 "country_name": "Philippines",
 "guessed": false,
 "guide": {
@@ -612,7 +607,7 @@
 }
 },
 "cloudbreak": {
-"checked_at": "2026-12-14T10:33:32+00:00",
+"checked_at": "2026-12-21T18:02:20+00:00",
 "country_name": "Fiji",
 "guessed": false,
 "guide": {
@@ -728,7 +723,7 @@
 "town": null
 },
 "dsrt-surf": {
-"checked_at": "2026-12-14T10:33:33+00:00",
+"checked_at": "2026-12-21T18:02:22+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -965,7 +960,7 @@
 }
 },
 "el-salvador-expected": {
-"checked_at": "2026-12-14T10:33:35+00:00",
+"checked_at": "2026-12-21T18:02:23+00:00",
 "country_name": "El Salvador",
 "guessed": true,
 "guide": {
@@ -1206,7 +1201,7 @@
 }
 },
 "el-sunzal": {
-"checked_at": "2026-12-14T10:33:36+00:00",
+"checked_at": "2026-12-21T18:02:23+00:00",
 "country_name": "El Salvador",
 "guessed": false,
 "guide": {
@@ -1308,7 +1303,7 @@
 }
 },
 "hudayriat": {
-"checked_at": "2026-12-14T10:33:37+00:00",
+"checked_at": "2026-12-21T18:02:25+00:00",
 "country_name": "United Arab Emirates",
 "guessed": false,
 "guide": {
@@ -1626,7 +1621,7 @@
 }
 },
 "jinzun": {
-"checked_at": "2026-12-14T10:33:38+00:00",
+"checked_at": "2026-12-21T18:02:27+00:00",
 "country_name": "Taiwan",
 "guessed": false,
 "guide": {
@@ -1802,7 +1797,7 @@
 }
 },
 "margaret-river": {
-"checked_at": "2026-12-14T10:33:39+00:00",
+"checked_at": "2026-12-21T18:02:29+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -2001,7 +1996,7 @@
 "town": null
 },
 "nazare": {
-"checked_at": "2026-12-14T10:33:41+00:00",
+"checked_at": "2026-12-21T18:02:30+00:00",
 "country_name": "Portugal",
 "guessed": false,
 "guide": {
@@ -2213,7 +2208,7 @@
 }
 },
 "newcastle": {
-"checked_at": "2026-12-14T10:33:43+00:00",
+"checked_at": "2026-12-21T18:02:31+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -2490,7 +2485,7 @@
 }
 },
 "north-shore-oahu": {
-"checked_at": "2026-12-14T10:33:44+00:00",
+"checked_at": "2026-12-21T18:02:33+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -2704,7 +2699,7 @@
 }
 },
 "punta-roca-sv": {
-"checked_at": "2026-12-14T10:33:45+00:00",
+"checked_at": "2026-12-21T18:02:34+00:00",
 "country_name": "El Salvador",
 "guessed": false,
 "guide": {
@@ -2810,7 +2805,7 @@
 }
 },
 "punta-rocas": {
-"checked_at": "2026-12-14T10:33:47+00:00",
+"checked_at": "2026-12-21T18:02:35+00:00",
 "country_name": "Peru",
 "guessed": false,
 "guide": {
@@ -3025,7 +3020,7 @@
 }
 },
 "raglan": {
-"checked_at": "2026-12-14T10:33:48+00:00",
+"checked_at": "2026-12-21T18:02:36+00:00",
 "country_name": "New Zealand",
 "guessed": false,
 "guide": null,
@@ -3112,7 +3107,7 @@
 "town": null
 },
 "saquarema": {
-"checked_at": "2026-12-14T10:33:49+00:00",
+"checked_at": "2026-12-21T18:02:37+00:00",
 "country_name": "Brazil",
 "guessed": false,
 "guide": {
@@ -3165,7 +3160,7 @@
 "town": null
 },
 "snapper-rocks": {
-"checked_at": "2026-12-14T10:33:50+00:00",
+"checked_at": "2026-12-21T18:02:38+00:00",
 "country_name": "Australia",
 "guessed": false,
 "guide": {
@@ -3456,7 +3451,7 @@
 }
 },
 "supertubos": {
-"checked_at": "2026-12-14T10:33:51+00:00",
+"checked_at": "2026-12-21T18:02:39+00:00",
 "country_name": "Portugal",
 "guessed": false,
 "guide": {
@@ -3652,7 +3647,7 @@
 }
 },
 "teahupoo": {
-"checked_at": "2026-12-14T10:33:52+00:00",
+"checked_at": "2026-12-21T18:02:40+00:00",
 "country_name": "French Polynesia",
 "guessed": false,
 "guide": {
@@ -3813,7 +3808,7 @@
 "town": null
 },
 "trestles": {
-"checked_at": "2026-12-14T10:33:55+00:00",
+"checked_at": "2026-12-21T18:02:42+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -4045,7 +4040,7 @@
 }
 },
 "waimea-bay": {
-"checked_at": "2026-12-14T10:33:57+00:00",
+"checked_at": "2026-12-21T18:02:44+00:00",
 "country_name": "United States",
 "guessed": false,
 "guide": {
@@ -4259,5 +4254,5 @@
 }
 }
 },
-"updated_at": "2026-12-21T17:16:18+00:00"
+"updated_at": "2026-12-21T18:03:04+00:00"
 }
