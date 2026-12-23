@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T00:49:52+00:00",
+ "updated": "2026-12-23T06:37:29+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-23T00:49:52+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-23T00:49:52+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-23T00:49:52+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-23T00:49:52+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-23T06:37:29+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-23T06:37:29+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-23T06:37:29+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-23T06:37:29+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -891,6 +891,20 @@
      "was_live": false,
      "org": "WSL",
      "seen": "2026-12-21T19:25:15+00:00"
+    },
+    {
+     "id": "nv4HtsAbdjk",
+     "title": "People On Tour VLog: Lexus Pipe Masters 2026 - em português",
+     "kind": "other",
+     "lang": "en",
+     "day": null,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-23T06:37:29+00:00"
     },
     {
      "id": "fLnjpV28Z10",
