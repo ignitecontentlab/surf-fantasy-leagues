@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T17:44:49+00:00",
- "content_hash": "f2b3bc6541d1",
+ "updated_at": "2026-12-23T22:15:48+00:00",
+ "content_hash": "452188367fbf",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -9,6 +9,9 @@
   "wikipedia_2027": {
    "ok": true,
    "note": "season page not published yet"
+  },
+  "news": {
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -65,7 +68,7 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     }
    ],
-   "news_at": "2026-12-23T17:44:49+00:00"
+   "news_at": "2026-12-23T22:15:48+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -386,7 +389,7 @@
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
      "date": "2026-10-29",
      "url": "https://www.ripcurl.com/blogs/events/invitees-announced-for-2026-27-rip-curl-eddie-aikau-big-wave-invitational",
-     "age": 54
+     "age": 55
     },
     {
      "title": "Stories from the Eddie: Jack Soren",
@@ -399,22 +402,22 @@
    "status": "window",
    "headlines": [
     {
-     "title": "'Biggest Wave I've Ever Seen': 40-Foot Swell Unleash Coastal Chaos on Hawaii's North Shore (Video)",
-     "date": "2026-12-17",
-     "source": "SURFER Magazine",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mcUVGV3BsQm9fcXZZMnEtMW1lUldNUk51NkVtYjk5MVFUX01RY1VILUwwRWdFNHZOTC15am1YQUdTa05fbXV0VjQtZkZVQVJzSTk5VWxBYjBNanBKZGZ6QVZ6R0R2OGFjajBCVmlGcGgzMUda?oc=5"
-    },
-    {
-     "title": "Event Update for Wedesday’s XXL NNW: Rip Curl Eddie Aikau Big Wave Invitational",
-     "date": "2026-12-16",
-     "source": "Surf News Network",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSU5aYmpwY0t3QTlrazZ3SzVBbHRUVXFSNzlJR3ZaSHYwN19TVDNPaU1oSEg2cnZHRWRqRW9WeXljUURySDFUQzhmUE5yY3NBMk5yNkN0dGxEcXA0a291Q3lFaEZkMEtkLW8wU19SZ3Mydmd6WXAtYVhRWEIwWW5IQUdwUnUyejdfclUzbUhlLWhoZw?oc=5"
-    },
-    {
      "title": "‘Eddie’ is a no-go Wednesday despite high surf",
      "date": "2026-12-16",
      "source": "Hawaii News Now",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1VUUU9ST0lETF9XMkpjTzZ5MVdwZEdncTg3YzNRVDBMTVFFWHVackRMWGJIYzc1dFJMem5iQTNZY3Znb3RHbWlLX3pKeUFsdDJEZllKZGQxOTRSVUU1WW1kUWwyd3o5NmVxSVFnTHVoWWdCa1pUc0oybEd1V0RqR0JfTHE0bDNSVTJyVdIBoAFBVV95cUxPak0yR2l1RVFKTnhxTUh3YzRuYTkzMEdHNXFrZVlKSFpSbEowc3I3SlI1dG1TRUxCdUVBMzZkejVKTXhnZjJuNzFBZEZRT3ZEa3BFMU5GMjJIaGhBTENLVXV0NXdsbUg4Y1FXbHZVZEJiMWxYbUJOTUtnb1RtYXpnM2ZqUnExWjhKY3BrTGk3b1dEVmlERnktSVJqdVVra3Ut?oc=5"
+    },
+    {
+     "title": "Nic Lamb Says He Was Sabotaged at the 2024 Eddie Aikau Event",
+     "date": "2026-12-16",
+     "source": "The Inertia",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GZU84b2FGRTNKUVpBeFV4SHZjMjFlMzY2dkpRX1RXUFBEa0xvVXBYM3RNSGtrazIwSjdFT0RIanFYbHN1TFhQTUhGR0Z0X1hPU08yZ01IMjgtVXlFdGRINkg3cWtaelh2a3drUndqaWs2bzhPOFE?oc=5"
+    },
+    {
+     "title": "Event Update for Wedesday’s XXL NNW: Rip Curl Eddie Aikau Big Wave Invitational",
+     "date": "2026-12-15",
+     "source": "Surf News Network",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSU5aYmpwY0t3QTlrazZ3SzVBbHRUVXFSNzlJR3ZaSHYwN19TVDNPaU1oSEg2cnZHRWRqRW9WeXljUURySDFUQzhmUE5yY3NBMk5yNkN0dGxEcXA0a291Q3lFaEZkMEtkLW8wU19SZ3Mydmd6WXAtYVhRWEIwWW5IQUdwUnUyejdfclUzbUhlLWhoZw?oc=5"
     },
     {
      "title": "Monster waves slam Hawaii as El Niño keeps hopes alive for legendary Oahu big wave competition",
@@ -423,7 +426,7 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSHlzNENiTjRUTEo2MTVYSkc4R2duNWNrWmNqdG5MR2dTaW9uZ0tJaHVGU1FWTVBlZ3pvb3FBdGh5Vnp3Vm1sUTFpT2RCckkzNDFYNmg5emk3Uy1UcHR3d1lXelZLOGpETzRJNWoxZTZmVXRkZlFjZDBybkZJbUxPeGROZTIyREdfSmdncHljSWJmcXF0Q2Q1VTdoLXdpM3J1T1pj0gGoAUFVX3lxTE9TMEpuNG16VUt5ekdmUk5ORjU3ek16QjhtbUZTWElaUnRyVW5NZnBnT3hKUXMyVTFESGt6cDAyeDhVWmVaSFZwcnBMU3I2amhlR3RiTmlJZkpCVkZiSkNDcUlDUzlHbHRtZ2lnOXhoOUpkdGs4aXRfRU5WZ1pJelVmQkphRFEydWs3SEdnMVZiOXNtNDg4RFo1aHlpQnpQLUlMTlFrZWM0eg?oc=5"
     }
    ],
-   "news_at": "2026-12-23T17:44:49+00:00"
+   "news_at": "2026-12-23T22:15:48+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -460,7 +463,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-23T17:44:49+00:00"
+   "news_at": "2026-12-23T22:15:48+00:00"
   },
   {
    "id": "la28-surfing",
@@ -505,7 +508,7 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1LOVg0d3N2MUkwa3FFRjc2OHVsTlJQSzdJbGMyTnkzVDRDa2VuSDlOTE4wM1RDX0haaDhJSjc3TTlRdldjeGI0cFI1c1I4ZFdtWjk0aUpjRlJ1RVduWThqcDF6RGZQbnVuaWQ2ZXVYUXVsVjQweDJfWnBPcElYU19vTF9lTTNhdEt1NnlTZGNkdWNhRjNtMmxDZmpNbFZKbVE?oc=5"
     }
    ],
-   "news_at": "2026-12-23T17:44:49+00:00"
+   "news_at": "2026-12-23T22:15:48+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1403,7 +1406,7 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSndMeGp3VzhWRVg2NW93OTFUUVVENkhkWDVkM1p2dC04V2M0bkdWSkpSMG1zSWVtbWJmR1FGYkFKYno5Q0E1UE9pUnlFWmh1cGNFbWs4ZnJKWnhqcVJWUjlDb3JDZVV6VFRrblpFZTA0NzZUWmZFU3JzUjhPOHZVNGpTSHFzdnluczJtZ09kQWhza3kzS0FrZmlaSjAyT1lyUmNVYTNMT05wOFg4djVwY1JnSEtvUQ?oc=5"
     }
    ],
-   "news_at": "2026-12-23T17:44:49+00:00"
+   "news_at": "2026-12-23T22:15:48+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -1683,5 +1686,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-23T17:56:04+00:00"
+ "checked_at": "2026-12-23T22:15:48+00:00"
 }
