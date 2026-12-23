@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T19:58:25+00:00",
+ "updated": "2026-12-23T23:56:05+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-23T19:58:25+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-23T19:58:25+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-23T19:58:25+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-23T19:58:25+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-23T23:56:05+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-23T23:56:05+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-23T23:56:05+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-23T23:56:05+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -1311,6 +1311,20 @@
      "was_live": true,
      "org": "WSL",
      "seen": "2026-12-22T20:54:28+00:00"
+    },
+    {
+     "id": "oLyvv9yXLlE",
+     "title": "RE-AIR Lexus Pipe Masters 2026 - FINALS DAY PREVIOUSLY RECORDED",
+     "kind": "other",
+     "lang": "en",
+     "day": 99,
+     "round": null,
+     "live": true,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": true,
+     "org": "WSL",
+     "seen": "2026-12-23T23:56:05+00:00"
     }
    ]
   },
