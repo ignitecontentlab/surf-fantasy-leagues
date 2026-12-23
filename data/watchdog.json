@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-23T03:40:02+00:00",
- "ok": true,
+ "checked_at": "2026-12-23T10:55:52+00:00",
+ "ok": false,
  "checks": {
   "site": {
    "ok": true,
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 170 min ago, 0 of last 3 failed"
+   "detail": "last success 258 min ago, 0 of last 3 failed"
   },
   "events": {
    "ok": true,
-   "detail": "last success 69 min ago"
+   "detail": "last success 37 min ago"
   },
   "media": {
-   "ok": true,
-   "detail": "news and videos last refreshed 45 min ago"
+   "ok": false,
+   "detail": "news and videos last refreshed 481 min ago"
   },
   "pages": {
    "ok": true,
@@ -49,9 +49,10 @@
   "pages": 0,
   "event_sources": 0,
   "events": 0,
-  "media": 0
+  "media": 1
  },
  "last_actions": [
+  "Re-ran the **media** workflow because news and videos were last refreshed 481 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 269 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 483 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 327 minutes ago.",
@@ -70,9 +71,8 @@
   "Re-ran the **media** workflow because news and videos were last refreshed 939 minutes ago.",
   "Re-ran the **pages** workflow because the last site deploys failed.",
   "Re-ran the **pages** workflow because the last site deploys failed.",
-  "Re-ran the **pages** workflow because the last site deploys failed.",
   "Re-ran the **pages** workflow because the last site deploys failed."
  ],
- "last_action_at": "2026-12-21T23:37:49+00:00",
+ "last_action_at": "2026-12-23T10:55:52+00:00",
  "heartbeat": ""
 }
