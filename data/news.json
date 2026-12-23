@@ -1,18 +1,99 @@
 {
-"updated_at": "2026-12-23T02:54:55+00:00",
+"updated_at": "2026-12-23T10:56:14+00:00",
 "sources": {
-"Surfer": 34,
+"Surfer": 33,
 "ISA": 0,
-"Stab": 20,
-"Surfline": 48,
+"Stab": 21,
+"Surfline": 41,
 "The Inertia": 43,
 "BeachGrit": 16,
-"Tracks": 9,
-"World Surf League": 68,
+"Tracks": "failed: HTTPError",
+"World Surf League": "failed: HTTPError",
 "Surfertoday": 98,
 "In the news": 32
 },
 "items": [
+{
+"title": "John John Florence Just Complicated Voting For Film Of The Year",
+"link": "https://stabmag.com/news/john-john-florence-just-complicated-voting-for-film-of-the-year/",
+"source": "Stab",
+"at": "2026-12-23T08:10+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/Surfer-on-a-Cresting-Wave-1024x568.png",
+"desc": "",
+"surfers": [
+"john-john-florence"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLVVEOU5xb09XSUV5SzdHRzJoWDlBSzZjd09nZjE3MDItNC02a3pWTnhhSENaZHVlUENUblNyd2RmR0tENWN2X0s0YUhZc200a1BaZTdJcmU5dTcxOFVTZk1zYk5STnZQTjhSZVhoaVctYlNMZndDeDRCcWo5OGFIcERJMUpUcFQ5eVNuZFVMZ0RwWFk?oc=5"
+},
+{
+"title": "𝐹𝑒𝑒𝑑𝑒𝑟: Surfer Reveal",
+"link": "https://stabmag.com/features/%F0%9D%90%B9%F0%9D%91%92%F0%9D%91%92%F0%9D%91%91%F0%9D%91%92%F0%9D%91%9F-surfer-reveal/",
+"source": "Stab",
+"at": "2026-12-23T08:03+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/Feeder26_SurferRev_Ft.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUTl3M1g1TWRzNUozMGlpSElWWEFKbHhOUFlMNjhpNnh1Vk80T1NZdG85a2Nqdy1qREhWOUZLdDdsbUl0R0Z2ZGRYTTA1R1FYVW5QUnBXOFZoVzB2ZVoySFkxLS1MWWF2c2VnQ3Yzai1EaUVncl9PV3FiU2g3c2lvd2w2VlhoVUZkQUR0WVA4S3h1OEJUaHhTQjJwb3Q4RDB6YjhVdzRoZk5GaVNWOHJTMGpMZDAtNTQ?oc=5"
+},
+{
+"title": "Nazaré Big Waves: When to Go and How to Visit from Lisbon",
+"link": "https://traveldudes.com/nazare-big-waves-season-from-lisbon/",
+"source": "Travel Dudes",
+"at": "2026-12-23T06:31+00:00",
+"img": "https://traveldudes.com/wp-content/uploads/2026/11/nazare-big-waves-season.webp",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CSEJfQlJCVWlkOGtVLVZHQXZ5YTFORk1lWGo3Qm0wRmZQY2l5aUE1NnN1MzBpcDRHa1h1a1g5amIxX0t5a29SWk80c2ZxUTRVeTV2dHYzbmx1emw0ZXRvbWFlV21BX2dwT0owNA?oc=5"
+},
+{
+"title": "My first surf competition",
+"link": "https://www.ssnewstelegram.com/opinion/article_6a275f93-9fbe-4227-9f24-5437b09d6777.html",
+"source": "ssnewstelegram.com",
+"at": "2026-12-23T06:00+00:00",
+"img": "https://bloximages.chicago2.vip.townnews.com/ssnewstelegram.com/content/tncms/assets/v3/editorial/2/df/2df691e5-e6fc-4ff3-8de5-672e4be33a7c/6b2980d64f04f.image.jpg?crop=397%2C397%2C0%2C7&resize=200%2C200&order=crop%2Cresize",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa20ycUxoY2FGeDV2N0p3b2VEZ19TSlIzZ1ZVbVU5dTBTX1dZRFFtRTVzX2ltTkNmLVhpT1ZtNS00MThwNFdFZnQ1WGhqeHhseHI1QlhmZ0RrQVYtTVI4YWNvd3pPMW04c1BrbUJVT1QwSjE3Z3psYkk2cDhFZDRRUGVMM3NhNGFQVy1mMVJtQmg4dw?oc=5"
+},
+{
+"title": "Kelly Slater fights to turn tide in Surf Ranch row",
+"link": "https://aapnews.aap.com.au/news/kelly-slater-fights-to-turn-tide-in-surf-ranch-row",
+"source": "https://aapnews.aap.com.au/",
+"at": "2026-12-23T05:56+00:00",
+"img": "https://aapnews.imgdeliver.net/article/lead_image/237863/f716de00-1c63-43b7-a59f-9c4d54b8e5a1.jpg?width=800",
+"desc": "",
+"surfers": [
+"kelly-slater"
+],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbEpyLWQ3X2ljOWRySWd0TWJNUkVvNktydHNxeE1MbEVydlc5UzkxLUF5QzNFZy1VajZOdVNmQWVlcWhseGZucFlZakJsUjhzcnlDUjFrcTBzUm9sMGNWaW1Ea2NjWXg5U0FNU1NQQ0xNTng4SlhUS19SQi0zUWRKaXl6ZDBFTVhCeEE?oc=5"
+},
+{
+"title": "Middle-aged Californian Shopkeeper Nominated As Second-best Surfer In History",
+"link": "https://beachgrit.com/2026/12/middle-aged-californian-shopkeeper-nominated-as-second-best-surfer-in-history/",
+"source": "BeachGrit",
+"at": "2026-12-23T05:45+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-16.25.20.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVBhQldLck15VlBhVldWVmIxaXZXenI1MXYyY3VpSHBMSEg5U0FPZkZCTkxTR1lfbVVxMnl2bEhkRjRMZmxYWldFZVpGTzhYT3Q1akhtVXo2RUd2NzZnYVZYNnRYUEFHQVppQXBHZ20wUUNKMEVfdHJaVUdSWDVxZE9nYV9kcXZiejlFRlB5TWNjQ3ZnTHRpSkZtelk0aDFUSVlNOUk2NVJXYmFC?oc=5"
+},
+{
+"title": "15-year-old subway surfer falls to his death atop train crossing NYC bridge",
+"link": "https://nypost.com/2026/12/23/us-news/nyc-subway-surfer-15-falls-to-his-death-atop-train-crossing-williamsburg-bridge/",
+"source": "New York Post",
+"at": "2026-12-23T05:28+00:00",
+"img": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42800769.jpg?quality=75&strip=all&w=1024",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc2dpN2JyWlprZ2F0RWxKd0FEZUxVYmM0d3Z1MjRKM0RYbklWWndsWmJvdG9reEhIZFhCdDV4b1FPX3g0V3kxSlRUa3FQWS1VNDltY0VGTXZ5TU5uUFBob2hfTkZ6Ul9qeFJVMzRPX25UR2FRMWpfdFNvbVVaUFFkeS1yRmdiUGNGT1hOTHVSWTlHVF9TU2RCY21GMEwxeEhVOWlOVDR3RFc3eVlCUXVXTlFHMGExZGFLSHc?oc=5"
+},
 {
 "title": "Surfer suffers spinal cord injury in San Onofre Surf Beach bluff collapse",
 "link": "https://www.sandiegouniontribune.com/2026/12/22/man-seriously-injured-in-san-onofre-surf-beach-bluff-collapse/",
@@ -25,17 +106,6 @@
 "gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlBMNF9aSEZoMHZ0clBHTjk2eXExUTFCR3cxU01aLXU0UDJjaXJhUHFSQl94WXJBWFotSXM3Y2hMWjhYelk3N296dEQ5QVltNW1ETmlMX1dOeVQxSlZqR2h3bjRlaFhMZ3pIMm1INVhZbk1ic2d2WHh2ai1hQ2hOYjFxMG1UWkdwT1hMZGZXMUl3S3NzZ0pRSEY5aFR3MS1vQ1VxaXNKb2llMUlkZzI4?oc=5"
 },
 {
-"title": "𝐹𝑒𝑒𝑑𝑒𝑟: Surfer Reveal",
-"link": "https://stabmag.com/features/%F0%9D%90%B9%F0%9D%91%92%F0%9D%91%92%F0%9D%91%91%F0%9D%91%92%F0%9D%91%9F-surfer-reveal/",
-"source": "Stab",
-"at": "2026-12-23T00:23+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/Feeder26_SurferRev_Ft.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUTl3M1g1TWRzNUozMGlpSElWWEFKbHhOUFlMNjhpNnh1Vk80T1NZdG85a2Nqdy1qREhWOUZLdDdsbUl0R0Z2ZGRYTTA1R1FYVW5QUnBXOFZoVzB2ZVoySFkxLS1MWWF2c2VnQ3Yzai1EaUVncl9PV3FiU2g3c2lvd2w2VlhoVUZkQUR0WVA4S3h1OEJUaHhTQjJwb3Q4RDB6YjhVdzRoZk5GaVNWOHJTMGpMZDAtNTQ?oc=5"
-},
-{
 "title": "Shark Eyes Inventor Gives Masterclass In Crisis Management After Great White Attack",
 "link": "https://beachgrit.com/2026/12/ive-lost-three-friends-to-sharks-shark-eyes-inventor-gives-masterclass-in-crisis-management-after-great-white-attack/",
 "source": "BeachGrit",
@@ -45,6 +115,28 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU0lpckRPYjNTSDJYM2ZqOVBnUURfX3NlTHVUcXF0amtEaFlSRlByTVdtT3dDbzVlV0VTMHdnNS0wS3VjaWpaV1phc1IzdFlZR01wQXVfQ09iUFhqbUVlZHBGRTViaWVHcktMcTg3dE9Vb0UzRFplZFhDMnhleHFBVmtWTlVYMXcwOENuVEJtbWZvUFdYVnNEcVZrMndTelRUMTdpem4xY3VIQkNBYUp1ZTRXcE8xblFCS1QzTUtzMU5GZGFIUjZ1eDBqY1dwMy12Tk85V04weGZrUmZVSld0SQ?oc=5"
+},
+{
+"title": "Surf City man appears on ‘Wheel of Fortune’ after applying on a whim",
+"link": "https://www.wect.com/2026/12/22/surf-city-man-appears-wheel-fortune-after-applying-whim/",
+"source": "WECT",
+"at": "2026-12-22T23:42+00:00",
+"img": "https://gray-wect-prod.gtv-cdn.com/resizer/v2/GOZSX5MWBVDAFEG4R2TGQGWCOU.jpg?auth=27044980b50c77ee5ee6dd61994812ca02b85fa6fe5fd6364495c1df01bd7219&width=1200&height=600&smart=true",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTHNnVW9iTlJWdTlOT3hUSkxQcE1IbUw4aTVLNW1IRl9hMEkyenR2MHBiNGQ5S2dhb0habmFkSHJVZkxEYkxGckR5ZFFlUFF3ZFFXVXV0dWREdnQzN0dyLUVMU1dvdEpJR3FzS1B5eEsyVEJlc25IZGEybk0xeGIwZ29kZUpYMllrcVRhSnlQZllGd9IBpgFBVV95cUxOS3lYTHlOX0V1b3F1U0VaLVNSUm5sY2R5aGFNWjhtNWRLNFgtOHkyYzhSay1OczdCclpta2xrYmxybTJWSnJubFhXS0RIRkhfMkpaSDk4SnNlUXZIcm5iczJmbmd5c2VCQk5DN2trUHRxWkkwNHRtVU5yZUFMN2s4emNfbktzVmFCVUdnWjh6UC1XdDNyaGN0VmtUTzN6TkNQZjJiNy1n?oc=5"
+},
+{
+"title": "lucas silveira Archives",
+"link": "https://stabmag.com/tag/lucas-silveira/",
+"source": "Stab",
+"at": "2026-12-22T23:37+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JZXJUU0NfV2ttMS02cmlCVFhQSnBDR0ozRlhXOWdlbWljQ0tWcFlnUFNjajE4UXQxMWN0VlRwaE91OXhBRVFiWEtfOVpNcHNt?oc=5"
 },
 {
 "title": "Surfers flock to Sheboygan's waves",
@@ -80,17 +172,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MMVdROWE3VC15Zmx6R3Q4LXBXaTRFYlpVN3lseG1ia1ctY3JGNzl3VFdiYkpPUUZrVGgxc3FJdWRDNHRHQXA2VDBlSHVMVnctRWU3VF9ERnFUTWhOWmxnY280NEJvYUZlVUZTZkxLRzNuR3RsSFBTczR3?oc=5"
 },
 {
-"title": "Mavericks surfer goes viral falling 30 feet off huge wave: “Gnarliest thing I’ve ever seen in surfing”",
-"link": "https://www.santacruzsentinel.com/2026/12/22/mavericks-surfing-wave-jacob-turner/",
-"source": "Santa Cruz Sentinel",
-"at": "2026-12-22T23:13+00:00",
-"img": "https://www.santacruzsentinel.com/wp-content/uploads/2026/12/sjm-l-surf3-01xx.jpg?w=2000&h=1333",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXlxWGpwU0VGNDQ3SnZaTy1jWmtJTUh6VUhqdG9rQ2dFUzN0YVA1RzdkR21WOWc0Wm4zcFJLamV1ZmtNcUhOanlsXzJ3UV9lUVFseEhKdFFYdzI0YndiaUZFS0tMaEFZN0NZQVYzV0xxQ19uVURIZlVzeEI2UXNfcHp5SkN6cU11?oc=5"
-},
-{
 "title": "Coastal Erosion ‘Seriously Injured’ a Man at San Onofre",
 "link": "https://www.theinertia.com/surf/coastal-erosion-seriously-injured-man-san-onofre/",
 "source": "The Inertia",
@@ -113,6 +194,17 @@
 "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcy11YV95SzExazlybmRkYWRDc3NZcmpPR3lfVng3MHdTYlp5STlKVjF1ampKWC1sVXJSMG9DRkxfZWsyVkl6NEwzZW5iZDY3RS1ZaDRoS2gyOUZHUXhYV1EyMGVxR1lYMmZGNHNzcXFlVFVLaHFiRkhORHZWa01Lb1k5UjV6M1FLX1k0Ynk1cHlrRUEzSU9hM290YUVvWmhlQVpmYUxNS1p2Zw?oc=5"
 },
 {
+"title": "What Was the Music in the Guinness Surfer Advert? Leftfield’s “Phat Planet”",
+"link": "https://routenote.com/radar/what-was-the-music-in-the-guinness-surfer-advert-leftfields-phat-planet/",
+"source": "RouteNote",
+"at": "2026-12-22T22:55+00:00",
+"img": "https://routenote.com/radar/wp-content/uploads/2026/12/routenote_What_Was_the_Music_in_the_Guinness_Surfer_Advert_Le_0a3066c3-c4a2-4d77-a7f6-272dd1fb1cdc_3.png",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWwtZ0tzSFg4akdDVXVZSS1tWTRqWTFyZGRDZmYzUDNUc3lGUlVOVG5wZ0JzV2FxNXVaNTlLZEUtdUdzZHZJZXd1TG9hSG02dW5nUldtaFJGRTZVQ1JCWWVqYllvVmFvM3I5N0p4VFEzTURidjBuOFNLeVVFLXotVnhiWV9pNll0ZkJsUm9lOGZXUTJyRndUZW1tWkJxRnprZFE?oc=5"
+},
+{
 "title": "Russian Surfers Can Compete in Olympic Qualifiers Again",
 "link": "https://www.theinertia.com/surf/russian-surfers-can-compete-olympic-qualifiers-again/",
 "source": "The Inertia",
@@ -122,6 +214,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUjI0cVprQnZ1ZjNzZWNhX1hpelNCSERpalFwZ0VaRlMyc3BoOEE0dGNpTjBNd1VxUjVCM1ljLVlzTTF0MXlGVEE2NU9UZmM2VGwtbDd3VHlJSlpqdk5JdmdBZWVDS3ZVczlGajlNalRScS1JcHcxdk5rcjFMWFJwQzlIdnVxT3d6R05VZnJn?oc=5"
+},
+{
+"title": "Mavericks surfer goes viral falling 30 feet off huge wave: “Gnarliest thing I’ve ever seen in surfing”",
+"link": "https://www.eastbaytimes.com/2026/12/22/mavericks-surfing-wave-jacob-turner/",
+"source": "East Bay Times",
+"at": "2026-12-22T22:44+00:00",
+"img": "https://www.eastbaytimes.com/wp-content/uploads/2026/12/sjm-l-surf3-01xx.jpg?w=2048&h=1365",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMVJWMXI1Sy1vc0E1VHlxLVIxM3NVeGRka1JxWjFiVV9nM0l2RUxTZ1JSSHJrRjFyZ3RyOVVGRDlXREdLUjV6czhlRFl6ZmpZYW1mRzcybEI0bC1lLUVlTzczX21JODFRZHZGdHFJUDl2LTdWaXNtVmc4cVpyamNIeWh3?oc=5"
 },
 {
 "title": "Nasty Nazaré: 10 Images of Mother Nature’s Raw Power",
@@ -154,6 +257,28 @@
 "desc": "After a six-year hiatus, the World Title showdown returned to the Pipe Masters, turning the North Shore back into the place to be in December.",
 "surfers": [],
 "kind": "outlet"
+},
+{
+"title": "After Six Years, the North Shore Finally Felt Like Surfing’s Mecca Again",
+"link": "https://www.surfer.com/culture/north-shore-december-pipe-masters-eddie-recap-surfer-the-bar",
+"source": "SURFER Magazine",
+"at": "2026-12-22T21:15+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM251b0RPQVczX3JzREIzWUJScFU5bGRfQXNRcFVKX0x6SGE2b0o5bktfSS1NQmZRaUZmWGZQaUdIU3FGdzJXUzZUTzgwVVJGSDQtby1na2FnLWpwR3kxdTVsdVFJNUNlOUZhcHNmQVFKMEJnVThVazEtdUZnSEtQakxCM0dwZGNmU1A0c3NnaGNMS0lMRUE?oc=5"
+},
+{
+"title": "Green Wave Surf School",
+"link": "https://www.raglanchronicle.co.nz/the-chronicle/2026/12/green-wave-surf-school-2027/",
+"source": "Raglan Chronicle",
+"at": "2026-12-22T21:09+00:00",
+"img": "https://www.raglanchronicle.co.nz/wp-content/uploads/2026/12/greenwave06629.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWdmWlhXdTBPb2RyTTdwNUpEUEV6YmpDZU8wanZ3c1BXcXpUMDRSQUptSm9BOXc0cVJKWUpnWVFWM1FuNzV6V3pnMFNFWnlsMGJ4UlEtUkIwN3BOdndTd0l1ZGN4MnNlQzB0dTRMemdjeFo3OVgzUE1SQjJ4WGFyUEo4c2Z5VE1pbEU2VA?oc=5"
 },
 {
 "title": "It’s Mayhem Once Again",
@@ -275,17 +400,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XR3UtOFpQQ3FianRmZVA5TEtfdVdVX0F2LWpCTEQ5UmdwQnBoYURRbmRtcXVZbk1wSVBqYjhpV2k1MDZ2MHVwX1FoekZqdzJFNjRSQw?oc=5"
-},
-{
-"title": "windsurfing sails",
-"link": "https://www.surfertoday.com/tags/windsurfing-sails",
-"source": "Surfertoday",
-"at": "2026-12-22T20:30+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QM2N2dGRhb3I2bUxLV2tQT2V5ZHplR2N5YlFmSmdmVEpvMnpTbnpLVGlQWldNWV81dmxVUG1rRnhvOHRlRWJ1WVl4cUVSRTBGWlRYTWtqT0ZMSVd2OGR3?oc=5"
 },
 {
 "title": "zara davis",
@@ -442,19 +556,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoQ0lkSWNNS2lnUDJjMTlwdWJnRzhZNmxMc241UDYxWmQ1UE53QXc5eDUwT1g0Y3VHWVBGRWczSXlBeHdoOWhKU21GSmFJT3RJYmx1a0p3?oc=5"
 },
 {
-"title": "John John Florence Just Complicated Voting For Film Of The Year",
-"link": "https://stabmag.com/news/john-john-florence-just-complicated-voting-for-film-of-the-year/",
-"source": "Stab",
-"at": "2026-12-22T19:45+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/12/Surfer-on-a-Cresting-Wave-1024x568.png",
-"desc": "",
-"surfers": [
-"john-john-florence"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLVVEOU5xb09XSUV5SzdHRzJoWDlBSzZjd09nZjE3MDItNC02a3pWTnhhSENaZHVlUENUblNyd2RmR0tENWN2X0s0YUhZc200a1BaZTdJcmU5dTcxOFVTZk1zYk5STnZQTjhSZVhoaVctYlNMZndDeDRCcWo5OGFIcERJMUpUcFQ5eVNuZFVMZ0RwWFk?oc=5"
-},
-{
 "title": "100-Foot Tsunami Threat: Earthquake Strikes Near Cascadia Subduction Zone as Pacific Ring of Fire Continues to Shake",
 "link": "https://www.surfer.com/news/cascadia-quake-100-foot-tsunami-risk",
 "source": "Surfer",
@@ -518,6 +619,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BaUNTX204Zm5ldFdxYTZvZTMyRlBVTmotcmtrTTk5a1FIbUVDdlh1cjRBMkVBdzJhSWJRNkdaWFZMQXJnb25Hc2QtZnZ4WWtKQjhTYUozaw?oc=5"
+},
+{
+"title": "Man seriously injured in San Onofre surf beach collapse",
+"link": "https://fox5sandiego.com/news/local-news/man-injured-san-onofre-embankment-collapse/",
+"source": "FOX 5 San Diego & KUSI News",
+"at": "2026-12-22T19:13+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHNHUFBxc2YwRkVBcFlWSGxnYWFoWU9Eb1VjYVljaEpSRXI5N3NIbWkxNXNCVWJqNm5uRDlLeTR3dllIVk4tRENZR3p1empIYVFsbHNCRTdYMjVCaW1SSnNNUmVoNUlUcW5yNFpMcFhBWU53NjFsVmZoWlpMLUcxVzNyZ25ReXdpVVJGSdIBkgFBVV95cUxQWlBCWEd5WG54REVzaVVGZlZkWjBCMkxlc3VoODd1czI2TTlGSDl2b1AwVkJDSmY3Vnh6VkhxcWVNSkUwcUZzQUZkVm9wZk5xcVcwZVdDM3ZwZnJ0NFI0LXhYOFJ4RjVuRXBpdnlzdENwdG9lVEFaZUxocFd5ME13NGhJam9Wal9wWnFycUJsM3Nmdw?oc=5"
 },
 {
 "title": "The Beautiful Psychology of Waiting for One More Wave",
@@ -618,17 +730,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kalplei1UTlJYak5PRVRNR2pQRF85OG90QUE3SEFKaXZzemlncU04dGR5RWlGM1lvNjFZbmtmSUdFTThVeFlBbkdIZXNhdlowcHVsMG9R?oc=5"
 },
 {
-"title": "speed sailing",
-"link": "https://www.surfertoday.com/tags/speed-sailing",
-"source": "Surfertoday",
-"at": "2026-12-22T18:56+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1reW9fQkdhVTJwSWdKOUdVVlo0cC1aaTJpa0xJN0pDSERFWnlfT2dXb0dzNEZNNm9sTGh2ZjlqZWVhUnp2a0d6RnZISEVsdFRQeG0tVVgwNHhCZw?oc=5"
-},
-{
 "title": "nick jacobsen",
 "link": "https://www.surfertoday.com/tags/nick-jacobsen",
 "source": "Surfertoday",
@@ -684,6 +785,28 @@
 "gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6YUdCQzc4WmdsblRXeWJ5clIxVGFuTV9vekYybjV5emlHUUtCUmpWX2syS1oyUTloX3M2N1NuQzVpdmY4STZNYVdpQW1HblBWRVVxVXBB?oc=5"
 },
 {
+"title": "bethany hamilton",
+"link": "https://www.surfertoday.com/tags/bethany-hamilton",
+"source": "Surfertoday",
+"at": "2026-12-22T17:52+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sWC1BMnM5RkM2bkY5WGNmUUpqN0c4bzQ3R2ZJTG15MDA2bldpU2JYaEJxdjdQTUlpcXNrQmVCQVJ3d0Z4ZV9tRnJHNTh0TlRpRXJZNmRXT1BqTnpncGc?oc=5"
+},
+{
+"title": "jack oneill",
+"link": "https://www.surfertoday.com/tags/jack-oneill",
+"source": "Surfertoday",
+"at": "2026-12-22T17:48+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05RElSNmh5VEo2UkVnU3dTRlVSbml4SHN3d1lITEZEQnVhSVhhVk9KOHdNMmNRcDNqYWQycG51ZXdTbjBuUEc3Y1h0Wm5Sck41cnlNellvYw?oc=5"
+},
+{
 "title": "Gabriel Medina and Molly Picklum win 2026 WSL world titles",
 "link": "https://www.surfertoday.com/surfing/molly-picklum-gabriel-medina-crowned-2026-wsl-champions",
 "source": "Surfertoday",
@@ -707,6 +830,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MUmtaNjNmSzV0WmFkVzI4VnhwekNOcElTOFJLWlQyMTRrOE4zb28zRjdZQ2FIelhyV194SDYzWndiMmd4VGFKRFRNTlViRHhkVmRNalYzWmlQZHZLWnkzNFJ5aw?oc=5"
+},
+{
+"title": "sebastian steudtner",
+"link": "https://www.surfertoday.com/tags/sebastian-steudtner",
+"source": "Surfertoday",
+"at": "2026-12-22T16:58+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94Mi1zM295YnFHaFdyMnV2blZrNXphUGs5WENZeFpOdWVZXzVYNzRmUGFsOURJU3MwbkxwZlA1ZEdVdUJwc01hR0VURjJTcTBKNkc5VGlPbDlad2RuV1Eta1pB?oc=5"
 },
 {
 "title": "skateboard magazines",
@@ -872,6 +1006,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WOUZWS09PaElxVVBQNVhoRFVQOFFzcDBFdnJQQkRBSEUwTkVkRVVqbUtFT2ItcTNQRmUzWjRJdFA5aXhraWpr?oc=5"
+},
+{
+"title": "Surf Expo January 2027 Preview: Buyers, Brands, Education and the Shape Off",
+"link": "https://shop-eat-surf-outdoor.com/news/surf-expo-january-2027-preview-buyers-brands-education-and-the-shape-off/625676/",
+"source": "Shop Eat Surf Outdoor",
+"at": "2026-12-22T16:11+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTW1FMm41b0lkMTc1Nk9vZ09qRExfcUVRZjBvTzRVemdBeDI3dmI5dlFjdGNXZFFmc0U3VE9OVGdYWWVqb3RVWnZXYjZhQXJPcWpTMlBmX09zQy1rZG9sWjdOVHp5OU9pWUNKSjFtaUJ4UmJEWktNUHR0RG9QUDFVb2hLTTNpUDZ0eno5d2FCM05tTm1iSFFiTzY1RFR3c3VGT3VJWUJYT2ljaGJJWjZPS2Fuejd4Y0ttWExz?oc=5"
 },
 {
 "title": "History Repeats Itself at Mavericks, 32 Years to the Day",
@@ -1191,149 +1336,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qVzVMOU5pTjBjNkVPTnFQU25mbTh4dTBWSGVjTjFCLS1EdFhFNE5CX2Z3SnA5NC1kcWRIaGhlZFl6aWRnQ3BlcG1wNnlLVVlFdXlaNldqWEd5MW8?oc=5"
-},
-{
-"title": "corals",
-"link": "https://www.surfertoday.com/tags/corals",
-"source": "Surfertoday",
-"at": "2026-12-22T16:04+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jMDhIR041dGYxZWZxY25CSjA4bDBhbFlwT3l0c1drcmlleG9kTzl3MEFRWGNRS3ZRUi1qdmFxbDF5UmF4MlJDRWwxNDRaQkhM?oc=5"
-},
-{
-"title": "sunscreens",
-"link": "https://www.surfertoday.com/tags/sunscreens",
-"source": "Surfertoday",
-"at": "2026-12-22T16:03+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wem1iTk9oZ3RzWlRpNDI3cHdVU0FMcmpnS01Za0NmajRjdzgtcEpHUmZnQ09kT296Q0RpOGJwcF9telVnVjlsVlRGd29Sem5QOWhzbFh3?oc=5"
-},
-{
-"title": "human health",
-"link": "https://www.surfertoday.com/tags/human-health",
-"source": "Surfertoday",
-"at": "2026-12-22T16:03+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90TkNaOVZZZE01clBMRTd3MkU3aHUzeGx3M0FNMEp1b0FFT1g1SjNabGtib2J2SXBhc1VsNFFjaGJwM0dOaGFGNTJ4TVFfblhPUkprdjN0MEk?oc=5"
-},
-{
-"title": "Tags",
-"link": "https://www.surfertoday.com/tags",
-"source": "Surfertoday",
-"at": "2026-12-22T16:00+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13UFNheFFtZWtKYU9lVGdnaUY5bnlwS0VqNHFBTjl1UUJBS3YtbFVkekZMU3pPWGR5VmJPMDdLaW42MWhSekx3?oc=5"
-},
-{
-"title": "wind measurement",
-"link": "https://www.surfertoday.com/tags/wind-measurement",
-"source": "Surfertoday",
-"at": "2026-12-22T15:59+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlaV8yaWlLRHZPX0FEM1BUaWVlcUZaQjFoOF9RWXg0ZnEzeTRyTHB2UGNwS0pGQm5kUDZGaExBTmFJWHREdG5jZmtOVFZHSGhnUlRYdFU1RkcyOEplRFE?oc=5"
-},
-{
-"title": "Medina joins surfing royalty, Molly's back-to-back Titles & Leo becomes a Pipe Master I The Lineup",
-"link": "https://www.worldsurfleague.com/posts/564555/lineup-283-mitchell-salazar-chris-cote-pipe-recap",
-"source": "World Surf League",
-"at": "2026-12-22T15:38+00:00",
-"img": "https://d3qf8nvav5av0u.cloudfront.net/image/49d7fa2e70f86959a0c484e128bb09ae.png?&x=1280&y=720&icq=74&sig=ee1b1db1a3d8c33e3d08fec781919933",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWh5TzRJQ2ZpdUZhSmdrTzdvRU1GUjFHSDNJbzlPbGlJT1V1TUdaRDlGUTBEU2V6MlFGem5iOThEcG9KaHhiVFM2MnZxRlpoSnV3NUxaVlZmV0ZXeHdtQ1BpdDJEbGxSd3NIQ19feTA5TnNXX1pKN2Y2ellxNDZiMXNDU3FzLXlSWHo2MzRsT1lMTHMzMnFEUFdR?oc=5"
-},
-{
-"title": "coastal erosion",
-"link": "https://www.surfertoday.com/tags/coastal-erosion",
-"source": "Surfertoday",
-"at": "2026-12-22T15:24+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81MC1SZFBjU2MyRjkxeE9IM0owX0FEdkRta1RMS1NHUjFkVTB5X1FuNjhtN285aFdzQ1NoV29ERWw2ckdhMWMwQ0dFb0RIVk9xZHE2T2tES1hSZFBa?oc=5"
-},
-{
-"title": "bodyboarding techniques",
-"link": "https://www.surfertoday.com/tags/bodyboarding-techniques",
-"source": "Surfertoday",
-"at": "2026-12-22T15:24+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3akdSSTg0c3dFbzRiSFlPMFRpUGM3VU9kVXYzbElrZTVSdUE2UEptaWRUOG9iOVpSbjZLbmdCcTN4SkZSOURveVFmejRSRVlHYXNveUhZNnFrYXdVVkRHZ2ZDbUhrTmM?oc=5"
-},
-{
-"title": "bodyboarding fins",
-"link": "https://www.surfertoday.com/tags/bodyboarding-fins",
-"source": "Surfertoday",
-"at": "2026-12-22T15:24+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ja21NSXo0MlFONUI3eTRmRlVFV0hSdUV2eWtCMDhEUTRQMEsyZHhVSGtqc1JLRjFNOWNOSUEwYW1lWEROa1pnRkgwZmxIUUZzcUlweGhjVGppQ2FQVVI0?oc=5"
-},
-{
-"title": "plastics",
-"link": "https://www.surfertoday.com/tags/plastics",
-"source": "Surfertoday",
-"at": "2026-12-22T15:23+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PY3pRemwxNUZ4Z2l6aWlCYUJ5NndCdTNkRy1CNGt1T3pDdEFaN3FGWi0xbFhyWE54Mk9RNnR1VEEzVW1DeW5QOTJrSW5QZWxaSGV3?oc=5"
-},
-{
-"title": "history of surfing",
-"link": "https://www.surfertoday.com/tags/history-of-surfing",
-"source": "Surfertoday",
-"at": "2026-12-22T15:22+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XNktFZVZsRkxuampZeVdUNnQ5UWQ2emRhMy1Pa09BeExsTGNTOGZUZjNIZjFmT3IxMTRXMFhXRlgtVURlVHU3LXBiaGJVdTlJTFBFRjdLQmpDeW9sXzQzOQ?oc=5"
-},
-{
-"title": "surf health",
-"link": "https://www.surfertoday.com/tags/surf-health",
-"source": "Surfertoday",
-"at": "2026-12-22T15:22+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FM05sZ1gxNk9OTDNFcWd2M1M1SlJWRXhrMlFYeF82ZGY3Z1Q4djczdzQwMXRXQ3U0b0cwNUJraGFJQm9SekxZeGVLVnZCallHMEtmdFBmaw?oc=5"
-},
-{
-"title": "surfboards",
-"link": "https://www.surfertoday.com/tags/surfboards",
-"source": "Surfertoday",
-"at": "2026-12-22T15:22+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xOG1IZDhRdm1nQTNZb2oxaWNzVWZJX2R4dU1va0hEeXI4MmFDYUYwcnpFM2RyXzZBQjJaRnJSUi1fUnpPSHp5SzZ2SUNDS295M1Z2X21B?oc=5"
 }
 ]
 }
