@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T22:06:25+00:00",
- "content_hash": "bd640760e501",
+ "updated_at": "2026-12-23T02:30:40+00:00",
+ "content_hash": "e60cf84d26d5",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -44,12 +44,6 @@
    "status": "window",
    "headlines": [
     {
-     "title": "big wave surfing",
-     "date": "2026-12-22",
-     "source": "Surfertoday",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TVU9LelE0aFA5ZHJ1bmhSZFNkNzRabEhWUkpvRnUtVmtKNDU5ODVsSHJoWXJuM20zWTUwcE8tYV9semZwR1hjZi16WW9qUjA5eTBYdDFHWTMwZF9fbkE?oc=5"
-    },
-    {
      "title": "Is the Nazaré Big Wave Challenge on during Storm Diane? No contest alert has been posted",
      "date": "2026-12-20",
      "source": "Nacionale",
@@ -66,9 +60,15 @@
      "date": "2026-12-20",
      "source": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3ZCRzZxRjlfdEpLeTBIeDNHSEpXX0RqcFdRV1lnNVc4dU8xY3lWb2dET3g5MWZNWHZ3MEo2T3djRDdxY1V4d0RreDNWTnVwRUdCdDhWUXRzM2UwNmljUGxiVVFudEx1OEdtT0JMa2FqeTA3UmpBSGRBaEk0RHNNUHAtcjFTOGJvOVhjYndTMUQ1dHc5MkwxWWd4TkFxSmR5V2FV?oc=5"
+    },
+    {
+     "title": "Did anyone surf Nazaré during Storm Diane? Yes: von Rupp, Steudtner, Carew and Lattanzi on Sunday",
+     "date": "2026-12-20",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamoyWU0wX056YUJ1Z2lER18wZWtiVmNERVZIU2JkRkNKRG4zM2F2ekdLRzVQbnlLTHZLSVFqODh6MmhaRWoyRGhrdzhUR1BnN3JQTUQwemdqdHZWbkRTZnpBSFpUSVY1c2paZm4xejgtVWpfSTVXd0paSnBzMXRUMDRLcG9kVXJ6dW1CRjJ3UkVCZUIxZmtNSnl1Um1FZw?oc=5"
     }
    ],
-   "news_at": "2026-12-22T22:06:25+00:00"
+   "news_at": "2026-12-23T02:30:40+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -383,19 +383,19 @@
      "title": "Big wave surfing’s best gather for The Rip Curl Eddie Aikau Big Wave Invitational opening ceremony",
      "date": "2026-12-03",
      "url": "https://www.ripcurl.com/blogs/events/the-eddie-aikau-big-wave-invitational-opening-ceremony",
-     "age": 18
+     "age": 19
     },
     {
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
      "date": "2026-10-29",
      "url": "https://www.ripcurl.com/blogs/events/invitees-announced-for-2026-27-rip-curl-eddie-aikau-big-wave-invitational",
-     "age": 53
+     "age": 54
     },
     {
      "title": "Stories from the Eddie: Jack Soren",
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
-     "age": 300
+     "age": 301
     }
    ],
    "watch_note": "",
@@ -426,7 +426,7 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSHlzNENiTjRUTEo2MTVYSkc4R2duNWNrWmNqdG5MR2dTaW9uZ0tJaHVGU1FWTVBlZ3pvb3FBdGh5Vnp3Vm1sUTFpT2RCckkzNDFYNmg5emk3Uy1UcHR3d1lXelZLOGpETzRJNWoxZTZmVXRkZlFjZDBybkZJbUxPeGROZTIyREdfSmdncHljSWJmcXF0Q2Q1VTdoLXdpM3J1T1pj0gGoAUFVX3lxTE9TMEpuNG16VUt5ekdmUk5ORjU3ek16QjhtbUZTWElaUnRyVW5NZnBnT3hKUXMyVTFESGt6cDAyeDhVWmVaSFZwcnBMU3I2amhlR3RiTmlJZkpCVkZiSkNDcUlDUzlHbHRtZ2lnOXhoOUpkdGs4aXRfRU5WZ1pJelVmQkphRFEydWs3SEdnMVZiOXNtNDg4RFo1aHlpQnpQLUlMTlFrZWM0eg?oc=5"
     }
    ],
-   "news_at": "2026-12-22T22:06:25+00:00"
+   "news_at": "2026-12-23T02:30:40+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -445,7 +445,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-22T22:06:25+00:00"
+   "news_at": "2026-12-23T02:30:40+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -462,8 +462,15 @@
    "news": "Challenger Series Newcastle surf",
    "host": "WSL",
    "status": "upcoming",
-   "headlines": [],
-   "news_at": "2026-12-22T22:06:25+00:00"
+   "headlines": [
+    {
+     "title": "New breaks with less cuts on World Surf League tour",
+     "date": "2026-12-17",
+     "source": "Newcastle Herald",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFN3NEtvSTZEVUpZRjIxN05wYktsRnZkcXgwUVdOb29PTDJFYUZxZjJUNkctUktyZ1pPSVdDVDl1NVkyWXdKT1BHN19VVEpOS1pETlBpd2NsRVRjU1ViQzRTVXlmWEprTFY4ZDVackZGME81OEVkQVh6emdGdFdzY0kwNG42TFotdHRMRUg3Vl9nTjNGMFdja0syLUtDZFFDUi1F?oc=5"
+    }
+   ],
+   "news_at": "2026-12-23T02:30:40+00:00"
   },
   {
    "id": "la28-surfing",
@@ -508,7 +515,7 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwNXhuaXVlMkJPVUx1UXduS1NiSE5mc3JjdDhTV0lmTlhFckhCWk12U2Z6WXJOcjRVNHl5Nmk2WFJndXpCRG9hQVVOYTF4em1peGV0c2l2UlctdzB6eFloWGJHc09IV0pPMHRia3ZB?oc=5"
     }
    ],
-   "news_at": "2026-12-22T22:06:25+00:00"
+   "news_at": "2026-12-23T02:30:40+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1406,7 +1413,7 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSndMeGp3VzhWRVg2NW93OTFUUVVENkhkWDVkM1p2dC04V2M0bkdWSkpSMG1zSWVtbWJmR1FGYkFKYno5Q0E1UE9pUnlFWmh1cGNFbWs4ZnJKWnhqcVJWUjlDb3JDZVV6VFRrblpFZTA0NzZUWmZFU3JzUjhPOHZVNGpTSHFzdnluczJtZ09kQWhza3kzS0FrZmlaSjAyT1lyUmNVYTNMT05wOFg4djVwY1JnSEtvUQ?oc=5"
     }
    ],
-   "news_at": "2026-12-22T22:06:25+00:00"
+   "news_at": "2026-12-23T02:30:40+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -1686,5 +1693,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-22T22:06:25+00:00"
+ "checked_at": "2026-12-23T02:30:40+00:00"
 }
