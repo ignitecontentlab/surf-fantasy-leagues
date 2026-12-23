@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T22:15:48+00:00",
- "content_hash": "452188367fbf",
+ "updated_at": "2026-12-23T23:08:53+00:00",
+ "content_hash": "a9e1ef2194e9",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -10,13 +10,13 @@
    "ok": true,
    "note": "season page not published yet"
   },
-  "news": {
-   "ok": true
-  },
   "eddie": {
    "ok": true
   },
   "nazare": {
+   "ok": true
+  },
+  "news": {
    "ok": true
   }
  },
@@ -395,7 +395,7 @@
      "title": "Stories from the Eddie: Jack Soren",
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
-     "age": 301
+     "age": 302
     }
    ],
    "watch_note": "",
@@ -445,7 +445,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-23T17:44:49+00:00"
+   "news_at": "2026-12-23T23:08:53+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -1686,5 +1686,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-23T22:15:48+00:00"
+ "checked_at": "2026-12-23T23:08:53+00:00"
 }
