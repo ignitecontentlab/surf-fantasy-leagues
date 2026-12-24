@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-24T02:51:20+00:00",
- "ok": true,
+ "checked_at": "2026-12-24T09:49:16+00:00",
+ "ok": false,
  "checks": {
   "site": {
    "ok": true,
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 175 min ago, 0 of last 3 failed"
+   "detail": "last success 350 min ago, 0 of last 3 failed"
   },
   "events": {
-   "ok": true,
-   "detail": "last success 222 min ago"
+   "ok": false,
+   "detail": "last success 385 min ago"
   },
   "media": {
    "ok": true,
-   "detail": "news and videos last refreshed 123 min ago"
+   "detail": "news and videos last refreshed 28 min ago"
   },
   "pages": {
    "ok": true,
@@ -48,10 +48,11 @@
   "collector": 0,
   "pages": 0,
   "event_sources": 0,
-  "events": 0,
+  "events": 1,
   "media": 0
  },
  "last_actions": [
+  "Re-ran the **events** workflow because events were last refreshed 385 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 259 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 446 minutes ago.",
   "Re-ran the **media** workflow because news and videos were last refreshed 481 minutes ago.",
@@ -70,9 +71,8 @@
   "Re-ran the **events** workflow because events were last refreshed 1216 minutes ago.",
   "Re-ran the **media** workflow because news and videos were last refreshed 992 minutes ago.",
   "Re-ran the **media** workflow because news and videos were last refreshed 691 minutes ago.",
-  "Re-ran the **media** workflow because news and videos were last refreshed 939 minutes ago.",
-  "Re-ran the **pages** workflow because the last site deploys failed."
+  "Re-ran the **media** workflow because news and videos were last refreshed 939 minutes ago."
  ],
- "last_action_at": "2026-12-23T22:15:25+00:00",
+ "last_action_at": "2026-12-24T09:49:16+00:00",
  "heartbeat": ""
 }
