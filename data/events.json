@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T17:00:20+00:00",
- "content_hash": "1622aa9840f0",
+ "updated_at": "2026-12-24T23:32:30+00:00",
+ "content_hash": "424299189d96",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -8,7 +8,10 @@
   },
   "wikipedia_2027": {
    "ok": true,
-   "note": "season page not published yet"
+   "events": 13
+  },
+  "news": {
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -65,7 +68,7 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     }
    ],
-   "news_at": "2026-12-24T17:00:20+00:00"
+   "news_at": "2026-12-24T23:32:30+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -386,13 +389,13 @@
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
      "date": "2026-10-29",
      "url": "https://www.ripcurl.com/blogs/events/invitees-announced-for-2026-27-rip-curl-eddie-aikau-big-wave-invitational",
-     "age": 55
+     "age": 56
     },
     {
      "title": "Stories from the Eddie: Jack Soren",
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
-     "age": 302
+     "age": 303
     }
    ],
    "watch_note": "",
@@ -423,7 +426,7 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSU5aYmpwY0t3QTlrazZ3SzVBbHRUVXFSNzlJR3ZaSHYwN19TVDNPaU1oSEg2cnZHRWRqRW9WeXljUURySDFUQzhmUE5yY3NBMk5yNkN0dGxEcXA0a291Q3lFaEZkMEtkLW8wU19SZ3Mydmd6WXAtYVhRWEIwWW5IQUdwUnUyejdfclUzbUhlLWhoZw?oc=5"
     }
    ],
-   "news_at": "2026-12-24T17:00:20+00:00"
+   "news_at": "2026-12-24T23:32:30+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -442,7 +445,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-24T17:00:20+00:00"
+   "news_at": "2026-12-24T23:32:30+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -460,7 +463,384 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-24T17:00:20+00:00"
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-ripcurlprobellsbeach",
+   "name": "Rip Curl Pro Bells Beach",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "1",
+   "start": "2027-03-25",
+   "end": "2027-04-04",
+   "location": "Bells Beach, Victoria, Australia",
+   "country": "AUS",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Rip Curl Pro Bells Beach surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-westernaustraliamargaret",
+   "name": "Western Australia Margaret River Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "2",
+   "start": "2027-04-09",
+   "end": "2027-04-19",
+   "location": "Margaret River, Western Australia, Australia",
+   "country": "AUS",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Western Australia Margaret River Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [
+    {
+     "title": "margaret river pro",
+     "date": "2026-12-23",
+     "source": "SurferToday",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TU0dmUU83NXNHN0NLV2hGclg4emJ3MUNHQXlvZGpETDc3QnBGWTEyRGZ1NWM1eWRiYnFKME5hZGp0aEloVzY4M0pERHFFdU1SM3dTT2xTVkE0dTUwTk1HZw?oc=5"
+    }
+   ],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-bonsoygoldcoastpro",
+   "name": "Bonsoy Gold Coast Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "3",
+   "start": "2027-04-24",
+   "end": "2027-05-04",
+   "location": "Gold Coast, Queensland, Australia",
+   "country": "AUS",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Bonsoy Gold Coast Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [
+    {
+     "title": "Wildcards Announced For Bonsoy Gold Coast Pro",
+     "date": "2026-12-24",
+     "source": "STAB",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFRmbEZfemZBUzFMdExJQzd0MWdHRGxtempWRmJPTTRQSnJCTzFrczU3cWMxU1d6X0JQS1hMNk9BUW1xNFlmLVkxangtRzl1dERhNlVkTW9KdllnUVEtN29EX2JCU0dMWE8waU1wUU9UTGNsc2ZZY3hKanRVMVlqcA?oc=5"
+    }
+   ],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-coronaceronewzealandpro",
+   "name": "Corona Cero New Zealand Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "4",
+   "start": "2027-05-08",
+   "end": "2027-05-18",
+   "location": "Raglan, New Zealand",
+   "country": "NZL",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Corona Cero New Zealand Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [
+    {
+     "title": "Dates Confirmed for the 2027 Corona Cero New Zealand Pro Presented by Bonsoy",
+     "date": "2026-12-16",
+     "source": "Surfing NZ",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2Q1b3E0VmZYTDBGeC1GYXEwVktDU2lSOWZxa192eEZHeVlsRDhEZ1JJTUJteXlWVXBSZmJoV1VYRzVJaE02SDRETUJ6SzdneVZ0LUlvX29NWmExQmpONGg2R3F5LW9kUF9rMXNhMHlMWDlsSEdCeGp6Skp3eThSaDJVUml5aXBHZzZpaDhlNWRYdE8teG05dFVyWFdPRWZNLVJKVnVJeUU5R2ha?oc=5"
+    }
+   ],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-surfcityelsalvadorpro",
+   "name": "Surf City El Salvador Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "5",
+   "start": "2027-06-03",
+   "end": "2027-06-13",
+   "location": "Punta Roca, La Libertad, El Salvador",
+   "country": "ESA",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Surf City El Salvador Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-vivoriopro",
+   "name": "VIVO Rio Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "6",
+   "start": "2027-06-18",
+   "end": "2027-06-26",
+   "location": "Saquarema, Rio de Janeiro, Brazil",
+   "country": "BRA",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "VIVO Rio Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-fijipro",
+   "name": "Fiji Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "7",
+   "start": "2027-08-10",
+   "end": "2027-08-20",
+   "location": "Cloudbreak, Tavarua, Fiji",
+   "country": "FIJ",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Fiji Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [
+    {
+     "title": "From Fiji to Pipeline: Molly Picklum's tale of two titles",
+     "date": "2026-12-23",
+     "source": "Red Bull",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU5LQTFTeVNBU3doOTBiTlcxemRITlVDLTUzZDhKSTRDVk1VWVZXZ0dVM3VtVkhmTnh3REJKaF8xTEdpLXFONnpZbjdNZnhHckh1bzhYNnhNYXh3UXJ5eWVXQkc4aGRiV3l2LUFPNEh2WTJGMU5Qd0d3N2NEaWprSVNhQ2hodjcw?oc=5"
+    }
+   ],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-outerknowntahitipro",
+   "name": "Outerknown Tahiti Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "8",
+   "start": "2027-08-26",
+   "end": "2027-09-05",
+   "location": "Teahupo'o, Tahiti, French Polynesia",
+   "country": "PYF",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Outerknown Tahiti Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-maresias",
+   "name": "Maresias",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "9",
+   "start": "2027-09-10",
+   "end": "2027-09-19",
+   "location": "Maresias, São Sebastião, São Paulo, Brazil",
+   "country": "BRA",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Maresias surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-philippinespro",
+   "name": "Philippines Pro",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "10",
+   "start": "2027-09-30",
+   "end": "2027-10-10",
+   "location": "Cloud 9, General Luna, Surigao del Norte, Philippines",
+   "country": "PHI",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Philippines Pro surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [
+    {
+     "title": "Philippines rides the wave of surf tourism with two major international events in 2027",
+     "date": "2026-12-18",
+     "source": "Travel Tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFkwdFNUUExJUWp1cUxPcThkNmpkVmVvR2U2SXBqWV95M09mcUVpNGtBZF9BMll2eW8tWTY3ekY4OG94enNrbXphV3JfYVpPZ2pndXBKOWtxdjZVcVZsWnFKTU5STXp2eS00TXdZaXBDX3RhUFFIVGZ6d19ONTJ6SHUwbzUwTnpCby1pdDMtWUh4QUpCOWVUTVJLdjZSU0xFTVBrc1FoWWdUT0M1dGQ4YnRDOXM?oc=5"
+    },
+    {
+     "title": "Watch: History made in the Philippines Relive it in through Inside Pro Surfing, now on the WSL YouTube",
+     "date": "2026-12-14",
+     "source": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQmRtbk16UC1aa3J3dEtNeHFMRndZMUxLRDh5UDBuRHdiUVF1bE1rOVNMYnZzVUhTMGJ6cWxGc294M09GbmNnY1NoUVBfT093SDZKTDh6RjRRVzRmRThwMjNLZDItMnRXODhuOTgxSVMyMUhNTy1UNWhuUkFub1lseEFDREpEcVBTOTV1SXlJWlAzZ1RDeWozM2k2OFAxZ0R3QmZrTVVBRVJodHB3M2xwOXpvUTByazk4MmM5Ykl1WmF6c2wxMkhmaHVJZFZ2X0NtN3hIRmhWZ25QUVBjWV9ZM3VOMnZLNHpveFBtaEtGNm5aTDJs?oc=5"
+    },
+    {
+     "title": "Watch: Inside Pro Surfing: Philippines Pro presented by Philippines Sports Commission 2026",
+     "date": "2026-12-13",
+     "source": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd0VfRVMwcGVDUnJ5YmN1aFBWbFlzcEFLSG54X21mM1Y4Qm5hMEVpU0N0T2JscUdyMDhLNkcyblFobElSOEc1WjctU0JIMnpLa2xGY0VmZWNfN0cxaHdHUWJZeWxVQjUxZzdMcW5QSzhOR3ZrMEV3Vk9KcjlCZDVNX1A4enQxT3pXNDdkVEdIUVZ1X0FpZTZyaGR1bEdfd3RTTHlLUHZTdnRyZlNUYkZ3RHpGQVBNOGtSVmZSdGd4RUNwZnRmNmtlQ2IydnpDbExTTFZ2VnlFejd5dUpKTFU2RjFObmg?oc=5"
+    },
+    {
+     "title": "Inside Pro Surfing: Philippines Pro presented by Philippines Sports Commission 2026",
+     "date": "2026-12-12",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2lKLXl5blRlR3pwMzNCVXFQNTZtOWtnd2JSM3AzamR5MlpicC1tTUVveFZxSWpCN2dYQ2JXRGtUYXdIWUpnNmd5OS1IanMwNDZ0MV9VTlBtVHJmSE1vQy1lcncyYTNick1KU0huWFljRWNHdnlvbWZ5T1NwTUZnNVVnXzhnTmFZXy1iTVhPWjRJS2VBU0hQa0RnYkdjaGFoMEZLMnpldVpJSWJETWVDeXRkZGY5NEJjSTdsMXRFS1pwLU10VGc?oc=5"
+    }
+   ],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-meoripcurlproportugal",
+   "name": "MEO Rip Curl Pro Portugal",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "11",
+   "start": "2027-10-21",
+   "end": "2027-10-31",
+   "location": "Supertubos, Peniche, Portugal",
+   "country": "POR",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "MEO Rip Curl Pro Portugal surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-surfabudhabi",
+   "name": "Surf Abu Dhabi",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "12",
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "location": "Hudayriat Island, Abu Dhabi, United Arab Emirates",
+   "country": "UAE",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Draft pool: 3 men, 2 women",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Surf Abu Dhabi surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [
+    {
+     "title": "Soak up the sun at the 10 top outdoor restaurants in Abu Dhabi",
+     "date": "2026-12-17",
+     "source": "Time Out Abu Dhabi",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc01NWFRFd05xSURDMXExazVZRXhTVTk0Vzc5ZU93OWFXM0NaOFpWSDY1eDRJTkh2dEkzNGRUWExQaXcyYVdna2dUQkNLMy1hVHdzeEZUaDJyZVpmOW9JcFBHOXhPTmFyZlVHalVqQ2NlWVRUek1RZ2FUbG9vQ3FWd3RhRWIzZ2M?oc=5"
+    },
+    {
+     "title": "10 of the absolute best beach clubs in Abu Dhabi to try next",
+     "date": "2026-12-15",
+     "source": "Time Out Abu Dhabi",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NVllBZjV5STgta0p5NkFJNFBUMlZUTG1TdHduc19IX2Y3SjNVYnJkWDdlVTYwUzd6QTdZWm40V1duVk5nN3JPRVhnREJfcXNFM3JiZW1xNmtMZGlPS1V6ZDVkVWlDbVhsX2RWN2ZYNThCdUxzNVpERGlFQkZGWFE?oc=5"
+    }
+   ],
+   "news_at": "2026-12-24T23:32:30+00:00"
+  },
+  {
+   "id": "wsl-ct-2027-lexuspipemasters",
+   "name": "Lexus Pipe Masters",
+   "org": "WSL",
+   "host": "WSL",
+   "series": "2027 Championship Tour",
+   "round": "13",
+   "start": "2027-12-08",
+   "end": "2027-12-20",
+   "location": "Banzai Pipeline, Oahu, Hawaii",
+   "country": "HAW",
+   "kind": "contest",
+   "live": "link",
+   "pool": "Best fit: same draft format as Peru. World titles decided here.",
+   "official": "https://www.worldsurfleague.com/events",
+   "watch": "https://www.youtube.com/@wsl/streams",
+   "news": "Lexus Pipe Masters surf",
+   "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
+   "status": "upcoming",
+   "headlines": [
+    {
+     "title": "Molly Picklum and Gabriel Medina Claim World Titles, Picklum and Leonardo Fioravanti Win Lexus Pipe Masters",
+     "date": "2026-12-20",
+     "source": "City Life Org",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS2pWMmh6SGZjZXBVMDFkVnozczBqdmVobE52T0VIYXluSGJ5TG9Nelpld2owM2c2TE1OX054SFRwMWYzNU5xQ1d2Y084VGVwOENQcUVEZ0ZnZlNUV1drUURRRlRQZFE1T3ktNnM2MGxtdGdEbC1MV29SbmZUNnVPNEZKZlFxeHNreklLNmk0emVRWlh2QkNaYnZQRWtPYTRoMDZhNGtLclkwdFBrM29tMlJTT3pQbFJsVjVhSVB0dkR2YVZtMnp5WkFRYnR4WUZIekU5ODZxaGV5Zw?oc=5"
+    },
+    {
+     "title": "Molly Picklum and Gabriel Medina Claim World Titles, Picklum and Leonardo Fioravanti Win Lexus Pipe Masters",
+     "date": "2026-12-19",
+     "source": "Surf News Network",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFRXRnd4bUFkZWQtb2RZckdUWVgtR0RVZjVjXzlfdnZERExEUWp3Z3lna0Z4Vk03UkxMZFJJSzliOXNYMkxRNDZ6M2tVV1NXc0k4Q2V2NFV6dExxWEFZQVZuUDBRSkxyLVBFSS1URE9UX2c3ajF6SFd4bW51MmlscEJkRVRJTGswa0lZRVA5ZEFJb2w1bllkR2loUHJJaDlSS18yeHNiVkZweDA?oc=5"
+    },
+    {
+     "title": "Lexus Pipe Masters Official Forecast (Fri PM Update)",
+     "date": "2026-12-18",
+     "source": "Surfline",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
+    },
+    {
+     "title": "Pipeline specialists take over wild Lexus Pipe Masters start I 805 Post Show Day 1",
+     "date": "2026-12-14",
+     "source": "World Surf League",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0FJRlNjSDBrSG9Lem9KNVk2R1dabC00ZWdqell4cDF4eDgtRnBmai1RQkJ0LU9RTWs4QXFvU056UjNacndpSWpQMnc5LXhGSGZNODRNOTliYllBMTVMSVpScGdrX0NGYXRVd1BWWThEU3UwaWdtdzQyTWVEaVNObjhGczU1ZXY3WTlQSWdQRDZycGkxUGsyZ081bElKY3NNUE4wYXZpZlFBckstdlIxdVA5MHRMM0tOZHE2U3pKTU5JanFtQnc?oc=5"
+    }
+   ],
+   "news_at": "2026-12-24T23:32:30+00:00"
   },
   {
    "id": "la28-surfing",
@@ -505,7 +885,7 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnpLWTU3Y1k5TzNUT25sR3Y1SmZOSm5xakVlckhra0Z6R2VVMWdlVDNselNBTXVjRGF1WC00UkVSQ0NmUHB3Vmw5RjJhNTNBMVA1ZnV2Wm9PTU0teXNmT2ttZU55WGV4Z0ZOT3BWSHRsVnU2QUJOT1NoTlNIVDBpZVlMMkdDVVdhTzRMMWkzdWRoYThLMHJzUlhB?oc=5"
     }
    ],
-   "news_at": "2026-12-24T17:00:20+00:00"
+   "news_at": "2026-12-24T23:32:30+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1403,7 +1783,7 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0FJRlNjSDBrSG9Lem9KNVk2R1dabC00ZWdqell4cDF4eDgtRnBmai1RQkJ0LU9RTWs4QXFvU056UjNacndpSWpQMnc5LXhGSGZNODRNOTliYllBMTVMSVpScGdrX0NGYXRVd1BWWThEU3UwaWdtdzQyTWVEaVNObjhGczU1ZXY3WTlQSWdQRDZycGkxUGsyZ081bElKY3NNUE4wYXZpZlFBckstdlIxdVA5MHRMM0tOZHE2U3pKTU5JanFtQnc?oc=5"
     }
    ],
-   "news_at": "2026-12-24T17:00:20+00:00"
+   "news_at": "2026-12-24T23:32:30+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -1683,5 +2063,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-24T18:51:50+00:00"
+ "checked_at": "2026-12-24T23:32:30+00:00"
 }

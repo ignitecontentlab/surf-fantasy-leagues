@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T20:58:14+00:00",
+ "updated_at": "2026-12-24T23:33:13+00:00",
  "contests": [
   {
    "id": "wsl-ct-2026-philippinespro",
@@ -7523,6 +7523,4881 @@
    "conflicts": [],
    "results": null,
    "draftable": false
+  },
+  {
+   "id": "wsl-ct-2027-ripcurlprobellsbeach",
+   "name": "Rip Curl Pro Bells Beach",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Bells Beach, Victoria, Australia",
+   "start": "2027-03-25",
+   "end": "2027-04-04",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-westernaustraliamargaret",
+   "name": "Western Australia Margaret River Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Margaret River, Western Australia, Australia",
+   "start": "2027-04-09",
+   "end": "2027-04-19",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-bonsoygoldcoastpro",
+   "name": "Bonsoy Gold Coast Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Gold Coast, Queensland, Australia",
+   "start": "2027-04-24",
+   "end": "2027-05-04",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-coronaceronewzealandpro",
+   "name": "Corona Cero New Zealand Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Raglan, New Zealand",
+   "start": "2027-05-08",
+   "end": "2027-05-18",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-surfcityelsalvadorpro",
+   "name": "Surf City El Salvador Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Punta Roca, La Libertad, El Salvador",
+   "start": "2027-06-03",
+   "end": "2027-06-13",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-vivoriopro",
+   "name": "VIVO Rio Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Saquarema, Rio de Janeiro, Brazil",
+   "start": "2027-06-18",
+   "end": "2027-06-26",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-fijipro",
+   "name": "Fiji Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Cloudbreak, Tavarua, Fiji",
+   "start": "2027-08-10",
+   "end": "2027-08-20",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-outerknowntahitipro",
+   "name": "Outerknown Tahiti Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Teahupo'o, Tahiti, French Polynesia",
+   "start": "2027-08-26",
+   "end": "2027-09-05",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-maresias",
+   "name": "Maresias",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Maresias, São Sebastião, São Paulo, Brazil",
+   "start": "2027-09-10",
+   "end": "2027-09-19",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-philippinespro",
+   "name": "Philippines Pro",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Cloud 9, General Luna, Surigao del Norte, Philippines",
+   "start": "2027-09-30",
+   "end": "2027-10-10",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-meoripcurlproportugal",
+   "name": "MEO Rip Curl Pro Portugal",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Supertubos, Peniche, Portugal",
+   "start": "2027-10-21",
+   "end": "2027-10-31",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-surfabudhabi",
+   "name": "Surf Abu Dhabi",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Hudayriat Island, Abu Dhabi, United Arab Emirates",
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
+  },
+  {
+   "id": "wsl-ct-2027-lexuspipemasters",
+   "name": "Lexus Pipe Masters",
+   "org": "WSL",
+   "series": "2027 Championship Tour",
+   "location": "Banzai Pipeline, Oahu, Hawaii",
+   "start": "2027-12-08",
+   "end": "2027-12-20",
+   "status": "upcoming",
+   "official": "https://www.worldsurfleague.com/events",
+   "roster": {
+    "men": [
+     {
+      "key": "gabriel-medina",
+      "name": "Gabriel Medina",
+      "country": "Brazil",
+      "rank": 1
+     },
+     {
+      "key": "leonardo-fioravanti",
+      "name": "Leonardo Fioravanti",
+      "country": "Italy",
+      "rank": 2
+     },
+     {
+      "key": "griffin-colapinto",
+      "name": "Griffin Colapinto",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "yago-dora",
+      "name": "Yago Dora",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "italo-ferreira",
+      "name": "Italo Ferreira",
+      "country": "Brazil",
+      "rank": 5
+     },
+     {
+      "key": "miguel-pupo",
+      "name": "Miguel Pupo",
+      "country": "Brazil",
+      "rank": 6
+     },
+     {
+      "key": "ethan-ewing",
+      "name": "Ethan Ewing",
+      "country": "Australia",
+      "rank": 7
+     },
+     {
+      "key": "kanoa-igarashi",
+      "name": "Kanoa Igarashi",
+      "country": "Japan",
+      "rank": 8
+     },
+     {
+      "key": "jack-robinson",
+      "name": "Jack Robinson",
+      "country": "Australia",
+      "rank": 9
+     },
+     {
+      "key": "george-pittar",
+      "name": "George Pittar",
+      "country": "Australia",
+      "rank": 10
+     },
+     {
+      "key": "kauli-vaast",
+      "name": "Kauli Vaast",
+      "country": "France",
+      "rank": 11
+     },
+     {
+      "key": "marco-mignot",
+      "name": "Marco Mignot",
+      "country": "France",
+      "rank": 12
+     },
+     {
+      "key": "liam-o-039-brien",
+      "name": "Liam O&#039;Brien",
+      "country": "Australia",
+      "rank": 13
+     },
+     {
+      "key": "samuel-pupo",
+      "name": "Samuel Pupo",
+      "country": "Brazil",
+      "rank": 14
+     },
+     {
+      "key": "seth-moniz",
+      "name": "Seth Moniz",
+      "country": "Hawaii",
+      "rank": 15
+     },
+     {
+      "key": "connor-o-039-leary",
+      "name": "Connor O&#039;Leary",
+      "country": "Japan",
+      "rank": 16
+     },
+     {
+      "key": "cole-houshmand",
+      "name": "Cole Houshmand",
+      "country": "United States",
+      "rank": 17
+     },
+     {
+      "key": "morgan-cibilic",
+      "name": "Morgan Cibilic",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "filipe-toledo",
+      "name": "Filipe Toledo",
+      "country": "Brazil",
+      "rank": 19
+     },
+     {
+      "key": "callum-robson",
+      "name": "Callum Robson",
+      "country": "Australia",
+      "rank": 20
+     },
+     {
+      "key": "joao-chianca",
+      "name": "Joao Chianca",
+      "country": "Brazil",
+      "rank": 21
+     },
+     {
+      "key": "jake-marshall",
+      "name": "Jake Marshall",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "barron-mamiya",
+      "name": "Barron Mamiya",
+      "country": "Hawaii",
+      "rank": 23
+     },
+     {
+      "key": "crosby-colapinto",
+      "name": "Crosby Colapinto",
+      "country": "United States",
+      "rank": 24
+     },
+     {
+      "key": "alan-cleland",
+      "name": "Alan Cleland",
+      "country": "Mexico",
+      "rank": 25
+     },
+     {
+      "key": "mateus-herdy",
+      "name": "Mateus Herdy",
+      "country": "Brazil",
+      "rank": 26
+     },
+     {
+      "key": "alejo-muniz",
+      "name": "Alejo Muniz",
+      "country": "Brazil",
+      "rank": 27
+     },
+     {
+      "key": "rio-waida",
+      "name": "Rio Waida",
+      "country": "Indonesia",
+      "rank": 28
+     },
+     {
+      "key": "ramzi-boukhiam",
+      "name": "Ramzi Boukhiam",
+      "country": "Morocco",
+      "rank": 29
+     },
+     {
+      "key": "joel-vaughan",
+      "name": "Joel Vaughan",
+      "country": "Australia",
+      "rank": 30
+     },
+     {
+      "key": "eli-hanneman",
+      "name": "Eli Hanneman",
+      "country": "Hawaii",
+      "rank": 31
+     },
+     {
+      "key": "luke-thompson",
+      "name": "Luke Thompson",
+      "country": "South Africa",
+      "rank": 32
+     },
+     {
+      "key": "jordy-smith",
+      "name": "Jordy Smith",
+      "country": "South Africa",
+      "rank": 33
+     },
+     {
+      "key": "oscar-berry",
+      "name": "Oscar Berry",
+      "country": "Australia",
+      "rank": 34
+     },
+     {
+      "key": "matthew-mcgillivray",
+      "name": "Matthew McGillivray",
+      "country": "South Africa",
+      "rank": 35
+     }
+    ],
+    "women": [
+     {
+      "key": "molly-picklum",
+      "name": "Molly Picklum",
+      "country": "Australia",
+      "rank": 1
+     },
+     {
+      "key": "carissa-moore",
+      "name": "Carissa Moore",
+      "country": "Hawaii",
+      "rank": 2
+     },
+     {
+      "key": "caitlin-simmers",
+      "name": "Caitlin Simmers",
+      "country": "United States",
+      "rank": 3
+     },
+     {
+      "key": "luana-silva",
+      "name": "Luana Silva",
+      "country": "Brazil",
+      "rank": 4
+     },
+     {
+      "key": "gabriela-bryan",
+      "name": "Gabriela Bryan",
+      "country": "Hawaii",
+      "rank": 5
+     },
+     {
+      "key": "erin-brooks",
+      "name": "Erin Brooks",
+      "country": "Canada",
+      "rank": 6
+     },
+     {
+      "key": "sawyer-lindblad",
+      "name": "Sawyer Lindblad",
+      "country": "United States",
+      "rank": 7
+     },
+     {
+      "key": "isabella-nichols",
+      "name": "Isabella Nichols",
+      "country": "Australia",
+      "rank": 8
+     },
+     {
+      "key": "lakey-peterson",
+      "name": "Lakey Peterson",
+      "country": "United States",
+      "rank": 9
+     },
+     {
+      "key": "nadia-erostarbe",
+      "name": "Nadia Erostarbe",
+      "country": "Spain",
+      "rank": 10
+     },
+     {
+      "key": "tyler-wright",
+      "name": "Tyler Wright",
+      "country": "Australia",
+      "rank": 11
+     },
+     {
+      "key": "caroline-marks",
+      "name": "Caroline Marks",
+      "country": "United States",
+      "rank": 12
+     },
+     {
+      "key": "bettylou-sakura-johnson",
+      "name": "Bettylou Sakura Johnson",
+      "country": "Hawaii",
+      "rank": 13
+     },
+     {
+      "key": "yolanda-hopkins",
+      "name": "Yolanda Hopkins",
+      "country": "Portugal",
+      "rank": 14
+     },
+     {
+      "key": "alyssa-spencer",
+      "name": "Alyssa Spencer",
+      "country": "United States",
+      "rank": 15
+     },
+     {
+      "key": "anat-lelior",
+      "name": "Anat Lelior",
+      "country": "Israel",
+      "rank": 16
+     },
+     {
+      "key": "brisa-hennessy",
+      "name": "Brisa Hennessy",
+      "country": "Costa Rica",
+      "rank": 17
+     },
+     {
+      "key": "stephanie-gilmore",
+      "name": "Stephanie Gilmore",
+      "country": "Australia",
+      "rank": 18
+     },
+     {
+      "key": "tya-zebrowski",
+      "name": "Tya Zebrowski",
+      "country": "France",
+      "rank": 19
+     },
+     {
+      "key": "vahine-fierro",
+      "name": "Vahine Fierro",
+      "country": "France",
+      "rank": 20
+     },
+     {
+      "key": "sally-fitzgibbons",
+      "name": "Sally Fitzgibbons",
+      "country": "Australia",
+      "rank": 21
+     },
+     {
+      "key": "bella-kenworthy",
+      "name": "Bella Kenworthy",
+      "country": "United States",
+      "rank": 22
+     },
+     {
+      "key": "francisca-veselko",
+      "name": "Francisca Veselko",
+      "country": "Portugal",
+      "rank": 23
+     }
+    ]
+   },
+   "roster_source": "WSL tour list + Wikipedia check",
+   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
+   "conflicts": [
+    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+   ],
+   "results": null,
+   "draftable": true
   },
   {
    "id": "la28-surfing",

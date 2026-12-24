@@ -1,6 +1,84 @@
 {
  "changes": [
   {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-ripcurlprobellsbeach",
+   "text": "New event added: **Rip Curl Pro Bells Beach** (2027-03-25 to 2027-04-04)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-westernaustraliamargaret",
+   "text": "New event added: **Western Australia Margaret River Pro** (2027-04-09 to 2027-04-19)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-bonsoygoldcoastpro",
+   "text": "New event added: **Bonsoy Gold Coast Pro** (2027-04-24 to 2027-05-04)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-coronaceronewzealandpro",
+   "text": "New event added: **Corona Cero New Zealand Pro** (2027-05-08 to 2027-05-18)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-surfcityelsalvadorpro",
+   "text": "New event added: **Surf City El Salvador Pro** (2027-06-03 to 2027-06-13)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-vivoriopro",
+   "text": "New event added: **VIVO Rio Pro** (2027-06-18 to 2027-06-26)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-fijipro",
+   "text": "New event added: **Fiji Pro** (2027-08-10 to 2027-08-20)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-outerknowntahitipro",
+   "text": "New event added: **Outerknown Tahiti Pro** (2027-08-26 to 2027-09-05)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-maresias",
+   "text": "New event added: **Maresias** (2027-09-10 to 2027-09-19)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-philippinespro",
+   "text": "New event added: **Philippines Pro** (2027-09-30 to 2027-10-10)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-meoripcurlproportugal",
+   "text": "New event added: **MEO Rip Curl Pro Portugal** (2027-10-21 to 2027-10-31)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-surfabudhabi",
+   "text": "New event added: **Surf Abu Dhabi** (2027-11-12 to 2027-11-14)",
+   "important": false
+  },
+  {
+   "at": "2026-12-24T23:32:30+00:00",
+   "event": "wsl-ct-2027-lexuspipemasters",
+   "text": "New event added: **Lexus Pipe Masters** (2027-12-08 to 2027-12-20)",
+   "important": false
+  },
+  {
    "at": "2026-12-21T02:15:54+00:00",
    "event": "vans-triple-crown-2026",
    "text": "**Vans Triple Crown of Surfing**: status changed from `live` to `finished`",
