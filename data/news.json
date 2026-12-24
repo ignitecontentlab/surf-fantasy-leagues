@@ -1,18 +1,75 @@
 {
-"updated_at": "2026-12-24T17:27:06+00:00",
+"updated_at": "2026-12-24T23:15:00+00:00",
 "sources": {
-"Surfer": 28,
+"Surfer": 26,
 "ISA": 0,
 "Stab": 100,
-"Surfline": 11,
-"The Inertia": 40,
+"Surfline": 9,
+"The Inertia": 33,
 "BeachGrit": 17,
-"Tracks": 9,
-"World Surf League": 66,
+"Tracks": "failed: HTTPError",
+"World Surf League": 62,
 "Surfertoday": 98,
-"In the news": 24
+"In the news": 21
 },
 "items": [
+{
+"title": "Carissa Moore on How Motherhood Has Reshaped Her Surfing",
+"link": "https://www.theinertia.com/features/carissa-moore-on-how-motherhood-has-reshaped-her-surfing/",
+"source": "The Inertia",
+"at": "2026-12-24T20:23+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"carissa-moore"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0duWGpoTTV1NzJTMzNmY3JhZ2NTaDg5ZzRmWllFVVduTURpREhFUllWNmNCcnN4a0VrYkFtenBmWm5VZWIyRjFNdXdDWDVSckdnbHJzMHJCZlExVXI5TVJtS3gxNjZwU1VzVkRiaFpTS2dBMUJNZHV0aWhSVFlGTzZJbTN5djFYZ2lfandsR3ZoSEwyTkJNbA?oc=5"
+},
+{
+"title": "Tourist Pleads Guilty to Harassing Hawaiian Monk Seal",
+"link": "https://www.theinertia.com/environment/tourist-pleads-guilty-to-harassing-hawaiian-monk-seal/",
+"source": "The Inertia",
+"at": "2026-12-24T19:37+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON21yTXl5U2k5TllhQmpzUXNfNHFGMEc2RG1rS1BIZ3lmSzRqdFkwNnhZbTA3Vlo3ekpUN2NMV1VUUUFCT1BSbU0wYlUzRHhwclFteXNVX1ZvWTdNYXFXVVZJbUQ4NDYwZWFqOFBOeUNpeURmdGRRMXlUdUstSEc4c3VTUmxXQm43eGQ1QVVoV2swODRBTGhQeA?oc=5"
+},
+{
+"title": "wakeboarding competitions",
+"link": "https://www.surfertoday.com/tags/wakeboarding-competitions",
+"source": "Surfertoday",
+"at": "2026-12-24T19:26+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4weGN5clNxNmRPNTN2bFpDbUxQUGNSS0ZWd3JQVWR6NnRPeEljckhMeVBOV09jNlM5UEtXY2hWRnZ0LXZNY2hGMjVUN1dDMmxNNjFTQkF4SmVkTkFjTzM4WE5OS1lkd0hQLWc?oc=5"
+},
+{
+"title": "Surfing on a sleigh?! Christmas doesn't get more Florida than that. The Surfing Santas event returned to Florida for the 17th year, bringing many jolly ol’ Saint Nicks to the beach. #santa #sleigh #surf #florida",
+"link": "https://www.facebook.com/NBC6SouthFlorida/videos/surfing-on-a-sleigh-christmas-doesnt-get-more-florida-than-that-the-surfing-sant/1163061943289878/",
+"source": "Facebook",
+"at": "2026-12-24T17:45+00:00",
+"img": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/981376324_2034784547218171_2283518416192165123_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=dQD6RS3srb0Q7kNvwGT15M8&_nc_oc=AdosGDE3tOzgXznS9VLLkbgkELe9k4tzJmzXTHEhVPN2mvkBoNznyOYtPZMvhfiv_50&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=85RFNUrbLfG92lwVKyCQmw&_nc_ss=7030f&oh=00_AQVC8sBCpTdmRhDGcfyLfcGr9imBmZ7y0omDDrxqelcAhg&oe=6B3362EB",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSE14ZjQ3ay1EeTlyV2d1VzctMGFUMTZZMzZPdS11ZTBCcXZEckowUHRWUzBQSVhVSWR1RV8yS1k4cHlCeWRvV25kaF9mMThtN3IxcVV2TGFoRGpEaFJQdHkyWEhnNVBNVUV5ejRGbWZUZ0dDemR3OTBSemRPbDBmQmh4Q284dFlLc2Z1MXA5bWxJSHZnSjd6aDBUMDdCcVRmZWx2M0U0eHdnYk9RalRyQ29Gdi01ZjVLcUctVzE3Yk11Z3NLLUVENjRhTWFIb3k0dlN0ZnhTakV0UkUxTkxIZA?oc=5"
+},
+{
+"title": "Santa catches waves ahead of Christmas: See surfers don jolly attire",
+"link": "https://www.usatoday.com/picture-gallery/news/nation/2026/12/24/florida-surfer-cocoa-beach-santa-photo/93372266007/",
+"source": "USA Today",
+"at": "2026-12-24T17:33+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzNBOExKNTZoM2xxNjhSZWQyb2t1eWYyaVd5RjU0anJQREVodTZQVTEzOVF4YmVEZThzWlIwZkFNWndUYlVqTl9rWGE3VkNJclZNaTJ2cjVlSWxRZ0hCX1ZxOWVOZWdfT3UycFRwTzc0VWJfbEdPakhWSmlXRng0NjFPdzVmeFN5eTZINW8yLVEwOGRaY19jOE5NblF5b3VfRU44SHZLc3VVMS1EeFpRamR3c0J3QQ?oc=5"
+},
 {
 "title": "When Los Angeles Gets Barrels, It’s a Beautiful Thing",
 "link": "https://www.theinertia.com/surf/when-los-angeles-gets-barrels-its-a-beautiful-thing/",
@@ -110,6 +167,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ONGMxTzc5QVFORldCdFBGMUdYZy1kc1NPZ2hvTGdKYkFZY2lsQnA4SEY3VUFodFNNNnN5djdCNW03c1N1SXZhQjFFUVF0UHhsYmhPcnVKR2FUY09RSDNzOVllQ04xNGxmbGpZ?oc=5"
+},
+{
+"title": "Sebastian Steudtner Rescues Surfer From Giant Waves in Nazaré",
+"link": "https://cwibc.co.id/en/steudtner-rescues-surfer-nazare",
+"source": "cwibc.co.id",
+"at": "2026-12-24T11:59+00:00",
+"img": "https://cdn.cwibc.co.id/media/images/2026/12/sQkTGdTACl.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NMzVFNXBqR1ZwbVRVaW42NEE2WTVnbk1vdUNTMWg0QjBMM2RXeFY5cjE5LVo3WnBvYXdCNFNqWnlBTXJRMmpCNWp3OFZhdlZMZ0hUT3BKanNHUkFNRUdBY3RVN24?oc=5"
 },
 {
 "title": "VIDEO. Monaco Resident Sebastian Steudtner Saves Fellow Surfer Trapped in Giant Waves in Portugal",
@@ -290,6 +358,17 @@
 "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WQ2YxWXhTU2NCWXVjQWhXWTQ2UHZoWENYaTN1c3NkYTdRdGc3aDBZTXY1cHMtWnV2N2d4T3FJSjhlWHpJdlpkMklOUEdXWEw5S1o4Q0pjbE84UXZTOW1ZazlSOU81UjlKODlwV3FVaFZrX01MOEhvZ3hYMlBLaFE?oc=5"
 },
 {
+"title": "Hawaii’s Triple Header Is Back… Under A Different Naming Convention",
+"link": "https://stabmag.com/breaking/hawaiis-triple-header-is-back-under-a-different-naming-convention/",
+"source": "Stab",
+"at": "2026-12-24T03:23+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2020/10/ScaleWidthWyIxMjAwIl0-Sunny1-3.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRnptaDRLMEJkbEtvanlEY183SjBlS0lvekEyQjUzVlpKbjhzVkRMbEZRR1QxZzBPODhpaV9vb29nN29SeDg5c1h6aUFZZ0ZqOU1yMElKUVZCdzRDbE1xbUVfTzFITnhWYjZYS2NrQzg0Nzl0T0VQMldyNDR2cEVQZ3RzMkh6N3czclZlUTg2MF92Vnk1U3Bkd1gtTQ?oc=5"
+},
+{
 "title": "Watch: ‘Vacuum’ – A Surf Film Directed By Kai Neville",
 "link": "https://stabmag.com/breaking/watch-vacuum-a-surf-film-directed-by-kai-neville/",
 "source": "Stab",
@@ -312,19 +391,6 @@
 "gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0NpLVF2am1aaWFELWRNTXA5dWpWS2NTRXhzRUNSb2RhTzYwQURiUEI5TXNpWE1fUGdFSS1aY1B3c2Myb2tSQlhJOUVpZVpiaHRtOFdCRXRWckI2dWREcUFObW1Qa2tpR3NVNHI3ZWZQZjZHQ1FHaHZhZ1Z1eExQNERKQ054Rk1kN0ZPcnNLYw?oc=5"
 },
 {
-"title": "Crazy Blunt Rotation: Craig Anderson, Owen Wright, Michel Bourez, Sierra Kerr, Jesse Mendes + \"Smiley” Rasheed",
-"link": "https://stabmag.com/breaking/crazy-barrel-rotation-craig-anderson-owen-wright-michel-bourez-sierra-kerr/",
-"source": "Stab",
-"at": "2026-12-24T03:23+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2025/09/craig.jpg",
-"desc": "",
-"surfers": [
-"sierra-kerr"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2kyY1NMaXh0aGtKcTFLQnZpOGZrRncxR3BvR0dsdlRKc0FvQk5YRjQ2cmhHZDdhWExoaV9GUmNDQjdNVVI2OVVlTGpLNER3OEpvNm0tMnFUMFhleWJiRzNxcVNidV9rRUlubHdhV3BscVRmQlJJbnM0NFptaHpvS3pDT0RCQVFIcW5HcWNuT0lGUmxqMG5UVm5mcjZoVUV1bnVXTDNEOA?oc=5"
-},
-{
 "title": "The Alto Pro Am Is Coming Back, And It Vows To Never Stop Thrusting",
 "link": "https://stabmag.com/breaking/the-alto-pro-am-is-coming-back-and-it-vows-to-never-stop-thrusting/",
 "source": "Stab",
@@ -334,17 +400,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQlhJZWRNaXNZdk83cXN0RkNFd2RteS1YN203cFRHcWhwQ0d0N0VvV3pYM2Q4SWtwSW5vWXkyQWF4NTkxQklvc2dfU2RRUWNXYzgza3E5ZkExX1NWWG9rcm1wWTdzOGFmN01idjI1aUptUEVkYUFtMnItTnFTZ3NzZnl5Z29YZ2xSMndvX0I1N2E0QTBuM01nNjVQc1c?oc=5"
-},
-{
-"title": "Hey Excuse Me Sir, I’m Trying To Do An Air Reverse Here",
-"link": "https://stabmag.com/breaking/hey-excuse-me-sir-im-trying-to-do-an-air-reverse-here/",
-"source": "Stab",
-"at": "2026-12-24T03:23+00:00",
-"img": "https://stabmag.com/wp-content/uploads/2022/01/Screen-Shot-2022-01-19-at-10.28.19-am.png",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT0RUcDhlSlBGWktHWmxSYzZXZ1VvM0JQcnBqVl9MOHJXMzl1c0tQZGtVM2VuSGhsYXdnNU1EQnBXRFR4Z0hFcEs2eFhUc0dOOXVMUjlPRFo3cURfYU1IT1FUMGVqMTMyNllZNlZEVWdCZEZYLUxVclA2Y2RGazVuWGE2T1o0Q3Y1VlB3?oc=5"
 },
 {
 "title": "Come To Our Finale Premiere Of EAST With Mikey February",
@@ -380,6 +435,19 @@
 ],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdFp6bVhneDZ6V2xKN0oxcEJNQ01oZ3lrTXBTN3RaSW5MMjg1clM4cEZvVHhwV1MwNkIzcVk5TTJoRi1WdWNRSkxkUm1URDhCZGx5RzY1N0trOUllNl9zSGd5d3UtQnJObHUzYVZMTWVnd3VVWmJRNzNPaklzazlfdnFmSFU?oc=5"
+},
+{
+"title": "Tatiana Weston-Webb & Jesse Mendes Are Expecting",
+"link": "https://stabmag.com/breaking/tatiana-weston-webb-jesse-mendes-are-expecting/",
+"source": "Stab",
+"at": "2026-12-24T03:23+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2025/08/Screen-Shot-2025-08-21-at-4.49.08-pm.png",
+"desc": "",
+"surfers": [
+"tatiana-weston-webb"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWdEa0lxeFJGeGhfUTIxZkg5YXYyMkhpaFhZalk3bnp3YnFsRlRrWWpMdHJJWmlmb3kzWDB5M1RhcV9nZEN3bS1FWHhrMGNzbk05ZkxCa1NkeERMalozblpZbW5IQnlVWW9qQkJyM1pnS0xlNzlLaFZ0dHJyMUV3U0Z3?oc=5"
 },
 {
 "title": "Stab Podcast: Kelly Slater Makes 2026 World Title Predictions + Debriefs WSL Finals",
@@ -472,6 +540,28 @@
 "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRllwYzhIenZYU0huZ3VBcFRmSXpKM3QzMzk0cFpCN1FDS0I2b1RmZ09HMGV0WFhmUEdsY212MEgzNzJhSldiWGpESGl6VGk3cHY3Ri1yYUh0NVRlYV8xYnNVVXc0YXdwRE1ubE5MYmNoX0pSdDBoWmNieTdXSDlVWU1TM0RLb3VPdmV3?oc=5"
 },
 {
+"title": "Surfer Dies In Unseasonably Large Swell At Ocean Beach",
+"link": "https://stabmag.com/breaking/surfer-dies-in-unseasonably-large-swell-at-ocean-beach/",
+"source": "Stab",
+"at": "2026-12-24T01:53+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/05/IMG_5240-scaled.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXdwTzFKOWp5eW9qa3VlVzZWb1B3bFY4UGoxeGtEVWstcHZuNmdLalRIQS1EZHNscHdCRHA4RUZXN01HU3JlZU5zWkJCT2hFQVFlTUt5djNhbzVUamhQTG5UQWV1YlBMR2h5NW9CRmMweDZldlVDcld6Q2h0WUl2dHpsYWdobTJ3ZFc2aA?oc=5"
+},
+{
+"title": "Do You Want To Be Like Hughie Vaughan?",
+"link": "https://stabmag.com/breaking/do-you-want-to-be-like-hughie-vaughan/",
+"source": "Stab",
+"at": "2026-12-24T01:52+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2025/06/hughie.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhN1lYdkJmUnRNbHo3cmNHcG82R0tDcnkzbkNFZGNxNzVmd19RX2QzMWRNYmlZTm93S2JYV25JZ1dweDFPY2ZuNE5fSnlYTF9CM25Pc0pVeDBlU1ZZZjAtYzZkNWdZSTFRRy1HZlQ4dmFiNHBBRGc?oc=5"
+},
+{
 "title": "Billabong’s Throwing Three Parties To Launch Their New Andy Irons Collection",
 "link": "https://stabmag.com/breaking/billabongs-throwing-three-parties-to-launch-their-new-andy-irons-collection/",
 "source": "Stab",
@@ -481,6 +571,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZXRDT1FFNEh6cFp5RjQzYkpTRVNnU1c0VFNWSG9nUGRJbDlmVlgwQi1YRDJhOHBZbExMQVVlMVVGNDJJWDhtc2lDX1FoSzloLUduaU1vb3VYdTJ2Z1U3aWhkNFNVRkZ2Y3B4UXBDQ1dGWUFPLWd5T1VEMDhreUEtOXhGUGVUcTZteGstc21kbmJURmJWbXo2cm9uaHVzbm9YbXcxSTZLbmc?oc=5"
+},
+{
+"title": "Just John Florence And An Empty Perfect Right",
+"link": "https://stabmag.com/breaking/just-john-florence-and-an-empty-perfect-right/",
+"source": "Stab",
+"at": "2026-12-24T01:34+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/09/Screenshot-2026-09-23-at-8.16.25-AM-scaled.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnlsZl9STU1oX0pOdnRLN2RycGR1Mm91UnZYdUtfX2hPQnAxb2t5cTZYdGcwT1dGS3kzOUJCLXRuSG11TFhGdTQwcXhJNkpzcVhsZHNHSEg3OFZTa3NZMmRuYUFXb3ZPTjNvaTVENWdTdm9ONlRrNzh3TUdjVnAzRA?oc=5"
 },
 {
 "title": "Underground South Coast Charger Nathan Bartlett Tragically Passes Away While Surfing Remote Slab",
@@ -569,17 +670,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUhFYjU2c09Jd29uMWNCWWZCNE5GQUxKMTludFdHZWNHQWhwcEt6cXdvMXV2QUdhTkFEcGdKc2pHN3VNRHhzUWZvYVhNTnRBZ1lhc0VWcklJaWk3YkVMd1FMd1J5OHBjTjQ0bUJCYklOUEJGRnNFUkNuRzNVd3VGSzF3ajNVZnpYdHZydXFYV1F3UTQ3eGlZb3ROS1hPUXM?oc=5"
-},
-{
-"title": "Kelly Slater’s Miracle Business Is Thriving",
-"link": "https://stabmag.com/breaking/kelly-slaters-miracle-business-is-thriving/",
-"source": "Stab",
-"at": "2026-12-24T01:33+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/01/Screenshot-2026-01-06-at-2.36.26-pm.png",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VGluVXpwZmhZT0FwYUpzY0RUV0dBWDNRVElfM3dVRmY4S25rZmFWTXRjTk15NzA1LTYxZy1pSWg5YVp0N3RqcGtsWWFNdjkyX3V6Ul9vWjJ3ak1mU2I4d2tMZjkxT1g3NnFXWE42Y0VyWG5MMHdkc3FXYXk?oc=5"
 },
 {
 "title": "Mateus Herdy Just Qualified For The Championship Tour",
@@ -683,6 +773,17 @@
 ],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2VtNWhVRVVTZm1NR1YxSW1kOHBHY0Q2TWM1cmVvaDZMUHpmRk9zVV9HZWcxaVNJOEpSYm4yY0Q5LWFSZi1MRkZ1UkUtTW1Dek1Tc1BydTJ4UFNRNS1uNlRVRUR4eWM3RU14cEVRdmV3VXdTVl9iRGZpT2xtZE5OaHo2NkVzM0lmRFFvVEpacER0RkJlbjNpN0Z3QXotOUxaOTZHekVVcVhzY0lOTVNv?oc=5"
+},
+{
+"title": "50-Year-Old Russell Winter Brought His Sword To Barbados And Is Taking Scalps In The QS6000",
+"link": "https://stabmag.com/breaking/russell-winter-brought-a-sword-to-barbados-now-hes-taking-scalps-in-the-qs6000/",
+"source": "Stab",
+"at": "2026-12-24T01:32+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/02/russell-winter-1.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlOQ3g1UHpqdWNpLVB6aTZWT2RNeWFuNnROdXFYUXd4VjNrNUh5X3Zva284VVlGVUZrNEplUEg2dzhQWGFJYzJ0V1pCMkFXOWx5YW9RRVVHdUJXTE5Xb3JhSmI0M3pJRm5leDBERDB0RlFhVXpEa2Uwam4ybzlPQjFKNHNBUjBuaVNIcUlHLWpudHZGUHpVQWNpTUhvRjZpN2Qxa1hnMDhfb3JW?oc=5"
 },
 {
 "title": "McMexico",
@@ -819,19 +920,6 @@
 "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5TlliV1BrbVJqX1JsenRBME9vU2lHZU5nMldpV2dfLS1HZHVGNVBEQXpQcFVZMXVDZjMydG9FejZDa1h2WVNCNnRsTTFpMGM5aTF5RHlrcHZid0ZkTWVaWE9ZaEZNR2F0WVBNcXF2ZGwtdmt1QzEyS3lOczVQdw?oc=5"
 },
 {
-"title": "Dane Henry Fractures Fibula, Gifts The Challenger Series A Head Start",
-"link": "https://stabmag.com/breaking/dane-henry-fractures-fibula-gifts-the-challenger-series-a-head-start/",
-"source": "Stab",
-"at": "2026-12-24T01:30+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/07/danehenryhozzy.png",
-"desc": "",
-"surfers": [
-"dane-henry"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0REUVdpNnJwNkYtVjRCb19MXzY4WXdFWG1KZThfUUpkVl9KbFFwU3lRWHlXYnBfNkgwVkdndVNlcGQxSkU1enBWVnlVZ1p5bjdDY0xQSjhVN25naVlSNTVDTERmNFFmZ1JMX09LNFdxOUY0SWk1elVpMHdMOFBBLVhwTDBiNlNoeTV5b05oU2kyazd5czM2UUc3ajN6NE0?oc=5"
-},
-{
 "title": "Three Men Found Guilty Of Murdering Australian Surfers And American Friend In Baja",
 "link": "https://stabmag.com/breaking/three-men-found-guilty-of-murdering-australian-brothers-and-american-surfer-in-baja/",
 "source": "Stab",
@@ -885,19 +973,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObERGZVdveDZxOFRhTE5hTzZQSHJUNTR5QWJRUjQ2V0xHQWFoNlZpeDl4YXo0QTVMcVV0Ny1MbXN4RWtZOGdXQkt3UmI3eWRON2lUTkxaVTBRekx0d1BNbGIzV1lYclJfcWhCQUpibmJwMG45QUNOSXBaMVlxUUxyYw?oc=5"
-},
-{
-"title": "A 13 Year Old Just Beat Tyler Wright In Tahiti",
-"link": "https://stabmag.com/breaking/a-13-year-old-just-beat-tyler-wright/",
-"source": "Stab",
-"at": "2026-12-24T01:30+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/08/Tyler-Wright_26Tahiti_0Z4A6165_Matt-Dunbar-scaled.jpg",
-"desc": "",
-"surfers": [
-"tyler-wright"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpeTRmQnJ3SDhIMmU3ZGp4MTZ2UlBrYVh2TFVmVjBGbWdsVjdjZ3JzMnVTX1MxM1VnOVVUekNpOWw2RnIxdHJ3clpRUTF1TGI2TF9vQkJxRzNYQVN4UGpYcVFEdS1xd2xxR0phdHFsOU5nSUtj?oc=5"
 },
 {
 "title": "Andy King Might Have Talked Himself Out Of A WSL Pass",
@@ -1120,19 +1195,6 @@
 "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFZLcnBTUDhQMHhVbE5WVHJnaWVFV3pJeXhtdFRMd2YyZEtMSF9FQzl5RnFwUER0cTVqbFJia3JKSWZhQlk4MlVNamlseW9Ia0JoSVdNM2d3SDhqc2NWWlRQY0p2dFotX3BmbFEwSl8zcWJtSzRDS0JPQWRNRmhCWG5iZjRLWlp4SU9McDVGTy1MbERjUUxlSjZYRQ?oc=5"
 },
 {
-"title": "Yago Dora Just Signed With WHO!? A Stab Mic Excerpt",
-"link": "https://stabmag.com/breaking/yago-dora-just-signed-with-who-a-stab-mic-excerpt/",
-"source": "Stab",
-"at": "2026-12-23T21:30+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/01/yagos-new-deal.jpg",
-"desc": "",
-"surfers": [
-"yago-dora"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONVZHejhzVzltTXMtMmdzYjFNckRzbV91WlJ4aVNLMmNCa2pVYkRYdzYzaWpVOXlHLVk1SXhMcmY3Uk1RNUJjQUdudl9DMWN2SUkwVmk3aVQwVWxwSkRPTGx6SXhHQUNsVU0ybEZkYVhhOXBxNjNvRUlrcVpWVXRzTTFtU093QQ?oc=5"
-},
-{
 "title": "Human Remains Found on San Diego Beaches on Consecutive Days",
 "link": "https://www.theinertia.com/surf/human-remains-found-on-san-diego-beaches-on-consecutive-days/",
 "source": "The Inertia",
@@ -1177,6 +1239,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaTZUMHUyeTFmZzdHUU02QjVMbG1fRXYxc043TFNWWHlfbkh1RnhNY25MUjhiYkNueWYwTE56eGtFZ0JPRXUxVDNTZFhPNmdmOVB1OEM5UmE1cmhZNEhzaF9wZXpsUHBlTDdta1FZeGY4Q0Y1OWFxd1ZhTUhmTUotQU8wNmVCQ19VM3JoRGRMcmh4WGRtMVl4dEJ4TUFzOF9YTnVLYlJsOXZWVkdVRVVOclFiZldoU0IzendsQw?oc=5"
+},
+{
+"title": "Rising surf, high tides bring flood threat to Hawaii coasts",
+"link": "https://www.staradvertiser.com/2026/12/23/breaking-news/rising-surf-high-tides-bring-flood-threat-to-hawaii-coasts/",
+"source": "Honolulu Star-Advertiser",
+"at": "2026-12-23T18:57+00:00",
+"img": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20240802_brk_kng01.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUtoWHFpbS03bDhUWGQxS2JUOGZic0NpVXdtYlpnLUxnUW41RlZZYm1PMEZkMWFZMktUd1BaUzhFTWRMSmk1dGM4VzJFLWpfNkJlMmVxLXJPaVZNRWt1VC1pdzM1QjdGUTFlTE9SX0FpM2k0T1MzSXZIYWJIbVZ3RXM0bHcxV2otSV9US3JwVUFidGl6YzRRLVExQncyeFpYVWJ5amJpZXN3amI4bVFTd0Q0RHFPZw?oc=5"
 },
 {
 "title": "capitulo perfeito",
@@ -1278,83 +1351,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6blIxNUpCbzdQMnEtV2Y4MVVFcmtWVlo5d1dsWjhUWjZ0NnBoSEo1LUxJVlVyWVd6eXZYc0NMdmhlVjlmSjVZX3dZYy1RdzBqSlE?oc=5"
-},
-{
-"title": "windsurf spots",
-"link": "https://www.surfertoday.com/tags/windsurf-spots",
-"source": "Surfertoday",
-"at": "2026-12-23T17:55+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RzlNYTJRa1FyaXZhR2hoZUItbENFRjlULTF1RWlNTnZfcEdEYmNqd2lmdWZHRC11N1NyVEhPWWJnQl95bHVwWDlMN0hYbUdvQXViYUdyVVE0Tk0?oc=5"
-},
-{
-"title": "hurricanes",
-"link": "https://www.surfertoday.com/tags/hurricanes",
-"source": "Surfertoday",
-"at": "2026-12-23T17:55+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81VURHeWJaZFJyMXRhMTFCTnU5ZlczZUpGN21nS3RqZi1WMWhEdlFIMVRUdVVMSE9KU2M3ZTkxWEJlb2NiSnlKWkZxTzhKTlR5d0EwRlVR?oc=5"
-},
-{
-"title": "kalani lattanzi",
-"link": "https://www.surfertoday.com/tags/kalani-lattanzi",
-"source": "Surfertoday",
-"at": "2026-12-23T17:51+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8weS1qazZ5SnE0U0VlUkdFQXhXeDNweXJPLUE5UXRIdWVWNGpjNVhLU3pUU0Y3MHhZRFNKei1TX19lYUQ3ZGZxbDdBMWEyOU51RDZBdFZxX0ltMUUz?oc=5"
-},
-{
-"title": "soccer",
-"link": "https://www.surfertoday.com/tags/soccer",
-"source": "Surfertoday",
-"at": "2026-12-23T17:51+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XSktwS25yamk4STA3X3JlY2Q5NC0zQ3NxTF91Z05lRVZIMGJxeVBSTkxPc0tUSEpkZlpqdmU0M25CQV80SFU5cUQtR0t1ZFV3?oc=5"
-},
-{
-"title": "ferry surfing",
-"link": "https://www.surfertoday.com/tags/ferry-surfing",
-"source": "Surfertoday",
-"at": "2026-12-23T17:49+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMlZOeGJiNG5yMjEwd241azdVZ2lIRTh2T3BadV9VSHNPMUVRWmhhRUtCQWMybkRXa01YUENIV21PV3pybWJjeGl3dFlhNWtmeGxyXzlRS2tKQQ?oc=5"
-},
-{
-"title": "billabong pipe masters",
-"link": "https://www.surfertoday.com/tags/billabong-pipe-masters",
-"source": "Surfertoday",
-"at": "2026-12-23T17:48+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01UEVwVlBfbmdkb1JmUTkzMHJDMjQwWFRFRE8yNUdfS2xkeWRTVkdfSjFVRUg3Sl9mQVFZSGotRFNOdnVQQncxYXJ6TEdFQVprUm15dHZHYVRoLXlPdWhaMmhwVlBrQQ?oc=5"
-},
-{
-"title": "sweden",
-"link": "https://www.surfertoday.com/tags/sweden",
-"source": "Surfertoday",
-"at": "2026-12-23T17:44+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fNDJwSi0zOEJ6Q05fbEtKWlZoREV0WWRBNE5vMUFfNGM3QVE4b1VCc2EtUF9XbTVuaFcyQjlNOFd4TkZ6azF2ZGgwdXdScnRL?oc=5"
 }
 ]
 }
