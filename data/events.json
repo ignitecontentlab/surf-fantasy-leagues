@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T09:49:41+00:00",
- "content_hash": "c89b412be0b1",
+ "updated_at": "2026-12-24T17:00:20+00:00",
+ "content_hash": "1622aa9840f0",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -9,6 +9,9 @@
   "wikipedia_2027": {
    "ok": true,
    "note": "season page not published yet"
+  },
+  "news": {
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -65,7 +68,7 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     }
    ],
-   "news_at": "2026-12-24T09:49:41+00:00"
+   "news_at": "2026-12-24T17:00:20+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -399,10 +402,10 @@
    "status": "window",
    "headlines": [
     {
-     "title": "Battle of the Big Waves: What’s Heavier, Jaws, Maverick’s or Waimea? (Photos)",
+     "title": "What Is The Eddie? The Legendary Hawaii Surf Competition That Only Takes Place When Waves Reach 40 Feet Has Been Held Just 11 Times",
      "date": "2026-12-18",
-     "source": "SURFER Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQjdiaEJjbHkwaVJ2bV9SdmdHQ3dkR1RHdmcyV0NfU0pQb3hIaGNjbmZ5bWZkNnNoZHY3OE9OYkUwMUJvWUU4WGJJdl9ONTZtTjQtNjRXUnVHUzhFT1NFUGcwbVBIcWZHZEZuNmR2QXJDUXRhMzdwRDMySS1zamxJbVhn?oc=5"
+     "source": "Parade Magazine",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aMFF2U1VaMHZfRTBnbXg2SVdielFMTGg5Q2NtTEEwaGtwUldZa2pOMlhZMkU2dnJnRy1JMjZCUnUxZGNVcVQ5ZC1OTGU4emQ5RmhabWs2UVBCejFnMTkxeUE5OHE4TVRCZE95MkNRanlpUEU?oc=5"
     },
     {
      "title": "‘Eddie’ is a no-go Wednesday despite high surf",
@@ -423,7 +426,7 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSU5aYmpwY0t3QTlrazZ3SzVBbHRUVXFSNzlJR3ZaSHYwN19TVDNPaU1oSEg2cnZHRWRqRW9WeXljUURySDFUQzhmUE5yY3NBMk5yNkN0dGxEcXA0a291Q3lFaEZkMEtkLW8wU19SZ3Mydmd6WXAtYVhRWEIwWW5IQUdwUnUyejdfclUzbUhlLWhoZw?oc=5"
     }
    ],
-   "news_at": "2026-12-24T09:49:41+00:00"
+   "news_at": "2026-12-24T17:00:20+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -442,7 +445,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-24T09:49:41+00:00"
+   "news_at": "2026-12-24T17:00:20+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -460,7 +463,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-24T09:49:41+00:00"
+   "news_at": "2026-12-24T17:00:20+00:00"
   },
   {
    "id": "la28-surfing",
@@ -481,6 +484,12 @@
    "status": "upcoming",
    "headlines": [
     {
+     "title": "Erosion Ran the World Surf League Out of Trestles; What About the Olympics?",
+     "date": "2026-12-24",
+     "source": "The Inertia",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVdxVkh4STNnZ1NpZFhfU2k4TDh1a3ZCR0I1RTJ1LUpyU21NWUZlRE83RE4yTy1ERFlQVzlDMVR5YkQ5YU1ZaEE0Z1dGSTZZd2tpQmk5ajA3TWVBdndJVDZRSFhHdnN5RXdQRDRROVpoQm9nbGFYV0pEOHExYlByekdBbnp1QlNhekcxbzB4VFVodWdiRHFpNnpJQQ?oc=5"
+    },
+    {
      "title": "'Ocean Princess’ at birth, on a surfboard at two days old, world champion at 14: Leihani Zoric is manifesting her surfing destiny – “The ocean is where I belong”",
      "date": "2026-12-18",
      "source": "Olympics",
@@ -499,7 +508,7 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnpLWTU3Y1k5TzNUT25sR3Y1SmZOSm5xakVlckhra0Z6R2VVMWdlVDNselNBTXVjRGF1WC00UkVSQ0NmUHB3Vmw5RjJhNTNBMVA1ZnV2Wm9PTU0teXNmT2ttZU55WGV4Z0ZOT3BWSHRsVnU2QUJOT1NoTlNIVDBpZVlMMkdDVVdhTzRMMWkzdWRoYThLMHJzUlhB?oc=5"
     }
    ],
-   "news_at": "2026-12-24T09:49:41+00:00"
+   "news_at": "2026-12-24T17:00:20+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1388,7 +1397,7 @@
      "title": "Lexus Pipe Masters Official Forecast (Fri PM Update)",
      "date": "2026-12-18",
      "source": "Surfline",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGQ0SGZiR0lhVHRubm9uZGFMRDhPaTYxZmVDdUZiSEFDdlJCd002OTRrUThzMnJlQ0ViTzAyQnZBcFZ0NzhFYVl5bGNZdkg2V1c1cEhmODBqZmsxQlRncjZMUHpiV013cGtDbDItSGZOQlFFLWJmUm14Q2Q4LVdjczZGTjRleV9tbGx2LXJUdGd6THc3bEQzS1pvbE1BY2phT1MtdjNpSl9qT0hiQjZ3c0ZTSGdFbjR4X1lmck15T00?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
     },
     {
      "title": "Pipeline specialists take over wild Lexus Pipe Masters start I 805 Post Show Day 1",
@@ -1397,7 +1406,7 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0FJRlNjSDBrSG9Lem9KNVk2R1dabC00ZWdqell4cDF4eDgtRnBmai1RQkJ0LU9RTWs4QXFvU056UjNacndpSWpQMnc5LXhGSGZNODRNOTliYllBMTVMSVpScGdrX0NGYXRVd1BWWThEU3UwaWdtdzQyTWVEaVNObjhGczU1ZXY3WTlQSWdQRDZycGkxUGsyZ081bElKY3NNUE4wYXZpZlFBckstdlIxdVA5MHRMM0tOZHE2U3pKTU5JanFtQnc?oc=5"
     }
    ],
-   "news_at": "2026-12-24T09:49:41+00:00"
+   "news_at": "2026-12-24T17:00:20+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -1677,5 +1686,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-24T11:37:56+00:00"
+ "checked_at": "2026-12-24T17:00:20+00:00"
 }
