@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-24T11:09:45.721610Z",
+ "run_utc": "2026-12-24T17:41:34.686725Z",
  "sources": {
   "men.php": {
    "status": 200,
@@ -18,5 +18,5 @@
   }
  },
  "warning": "men and women heat counts identical - verify parsing",
- "last_success_utc": "2026-12-24T11:09:45.721610Z"
+ "last_success_utc": "2026-12-24T17:41:34.686725Z"
 }
