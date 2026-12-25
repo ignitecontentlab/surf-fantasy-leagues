@@ -1,18 +1,29 @@
 {
-"updated_at": "2026-12-25T16:23:37+00:00",
+"updated_at": "2026-12-25T21:36:22+00:00",
 "sources": {
-"Surfer": 25,
+"Surfer": 20,
 "ISA": 0,
 "Stab": 100,
 "Surfline": 4,
-"The Inertia": 32,
-"BeachGrit": 17,
+"The Inertia": 26,
+"BeachGrit": 16,
 "Tracks": 8,
-"World Surf League": 64,
+"World Surf League": 59,
 "Surfertoday": 99,
 "In the news": 16
 },
 "items": [
+{
+"title": "Big Island beach-goers urged to stay vigilant due to high surf, coastal flooding on Christmas",
+"link": "https://bigislandnow.com/2026/12/25/high-tides-may-bring-coastal-flooding-on-the-big-island-this-holiday-season/",
+"source": "Big Island Now",
+"at": "2026-12-25T18:56+00:00",
+"img": "https://cdn.bigislandnow.com/file/bigislandnow/2026/09/260926-nolowaves-14-1024x650.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWFGODgyOWlkckFyUWtCdFNoTTgtQ3I4aTZYRTYxVGZWazF6RkxBMWxVTmdDcll3MWY4UHZpcFdhUWVBYlFZSXF1QWJSZGg5aE5RNEdBUENyVzZEaVRldG92MFRnZGRrbm01dWlUYzhSbUNSNVVQSkxXS3B2ZExweHdlbmlBYzlWRmk5MFh3bzdUSWNCaWdXYjF0ZWNLYWVnU2l2Z1lRV253ckM2clljQy1B?oc=5"
+},
 {
 "title": "surf coaching",
 "link": "https://www.surfertoday.com/tags/surf-coaching",
@@ -67,17 +78,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUXJaWkVHU01tNFVaeG5ScVJNNDB0TnQ1ZWhGdDBja3hrRTNlWXM4Q3g1Ukxlb0V6ZS1GdERRLUZuSFdQTkN4bV9YMWNEa1BnYzBEZVpXbE5YZWIyM3VudG1JRTBRTU41NUVaZ3pGYW44RWN1NGxsMTExc2NIdUlsbXJiQm5DazI2SjZXSTdTdTlraW5VS0dJeWdzbGM2clI3eFVMRW9PNVFzOEJuLTN5cFdJNnViTk1ONTl6aEFpNUhFdw?oc=5"
-},
-{
-"title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-"link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-"source": "The Guardian",
-"at": "2026-12-24T23:39+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcThCUlFwSXlnaWxaZVU2VGZ4Zy1xS1dPX290dUx3NWluY3pVellyNUlZbWM2aV9XQnpEd1BaYi1lOEF3Y2lrQnUxZDhnUTdwRTA0bW8wYzdDd1Z4ZEE1UWYtcEktWTVsUFV1U3NJTHNiSjlVTkhBR3gwTnRzSWhVRzR0NkQyMDNKaHJhZEdmRmRYUmtJWjdhaFkzVGlDdmlGTmRHQVBsT3RWWldPeVBFMWN5blViRzhtUGdwSWRtR1RQU0gtMU9yT081bk4wOVllRHlSLWV6QUtBTml6amVz?oc=5"
 },
 {
 "title": "My first experience in the waves of El Nido",
@@ -1232,17 +1232,6 @@
 "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5heGRkVXZ2OUxCSElnWXVNSlgyVWtrT2Y1cDZqQTQtTlFocnJIV3lxR2hrbDJyZDNETHJmM1dmWm5HcTMxY1dFZFVTYTBmajRjQzFtbnMxSTZBNlFSSGFDZTJmWG4wSGwxX0lST01n?oc=5"
 },
 {
-"title": "- World Surf League",
-"link": "https://www.worldsurfleague.com/posts/564561/lucaschumbo_nazare?playlistId=562812",
-"source": "World Surf League",
-"at": "2026-12-24T00:20+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUURTWDlVaXFHSzc1aUI0RV84Z0hCQjNzOXVHRXZOb3I0cVZhb0pFN2FBeGt2T1RXV1B0MDY1b1M5LV94OGNlajJBSlNydTk4d05BOC1pVXVtV0lxSlpDZ3RycGFGSG93X1U4QmRPWFZJYm8yQ19tOHVkWTNraXB0QzFxZV9JNVVh?oc=5"
-},
-{
 "title": "Popular OC surf beach closed after bluff collapses on a surfer",
 "link": "https://www.nbclosangeles.com/video/news/local/popular-oc-surf-beach-closed-after-bluff-collapses-on-a-surfer/3985964/",
 "source": "NBC Los Angeles",
@@ -1351,6 +1340,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUE0T1F0SlNWeGNqbXVWVXhmR1JYMXAwRE9nbmttTFlqY0FfYmxEaFJvUm5BUUJCdjFlcVRZMnV5ci1FV0ZSQmNqNEJaYzhtTFEtT2xKb0dfcmNsQzdDNEVFX3F6RW9zT0stQ2dWR0VYZVNqSlI4dUYtV3loTHZtalFxYmNSUk55N00weEJacE5oWUpk?oc=5"
+},
+{
+"title": "Hawaiian Surfer Who Was Attacked By Shark At Honolua Bay Has Died",
+"link": "https://stabmag.com/breaking/hawaiian-surfer-who-was-attacked-by-shark-at-honolua-bay-has-died/",
+"source": "Stab",
+"at": "2026-12-23T21:33+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2020/12/ScaleWidthWyIxMjAwIl0-11ccd210e8dd6e1bb9e68fbf60410f28.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFZLcnBTUDhQMHhVbE5WVHJnaWVFV3pJeXhtdFRMd2YyZEtMSF9FQzl5RnFwUER0cTVqbFJia3JKSWZhQlk4MlVNamlseW9Ia0JoSVdNM2d3SDhqc2NWWlRQY0p2dFotX3BmbFEwSl8zcWJtSzRDS0JPQWRNRmhCWG5iZjRLWlp4SU9McDVGTy1MbERjUUxlSjZYRQ?oc=5"
 }
 ]
 }
