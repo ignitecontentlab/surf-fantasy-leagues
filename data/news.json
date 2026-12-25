@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-25T15:58:05+00:00",
+"updated_at": "2026-12-25T16:23:37+00:00",
 "sources": {
 "Surfer": 25,
 "ISA": 0,
@@ -8,9 +8,9 @@
 "The Inertia": 32,
 "BeachGrit": 17,
 "Tracks": 8,
-"World Surf League": 61,
+"World Surf League": 64,
 "Surfertoday": 99,
-"In the news": 17
+"In the news": 16
 },
 "items": [
 {
@@ -56,6 +56,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVFNSVWZYZ3BvRnRMeTBlMmk1dmEwM0J3U0s0THNJOGFaQ2lnYWNHV3U5bkktekJMUklfdXFyclFRb1hWMTd1YWVQaE5IYXFoR1hTWVBmRHY3UFVfNU50ZVY3TEVVY2JYbTF0WlZhdXdtbUdyU0dySDI4RjU2bzZQMk9TcWRaZDB6ZW84RERWN3B1RTBFN2ZuTzQ3YTNKN1NOcVlfR2hkeWk2bFJPczJuTVdhVEpvcmhyak10TGhjaXhmbm5tUWF3MQ?oc=5"
+},
+{
+"title": "Minor coastal flooding, high surf in the forecast for most of Hawaii",
+"link": "https://www.staradvertiser.com/2026/12/24/breaking-news/minor-coastal-flooding-high-surf-in-the-forecast-for-most-of-hawaii/",
+"source": "Honolulu Star-Advertiser",
+"at": "2026-12-25T00:26+00:00",
+"img": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_CTY-TIDE102.jpg",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUXJaWkVHU01tNFVaeG5ScVJNNDB0TnQ1ZWhGdDBja3hrRTNlWXM4Q3g1Ukxlb0V6ZS1GdERRLUZuSFdQTkN4bV9YMWNEa1BnYzBEZVpXbE5YZWIyM3VudG1JRTBRTU41NUVaZ3pGYW44RWN1NGxsMTExc2NIdUlsbXJiQm5DazI2SjZXSTdTdTlraW5VS0dJeWdzbGM2clI3eFVMRW9PNVFzOEJuLTN5cFdJNnViTk1ONTl6aEFpNUhFdw?oc=5"
 },
 {
 "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
@@ -235,6 +246,17 @@
 "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaDA5YnN3YmR5YmZXRE5vdmNaWHI5bUFndjdheERuQy0xb01WZ3NKeHRkTW9IV2t6czl1a3ROWm93TXhZLUhBVUJVT1RZeHljZzl3YnlDX21JclBkSXBSTm1IZkwyNlFOaV9fQlZCcjVmallXQkZCc1BVVHBISEp4dkxLeWhNLUdWOS1nTVhJTkdETXRfbUJlZFBXX1dWZnl1azhxUE1IUWRrRTBQcV9abUp3?oc=5"
 },
 {
+"title": "Update: More than 9 inches of rain falls in Surf City, floods roads",
+"link": "https://www.wect.com/2026/12/24/rainfall-floods-roads-surf-city-police-say/",
+"source": "WECT",
+"at": "2026-12-24T15:33+00:00",
+"img": "https://gray-wect-prod.gtv-cdn.com/resizer/v2/GJS3QZQKIRD4BPI42C45D7Z4NY.jpg?auth=8b8dc8a7b8c091be6c875db061a55c1f79bde30fdca9bab6bc58e9dac15016ce&width=1200&height=600&smart=true",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkZhRTJsNEhYMXg1YURMSU95TG44ME9Qbm5KQ0dESE95bkNiUC1pS0pmcUxiZW54eDRIZ1c3TzljRVVBN1p4Mk1uazRaZ3F5Q3JCWmV5Z1NCM19NOXhfRWRZZEphYU9Yd21sR1hGMF8yYXhsVDd3SUtKVnR2bDRTWtIBlAFBVV95cUxOYU9vdllrVUJab1BVT2lRZnU1SVlpYlF1bzNMaVI1T1dxYkQ5ell3RnBobVJvX0VHRFJidjlRbDF6bUpQUzdPZ1dUV3lHc2ExYkpGMC1aMi1XUG1WLU5oRDJGaGVvaGViYm5JeWVaSkVERS1oRzliN2dqTEVibWQxUGpMSlJuZHZZalVpTlZWSW9RS3FL?oc=5"
+},
+{
 "title": "‘Surfing Santa’ catches waves in Southern California",
 "link": "https://www.yoursun.com/ap/national/surfing-santa-catches-waves-in-southern-california/article_3b3d0226-9e83-55f9-a0c9-aac16a3dad45.html",
 "source": "yoursun.com",
@@ -288,6 +310,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT0poZng4SGxSNDFSR3RQTmZxUndFN2R4M1pneGhZU0xVOHd3UVlCTGdCVE44SzhtbG1yWDdTaWI1MEpQRzdpTVVRTk1hSlMzM1JJSGluaVNzWWJJWG1RVVBYVW5Jeml0VmduZFFCWV9rMnBhZ29ZS1JYamJqZTQ3T0pIcnYzVzVLcm9iQTU1Z0YxMURvRXFGenluSHJNUmdTMXhHb01yU0stdWlEaGtOSVZuOEZoYVFqZHZ0b3lmOXBoQkNPdTAtckZXbEtlSUItRkxQa25qalk1SUNC?oc=5"
+},
+{
+"title": "Newcastle Santa Surfers Hit Bar Beach Before Christmas Storms",
+"link": "https://demokratis.co.id/en/newcastle-santa-surf-christmas",
+"source": "Demokratis.co.id",
+"at": "2026-12-24T11:24+00:00",
+"img": "https://cdn.demokratis.co.id/media/images/2026/12/011JmmFvLc.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zOVVKd3NxODZSUnkzX1pJVnJzSW1VdC1jYk1vRDM3d3lqNVZYWmtSUnllR3dVSDN4TUN0RzVmY1hlRzJQU2MxNlloRnJBa25mRFFDd2dxUnBzSGZiSUxaZmtITVc4RTNTUmc?oc=5"
 },
 {
 "title": "Nazaré storm: German surfer Steudtner's 20-minute fight for survival goes viral",
@@ -1199,6 +1232,17 @@
 "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5heGRkVXZ2OUxCSElnWXVNSlgyVWtrT2Y1cDZqQTQtTlFocnJIV3lxR2hrbDJyZDNETHJmM1dmWm5HcTMxY1dFZFVTYTBmajRjQzFtbnMxSTZBNlFSSGFDZTJmWG4wSGwxX0lST01n?oc=5"
 },
 {
+"title": "- World Surf League",
+"link": "https://www.worldsurfleague.com/posts/564561/lucaschumbo_nazare?playlistId=562812",
+"source": "World Surf League",
+"at": "2026-12-24T00:20+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUURTWDlVaXFHSzc1aUI0RV84Z0hCQjNzOXVHRXZOb3I0cVZhb0pFN2FBeGt2T1RXV1B0MDY1b1M5LV94OGNlajJBSlNydTk4d05BOC1pVXVtV0lxSlpDZ3RycGFGSG93X1U4QmRPWFZJYm8yQ19tOHVkWTNraXB0QzFxZV9JNVVh?oc=5"
+},
+{
 "title": "Popular OC surf beach closed after bluff collapses on a surfer",
 "link": "https://www.nbclosangeles.com/video/news/local/popular-oc-surf-beach-closed-after-bluff-collapses-on-a-surfer/3985964/",
 "source": "NBC Los Angeles",
@@ -1307,52 +1351,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUE0T1F0SlNWeGNqbXVWVXhmR1JYMXAwRE9nbmttTFlqY0FfYmxEaFJvUm5BUUJCdjFlcVRZMnV5ci1FV0ZSQmNqNEJaYzhtTFEtT2xKb0dfcmNsQzdDNEVFX3F6RW9zT0stQ2dWR0VYZVNqSlI4dUYtV3loTHZtalFxYmNSUk55N00weEJacE5oWUpk?oc=5"
-},
-{
-"title": "Hawaiian Surfer Who Was Attacked By Shark At Honolua Bay Has Died",
-"link": "https://stabmag.com/breaking/hawaiian-surfer-who-was-attacked-by-shark-at-honolua-bay-has-died/",
-"source": "Stab",
-"at": "2026-12-23T21:33+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2020/12/ScaleWidthWyIxMjAwIl0-11ccd210e8dd6e1bb9e68fbf60410f28.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFZLcnBTUDhQMHhVbE5WVHJnaWVFV3pJeXhtdFRMd2YyZEtMSF9FQzl5RnFwUER0cTVqbFJia3JKSWZhQlk4MlVNamlseW9Ia0JoSVdNM2d3SDhqc2NWWlRQY0p2dFotX3BmbFEwSl8zcWJtSzRDS0JPQWRNRmhCWG5iZjRLWlp4SU9McDVGTy1MbERjUUxlSjZYRQ?oc=5"
-},
-{
-"title": "Human Remains Found on San Diego Beaches on Consecutive Days",
-"link": "https://www.theinertia.com/surf/human-remains-found-on-san-diego-beaches-on-consecutive-days/",
-"source": "The Inertia",
-"at": "2026-12-23T21:28+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUtKa0kwR01xRmlkcF9PamxtMHowbnV3Y0ZRYm1xbjZjM0VFRjNDR0pUakNuaFJ1NjRHVGNLeWduR0xVWTNRWG9jOTEzRTFyQ3lzNTUyTXZsdkpTckdNc2VxaEVIcG5PNnBfV3lNcnNadU5rMVJvS2lQcHNfS2stVGMyWWVfeEg2TnNEQ0NPZE1pa2JOQjhWMA?oc=5"
-},
-{
-"title": "Kai Lenny Called This Session at Jaws ‘Survival Surfing’",
-"link": "https://www.theinertia.com/surf/kai-lenny-called-this-session-at-jaws-survival-surfing/",
-"source": "The Inertia",
-"at": "2026-12-23T20:35+00:00",
-"img": null,
-"desc": "",
-"surfers": [
-"kai-lenny"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTdydlFjUWVERmJTNUxRaFV1TlE4SVhEOVJreHNtZmhUajQxbzVLNG1XY3hlTHJRaEVLemVTeWFISVJYalIxNkY5UTlLNklCV2NlUGhPUGVNOFJCQy1yUy1kSlBHQlFFaHJ0VFR0cUtWanJEUC1tYXZra1h2SWJ3eEtkbEllOUtrZDZjZ2pRWTI?oc=5"
-},
-{
-"title": "San Onofre Surf Beach faces indefinite closure after surfer injured in collapse",
-"link": "https://www.sfgate.com/california/article/surf-beach-closed-indefinitely-22595525.php",
-"source": "SFGATE",
-"at": "2026-12-23T20:32+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWxhU2wtaDJmMnFCN096b2FoeS1ZUWNwbUdobDRoeDZic2hISlFCUlp3R29mV3M1VWR1R3pUdVRHN2tlendlMEQzbFhoV0pvSzNYR1JOUnk3dzdBR3p4SC02XzlZZnhvTDRvSTlBb1BjQnFyRTZSOVgwcTVmU0NYTmhiS3FHODdld1dYZERB?oc=5"
 }
 ]
 }
