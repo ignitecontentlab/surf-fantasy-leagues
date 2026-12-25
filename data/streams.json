@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T22:11:21+00:00",
+ "updated": "2026-12-25T02:30:01+00:00",
  "fetched": {
-  "https://www.youtube.com/@WSL/streams": "2026-12-24T22:11:21+00:00",
-  "https://www.youtube.com/@WSL/videos": "2026-12-24T22:11:21+00:00",
-  "https://www.youtube.com/@isasurfing/streams": "2026-12-24T22:11:21+00:00",
-  "https://www.youtube.com/@isasurfing/videos": "2026-12-24T22:11:21+00:00"
+  "https://www.youtube.com/@WSL/streams": "2026-12-25T02:30:01+00:00",
+  "https://www.youtube.com/@WSL/videos": "2026-12-25T02:30:01+00:00",
+  "https://www.youtube.com/@isasurfing/streams": "2026-12-25T02:30:01+00:00",
+  "https://www.youtube.com/@isasurfing/videos": "2026-12-25T02:30:01+00:00"
  },
  "events": {
   "wsl-ct-2026-lexuspipemasters": {
@@ -2372,6 +2372,95 @@
      "was_live": false,
      "org": "WSL",
      "seen": "2026-12-13T01:58:21+00:00"
+    }
+   ]
+  },
+  "wsl-ct-2027-lexuspipemasters": {
+   "name": "Lexus Pipe Masters",
+   "videos": [
+    {
+     "id": "W8xBf9R75og",
+     "title": "LEXUS PIPE MASTERS LIVE WITH JAMIE O'BRIEN",
+     "kind": "webcast",
+     "lang": "en",
+     "day": null,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-25T02:30:01+00:00"
+    },
+    {
+     "id": "KOuQUc_cmKE",
+     "title": "This is it. The Lexus Pipe Masters will crown history | Dawn Patrol",
+     "kind": "other",
+     "lang": "en",
+     "day": null,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-25T02:30:01+00:00"
+    },
+    {
+     "id": "Zhi5rLRIpVA",
+     "title": "Molly Picklum makes history as Lexus Pipe Masters victor, back-to-back World Champion",
+     "kind": "other",
+     "lang": "en",
+     "day": null,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-25T02:30:01+00:00"
+    },
+    {
+     "id": "jZV7z6fTriY",
+     "title": "LEXUS PIPE MASTERS LIVE WITH JAMIE O'BRIEN - DAY 2",
+     "kind": "webcast",
+     "lang": "en",
+     "day": 2,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-25T02:30:01+00:00"
+    },
+    {
+     "id": "derVldGNAUc",
+     "title": "Picklum, Medina claim 26’ World Titles, Fioravanti earns Pipe Masters win | 805 Post Show Finals Day",
+     "kind": "show",
+     "lang": "en",
+     "day": 99,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-25T02:30:01+00:00"
+    },
+    {
+     "id": "UhVy0T8CQpU",
+     "title": "The Catch Up Finals Day: History made by Medina and Picklum, Fioravanti joins Pipe Masters legend",
+     "kind": "other",
+     "lang": "en",
+     "day": 99,
+     "round": null,
+     "live": false,
+     "upcoming": false,
+     "scheduled": null,
+     "was_live": false,
+     "org": "WSL",
+     "seen": "2026-12-25T02:30:01+00:00"
     }
    ]
   }
