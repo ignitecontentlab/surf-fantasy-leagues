@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T14:40:28+00:00",
- "content_hash": "995ff639f9fc",
+ "updated_at": "2026-12-26T19:07:03+00:00",
+ "content_hash": "ee93b9bdfc6f",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -9,6 +9,9 @@
   "wikipedia_2027": {
    "ok": true,
    "events": 13
+  },
+  "news": {
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -47,12 +50,6 @@
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQThQWjAxOWFxQVBBYTRHbVREYjdSNER2QWt3TV9zZEM2VkExMm5vdDlTS1JVWlhKZThKSENhYm9ZVjdUTWs4UDdmcXN0RGdqYnRMU1U4VVFuMk9LVzQ4RldxbzVyNy14Ukh5MXhocE5BTU9GWHhISjk0NlltV0ZRcWc2TVVMNnBfZVF4UWZJeVMzVmMtSk0ydkJhUmxEaUZjZWgyN1VkMjdDTGJyaUYyZGdpbTg1Y09Bci1pU2JUVXJqU0x6V2NuTm9qZ0U1QTVoTEtKYzVJOHZ0eFU3SUxwM0tKTUwzekhCRHVWQ18wMUhHeXlWdEI5OEhR?oc=5"
     },
     {
-     "title": "Watch: XXL Nazare Is A Death Pit",
-     "date": "2026-12-23",
-     "source": "Wavelength Surf Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfTXFjemtuTFIyb2dkUmNQUHhhS04xSnJWQUR1NVd3WFREZnZwd3BOQTZsd0pFZERXeDViZVRXU2VyNVo0Z3IzaDJ5SmNXOW5ZMGFRanlHdzFBc3dvYTVkYmZNSFdkc2oxR3c?oc=5"
-    },
-    {
      "title": "Is the Nazaré Big Wave Challenge on during Storm Diane? No contest alert has been posted",
      "date": "2026-12-20",
      "source": "Nacionale",
@@ -63,9 +60,15 @@
      "date": "2026-12-20",
      "source": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3ZCRzZxRjlfdEpLeTBIeDNHSEpXX0RqcFdRV1lnNVc4dU8xY3lWb2dET3g5MWZNWHZ3MEo2T3djRDdxY1V4d0RreDNWTnVwRUdCdDhWUXRzM2UwNmljUGxiVVFudEx1OEdtT0JMa2FqeTA3UmpBSGRBaEk0RHNNUHAtcjFTOGJvOVhjYndTMUQ1dHc5MkwxWWd4TkFxSmR5V2FV?oc=5"
+    },
+    {
+     "title": "Who is Nic von Rupp? The Portuguese surfer who rode Nazaré in Storm Diane",
+     "date": "2026-12-20",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -423,7 +426,7 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSU5aYmpwY0t3QTlrazZ3SzVBbHRUVXFSNzlJR3ZaSHYwN19TVDNPaU1oSEg2cnZHRWRqRW9WeXljUURySDFUQzhmUE5yY3NBMk5yNkN0dGxEcXA0a291Q3lFaEZkMEtkLW8wU19SZ3Mydmd6WXAtYVhRWEIwWW5IQUdwUnUyejdfclUzbUhlLWhoZw?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -442,7 +445,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -460,7 +463,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-ripcurlprobellsbeach",
@@ -482,7 +485,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-westernaustraliamargaret",
@@ -517,7 +520,7 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TU0dmUU83NXNHN0NLV2hGclg4emJ3MUNHQXlvZGpETDc3QnBGWTEyRGZ1NWM1eWRiYnFKME5hZGp0aEloVzY4M0pERHFFdU1SM3dTT2xTVkE0dTUwTk1HZw?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-bonsoygoldcoastpro",
@@ -538,15 +541,8 @@
    "news": "Bonsoy Gold Coast Pro surf",
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
-   "headlines": [
-    {
-     "title": "Wildcards Announced For Bonsoy Gold Coast Pro",
-     "date": "2026-12-24",
-     "source": "STAB",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFRmbEZfemZBUzFMdExJQzd0MWdHRGxtempWRmJPTTRQSnJCTzFrczU3cWMxU1d6X0JQS1hMNk9BUW1xNFlmLVkxangtRzl1dERhNlVkTW9KdllnUVEtN29EX2JCU0dMWE8waU1wUU9UTGNsc2ZZY3hKanRVMVlqcA?oc=5"
-    }
-   ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "headlines": [],
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-coronaceronewzealandpro",
@@ -575,7 +571,7 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2Q1b3E0VmZYTDBGeC1GYXEwVktDU2lSOWZxa192eEZHeVlsRDhEZ1JJTUJteXlWVXBSZmJoV1VYRzVJaE02SDRETUJ6SzdneVZ0LUlvX29NWmExQmpONGg2R3F5LW9kUF9rMXNhMHlMWDlsSEdCeGp6Skp3eThSaDJVUml5aXBHZzZpaDhlNWRYdE8teG05dFVyWFdPRWZNLVJKVnVJeUU5R2ha?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-surfcityelsalvadorpro",
@@ -597,7 +593,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-vivoriopro",
@@ -619,7 +615,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-fijipro",
@@ -648,7 +644,7 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU5LQTFTeVNBU3doOTBiTlcxemRITlVDLTUzZDhKSTRDVk1VWVZXZ0dVM3VtVkhmTnh3REJKaF8xTEdpLXFONnpZbjdNZnhHckh1bzhYNnhNYXh3UXJ5eWVXQkc4aGRiV3l2LUFPNEh2WTJGMU5Qd0d3N2NEaWprSVNhQ2hodjcw?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-outerknowntahitipro",
@@ -670,7 +666,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-maresias",
@@ -692,7 +688,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-philippinespro",
@@ -722,12 +718,12 @@
     },
     {
      "title": "Watch: History made in the Philippines Relive it in through Inside Pro Surfing, now on the WSL YouTube",
-     "date": "2026-12-14",
+     "date": "2026-12-13",
      "source": "Yardbarker",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQmRtbk16UC1aa3J3dEtNeHFMRndZMUxLRDh5UDBuRHdiUVF1bE1rOVNMYnZzVUhTMGJ6cWxGc294M09GbmNnY1NoUVBfT093SDZKTDh6RjRRVzRmRThwMjNLZDItMnRXODhuOTgxSVMyMUhNTy1UNWhuUkFub1lseEFDREpEcVBTOTV1SXlJWlAzZ1RDeWozM2k2OFAxZ0R3QmZrTVVBRVJodHB3M2xwOXpvUTByazk4MmM5Ykl1WmF6c2wxMkhmaHVJZFZ2X0NtN3hIRmhWZ25QUVBjWV9ZM3VOMnZLNHpveFBtaEtGNm5aTDJs?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-meoripcurlproportugal",
@@ -749,7 +745,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-surfabudhabi",
@@ -784,7 +780,7 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NVllBZjV5STgta0p5NkFJNFBUMlZUTG1TdHduc19IX2Y3SjNVYnJkWDdlVTYwUzd6QTdZWm40V1duVk5nN3JPRVhnREJfcXNFM3JiZW1xNmtMZGlPS1V6ZDVkVWlDbVhsX2RWN2ZYNThCdUxzNVpERGlFQkZGWFE?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "wsl-ct-2027-lexuspipemasters",
@@ -831,7 +827,7 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGQ0SGZiR0lhVHRubm9uZGFMRDhPaTYxZmVDdUZiSEFDdlJCd002OTRrUThzMnJlQ0ViTzAyQnZBcFZ0NzhFYVl5bGNZdkg2V1c1cEhmODBqZmsxQlRncjZMUHpiV013cGtDbDItSGZOQlFFLWJmUm14Q2Q4LVdjczZGTjRleV9tbGx2LXJUdGd6THc3bEQzS1pvbE1BY2phT1MtdjNpSl9qT0hiQjZ3c0ZTSGdFbjR4X1lmck15T00?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "la28-surfing",
@@ -870,7 +866,7 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1d4alpfY0ptTGFIbHg0Z083bEZTYmNUN0tyQ2Noajk3WnFnOGVjeE5JOElCeTBWbFM1d3NHbGE0aS1qS1JvSENYTVMzbnpvY0Rva0xXaGtCVGwydGV2ei1zZE5rQ1ZNMkpmUXgyMGhYT3NaNHRabTFKckJJRTliUkxpSHBCNHdOYW1hR1JKd05UeElIRlE2WkZHcjZnRTNNVWI0RzFuYw?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1768,7 +1764,7 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGQ0SGZiR0lhVHRubm9uZGFMRDhPaTYxZmVDdUZiSEFDdlJCd002OTRrUThzMnJlQ0ViTzAyQnZBcFZ0NzhFYVl5bGNZdkg2V1c1cEhmODBqZmsxQlRncjZMUHpiV013cGtDbDItSGZOQlFFLWJmUm14Q2Q4LVdjczZGTjRleV9tbGx2LXJUdGd6THc3bEQzS1pvbE1BY2phT1MtdjNpSl9qT0hiQjZ3c0ZTSGdFbjR4X1lmck15T00?oc=5"
     }
    ],
-   "news_at": "2026-12-26T14:40:28+00:00"
+   "news_at": "2026-12-26T19:07:03+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -2048,5 +2044,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-26T14:56:43+00:00"
+ "checked_at": "2026-12-26T19:07:03+00:00"
 }
