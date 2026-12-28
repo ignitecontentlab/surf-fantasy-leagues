@@ -1,18 +1,38 @@
 {
-"updated_at": "2026-12-28T19:25:56+00:00",
+"updated_at": "2026-12-28T19:54:45+00:00",
 "sources": {
-"Surfer": 12,
+"Surfer": 14,
 "ISA": 0,
 "Stab": 99,
 "Surfline": 1,
-"The Inertia": 25,
+"The Inertia": 23,
 "BeachGrit": 13,
 "Tracks": 2,
-"World Surf League": 4,
+"World Surf League": 3,
 "Surfertoday": 96,
-"In the news": 14
+"In the news": 15
 },
 "items": [
+{
+"title": "Swordfish Impales Shark Like a 'Shish-Kabob' Off San Diego in Grisly Ocean Showdown (Video)",
+"link": "https://www.surfer.com/news/swordfish-impales-shark-video-san-diego",
+"source": "Surfer",
+"at": "2026-12-28T19:40+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc1Mzkz/swordfish-shark.png?profile=rss&x=43&y=41",
+"desc": "Graphic new footage from San Diego shows a shark impaled on a swordfish bill, raising wild questions about how this rare undersea clash unfolded.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "What U.S. Strikes on Cuba Mean for the Island’s Underground Surf Scene",
+"link": "https://www.surfer.com/culture/us-strikes-on-cuba-mean-island-underground-surf-scene",
+"source": "Surfer",
+"at": "2026-12-28T19:25+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc1Mzg3/topshot-cuba-us-conflict-politics-crisis-attack.jpg?profile=rss",
+"desc": "Given the turbulent geopolitical waters, for the embattled surf community, just finding a board to ride seems like an impossibility right now.",
+"surfers": [],
+"kind": "outlet"
+},
 {
 "title": "Gear Guides | Surf Gear, Apparel and Accessories",
 "link": "https://www.surfertoday.com/gear-guides",
@@ -43,17 +63,6 @@
 "desc": "California's legendary surf spot disappears from the WSL schedule as worsening coastal erosion forces officials to replace the event with Maresias, Brazil.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "'Very Disappointed': World Surf League Drops Lower Trestles From 2027 Championship Tour Due to El Niño Destruction",
-"link": "https://www.surfer.com/news/wsl-lower-trestles-2027-el-nino",
-"source": "SURFER Magazine",
-"at": "2026-12-28T18:32+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTRMbkc2WDVXZ3VaakZ5dkR2c2k3clBhS1hjY0NPUS1VaFMwVFY2SDI2OHV5UEl0Ykd1c19ERkFNM0pLcUR6UkdxWERwTzRUSUEtYm56a3dQRWhUOExGY1gtamNlUVdiUjlR?oc=5"
 },
 {
 "title": "Rare White Whale Spotted Off Kona Coast on Christmas Eve",
@@ -441,17 +450,6 @@
 "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUYzQkN5TlowSHhIUjlFczU5bkNZUjhQdVlnWDJxem43WUJYYl8zNGFnaG5UZjB3TDhhVjR0WFVvMzVocTdnY2tnNmhPaFJabjFEbzRnaWV1MzZzM1cyRS1mazltR204d2s5dzljenRxcDVPVkxpZkJxYzZZSkMzNF94VXpmRXlnM2FRRGM5dGxtZmtPYVBYTmVSaFNsUlNZMjFYQnotVTZWSC1zdzlfUA?oc=5"
 },
 {
-"title": "Dangerous surf up to 30 feet forecast for north-facing shores of Kauaʻi, Niʻihau on Saturday",
-"link": "https://kauainownews.com/2026/12/26/christmas-eve-brings-high-surf-warning-possible-coastal-flooding-for-kaua%CA%BBi-ni%CA%BBihau/",
-"source": "Kauai Now",
-"at": "2026-12-26T18:08+00:00",
-"img": "https://media.kauainownews.com/file/kauainow/2025/11/HIGH-SURF-HANALEI--1024x576.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTm94SUI1RTA1bjFMM1RjUnJySFdEazc5a0VTQUcxbGU2amZzN1p6TmVDZXhHSUZUNXYxSWNmdS1Pc1hZOFJmRVNlWTRZaFEtUGtTeHVBNU1kM05MWlFaVnZROFZYS19IWWlOSjBUaUxtYkRGNEswMExMdWJlY0NBQzBvX0wtMnFGcE9DdzhoemxvZ2hHVVdESlhhM1YyaDN6NjJ5b0w2RDIwWDA1dndFa1UwUHl4Z0VJaWc0MXJDMHhiQjhMZzJfaHV3?oc=5"
-},
-{
 "title": "American surf fans depressed after World Surf League plays Grinch and disappears Lowers from ’27 tour",
 "link": "https://beachgrit.com/2026/12/american-surf-fans-depressed-after-world-surf-league-plays-grinch-and-disappears-lowers-from-27-tour/",
 "source": "BeachGrit",
@@ -606,15 +604,15 @@
 "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WRGluX1B6VGxaU1YzZ19oUjNDVUFnYTZjdXlYVzVTYWxneEdvcE1WT0tFOHUxZTVtVTRmcXNoNDBqVUtoVi10YlRuNFd6UzNJQlVQYUhnUE1DWlh5WDhiNnRiZDduR0E5YXlKejBSZw?oc=5"
 },
 {
-"title": "'Surfing Santa' catches waves in Southern California",
-"link": "https://kmph.com/news/offbeat/surfing-santa-catches-waves-in-southern-california",
-"source": "KMPH Fox 26",
-"at": "2026-12-25T19:40+00:00",
-"img": "https://kmph.com/resources/media2/16x9/1024/1320/0x53/90/d8019d60-0b57-4a6e-be07-352419ca1c85-California_Santa_26358074899384.jpg",
+"title": "First Alert Forecast: Shower bands, increasing winds and high surf into the weekend",
+"link": "https://www.hawaiinewsnow.com/2026/12/25/first-alert-forecast-shower-bands-increasing-winds-high-surf-into-weekend/",
+"source": "Hawaii News Now",
+"at": "2026-12-25T20:18+00:00",
+"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/HMR3HGMZUJEWPMWLUGI6PXWFWU.jpg?auth=0d43c837a6342871f154380037bf44742e2b58369d6e4794f07ca7b6ea4656e4&width=1200&height=600&smart=true",
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUZJYms2TDFYNEptTFdpTE1pbXlyRGx1MXlqbkljeVV2Z2JEYThpeTQzNTBoMzZ2NjYtMDN2OGRxVWdtSGh6a2RZWXdCZ2dETXBjb3dtT3VVNzZzZm9BY2RZZ2cxRHpvRW5TOG9hMVpZNGYwdHF0WTVxNE15MDllZWZSQkN2UTA?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXhobXFsSkR5T1FxMFpSMzdIeUhMdmd6LTVNTzludXB6elRMUy1fOWFfRHF3NHJmLWlsNlhqLUNJVTV6MFp5NXB5QjVHXzdTb1BOUHkzdWszNVFPV20wZ2tzdmV1VmlOX1JLWDlOUTRqNUJNOGg0bDZLNDVuS0tZRmV2RUhyZ2lTaWJCcWQ4Njd4SGFESHU1czg2c1V5cVBXeU9wT1pOSDF1MnVyU2ViSUpXTGpKUdIBygFBVV95cUxNRGNMc1VTbFV3X2JnTWZ1T3R6bnFlUldmc2hUdW13TDVYa0VxRl9haUthcUFod3NmbWsybm1LZi0zajVNLU52YlJ4QU5pbHVwRU9qQmd2anBTOXgwTkFjanRua0d5c3RkelRYNEF4dDg0VkZkc2FFdmI3RmpxZW85SU5hWUs1UVJCWGxpbEg3aFNfbkxBU3FCajRiMDFxbGpXUVZmUW9NUTNqaU9KbDQ1YzB1M0p0N2Z0eU1xS1JEeVV5dEQ2RkNWOVhn?oc=5"
 },
 {
 "title": "surf coaching",
@@ -1218,6 +1216,17 @@
 "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeklFWTFfaGZXM1p0WldoUnY2NGt6NTZ6bFZrRWd0Smw2ZVVSRFp1MVpyaWJScXdOVFlHNWNUREZ0emw0aDhjTEh0dEh4Vm5leVF5ZXdiZHZjcm03d21zLWhRbG9tODQ1eTdibnJjU1gtd25ZUUtrVEFicDc4Y202cXc1YjN3UnNVS1FaQldYaGk3azVFdDRMV0NBb2JHWlpXc0ZKRlVaOA?oc=5"
 },
 {
+"title": "Moniz Family Home Burns In Tragic Fire",
+"link": "https://stabmag.com/breaking/moniz-family-home-burns-in-tragic-fire/",
+"source": "Stab",
+"at": "2026-12-24T08:00+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2021/03/Screen-Shot-2021-03-17-at-9.08.56-PM.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbEZMc2FHQmdqQXlpSkZjRUlDUHBsMHoxVnlTdkV3S3UxWVEyTDQtenVlQXgzXzRfVzM2ZGxuZ0tfSEd0SExGUE1UaDVpRlFGSDR0QWQ3WndwcmZ2R2h6aHdxdlFpb096eG16ZlVpX3ljZlFYOXFB?oc=5"
+},
+{
 "title": "Japan Likely To Cancel 2021 Olympic Games",
 "link": "https://stabmag.com/breaking/japan-likely-to-cancel-2021-olympic-games/",
 "source": "Stab",
@@ -1326,17 +1335,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGp5SlVwQ21WUDVxdDd4N2hOWF84ZE9xeUNENG1xeWtuT3ZJTGpPTUFTVEZFUk5FTDJ0R3A2VW9jUUxDQWMybHl3N1NQMkZQQ0RiOEtNWkcxbmM4cExOQWdpRW9MZG5uMTd1NGRuOXF5b20xU250MUZlR0VENTROUGdyTU9CbkhhamV4MmRYYzA?oc=5"
-},
-{
-"title": "Iconic Turtle Bay Resort Sold For $725 Million To Hotel Conglomerate",
-"link": "https://stabmag.com/breaking/iconic-turtle-bay-resort-sold-for-725-million-to-hotel-conglomerate/",
-"source": "Stab",
-"at": "2026-12-24T03:23+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2024/06/Kalani-David-Turtle-bay-1-1.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGFhZHBTQkFqQWdJbzBpdzdKWFNacWJIbXgtYXRsQzkwOWJwYUNscUpXbUpaUEFqVzRUSXBGc3Y4bGg1aXp0SGZiSU9pdmlTNko5Z0lrWkNBLUlvMDJfb1lGaVNrNVR3WWt5WjdXOU5oWUJWdzFNTTFtTm54SG5jNzJ1a1E2NUFhV3pNb2VpVXhZeHdsQVlFemlOOGxwUQ?oc=5"
 }
 ]
 }
