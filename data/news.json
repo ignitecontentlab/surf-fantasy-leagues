@@ -1,18 +1,40 @@
 {
-"updated_at": "2026-12-28T07:23:11+00:00",
+"updated_at": "2026-12-28T17:06:49+00:00",
 "sources": {
-"Surfer": 14,
+"Surfer": 12,
 "ISA": 0,
 "Stab": 99,
 "Surfline": 1,
-"The Inertia": 24,
-"BeachGrit": 14,
+"The Inertia": 23,
+"BeachGrit": "failed: HTTPError",
 "Tracks": 2,
-"World Surf League": 10,
+"World Surf League": 8,
 "Surfertoday": 96,
-"In the news": 20
+"In the news": "failed: HTTPError"
 },
 "items": [
+{
+"title": "The Midwest’s Best Surfing Strikes in Winter. How Will a Super El Niño Change It?",
+"link": "https://www.nationalgeographic.com/environment/article/great-lakes-midwest-el-nino-surfing-winter",
+"source": "National Geographic",
+"at": "2026-12-28T12:03+00:00",
+"img": "https://i.natgeofe.com/n/6314526b-a452-4f62-8d19-bf54c274c410/Ella_BethPricePhotography_16x9.jpg?w=1200",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0xsVHpCMmowaDdZdDBkc0RrU0dfN1F2N2Y2NkVLQ2pJdnU0WGZXTFhWSjFYZi1oX0htRjEtdVFQdFhTRzcxdzlHbmp3SkI3bi1LTHlnQm93dlpHdWxidFk5R0gtUXJpY3dlUjhweG5LdmVaajZPM0E2U2N1cUkzSlRnREtoQ0JOWTMyQzFEYXBhQkVKWjJHN2l1YmVGUQ?oc=5"
+},
+{
+"title": "Southern California weather: New Year's storms, high surf expected",
+"link": "https://www.foxla.com/news/southern-california-weather-new-years-storms-high-surf-expected",
+"source": "FOX 11 Los Angeles",
+"at": "2026-12-28T07:30+00:00",
+"img": "https://images.foxtv.com/static.foxla.com/www.foxla.com/content/uploads/2025/02/1200/630/storm-alert-generic.jpg?ve=1&tl=1",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN1ZJTzJ4RUZFbW5aVUl5N2wyWU96Q1JoSUR0dzRtbmVQWVFMZjdkYUozOENNZXprck9JSTB6MllYdVBlRFZYRkxldUZEZ1kyWGRfSGFId2JNbnBWVGZOSFllWGY1RUpxamlzUF9uN1NDOWRsVkJ0OGdCbHhNMDNvYmxrN3I0U0VhdU5mdzI2OXVUUVZE0gGaAUFVX3lxTE1HVlJFV0Y1N3o1MVVsa2xoUTI2aFFSNFI1eElaNGlxMzRZVXgwdU5CbHJwcGtTdXpYaFBtUE5hSC1yQ3FKdjJYSWU5dGU2VVVYdkNrNnJwQTh6b05MUVo0T2E1ZTR6YXFkVW1vcmdyM1RDMVUzeDBnekZJeGlreV9pN3JLUVk2T0kwMXpvVkQ5dHE3bWVveHRVbFE?oc=5"
+},
 {
 "title": "The Curious Case Of The Modular Surfboard",
 "link": "https://stabmag.com/hardware/the-curious-case-of-the-modular-surfboard/",
@@ -47,6 +69,17 @@
 "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFJzWGx3aFlOel9QYnZ1Ny16UDVxZDh0cW5ZSUFxUVBxTGx1ckVqUTF5aXNTbDY1Zm5icS14Z2FXSjQyZ2N3cEtOTFFaU2UxUnZtZXFZRVUyV2tDc2RiM1JaSnlPM2ZqSXhsY3lYREZQSzcwdWFwY2s1Z3BLLU9HazNR?oc=5"
 },
 {
+"title": "UPDATE: High surf advisory for Orange County Coastal from Tuesday to Thursday",
+"link": "https://www.sacbee.com/news/weather-news/article318744331.html",
+"source": "Sacramento Bee",
+"at": "2026-12-27T22:44+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WWTYtQ0doUHZnTHZ3aEtsOXdrY2g1MnJuUU9OQ3NjaXBZaGl5SFJmSWFoWFFSRURhd29Fd1NpbXBTQnRXZ3psaTFmMGNFYzRzUVN4ckNYMkRuNjdIZlBmSnlMWERsX3E2X0xCV2V4Yw?oc=5"
+},
+{
 "title": "Solitary Refinement Archives",
 "link": "https://stabmag.com/tag/solitary-refinement/",
 "source": "Stab",
@@ -56,17 +89,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53STduU21qY0dyeVF4N3pRaWc2X2lSNUt0cnp3R19yUnVmTXBRMkd2NjMxSW9Oc3VsT2VUdGl3T2tjYzhXbUZJb0VPN3FrSlJCdC1fblBfVQ?oc=5"
-},
-{
-"title": "North Shore House Of Late Surf Photography Legend Lists For $1.7 Million",
-"link": "https://beachgrit.com/2026/12/north-shore-house-of-late-surf-photography-legend-lists-for-1-7-million/",
-"source": "BeachGrit",
-"at": "2026-12-27T22:30+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-09.32.40.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3llcWEzdUZVM2pzTGtPcUNMWW44WnhUaEUwSkxTTFBRZnAxNzlWUEdXMnpoQXM4YWx6N29SS0ZpLTlkVGR1WWZGZzBMX3FYZWNqNGxJeVU1bE1BVTNnaGR2UmhiMmh0WmNoOTA4VHUzMUlrTmlOaTNtVnVXdk9zNFhvUzV5dlRoUFdDMUFPc1Jsb0gzRHJmbnpUY3lEUGZUb2l5Wg?oc=5"
 },
 {
 "title": "UPDATE: High surf advisory in place for Eastern Currituck for Monday, says the NWS",
@@ -91,6 +113,17 @@
 "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0l6MEZvR084MUpxWUxLZ200VkNKUVFwSTVKbHdnZ3BxNGxSellaeVkydndzdXM3THVkYl81b1R5N19HLXpZS3RjWk1la0NWMVhfdV80QUFVMzlBdF92MXpINFBydnlZMW9oem5jcG1rSkdYMHh3eTViWlF0NXJJT0g5U0VnTTdPWE1PN2pLOV9admFXOXU2dUtHbDBkTExsckVtYmVIN2NWak5ZUV9vSV9KNHZLR1BG?oc=5"
 },
 {
+"title": "Surf Life Saving. Shark drone deal timely after Sydney councils take beach patrols in-house",
+"link": "https://michaelwest.com.au/surf-life-saving-shark-drone-deal-timely-after-sydney-councils-take-beach-patrols-in-house/",
+"source": "Michael West Media",
+"at": "2026-12-27T20:59+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTZpMXRlZDhFTS1icnc0SUU5bkkzZVRNbm1VRnRXbFV4Ym1HaXg5SVN6cVVfTm9acUc2cXd6em1pX3RUUXpDNWhWMGloZ21UMjJlcUg2MWt2R2xTeGVjX3hLTEY4Rjc0RnJHM3gyeDhHMXdBN0pOMWhlOHJqYlBpNWtpOENUUGVwSmZjTTRka3FZblBsVDNPYThUWGd5SGNRQmtlemVabVVXSTg3TmJ1TXNIMmt0U1h0V0E?oc=5"
+},
+{
 "title": "Want Better Style in 2027? Watch Cliff Kapono’s ‘Cosmic Rhythms’",
 "link": "https://www.surfer.com/culture/cliff-kapono-cosmic-rhythms-surf-film",
 "source": "Surfer",
@@ -110,6 +143,17 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GdW92ZzFzb2xzVkc0U1lIbFhfUzRELWxHTGtyV3VQSG1HcUxDa2FrZjVnUTZ0ZFV5X3BuWExxSnFnakh0MGt5U2dfYTlsOXROQWpPc1ZfcTVkeHktOHg4eFlKVWlraVBCTERVMlppc1RNZmxG?oc=5"
+},
+{
+"title": "High surf advisory in place for Catalina/Santa Barbara Islands until Saturday afternoon",
+"link": "https://www.dailynews.com/2026/12/27/high-surf-advisory-in-place-for-catalina-santa-barbara-islands-until-saturday-afternoon/",
+"source": "Los Angeles Daily News",
+"at": "2026-12-27T20:14+00:00",
+"img": "https://www.dailynews.com/wp-content/uploads/2026/12/High-surf-advisory-in-place-for-CatalinaSanta-Barbara-Islands-until-Saturday-afternoon.png?w=565&h=318",
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORllWRl9MWXozUXFSeE5WeFJVV1NsSkpLU0JBZnk1YkdNQ1pLby1OUFFjOGxGeW8ta2VVeDhqVHJ0VUhYVFM5ZGpXOEhvbXNsSVFGcXE0ZUx0bE5rclY1ckRTNTJXX1ZxeEZoWFA1U3A1Mm0zbG1JZ1FBbmk4V3llSnFWdTBrSWRsbURwNHdEWkdSNldJQnctVFpOSHBuYU5IUktDcEZHekZGNTNvZklFYk9FWnBVWDZwVF9ISnh6NjNUaUU?oc=5"
 },
 {
 "title": "9 Maverick’s Photos From an Epic Run of Swell",
@@ -153,28 +197,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pOWctXzVqaHR6ZmloTFpYZjhLeFp1WDdubmlGSzAxMjJMaHJmUi1yYllOMUJyQjNZSHJuV1k4RTVKWUsySVF4dnVhaDhVZi1Lb2hURkVDVGJJV3E2NWRJUw?oc=5"
-},
-{
-"title": "German Sebastian Steudtner Dubbed \"Norris Of Nazare\" After Daring Rescue Of Partner",
-"link": "https://beachgrit.com/2026/12/german-sebastian-steudtner-dubbed-norris-of-nazare-after-daring-rescue-of-partner/",
-"source": "BeachGrit",
-"at": "2026-12-27T14:47+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-27-at-6.39.53-AM.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGtEekd3dlFKQ2hLTC1XMXQzQUw1eHBmSUhQVlRTRUo4UVYzWTRsOFdxN3NObzhKWUZldTFTQnIxVGMxX3BlWnBxZzZwX2pLNTAyMG8yV2xrSHZBd3FnbmYxSFN5c0NQaUl0bEl2aW00REpMbjIxOXpRVlFCZ29yOUFUVk1zVVBUQXBqQkFaOWhoSkMtTXRNcWVVbU5TaHV4NmJNN2wwdmxEb0oxTkVvel93?oc=5"
-},
-{
-"title": "Pre-teen making most of early start on the waves",
-"link": "https://www.theillawarraflame.com.au/pre-teen-making-most-of-early-start-on-the-waves/",
-"source": "The Illawarra Flame",
-"at": "2026-12-27T13:54+00:00",
-"img": "https://storage.ghost.io/c/5c/b3/5cb3d866-7e5a-4d8c-8e4a-dde6a51cf4ad/content/images/2026/12/957483498_17949527028391535_8363893730146809529_n-1-1.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkRrVU91blJIelNsRDVXWmNKQlZnemhlc3VqSHZoa25Zdm1oTjFlQ3JIQmxnME5FS2ZMMncyZmVlVExwelo0cmMzbjRnNmQ5Q1JrcVNhNXN1UlRxbjQ5QXRyc0ZveVJRcVhwa1VqNl9KNExnTWczMWVOVWM4Y0VXYlVsNC0wWEpRcE5FZ3h4TQ?oc=5"
 },
 {
 "title": "Surfing in Gran Canaria: surf schools, prices and the best beaches",
@@ -221,50 +243,6 @@
 "gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUFFWV0dHVnNSQm01WFhjV3hFQko3aWkwaGVfRHMtQU1xSUcwdUZpcGowRWptRWNxYXBzeFpiSWpnZ1dYa1BfTV9WU1pPdXlhS1FVcndfQ09ybTBPeUpqWVJGTkhZbklUZVZF?oc=5"
 },
 {
-"title": "Big Island beach-goers urged to stay vigilant with high surf on north-facing shores, possible minor coastal flooding",
-"link": "https://bigislandnow.com/2026/12/26/high-tides-may-bring-coastal-flooding-on-the-big-island-this-holiday-season/",
-"source": "Big Island Now",
-"at": "2026-12-26T19:06+00:00",
-"img": "https://cdn.bigislandnow.com/file/bigislandnow/2026/09/260926-nolowaves-14-1024x650.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkRMbWZ0MlpBVkxpSlRCWnJKSEpuZlZGczhkRjJKLWl1NXFtVWFnQ2VLZGtRLThWSGRmckNENGdfTklDXzhUM2Fqel9NcktVTGFaWldnb1JNYUx4bTRQNE1XbFFBZWE0TW5rTHIzZkVka0Y5VU9HRXRfcUZWZG9uTk1DeFNZaFFtOVZJZTN0ZzhmRFBXTEc5UHkyeFNOTTBMOXlwNDcwb0dWYXFQQVNoTTNB?oc=5"
-},
-{
-"title": "Big surf expected along Peninsula as offshore seas reach 24 feet; gale and hazardous seas warnings extend into early Sunday",
-"link": "https://chinookobserver.com/2026/12/26/big-surf-expected-along-peninsula-as-offshore-seas-reach-24-feet-gale-and-hazardous-seas-warnings-extend-into-early-sunday/",
-"source": "Chinook Observer",
-"at": "2026-12-26T19:01+00:00",
-"img": "https://chinookobserver.com/wp-content/uploads/sites/3/2026/12/G18_sector_np_GEOCOLOR_24fr_20261226-1343.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZVlZN2szZ1BWZ1FEQmM2dkhTWU8tUmk5Xy1EN2JySmhjUmJCQ1lEbC1FdUxpVk1EVmJ3OVRDN2V6NnU0VVpEb1Q2ZURTTF81V0xodC1EYk9PR3RVaDBiZVV5SXk2LWZibF9XTTFxb2tyQWY4X2RNMGktamdIajVQYVFFeWFEU3NZdWFReHZrYzlkc1Nyc1ZxdFdodHJVX1hudnZncFJ2dUl1SDlQX2NCRktTMXhTd0FKMmNVSUs0V0xPeGVkWmhNUDVCdjhLSDVCQUdlZzhleGJSN2JPYWJWZEVYSTZCellwRzZoRnNZSDZoVzN4?oc=5"
-},
-{
-"title": "First Alert Forecast: Big dangerous waves, breezy trades and sunshine",
-"link": "https://www.hawaiinewsnow.com/video/2026/12/26/first-alert-forecast-big-dangerous-waves-breezy-trades-sunshine/",
-"source": "Hawaii News Now",
-"at": "2026-12-26T18:10+00:00",
-"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-26-2026%2Ft_7274fd07227d42eaa53d4e226ae025d9_name_file_1280x720_2000_v3_1_.jpg?auth=583e5a74bc35ad72ca629552aa79f77590ac0a95b1fa616eb403e36064ff104e&width=1200&height=600&smart=true",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUYzQkN5TlowSHhIUjlFczU5bkNZUjhQdVlnWDJxem43WUJYYl8zNGFnaG5UZjB3TDhhVjR0WFVvMzVocTdnY2tnNmhPaFJabjFEbzRnaWV1MzZzM1cyRS1mazltR204d2s5dzljenRxcDVPVkxpZkJxYzZZSkMzNF94VXpmRXlnM2FRRGM5dGxtZmtPYVBYTmVSaFNsUlNZMjFYQnotVTZWSC1zdzlfUA?oc=5"
-},
-{
-"title": "American surf fans depressed after World Surf League plays Grinch and disappears Lowers from ’27 tour",
-"link": "https://beachgrit.com/2026/12/american-surf-fans-depressed-after-world-surf-league-plays-grinch-and-disappears-lowers-from-27-tour/",
-"source": "BeachGrit",
-"at": "2026-12-26T16:52+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/1_IG8bhCSxNHgYMGgXlmKKzw.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR0d5b3JNVlVCUUs3QVdYa25oMkFPZ1czVUxxM2ljLVZOOVBPYXdCMnJxUFI0Nmo5S0o4Q3EtVC1ReU11VGJMb0pHY1pDRXRJNXJidElnS1ZqUnM2Nk5DeWk4OWM2eXB2TTZ0VzVOMDJUdDRsLS1udjBYYkFNaFpRTXAtLU1TX3NtUDJEYUtCNHNiS1NZUmQ4MC15MDhjUnoxazhOeS0ybjF5Z1VTTzlMZ0MzaG11OVM0bE5TNGdpRjJaRkpmMmpMeEhCZw?oc=5"
-},
-{
 "title": "Wing-foil surfing in a storm",
 "link": "https://weather.com/2026/12/26/news/weather/video/wing-foil-surfing-in-a-storm",
 "source": "The Weather Channel",
@@ -274,28 +252,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnBBYmZGTkM1bkxONnpYS3R2ZG52bHRQQXhLaFJCdHo2V3lKeHNfa29kd0dyWnEzcTBVRW9TMjUta1BIcnUxUFdBeHFqNGxlU3U5Z2xkZERKWDhUdTlYdFF5Vm5fekxrMWFBeWZUaGRFUlA1em9keWlTaERqQ0h4akkxQ1A?oc=5"
-},
-{
-"title": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
-"link": "https://www.yourbigsky.com/news/national-news/ap-weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
-"source": "YourBigSky.com",
-"at": "2026-12-26T15:08+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOWhaN0htMTE0eGpnZnh4UldtU1FUd3N5YTF5WExfZDJ5RERhTDFfWFVGaGxYaTZHUmZJelN4M3A3aDMwWEFXS3BRSHR3ZkhvMXBXcnJsV0FTNUU2Wk8wTTdjT2pYSFNFR2dxc25fbWF2OFpNbGQyMXZrcGhaM1ZUbm9KQ0JFTVcxYzZXaUhKVkszUVlzalJBOGNhVFYtTlFJeVJfYm4xR09VdGNHMWtiNkRrT1oxaDhCM3RvbVJ5ZWlvYzZrSmhZM01LZEltX2J4SzA4QlNzZlBrNHPSAeABQVVfeXFMT2pxYkhYTXVrRHlUcUxaM3B4djI1WTliRTg2Tm9keFdMLTliSWRDeDVQR3FmVFJzUmQ2VFRCZGdOU1lpQlROcmJNU3poVWJhcE5rX0dGTWthQ3Z5QzZYWkZXdUwwNFpfRHhqN3JNc1d6V3pXUUZHZlNXdnYwc3pmTHl4ZC03SFpfVzRSeV9yY0RxNHB5YlFiYXQ0TUxxSXZWUS1DLTdZSEt6N2V5eXhTZWU4RlIwMkNMWHdoYjZuZ3N0T2dXdk5pOWFUaGJLekwzdVBiSW1EbjU2SEpsS1dESDU?oc=5"
-},
-{
-"title": "A generator, a container and a world-class wave: the unlikely formula behind a Taranaki summer favourite",
-"link": "https://www.thepost.co.nz/travel/361129654/generator-container-and-world-class-wave-unlikely-formula-behind-taranaki-summer-favourite",
-"source": "The Post NZ",
-"at": "2026-12-26T15:00+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUlDMzdLYzE2YWlrek8zLVJWRldJRFVZNW84ZmxMV0luQlF0VlVVMlZtVGFiaFozSHZyQ093RUZaTFBZeWZveTZ2WXdfUnZJUmdBb2dobVJPM2J6eVp2Ty1xNjZ5SXpPTXh1YVM3MHpaQ2RteVBqbEEwRGhrdmtSSGxILTUxSGdRRmMtWUN0bHR6NlJ4dUFMZXhqM1VBRmtGdUZQMTBVOE9FdDlUY0twd05LclRxVkR2ZVhUWGZhS3llT1ZUXzZGUnVKRlVwdw?oc=5"
 },
 {
 "title": "The outrageous, irrational, psychotic obsession of surfing California’s deadliest wave",
@@ -320,39 +276,6 @@
 "gn": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWhVck5fVW5RUWM1S25LLWJ1bHRIOXBOcGlyMWVlU013bVVKWUhwOTczVWV4MUd6OFhmUFNDeXNzckxKNE43RVVuS01IanBRcWw2c1JxeTNGRHBCNU00WjJnRDNjaXFRSGtPUlR0Qm5NNUlPb2YzbGEzazJPcTdDM1AzR3JacVdmal9IYkR6d2R2czN6SWxwOUNQTmRWS25EaUYydzE3azZPYWdhVzM5OUJZeTZiOWticy1va3J1WGxVZDlHclk1TlpzZGZoSkE?oc=5"
 },
 {
-"title": "For SS27, iets frans... explores the creative lives of the surf community",
-"link": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community",
-"source": "Dazed",
-"at": "2026-12-26T08:05+00:00",
-"img": "https://images-prod.dazeddigital.com/1200/407-129-2593-1729/azure/dazed-prod/1460/1/1461769.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnpMTHhrVXM0Y0hFVURPTE1yS1pyamkyQkRoM2FDaTJ6MlFBZTRtczdoTzlrVXY3bWpNNG9DSTdYaHhoa2N2WnNRV2JIckpxVmthNFlwMXlJSmZBN2x5MGhUZkwyWUlBN0dnUDQ2UWVBOWdPZEdSRTJVYmxEbV9BTGJib2RSdGl0MlZSemFzTE41LXR2ak80bUxMNUhndkE2ZENKT3RubU4tLUtQQ2ZLelhZcEZMVzZsenhNTjd4VQ?oc=5"
-},
-{
-"title": "A quality longboarding session in Zarautz with Iker and Jon",
-"link": "https://dukesurf.com/en/Longboarding-session-in-Zarautz-with-Iker-and-Jon/",
-"source": "dukesurf.com",
-"at": "2026-12-26T08:00+00:00",
-"img": "https://dukesurf.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-7.38.10-PM.jpeg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92RVA2WU94RTlKWU5vRWNjdDczck1DM0R1WnVBZzZUNURZLXNrRVRBYUwwakY2TkVMT2dsVzAwZTZMRkhCNU1jMU9wMWJ5ZjZRa21TZGgtN0RTby1hamlNZFdhNXJJclZnNlZJQm85bVpQS25MN2JZMnNVV0RnRnM?oc=5"
-},
-{
-"title": "- BeachGrit.com",
-"link": "https://beachgrit.com/wp-admin/*",
-"source": "BeachGrit",
-"at": "2026-12-26T06:54+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2025/11/BeachGrit-Shark-Hero.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WOUZWS09PaElxVVBQNVhoRFVQOFFzcDBFdnJQQkRBSEUwTkVkRVVqbUtFT2ItcTNQRmUzWjRJdFA5aXhraWpr?oc=5"
-},
-{
 "title": "Surfing Santa rode the waves at Seal Beach before Christmas",
 "link": "https://www.urdupoint.com/weird/en/story/409.html",
 "source": "UrduPoint",
@@ -375,17 +298,6 @@
 "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFdGYUlDMTRjRC16bmJqbF9nUXBEOEFDbXBUZVFJNGdkSlVFbmwtWG5FX0Q4N3FVZll2ZXZHMkJ1aTNhSksyd1VNTkJkVWIyaS1WRGpvQkJzLVZGczg4SmRIX0ZKRkJ4ZmxNdnhxUVRsWVVGR2ZmWk5OdTdFb1RoOXFsUldSa1BvaEs1blF3?oc=5"
 },
 {
-"title": "Bull Shark Danger Rated Eight Out Of 10 From Forster To Sydney, Fisherman Warns",
-"link": "https://beachgrit.com/2026/12/bull-shark-danger-rated-eight-out-of-10-from-forster-to-sydney-fisherman-warns/",
-"source": "BeachGrit",
-"at": "2026-12-26T02:04+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-26-at-13.02.24.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVp2bi16aEdteldoUTVUZHA5TVU2MVVjQk5KUDFNSl9lWmVuWW9oZjZlYkNuRzFhTUVoLTBCWHdlSmxrMS1fLXFmVGRFeFFWeEF4aXhpLUdYN01OaW5yMmhUQjI3SnFQYWtHMXVFelBzOFQxUGRxbXhZUF9vOUhuZzRfSkFWWWJKMTNETFdOWUhyVjJueHlxNFFSQ3IzbHY5TWhWbnhjaE5YNmZubXc?oc=5"
-},
-{
 "title": "Longtime SoCal surf competition abruptly canceled over El Niño fears",
 "link": "https://nypost.com/2026/12/25/us-news/el-nino-forces-californias-iconic-trestles-pro-surf-competition-off-2027-tour-schedule/",
 "source": "New York Post",
@@ -395,28 +307,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmw4TE1RVXE0d1VFRHc0bUNNTjExQk9INWF6cnFCYTNRMk1uZmFpeUNjOEFzZHc3MjFvaFFzbXdkc1EwSjB4c0NRSjR2U1dzcVM4ZUxPWWx3SXVFeDgyZ0JfSEYxanNUOTJYeEFPMmQ5MlpaOGhIdklYQk5kTUwwOEJIX2EtRHJRNEJIV2p4amRaY0FJRnhjU1lqeTlKNUZQbmlqYVFpZEZZMTFXdFFnUTVSN2hXa2RnYzBHY25hTDNYNU0?oc=5"
-},
-{
-"title": "West Coast King Tides Hit Christmas Week: Where Flooding and Heavy Surf Pose the Greatest Risk",
-"link": "https://www.latintimes.com/west-coast-christmas-week-coastal-flooding-sneaker-waves-603329",
-"source": "Latin Times",
-"at": "2026-12-26T01:56+00:00",
-"img": "https://d.latintimes.com/en/full/596908/king-tides-large-surf-expected-along-california-coast.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmxiQ0lMNF9ScTZWUERmSXpacDJNTDBiWGc2eDk1dlZ6RllESGphUnJuc19CRmlReUtCRTBvUXN2Ty1CRGRsTk1ULXFMMm1TOENMUXp1TVNBLUpOcFMwUUJ4TDUxblB4bE8tQnpxT2Q5cS1LQ1ZTS3JfdUVOSTZwdEN4ZnZLek14VkgyV1pENzB5M3pO?oc=5"
-},
-{
-"title": "San Vicente moves to strengthen sports tourism with ₱1 million surfing grant",
-"link": "https://palawan-news.com/san-vicente-moves-to-strengthen-sports-tourism-with-%E2%82%B11-million-surfing-grant/",
-"source": "Palawan News",
-"at": "2026-12-26T01:00+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3I4Rmc4dy1kMno2Nlp5X1dYZk0yWmxhOGVVekZ6bkwxMnZsSWpCc2N2Q25IMVA2WmRKa05uMUVLNHl3UFdjdnBOenRmcS1SUE1yNlhQNC1VYlFFanFyY3lfcXo1QS13Tk5OZGcwUnhjZ0FOZlJvZUVkbWhINnNoLWxxUXoxVFFQb1dHbFV5eXB2NDE5cGRlbXVTdmllVFVUT2puNEFLRTVJSVRYcFQ4?oc=5"
 },
 {
 "title": "UPDATE: Northern Coastal Humboldt under a high surf advisory Saturday and Sunday",
@@ -430,15 +320,15 @@
 "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FcWpEQ3pXdUpFZzdkUl9UWjVSRVJNSjczRFhsbjByMFN4My1vMmI4UUFOS1ZWQkJ0VDQyOE1POHJyNnRBcFJVOEtPTnRCcEJCbExaV19OWTZhb1BxbThEYVhiX1ZSc1ZYSVdPOHI1Yw?oc=5"
 },
 {
-"title": "High surf warning in effect for most Hawaii north shores",
-"link": "https://www.staradvertiser.com/2026/12/25/breaking-news/high-surf-warning-in-effect-for-most-hawaii-north-shores/",
-"source": "Honolulu Star-Advertiser",
-"at": "2026-12-25T22:37+00:00",
-"img": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20251027-oped-north-shore.jpg",
+"title": "UPDATE: High surf advisory issued for San Francisco County for Saturday and Sunday",
+"link": "https://www.sacbee.com/news/weather-news/article318709581.html",
+"source": "Sacramento Bee",
+"at": "2026-12-25T21:56+00:00",
+"img": null,
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTVBTUmhPRWNISW9VOFB2bEhWcmhKSVNvcl9oaTc0eFF1UkdYdDN1NWVCT2FwR0YxdEJHMzFLaS1ESW5LNjVmSF9PWTgtaEsxMGtrSmo0Q1VoUEFGY1JWUlBGeWNIZTJyNkVpMnRfX3RXYnppOEJ5ZE94SkxneGxNZUFvQk5PZ0NFRFFCYmZ3eHMxOWZFWVUtUzlaeDdFbmtaQW1HV1B1bzdETzZPS1BsX2xhVQ?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yWlFKdVR0YmFsM3FJLWlRVGNYOW42M1B5RUFacWp1azlYQ2J2QUxfcXZsTEV1Z1FTeWtnOXM0YU5oNUR1cThvdS1DeERlbktZLUdMNkRsVGN2cG1Dc3BoZkRsTF9uR2czRWVwemE5aw?oc=5"
 },
 {
 "title": "High surf advisory for San Diego County Coastal Areas from Sunday to Thursday",
@@ -450,61 +340,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WRGluX1B6VGxaU1YzZ19oUjNDVUFnYTZjdXlYVzVTYWxneEdvcE1WT0tFOHUxZTVtVTRmcXNoNDBqVUtoVi10YlRuNFd6UzNJQlVQYUhnUE1DWlh5WDhiNnRiZDduR0E5YXlKejBSZw?oc=5"
-},
-{
-"title": "First Alert Forecast: Shower bands, increasing winds and high surf into the weekend",
-"link": "https://www.hawaiinewsnow.com/2026/12/25/first-alert-forecast-shower-bands-increasing-winds-high-surf-into-weekend/",
-"source": "Hawaii News Now",
-"at": "2026-12-25T20:18+00:00",
-"img": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/HMR3HGMZUJEWPMWLUGI6PXWFWU.jpg?auth=0d43c837a6342871f154380037bf44742e2b58369d6e4794f07ca7b6ea4656e4&width=1200&height=600&smart=true",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXhobXFsSkR5T1FxMFpSMzdIeUhMdmd6LTVNTzludXB6elRMUy1fOWFfRHF3NHJmLWlsNlhqLUNJVTV6MFp5NXB5QjVHXzdTb1BOUHkzdWszNVFPV20wZ2tzdmV1VmlOX1JLWDlOUTRqNUJNOGg0bDZLNDVuS0tZRmV2RUhyZ2lTaWJCcWQ4Njd4SGFESHU1czg2c1V5cVBXeU9wT1pOSDF1MnVyU2ViSUpXTGpKUdIBygFBVV95cUxNRGNMc1VTbFV3X2JnTWZ1T3R6bnFlUldmc2hUdW13TDVYa0VxRl9haUthcUFod3NmbWsybm1LZi0zajVNLU52YlJ4QU5pbHVwRU9qQmd2anBTOXgwTkFjanRua0d5c3RkelRYNEF4dDg0VkZkc2FFdmI3RmpxZW85SU5hWUs1UVJCWGxpbEg3aFNfbkxBU3FCajRiMDFxbGpXUVZmUW9NUTNqaU9KbDQ1YzB1M0p0N2Z0eU1xS1JEeVV5dEQ2RkNWOVhn?oc=5"
-},
-{
-"title": "'Surfing Santa' catches waves in Southern California",
-"link": "https://kmph.com/news/offbeat/surfing-santa-catches-waves-in-southern-california",
-"source": "KMPH Fox 26",
-"at": "2026-12-25T19:40+00:00",
-"img": "https://kmph.com/resources/media2/16x9/1024/1320/0x53/90/d8019d60-0b57-4a6e-be07-352419ca1c85-California_Santa_26358074899384.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUZJYms2TDFYNEptTFdpTE1pbXlyRGx1MXlqbkljeVV2Z2JEYThpeTQzNTBoMzZ2NjYtMDN2OGRxVWdtSGh6a2RZWXdCZ2dETXBjb3dtT3VVNzZzZm9BY2RZZ2cxRHpvRW5TOG9hMVpZNGYwdHF0WTVxNE15MDllZWZSQkN2UTA?oc=5"
-},
-{
-"title": "Big Island beach-goers urged to stay vigilant due to high surf, coastal flooding on Christmas",
-"link": "https://bigislandnow.com/2026/12/25/high-tides-may-bring-coastal-flooding-on-the-big-island-this-holiday-season/",
-"source": "Big Island Now",
-"at": "2026-12-25T18:56+00:00",
-"img": "https://cdn.bigislandnow.com/file/bigislandnow/2026/09/260926-nolowaves-14-1024x650.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWFGODgyOWlkckFyUWtCdFNoTTgtQ3I4aTZYRTYxVGZWazF6RkxBMWxVTmdDcll3MWY4UHZpcFdhUWVBYlFZSXF1QWJSZGg5aE5RNEdBUENyVzZEaVRldG92MFRnZGRrbm01dWlUYzhSbUNSNVVQSkxXS3B2ZExweHdlbmlBYzlWRmk5MFh3bzdUSWNCaWdXYjF0ZWNLYWVnU2l2Z1lRV253ckM2clljQy1B?oc=5"
-},
-{
-"title": "Dangerous surf, coastal flooding threaten SoCal beaches",
-"link": "https://www.usatoday.com/story/news/state/california/los-angeles/2026/12/25/southern-california-coastal-flooding-high-surf-advisories-beach-hazards-december-2026/93377829007/",
-"source": "USA Today",
-"at": "2026-12-25T17:06+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb2h5N2FWeUJ5dzZna0cxNHp3aVpwbHhfYzVQZmdaRnVFVUtiRnhnVHp3U2JTd2NMR3I3ZDBfamhBTzRKaWM4YWliekNxMTRtd0RoNGlBQTd2YTJwOVgtWXNaazJoUVVOQWJRTU5CYjJ1SWNrUDJXNTRCS3VaNVQwYmhId1Y4SXd4VDFBN2NZQnFybzREVHVXRmZiem1JeTV4Wk42TGpsQndxeWdMeGdBU3FVN01LRUdHdVdPVlFWeHdJb2p0WUVwV1VIemRMd21DWWVrbTc0dnJqNzkzN3cyQkxnRUZ5R2pjMlAxMDI0VGJkY3VtblJMMXROS2FoSzBrYjZyMQ?oc=5"
-},
-{
-"title": "Beachgoers cleaned up by massive wave",
-"link": "https://www.news.com.au/technology/environment/damaging-winds-and-flood-alerts-hit-nsw-coast-during-wild-christmas-storm/news-story/66310f1de43acafe2c0b0b46fa87683a",
-"source": "News.com.au",
-"at": "2026-12-25T17:01+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQS05JZHRMX054d1Ftb0gtUkZFRnJ2bzNTMXdWTHpUUVo2MWVxakY2R2h2LVdRdmpxcGZGZURWV1ZpSDdtM1FnOHExMFU5TmRJM3Jhekotdi0yTHlReUMxV2t3NGFIOXpDSGxxQzZndk1ndHljVWtIMEhOWkVycmxTRU9XYkx3WC1kZTdLSnY4OXEzN21seFgtZi1uQjZIVUlRd1g2Q1l1V1dpRS1sRlduUE5Yci01ZHI4eXJQVHJfaWFXRlVEc3BtZjdsQ2ZDNTdNenkxSVVETERtcE41NEpYY3VFNVpZNkRDeERuOXh1eTdKeEhIaW930gH8AUFVX3lxTE45elR5UVVSUVY4bDlocGpab2I3TVppZ2thU0x1VGl6dXB6Vjh5N3Y1Q2pKRDl5UXFFS1RtRFdLcC1CNHpzOEZFOU1FM3BZYWdmSnNZbFdQSmJ6c0tDc1NZOHNCV3RtVXdJNWRwZHNVOU5PVnZEUFRfamV5RUVodU0xejFMLU9DNVVuVkVKZTJtaTdodzMzOW1XRk5OR0ZsVnU1SW9XNS03NWZqUUZhMXEyWkxQS0xkdG1nQkdQNWFVVHJXY2NIVzJzUUd5UlRvX2hNeVNCMHU2czJOSUhRZkVaeDU2UVl4WGY5aWlFdGZSWDNGZDV5R3JKSGFHRQ?oc=5"
 },
 {
 "title": "surf coaching",
@@ -551,28 +386,6 @@
 "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqdXkyZjI1UGFnZzl6N1phdHlvX1AyRGo2QTQ5dzdqVTBFeVZCZ2tRclROMUhPTTUzZnkzZXlnMUxtZkJmODFhYWdvQXdkVWZUaVR1ZTlaM2szM3J2NzhvRU9rNWEyRld5SVNxMGNDR0xBNjVWVy1z?oc=5"
 },
 {
-"title": "Surfers react to new footage of world’s most violent wave, “You want to kiss the ground for surviving.”",
-"link": "https://beachgrit.com/2026/12/surfers-react-to-new-footage-of-worlds-most-violent-wave-you-want-to-kiss-the-ground-for-surviving/",
-"source": "BeachGrit",
-"at": "2026-12-25T07:54+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-at-18.51.41.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVFNSVWZYZ3BvRnRMeTBlMmk1dmEwM0J3U0s0THNJOGFaQ2lnYWNHV3U5bkktekJMUklfdXFyclFRb1hWMTd1YWVQaE5IYXFoR1hTWVBmRHY3UFVfNU50ZVY3TEVVY2JYbTF0WlZhdXdtbUdyU0dySDI4RjU2bzZQMk9TcWRaZDB6ZW84RERWN3B1RTBFN2ZuTzQ3YTNKN1NOcVlfR2hkeWk2bFJPczJuTVdhVEpvcmhyak10TGhjaXhmbm5tUWF3MQ?oc=5"
-},
-{
-"title": "Christmases Past: The Story of Surfing Santa in Hermosa Beach",
-"link": "https://easyreadernews.com/christmases-past-the-story-of-surfing-santa-in-hermosa-beach",
-"source": "Easy Reader",
-"at": "2026-12-25T07:37+00:00",
-"img": "https://admin.easyreadernews.com/wp-content/uploads/2026/12/surfing-santa-littlest-reporter-1978-1200x857.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFJsTVpFVkMyVk9rR1pzdThCRjN4ZFh4TFRjOVBUazROQlFqT1NxU0ptY2RMQVlmU0Z6WmRqenZaME9FZmtkcGQ3Uy1XRk1jMS01dE04U2g1dWdqWXZ3THg2c1FoVE53Zlg1U3hwNlNTWmxSeWkySHgtQ0pFalA0eTRNQXMwZUJQUEkteldDSjA?oc=5"
-},
-{
 "title": "Dane Reynolds Has No Backup Plan",
 "link": "https://stabmag.com/breaking/dane-reynolds-has-no-backup-plan/",
 "source": "Stab",
@@ -608,6 +421,17 @@
 ],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0duWGpoTTV1NzJTMzNmY3JhZ2NTaDg5ZzRmWllFVVduTURpREhFUllWNmNCcnN4a0VrYkFtenBmWm5VZWIyRjFNdXdDWDVSckdnbHJzMHJCZlExVXI5TVJtS3gxNjZwU1VzVkRiaFpTS2dBMUJNZHV0aWhSVFlGTzZJbTN5djFYZ2lfandsR3ZoSEwyTkJNbA?oc=5"
+},
+{
+"title": "wakeboarding culture",
+"link": "https://www.surfertoday.com/tags/wakeboarding-culture?start=48",
+"source": "Surfertoday",
+"at": "2026-12-24T20:03+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HRGF1dmgwWTNFSzJEVTVpbGJaclFaSkotT2lweFUtd1BScE1JcnB2N1RmS1VfdU54cFpZaWNJdmdVNXZlbE5kajgwM3I1eDZ2aWwzZUg3QlVQT3B5VWtyVjIzLWNjMEY0SmtBejBSYw?oc=5"
 },
 {
 "title": "Tourist Pleads Guilty to Harassing Hawaiian Monk Seal",
@@ -662,17 +486,6 @@
 "desc": "Meteorologists track a relentless parade of Pacific storms and atmospheric rivers targeting California, Oregon, and Washington with heavy rain, snow, and swell.",
 "surfers": [],
 "kind": "outlet"
-},
-{
-"title": "Cocaine for monkeys and surf lessons top list as most egregious examples of U.S. federal waste in 2026",
-"link": "https://beachgrit.com/2026/12/cocaine-for-monkeys-and-surf-lessons-top-list-as-most-egregious-examples-of-u-s-federal-waste-in-2026/",
-"source": "BeachGrit",
-"at": "2026-12-24T16:51+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-8.49.00-AM.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMHBYbEJ2dlNRV3ZQbE8yWHNSWGJ6Q2pRUVZ2TnBXOUdJT3Ywd1NlelA4SGJMdHFoUkZSbEFweXNQSTZFMGZ5MnNRZENYR3NDWUtobnhwYXJtTElmaTNHZTdESDdiTXJGWnZ4OFJvOXhPU2dGbkVwNEtjUi0yM0F5OUVMTG0wRE1FU0h6LWFqeWxnNVJiRlJENzFmR0sxU0ctYWtpejhVZUlmODRjVmJhZ1l0aWg5TXJZeV9hZWlzSGszc0NySklUU1JTU0s?oc=5"
 },
 {
 "title": "Erosion Ran the World Surf League Out of Trestles; What About the Olympics?",
@@ -750,6 +563,43 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMDRMTzJaemZ5X1RnRFhvZTNCd29PMTJPaDRySlNuNndxR1YzRjk0aXpBa09tU2wxZzN6UVFycHRJdGxfQU40Sl9OWDJCaFI5QzhYUzdPSFp0a1NiRDFZX1FHQU1HQzVVNmd5WGxpUE05MUJVTU5sbjhhLW1MR0FnZGg5UFo2UQ?oc=5"
+},
+{
+"title": "Italo Ferreira Just Got A New Sponsor",
+"link": "https://stabmag.com/breaking/italo-ferreira-new-sponsor/",
+"source": "Stab",
+"at": "2026-12-24T08:00+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2021/03/Screen-Shot-2021-03-02-at-3.53.21-PM.png",
+"desc": "",
+"surfers": [
+"italo-ferreira"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRXJrdXJaczlJNU9mb2w4SVZRbllnNVRUUmlPSHlYczM2dlNtc1lpTTYtM09GcTVjRE1EZkFnbUtxeFhKcUo3dnZJWmc4cjY2b1hvakdmWlg1MGt1Z1lTYVdSMG13SmM?oc=5"
+},
+{
+"title": "Winter Storm Orlena Churns Out Waves On The East Coast",
+"link": "https://stabmag.com/breaking/winter-storm-orlena-churns-out-waves-on-the-east-coast/",
+"source": "Stab",
+"at": "2026-12-24T08:00+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2021/02/Screen-Shot-2021-02-23-at-3.39.51-PM.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUVWN2ZOek1Rd2hCSGp0OVgwUWhBVDVrcjA4MjhCY1cwZ0d2NDlOTm5lYnpfdTNqNm5HUzM2amdoZTRDOWtkV3hiZXB0UkNyTE1zMk9MRG1GNWpFSE1LdW1vTFVKRmRDVUxpaTBOUkRTMjhQWmMtQkEtbEp6NkRHUW1nYkIwcHlsa00xTQ?oc=5"
+},
+{
+"title": "Jack Robinson Gives D’Bah A Free Mow Friday",
+"link": "https://stabmag.com/breaking/jack-robinson-gives-dbah-a-free-mow-friday/",
+"source": "Stab",
+"at": "2026-12-24T08:00+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2024/07/Screen-Shot-2024-07-10-at-4.21.25-pm-1024x531.png",
+"desc": "",
+"surfers": [
+"jack-robinson"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSTjBwcHF0UlVXbXQtclpObWVaZXB3aGtyTHp1R25pSHVkdE5zWXVUc0FmUFNWUUl5NkZ3Y3ZkQkpnbXJ2anJfUHVSV09TWVI3MzNmdzg5dU1SMzBjbHYzN19lZ1JtdDBHYnlNUGI4WmJFXzhnUU93ZnhvTXI?oc=5"
 },
 {
 "title": "Kai Lenny’s Jetski Gets Stuck On The Rocks At Jaws",
@@ -895,17 +745,6 @@
 "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWW9NWHJmaFRkai12cmwtelJGTHoxb3VvOHpBX3FLTEpLeDBfVkY3NnZRNUdEMHBfRFJkOFNfWk51UjFnMjU0dkI0ZmI0NWpwbFhYa2dJWDVwQy1YUk5MNVlfMWx1aDBvMEJyRUZpMVR5ZlNvMHlDNDhTVnpYNjVJN0dLVDI0ZE5DOEZ3LVV0WVRoWEc3X1piWGNJc2lndw?oc=5"
 },
 {
-"title": "Seven Minutes Of Raw Marzo, Mason, Haz, And More From The Rip Curl Padang Padang Cup",
-"link": "https://stabmag.com/breaking/seven-minutes-of-raw-marzo-mason-haz-and-more-from-the-rip-curl-padang-padang-cup/",
-"source": "Stab",
-"at": "2026-12-24T08:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2024/08/Screen-Shot-2024-08-20-at-5.27.44-PM-1024x628.png",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEZIRS1xUFQ5SG9TLVlaS2RfaWFWN3dhRWQxMUhNenlBdVU4bUptb1kwdnVYVTZHZ01mSTFRRmVtaFVDby1CVzRxeUpKTzJGSGFiUUtnc3pQUUFxUzVHNldxd0ZZZWZ2eURfT3I1ZVh0NlFDdzNtMDdoNDBIVFpoazhjUmJXZUMxYzhyRXhKVHRXUjlJb2VscTR0VWdXN2RfZjdaUUZUUW1CR3U1Nk5rbA?oc=5"
-},
-{
 "title": "Dane G and Kepa Acero Chase the Senegal Rat!",
 "link": "https://stabmag.com/breaking/a-life-changing-surf-trip-to-senegal/",
 "source": "Stab",
@@ -981,17 +820,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbE1WQjRLaDZNbDVxSkZKMjQyRnczaUZfUDZESnFnMHlIaklmTWFOOWZsbWZuM0pvNU4yZUF3akJ6Qi13VnpTRHdxYWJ1TkRYWDkwUy1DdzhIYTR5UEpnRHQ1a2MyZ3hmZDU1bloyUEktSmswdExFcHBkd3lnSFV1c1NDMGR3dndDdXNjbFl3?oc=5"
-},
-{
-"title": "A Digital Surf Contest Taking Place Across The US",
-"link": "https://stabmag.com/breaking/firewire-e-pro-usa-surf-contest/",
-"source": "Stab",
-"at": "2026-12-24T08:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2021/03/Cole-houshmand-Huntington-Beach-@larsoncraig.jpeg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CYVAwWTZXYlJ3eTFTMFV2WUtJY2NQV25iVUFnc3dNQ05XVllVNjRmU0JOZ1lvX25uMWZyc2hqaThKZFpVNnk4MW45UlJiMzRzTXhlT3hIc3VGTUNRekprNDNrdXZvQmVXNC1ZVVJR?oc=5"
 },
 {
 "title": "New Info Regarding Ben Lowe’s Judging At The 2024 Olympics",
@@ -1170,6 +998,17 @@
 "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlRkUTdJQXVOM1ZNS093XzI0dW1YSDhjRXFaT0l5ckZzT0V2LTVxdUMyOXJvdWdEVDdJQ1FsS3hKRDEwXzVtREJCdW41Zk82YnNHbXY0ZWdvTUQ5S21Pem1SaUI3czVXNXRKN3FabThJQnZaTVdxS0dkWTY5bGZ0elhCdktIRmxDOENETW42enZYNXc?oc=5"
 },
 {
+"title": "We’ll Take A Late Note: Your April Comment Of The Month Is…",
+"link": "https://stabmag.com/breaking/well-take-a-late-note-your-april-comment-of-the-month-is/",
+"source": "Stab",
+"at": "2026-12-24T03:23+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2025/05/Rio-Waida_25GoldCoast_BR9_7723_Beatriz-Ryder-1-1024x683.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1lBb0laSnlzYVNTSFpaUmNvdGszX242Skt6T3JGdk5hSzVBT2RCQkRlUnpOM1MtNVZyTmU5LUV0SUt1UzB2RHZMSjlKU1RsQWt0OTBVSGQ4WGJfaXUtRk4zdVYwdmlkWnd4bm5rcWdIYWMwdXQ2bzdaRF9Ha09Kd19nY21fcWduZU10U1hRZw?oc=5"
+},
+{
 "title": "August’s Comment Of The Month Is A Masterclass In Metaphor",
 "link": "https://stabmag.com/breaking/augusts-comment-of-the-month-is-a-masterclass-in-metaphor/",
 "source": "Stab",
@@ -1212,17 +1051,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WQ2YxWXhTU2NCWXVjQWhXWTQ2UHZoWENYaTN1c3NkYTdRdGc3aDBZTXY1cHMtWnV2N2d4T3FJSjhlWHpJdlpkMklOUEdXWEw5S1o4Q0pjbE84UXZTOW1ZazlSOU81UjlKODlwV3FVaFZrX01MOEhvZ3hYMlBLaFE?oc=5"
-},
-{
-"title": "Watch: Caity Takes The EAST-Winning Lovelace To Oceanside",
-"link": "https://stabmag.com/breaking/watch-caity-takes-the-east-winning-lovelace-to-oceanside/",
-"source": "Stab",
-"at": "2026-12-24T03:23+00:00",
-"img": "https://stabmag.com/wp-content/uploads/2000/07/Frame-2-Stab-scaled.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0NpLVF2am1aaWFELWRNTXA5dWpWS2NTRXhzRUNSb2RhTzYwQURiUEI5TXNpWE1fUGdFSS1aY1B3c2Myb2tSQlhJOUVpZVpiaHRtOFdCRXRWckI2dWREcUFObW1Qa2tpR3NVNHI3ZWZQZjZHQ1FHaHZhZ1Z1eExQNERKQ054Rk1kN0ZPcnNLYw?oc=5"
 },
 {
 "title": "The Alto Pro Am Is Coming Back, And It Vows To Never Stop Thrusting",
@@ -1304,19 +1132,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkhCcUlCU09pTXBuRkZfVjNtLUVmOFEzZ0FMWkF4ZGl4aF8yZWVwWkY0SEtaUGNXakdRc21zaldUX1FUdXE2VmlMcXBRTlNWZGN3a3lSR3NZeWh0MVNsQ2JJbFdfTnBzcnAzeTU1dmtXeUlLQW1QV1dTTHk4aUJ2WS1sODF0YVhMMi1CdHVTblYwU18tblBUek1ldGJ3SVhTSjBNTlQ1SnRycW9xbHM3ZmlXdV9JRTJVdWc?oc=5"
 },
 {
-"title": "Stab Podcast: Kelly Slater Makes 2026 World Title Predictions + Debriefs WSL Finals",
-"link": "https://stabmag.com/breaking/stab-podcast-kelly-slater-makes-2026-world-title-predictions-debriefs-wsl-finals/",
-"source": "Stab",
-"at": "2026-12-24T03:21+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2025/09/JW250902R2_FJ6005-1-683x1024.jpg",
-"desc": "",
-"surfers": [
-"kelly-slater"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkdQQlI2ajFtZG5ibG95cjY4amwxdDB2UU14aElyVE9aSnk0dzFWdG56a2tGNEt3aHhEdzNfczRxc2dsN3RUNEUxQ0lFSUNUSVlDYlhMQURLUmh1MFpQVTRWZGphdW1zV1NYeHBlTTRyLW1zbTIzZGt0bkppcmhEdElqZUFwMW9jTzB3Wm1jUUVNZzZvQXM3cDgwU0JlSmxWNE1rR0pFVDZIOS1fZldr?oc=5"
-},
-{
 "title": "Stab Podcast: Bustin Down Bingin, 12yo CT Wildcards, Matt Biolos Vs Lady Gaga Lawsuit, Crocs Invade Indo Lineups + More",
 "link": "https://stabmag.com/breaking/stab-podcast-bustin-down-bingin-12yo-ct-wildcards-matt-biolos-vs-lady-gaga-lawsuit-crocs-invade-indo-lineups-more/",
 "source": "Stab",
@@ -1328,15 +1143,204 @@
 "gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemQ4b3BvNWtVa0pxdlJtZThmS3RwbmFlTmdZM3hWc01MQkhqUGx6WXRCajhhVFFPYmhnWjk0eDhPczlFODRmZkdTbWQ2SWJ3alN1R1ZEWjVuT1YzQ01Eb3g3YlVRenRzWmRBdFNQdnVNVmZPSFlLSjlQcUtvSTRwSGdnT29ReVhIWWlxbWFYbG44NnRQdnBOQUxaQnpqZmhBYnpPMmFWd21PVHRYLU1Qd0t3V29sMjhEYTJDa3UwR1NvZkZSemVkYUFHT0JjbnktS09PYi1KSHUzWUU?oc=5"
 },
 {
-"title": "French Polynesia Opens Investigation Into Alleged Sexual Assault Following Tahiti Pro",
-"link": "https://stabmag.com/breaking/french-polynesia-opens-investigation-into-alleged-sexual-assault-following-tahiti-pro/",
+"title": "The Most Barreled Team Manager In Surfing?",
+"link": "https://stabmag.com/breaking/the-most-barreled-team-manager-in-surfing/",
 "source": "Stab",
-"at": "2026-12-24T02:37+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/10/MillerR-Tahiti24-2555-e1737499178472-1.jpg",
+"at": "2026-12-24T02:35+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2022/03/Screen-Shot-2022-03-28-at-11.21.54-am.png",
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmZ1MlVPaXcyMW9IUVZFZ2hMNlpJSHhOSEwxZUZRbnh0akpOaHB6TU1oTlVBcThPYXAwa3JmZkxlZGV2TXdERGh6eDFfZnlJVXVWSW52VlJnb0NBaGdxcC1NbEkyT3pWN3R4azNwdG5XOXJCRVVwMXlLRWJLQXJ5eTUyMU9MOE8yWHhra2VSQnVRWXRhMlJuNkZMTWJRU3NBZzUxdmNTT0M2VDJweVYtaENGQjUtdw?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PMU5ERzhKOGZjbWtUUzUxb01FWUV1LWg4OGtuam9CdnBXTDR0ZnBFZjljd1dDWUc5WHJRZDNuNklvMU5YczBzRG10MTV2UzBSSy1Cc1QxbW50TUFFc3RCR2V4TDZ4MjU5aVpQVnpxNlppYXFxa1RIQ1N2OA?oc=5"
+},
+{
+"title": "If These Guys Ever Try & Borrow A Board From You Say ‘No’",
+"link": "https://stabmag.com/breaking/if-these-guys-ever-try-borrow-a-board-from-you-say-no/",
+"source": "Stab",
+"at": "2026-12-24T02:31+00:00",
+"img": "https://stabmag.com/wp-content/uploads/2022/03/Screen-Shot-2022-03-06-at-1.34.06-pm.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2xUR2NsM2p4dDg0bDFTdWFWWllaYUlkeldkT1AwSEMxZDZIUUhRei1NVkVUamY2Q0hTYkVzNExVam9rbGVqcUtUZ3ZnbDJMaGliX2tSamNVUlpSSko4Q1o2SHhRVlBKNGRiZjRXbU5NUEtld09JS1lUUktiQ0Z3ZTVVR1VzM29ZNEk0?oc=5"
+},
+{
+"title": "Surfer Dies In Unseasonably Large Swell At Ocean Beach",
+"link": "https://stabmag.com/breaking/surfer-dies-in-unseasonably-large-swell-at-ocean-beach/",
+"source": "Stab",
+"at": "2026-12-24T01:53+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/05/IMG_5240-scaled.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXdwTzFKOWp5eW9qa3VlVzZWb1B3bFY4UGoxeGtEVWstcHZuNmdLalRIQS1EZHNscHdCRHA4RUZXN01HU3JlZU5zWkJCT2hFQVFlTUt5djNhbzVUamhQTG5UQWV1YlBMR2h5NW9CRmMweDZldlVDcld6Q2h0WUl2dHpsYWdobTJ3ZFc2aA?oc=5"
+},
+{
+"title": "How To Watch The World Premiere Of Stab in the Dark with Ethan Ewing, IRL",
+"link": "https://stabmag.com/breaking/how-to-watch-the-world-premiere-of-stab-in-the-dark-with-ethan-ewing-irl/",
+"source": "Stab",
+"at": "2026-12-24T01:53+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/03/SITD26_AnnounceFt.jpg",
+"desc": "",
+"surfers": [
+"ethan-ewing"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWkxWTJEV1BCT0NwSTNwTm1LaHZ2b0hpUXJwZ0VvWGpsSlllOVhVQmNaYnd6bWg3M2R6MlNtUUhJWTNDbGhKZ2poRGNOSUs3Y1k2LXNienk0ZmR5T2VFcEFNeVBDR204SnVpcGZvZ19WZkdXS2dvNVRCQXQ0QVplS3pBOEtzeVBGZkhtMUZwak9QUzdYOURpQ0Y4ZEJJblhQRDhnbw?oc=5"
+},
+{
+"title": "Billabong’s Throwing Three Parties To Launch Their New Andy Irons Collection",
+"link": "https://stabmag.com/breaking/billabongs-throwing-three-parties-to-launch-their-new-andy-irons-collection/",
+"source": "Stab",
+"at": "2026-12-24T01:34+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/01/Screen-Shot-2026-01-11-at-3.36.57-pm-1024x607.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZXRDT1FFNEh6cFp5RjQzYkpTRVNnU1c0VFNWSG9nUGRJbDlmVlgwQi1YRDJhOHBZbExMQVVlMVVGNDJJWDhtc2lDX1FoSzloLUduaU1vb3VYdTJ2Z1U3aWhkNFNVRkZ2Y3B4UXBDQ1dGWUFPLWd5T1VEMDhreUEtOXhGUGVUcTZteGstc21kbmJURmJWbXo2cm9uaHVzbm9YbXcxSTZLbmc?oc=5"
+},
+{
+"title": "Underground South Coast Charger Nathan Bartlett Tragically Passes Away While Surfing Remote Slab",
+"link": "https://stabmag.com/breaking/underground-south-coast-charger-nathan-bartlett-tragically-passes-away-while-surfing/",
+"source": "Stab",
+"at": "2026-12-24T01:33+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/05/545911691_24730060183285879_4954713219939454541_n.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGZ6LWZWZ19FdkJiRUIyZlFpNXlNVkxLVjhReXJJdHJnVGtlclMyVkV2TU1WdUpCaFJaYVhndUkxaDhEWG1GVkFwZ0tBVGZxNndKSDBacXFNSkY1LW5jdWpFUHQ2N1dVbk50M1lkcVRVeTNxd1ZiLUR1ZEk3cTNfV0pfSWtReGMwdXZCN04zY1JNR2xoc3N2bE15RVk1U3RCbnNtaExDRGJMbjB6SlNQOHRyQzQ?oc=5"
+},
+{
+"title": "Jack Johnson Announces His First Surf Film, 15th Album, And 16th Tour — All In One Gentle Swoop",
+"link": "https://stabmag.com/breaking/jack-johnson-announces-his-first-surf-film-15th-album-and-16th-tour/",
+"source": "Stab",
+"at": "2026-12-24T01:33+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/06/jack_johnson_hornbaker-1.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWtpa21lY1VzTlVXSnJNMlhoa3c3UkZyVmpmcVhjbEp4MnBLV3NGYWZWRk5zYWRQYndCR1BreTVqa2o1NnZheE5MZ0NjTUdqTER1Q2dTczhMak1qdFBidEFjaUhpWEQzcmsyUjFUc0NnV0xaM2F2bFZSVVFLdUluUXJlemFlb3JNT2E1cHRJelVSUHg4T3dhOWpuOVJsdw?oc=5"
+},
+{
+"title": "Gallery: The World Premiere Of SITD Ep 3 At Kirra Surf",
+"link": "https://stabmag.com/breaking/gallery-the-world-premiere-of-sitd-ep-3-at-kirra-surf/",
+"source": "Stab",
+"at": "2026-12-24T01:33+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/05/DSC_8740-scaled.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFlBeENGQlJGbXZiTTBCMnQwSHJPS25UejdJZmlVZWIwRERGSFFSaFFVWjMzXzZHZkNNUmh3LVJfNEpWbXJNeUs2cmFOZWljQ0lMTm1DdHgtU0VKY3J5a1hBWlZudklacmVMMjVzajk2YlBkR3hubHRnOEdRa1RuS1F0d1M2cU1lT3NF?oc=5"
+},
+{
+"title": "‘It Hit Me From Below’ — Windsurfer Bitten In Santa Cruz County",
+"link": "https://stabmag.com/breaking/it-hit-me-from-below-windsurfer-bitten-in-santa-cruz-county/",
+"source": "Stab",
+"at": "2026-12-24T01:32+00:00",
+"img": "https://stabmag.com/wp-content/uploads/2026/11/IMG_8019-scaled.jpeg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOakZ1elRCZkdIRVBTbGVRaUFpcFE0RVhvWkMxenVHc2xfTFJpcUxlLVMzRWNXOWgxejBRRjJia2VGaVdzZGlTOTRUM1RUYWNpNllpTjY1bTB4OF8xTDJKUFpwU1dLQ3VxX0RyM055bF9XeHhHQnEwd2d6UG8zQ25Hc1NZM2xuTVBobXpLSlRqNDZDZlE?oc=5"
+},
+{
+"title": "Anybody Surprised That Matt Biolos Continues To Lead Shaper Rankings After Lowers?",
+"link": "https://stabmag.com/breaking/anybody-surprised-that-matt-biolos-continues-to-lead-shaper-rankings-after-lowers/",
+"source": "Stab",
+"at": "2026-12-24T01:32+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/09/erin-brooks_26trestles__es_0082_emma-sharon-1600x900-1.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUZLY3JTZnJMZms0cXYtTW1yYTdWSWtfYjRzSFJWYzNPRVRqa3B1bkkzTklyYzg4bDBkT0k4TTUzb1FpaVVjdVhReEJJcDVyVHRlMW93cWRVZERreHpfSjdVUnNNdzVDOGJRdWV5Ul85d01fVlpVcXhjRDNGbG9FazJoN1Z4MmdaYXgtNGVWMDFwaXA4RzlmZWw1V25OVktqUGMzNG9nODVmVjl1M2JDbg?oc=5"
+},
+{
+"title": "Kolohe Andino & Family Narrowly Escape Gold Coast Apartment Fire",
+"link": "https://stabmag.com/breaking/kolohe-andino-family-narrowly-escape-gold-coast-apartment-fire/",
+"source": "Stab",
+"at": "2026-12-24T01:32+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/02/Screenshot-2026-02-20-at-11.25.46-am.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnFsYi1qV3N5SzRUUEM1eVJ1UkN1Sy1rUk9JSzlMLWxDeW5EYk45MmpqdVdxVTF1OExtRHNiQ0QwLVJNRmJJSXlOX0dycjNsSTA3RE5HUkhmWno2M0NtNzFCVVJFOEdyN0JOZDNDdUtCZWxKWHRrRXhKMk90N2FKaXMyMzdRSDJreWhjTFlpVktvbU5GeHRJ?oc=5"
+},
+{
+"title": "Watch: 30 Minutes Of CT Freesurf Footage From Western Australia",
+"link": "https://stabmag.com/breaking/watch-30-minutes-of-wa-freesurf-footage-ft-all-your-ct-favorites/",
+"source": "Stab",
+"at": "2026-12-24T01:30+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjFPcXVSOUhpeU40MjlZbG1lWnVyTGpLX1liVWpWbElwbmY2MF9uaExVVFJnS0FBTjA4cW1qalEzREc2eVliaHFnZV9jRkt4dzdiY3BaWWQ2NFZzbDROMHo4dE9PQ09pX1ZXQnlXcFFocWtoaF9sUGhFTXNPUnhiUmZBMkJ0OHp1TFNxQ09Gd2NUUUVMYWk0b3pR?oc=5"
+},
+{
+"title": "James Kates Drops STIMULANT, HORSE + MASH On YouTube",
+"link": "https://stabmag.com/breaking/james-kates-drops-stimulant-horse-mash-on-youtube/",
+"source": "Stab",
+"at": "2026-12-24T01:30+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/03/Screenshot-2026-03-02-at-8.34.37-AM-scaled.jpeg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZmFOU1NRaFAxVHg3WnJnaVhQM1VTdFJBRkY0dkd4YWZnSGFHMi14cmVUVFppRWJwdG15Q0trdnQ3bFNCQXRxeE9XUW9fcWtnUGl4RDgtd0dUbHgwOEZxMjRJd0w4amRzV0xOdEpYaE0yRU16aG84QUJDMFY4M1FqN21nWURXUQ?oc=5"
+},
+{
+"title": "Toasted’s Revival Sounds Like “Plink Plink”",
+"link": "https://stabmag.com/breaking/toasteds-revival-sounds-like-plink-plink/",
+"source": "Stab",
+"at": "2026-12-24T01:30+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/06/caity_turn-scaled.jpeg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uSkNVQTZHTkJfWU93REtBVEpEWTlIdXBJVVJXLVkxLUs1WjBGZ2lZM3NxSzV3dkRMREtUcks4T2pLMEVwbURWUl8xVXBMQ29jQzdKVkx5cUZSeEUxald1YzlIdXYxZEVHQ2NPYnQweHBTdWJHSmpXNGpB?oc=5"
+},
+{
+"title": "Makua Rothman’s Lungs, Now Servicing XXL Musical Stages + Wiz Khalifa Collabs",
+"link": "https://stabmag.com/breaking/makua-rothmans-lungs-now-servicing-xxl-musical-stages-wiz-khalifa-collabs/",
+"source": "Stab",
+"at": "2026-12-24T01:30+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2020/02/Screenshot-2026-02-20-at-1.18.29-pm-scaled.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVowaGJLTVNYMkc1Z1pPWXU3c2NhMV9CaE9qeEJVQzI0UmtqdENRVl9WaGRCMmJMSkltVDMyQU1xTzhzX1BLLThrNUstRGVWYzRKbndTS0tKTmlkRVdKQzlkdUplb0pUdEsxNlMwS1c2S2hpSzNiZmpYY3VhSlZfLWhwRWNGNUdaRVVsXzlmLWhMLVIxU05oUUt6enNCTUYyalhUWFJn?oc=5"
+},
+{
+"title": "Any Port In A Storm, Sure, But If We’re Taking Requests…",
+"link": "https://stabmag.com/breaking/any-port-in-a-storm-sure-but-if-were-taking-requests/",
+"source": "Stab",
+"at": "2026-12-24T01:30+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/09/Screenshot-2026-09-16-at-2.08.30-pm-scaled.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXzdsVTNZdnlfYk9RTEhQcVNSLW1NNlZFMmlxdFdocUtFTGxDNldVRnB6dzBjV1hTXzVSVUhKV1VPYmw1U1EzS2EzcnlLVF9oaGNpSmxTVFRFREdqTmdCWjZQM0dwRWpjWl9lbHN0ckVmVXlndDZjTnRTSVRUZ1BNWjU5b2dud2RUU1E?oc=5"
+},
+{
+"title": "40 Hours In The Surf To Process A Tragedy",
+"link": "https://stabmag.com/breaking/40-hours-in-the-surf-to-process-a-tragedy/",
+"source": "Stab",
+"at": "2026-12-24T01:30+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/05/stab-mag_pieces_together-4-scaled.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01YzhGRThRdjFRQWhQMGVUUGJ4Zy1rdU1ERmprTFZ4cGIzcUIxdHJNempQUHN4Wm1ueWR2amxxSG9CRkF5WFo4QjE3czlsb2sxYXdCNHd5WEdOOEg0Mzc5VzBnNVFtYlA3dTJWYjBtUVd5SzVSZFhkYzJIVQ?oc=5"
+},
+{
+"title": "Cheer Up, Slow Down, Chill Out… Or Sail Deep Into Patagonia’s Myth Department",
+"link": "https://stabmag.com/breaking/cheer-up-slow-down-chill-out-or-sail-deep-into-patagonias-myth-department/",
+"source": "Stab",
+"at": "2026-12-24T01:30+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2026/02/Screenshot-2026-02-25-at-3.55.13-pm-1024x570.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPakpSMmR3SEJpSmVoX05fT1JhZzNVMGdpN0hBMWZNejZrLWdHX090elAwM0MwVnNjdk8tT3BaRkVOYzFJMkJXYjk4ZWJqV1gxOVdwcFlDMTFMdW1jeXRsbWlRRUtsbmY0NnZiUjdBN3FjTGVXanNyQ25qai0zZWlpTmxBRUQ4QWExMzA2QlVDRnBDdGt2dW9BbmZwZjY0dWVQenY2VVJ3?oc=5"
 }
 ]
 }
