@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-28T06:26:34+00:00",
+"updated_at": "2026-12-28T07:23:11+00:00",
 "sources": {
 "Surfer": 14,
 "ISA": 0,
@@ -10,20 +10,9 @@
 "Tracks": 2,
 "World Surf League": 10,
 "Surfertoday": 96,
-"In the news": 19
+"In the news": 20
 },
 "items": [
-{
-"title": "New large swell expected to bring dangerously large surf to Kauaʻi, Niʻihau beginning tonight",
-"link": "https://kauainownews.com/2026/12/27/new-large-swell-expected-to-bring-dangerously-large-surf-to-kaua%CA%BBi-ni%CA%BBihau-beginning-tonight/",
-"source": "Kauai Now",
-"at": "2026-12-28T02:09+00:00",
-"img": "https://media.kauainownews.com/file/kauainow/2026/12/260926-nolowaves-15-1024x701.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb2RsRkRwRndKdXhDd3V5YnNfU3MtVjZxZjVfeC1Hdmh3M0swM0UxUWRpTmNNejBfRS1NN1h1ZnR4dHZFaF94U05meEljYTdhQ1V2MWRSc2YyUmRtN3BPRVd1TTdRVzY0OTRidmN0LXVZV3lfcHByZzlpZEVnOUlnOXRmM0pyc25lMGtrcVEwVFcwVzQzeEVzOF8ySnZ1ZlItUVdmaElFZWZXbW1DX2I4SmN5ZFZMVzRveFFKQ3gzdjlhQ3hwMlZDRWk4ZzJTMS03STkxOGx3?oc=5"
-},
 {
 "title": "The Curious Case Of The Modular Surfboard",
 "link": "https://stabmag.com/hardware/the-curious-case-of-the-modular-surfboard/",
@@ -219,6 +208,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGR1MEVIMTlNOUhvNGJHSUhOMWhLeUduMEVyalFoaDEybk5XZ2RFcnJwdGFBN291bkpEdExrMjYzNVhHbmlBTnhOVmh3anRKMnJYVW9NdUVPWXlZdE5ReFREYmRqYkNYQ2ZNX09pa0tvME9Udno2UVd6OEVrWTlOYjJUWnFGOFZKWkRGb2hMRmJZZFRiRlVWS1VzaWxJamVMa1BIM040amRtZw?oc=5"
+},
+{
+"title": "big wave surfing - Results from #192",
+"link": "https://www.surfertoday.com/tags/big-wave-surfing?start=192",
+"source": "SurferToday",
+"at": "2026-12-26T23:14+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "media",
+"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUFFWV0dHVnNSQm01WFhjV3hFQko3aWkwaGVfRHMtQU1xSUcwdUZpcGowRWptRWNxYXBzeFpiSWpnZ1dYa1BfTV9WU1pPdXlhS1FVcndfQ09ybTBPeUpqWVJGTkhZbklUZVZF?oc=5"
 },
 {
 "title": "Big Island beach-goers urged to stay vigilant with high surf on north-facing shores, possible minor coastal flooding",
@@ -752,19 +752,6 @@
 "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMDRMTzJaemZ5X1RnRFhvZTNCd29PMTJPaDRySlNuNndxR1YzRjk0aXpBa09tU2wxZzN6UVFycHRJdGxfQU40Sl9OWDJCaFI5QzhYUzdPSFp0a1NiRDFZX1FHQU1HQzVVNmd5WGxpUE05MUJVTU5sbjhhLW1MR0FnZGg5UFo2UQ?oc=5"
 },
 {
-"title": "Jack Robinson Gives D’Bah A Free Mow Friday",
-"link": "https://stabmag.com/breaking/jack-robinson-gives-dbah-a-free-mow-friday/",
-"source": "Stab",
-"at": "2026-12-24T08:00+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2024/07/Screen-Shot-2024-07-10-at-4.21.25-pm-1024x531.png",
-"desc": "",
-"surfers": [
-"jack-robinson"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSTjBwcHF0UlVXbXQtclpObWVaZXB3aGtyTHp1R25pSHVkdE5zWXVUc0FmUFNWUUl5NkZ3Y3ZkQkpnbXJ2anJfUHVSV09TWVI3MzNmdzg5dU1SMzBjbHYzN19lZ1JtdDBHYnlNUGI4WmJFXzhnUU93ZnhvTXI?oc=5"
-},
-{
 "title": "Kai Lenny’s Jetski Gets Stuck On The Rocks At Jaws",
 "link": "https://stabmag.com/breaking/kai-lenny-jet-ski-stuck-on-rocks/",
 "source": "Stab",
@@ -1227,6 +1214,17 @@
 "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WQ2YxWXhTU2NCWXVjQWhXWTQ2UHZoWENYaTN1c3NkYTdRdGc3aDBZTXY1cHMtWnV2N2d4T3FJSjhlWHpJdlpkMklOUEdXWEw5S1o4Q0pjbE84UXZTOW1ZazlSOU81UjlKODlwV3FVaFZrX01MOEhvZ3hYMlBLaFE?oc=5"
 },
 {
+"title": "Watch: Caity Takes The EAST-Winning Lovelace To Oceanside",
+"link": "https://stabmag.com/breaking/watch-caity-takes-the-east-winning-lovelace-to-oceanside/",
+"source": "Stab",
+"at": "2026-12-24T03:23+00:00",
+"img": "https://stabmag.com/wp-content/uploads/2000/07/Frame-2-Stab-scaled.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0NpLVF2am1aaWFELWRNTXA5dWpWS2NTRXhzRUNSb2RhTzYwQURiUEI5TXNpWE1fUGdFSS1aY1B3c2Myb2tSQlhJOUVpZVpiaHRtOFdCRXRWckI2dWREcUFObW1Qa2tpR3NVNHI3ZWZQZjZHQ1FHaHZhZ1Z1eExQNERKQ054Rk1kN0ZPcnNLYw?oc=5"
+},
+{
 "title": "The Alto Pro Am Is Coming Back, And It Vows To Never Stop Thrusting",
 "link": "https://stabmag.com/breaking/the-alto-pro-am-is-coming-back-and-it-vows-to-never-stop-thrusting/",
 "source": "Stab",
@@ -1295,6 +1293,17 @@
 "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTZqQ01XR3BJd0kyaDFPM3NYaExQTTg3Q045QzE3VXl4ajlCTjA3QlU5MkFLbWtEb1RWd01KSlM0QXNTVnBfZTNYRDBZVThNQlowX0NmSlFrQzY0R3JadUpzRGdiVU9RZkdUel9sNXdkc0JGYS13ZmNFMVFnSVRUY3VNcERuSUVjZk1peg?oc=5"
 },
 {
+"title": "Watch: Eight Indonesian Minutes Of Creed McTaggart, Jai Glindeman, Lennix Smith, And Friends",
+"link": "https://stabmag.com/breaking/watch-eight-indonesian-minutes-of-creed-mctaggart-jai-glindeman-lennix-smith-and-more-co/",
+"source": "Stab",
+"at": "2026-12-24T03:22+00:00",
+"img": "https://stabmag.b-cdn.net/wp-content/uploads/2025/12/Screenshot-2025-12-11-at-3.12.52-PM-scaled.png",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkhCcUlCU09pTXBuRkZfVjNtLUVmOFEzZ0FMWkF4ZGl4aF8yZWVwWkY0SEtaUGNXakdRc21zaldUX1FUdXE2VmlMcXBRTlNWZGN3a3lSR3NZeWh0MVNsQ2JJbFdfTnBzcnAzeTU1dmtXeUlLQW1QV1dTTHk4aUJ2WS1sODF0YVhMMi1CdHVTblYwU18tblBUek1ldGJ3SVhTSjBNTlQ1SnRycW9xbHM3ZmlXdV9JRTJVdWc?oc=5"
+},
+{
 "title": "Stab Podcast: Kelly Slater Makes 2026 World Title Predictions + Debriefs WSL Finals",
 "link": "https://stabmag.com/breaking/stab-podcast-kelly-slater-makes-2026-world-title-predictions-debriefs-wsl-finals/",
 "source": "Stab",
@@ -1328,17 +1337,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmZ1MlVPaXcyMW9IUVZFZ2hMNlpJSHhOSEwxZUZRbnh0akpOaHB6TU1oTlVBcThPYXAwa3JmZkxlZGV2TXdERGh6eDFfZnlJVXVWSW52VlJnb0NBaGdxcC1NbEkyT3pWN3R4azNwdG5XOXJCRVVwMXlLRWJLQXJ5eTUyMU9MOE8yWHhra2VSQnVRWXRhMlJuNkZMTWJRU3NBZzUxdmNTT0M2VDJweVYtaENGQjUtdw?oc=5"
-},
-{
-"title": "The Most Barreled Team Manager In Surfing?",
-"link": "https://stabmag.com/breaking/the-most-barreled-team-manager-in-surfing/",
-"source": "Stab",
-"at": "2026-12-24T02:35+00:00",
-"img": "https://stabmag.b-cdn.net/wp-content/uploads/2022/03/Screen-Shot-2022-03-28-at-11.21.54-am.png",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PMU5ERzhKOGZjbWtUUzUxb01FWUV1LWg4OGtuam9CdnBXTDR0ZnBFZjljd1dDWUc5WHJRZDNuNklvMU5YczBzRG10MTV2UzBSSy1Cc1QxbW50TUFFc3RCR2V4TDZ4MjU5aVpQVnpxNlppYXFxa1RIQ1N2OA?oc=5"
 }
 ]
 }
