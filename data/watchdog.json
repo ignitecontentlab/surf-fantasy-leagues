@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T06:26:17+00:00",
+ "checked_at": "2026-12-28T17:06:20+00:00",
  "ok": false,
  "checks": {
   "site": {
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 239 min ago, 0 of last 3 failed"
+   "detail": "last success 423 min ago, 0 of last 3 failed"
   },
   "events": {
-   "ok": true,
-   "detail": "last success 212 min ago"
+   "ok": false,
+   "detail": "last success 322 min ago"
   },
   "media": {
    "ok": false,
-   "detail": "news and videos last refreshed 370 min ago"
+   "detail": "news and videos last refreshed 583 min ago"
   },
   "pages": {
    "ok": true,
@@ -39,7 +39,9 @@
    "detail": "all sources answering"
   }
  },
- "open_issues": {},
+ "open_issues": {
+  "media": "https://github.com/ignitecontentlab/surf-fantasy-leagues/issues/47"
+ },
  "fail_counts": {
   "site": 0,
   "data_worker": 0,
@@ -48,10 +50,12 @@
   "collector": 0,
   "pages": 0,
   "event_sources": 0,
-  "events": 0,
-  "media": 1
+  "events": 1,
+  "media": 2
  },
  "last_actions": [
+  "Re-ran the **events** workflow because events were last refreshed 322 minutes ago.",
+  "Re-ran the **media** workflow because news and videos were last refreshed 583 minutes ago.",
   "Re-ran the **media** workflow because news and videos were last refreshed 370 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 250 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 435 minutes ago.",
@@ -69,10 +73,8 @@
   "Re-ran the **events** workflow because events were last refreshed 278 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 303 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 440 minutes ago.",
-  "Re-ran the **events** workflow because events were last refreshed 569 minutes ago.",
-  "Re-ran the **events** workflow because events were last refreshed 1132 minutes ago.",
-  "Re-ran the **media** workflow because news and videos were last refreshed 881 minutes ago."
+  "Re-ran the **events** workflow because events were last refreshed 569 minutes ago."
  ],
- "last_action_at": "2026-12-28T06:26:17+00:00",
+ "last_action_at": "2026-12-28T17:06:20+00:00",
  "heartbeat": ""
 }
