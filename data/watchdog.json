@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T00:07:15+00:00",
- "ok": true,
+ "checked_at": "2026-12-28T06:26:17+00:00",
+ "ok": false,
  "checks": {
   "site": {
    "ok": true,
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 75 min ago, 0 of last 3 failed"
+   "detail": "last success 239 min ago, 0 of last 3 failed"
   },
   "events": {
    "ok": true,
-   "detail": "last success 71 min ago"
+   "detail": "last success 212 min ago"
   },
   "media": {
-   "ok": true,
-   "detail": "news and videos last refreshed 298 min ago"
+   "ok": false,
+   "detail": "news and videos last refreshed 370 min ago"
   },
   "pages": {
    "ok": true,
@@ -49,9 +49,10 @@
   "pages": 0,
   "event_sources": 0,
   "events": 0,
-  "media": 0
+  "media": 1
  },
  "last_actions": [
+  "Re-ran the **media** workflow because news and videos were last refreshed 370 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 250 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 435 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 322 minutes ago.",
@@ -70,9 +71,8 @@
   "Re-ran the **events** workflow because events were last refreshed 440 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 569 minutes ago.",
   "Re-ran the **events** workflow because events were last refreshed 1132 minutes ago.",
-  "Re-ran the **media** workflow because news and videos were last refreshed 881 minutes ago.",
-  "Re-ran the **events** workflow because events were last refreshed 1216 minutes ago."
+  "Re-ran the **media** workflow because news and videos were last refreshed 881 minutes ago."
  ],
- "last_action_at": "2026-12-26T19:06:45+00:00",
+ "last_action_at": "2026-12-28T06:26:17+00:00",
  "heartbeat": ""
 }
