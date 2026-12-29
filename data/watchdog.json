@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T17:06:20+00:00",
- "ok": false,
+ "checked_at": "2026-12-29T01:05:07+00:00",
+ "ok": true,
  "checks": {
   "site": {
    "ok": true,
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 423 min ago, 0 of last 3 failed"
+   "detail": "last success 262 min ago, 0 of last 3 failed"
   },
   "events": {
-   "ok": false,
-   "detail": "last success 322 min ago"
+   "ok": true,
+   "detail": "last success 148 min ago"
   },
   "media": {
-   "ok": false,
-   "detail": "news and videos last refreshed 583 min ago"
+   "ok": true,
+   "detail": "news and videos last refreshed 310 min ago"
   },
   "pages": {
    "ok": true,
@@ -39,9 +39,7 @@
    "detail": "all sources answering"
   }
  },
- "open_issues": {
-  "media": "https://github.com/ignitecontentlab/surf-fantasy-leagues/issues/47"
- },
+ "open_issues": {},
  "fail_counts": {
   "site": 0,
   "data_worker": 0,
@@ -50,8 +48,8 @@
   "collector": 0,
   "pages": 0,
   "event_sources": 0,
-  "events": 1,
-  "media": 2
+  "events": 0,
+  "media": 0
  },
  "last_actions": [
   "Re-ran the **events** workflow because events were last refreshed 322 minutes ago.",
