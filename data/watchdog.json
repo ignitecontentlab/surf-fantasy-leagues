@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-30T10:16:20+00:00",
- "ok": false,
+ "checked_at": "2026-12-30T17:52:35+00:00",
+ "ok": true,
  "checks": {
   "site": {
    "ok": true,
@@ -20,15 +20,15 @@
   },
   "collector": {
    "ok": true,
-   "detail": "last success 391 min ago, 0 of last 3 failed"
+   "detail": "last success 395 min ago, 0 of last 3 failed"
   },
   "events": {
    "ok": true,
-   "detail": "last success 48 min ago"
+   "detail": "last success 9 min ago"
   },
   "media": {
-   "ok": false,
-   "detail": "news and videos last refreshed 436 min ago"
+   "ok": true,
+   "detail": "news and videos last refreshed 58 min ago"
   },
   "pages": {
    "ok": true,
@@ -49,7 +49,7 @@
   "pages": 0,
   "event_sources": 0,
   "events": 0,
-  "media": 1
+  "media": 0
  },
  "last_actions": [
   "Re-ran the **media** workflow because news and videos were last refreshed 436 minutes ago.",
