@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T23:15:38+00:00",
- "content_hash": "965ff3674154",
+ "updated_at": "2026-12-31T03:47:55+00:00",
+ "content_hash": "15d4b55483f4",
  "sources": {
   "wikipedia_2026": {
    "ok": true,
@@ -9,6 +9,9 @@
   "wikipedia_2027": {
    "ok": true,
    "events": 13
+  },
+  "news": {
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -65,7 +68,7 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -380,7 +383,7 @@
      "title": "Big wave surfing’s best gather for The Rip Curl Eddie Aikau Big Wave Invitational opening ceremony",
      "date": "2026-12-03",
      "url": "https://www.ripcurl.com/blogs/events/the-eddie-aikau-big-wave-invitational-opening-ceremony",
-     "age": 26
+     "age": 27
     },
     {
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
@@ -417,7 +420,7 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMDBNMk5lQTdrOHY5ZmJPSlJRdFRPU21LaUVVN19PUWlCZGQ1UUVnb1ZUb1JDaFowWWVLRENhUFJrcVI5OFN0MW00aF9hLVJlQ0ZNZnNuTzlFbUctNU9sVVpmSkQzSmxiWmdyYUYwU3RaN2V5bFVoMTRtdVhrZ0tCU1VCbXoxR3FkaUE?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -436,7 +439,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -454,7 +457,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-ripcurlprobellsbeach",
@@ -476,7 +479,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-westernaustraliamargaret",
@@ -505,7 +508,7 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TU0dmUU83NXNHN0NLV2hGclg4emJ3MUNHQXlvZGpETDc3QnBGWTEyRGZ1NWM1eWRiYnFKME5hZGp0aEloVzY4M0pERHFFdU1SM3dTT2xTVkE0dTUwTk1HZw?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-bonsoygoldcoastpro",
@@ -527,7 +530,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-coronaceronewzealandpro",
@@ -549,7 +552,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-surfcityelsalvadorpro",
@@ -571,7 +574,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-vivoriopro",
@@ -593,7 +596,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-fijipro",
@@ -622,7 +625,7 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU5LQTFTeVNBU3doOTBiTlcxemRITlVDLTUzZDhKSTRDVk1VWVZXZ0dVM3VtVkhmTnh3REJKaF8xTEdpLXFONnpZbjdNZnhHckh1bzhYNnhNYXh3UXJ5eWVXQkc4aGRiV3l2LUFPNEh2WTJGMU5Qd0d3N2NEaWprSVNhQ2hodjcw?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-outerknowntahitipro",
@@ -644,7 +647,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-maresias",
@@ -666,7 +669,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-philippinespro",
@@ -689,6 +692,12 @@
    "status": "upcoming",
    "headlines": [
     {
+     "title": "The Philippines Pro Wins 2026 Surf Competition Of The Year",
+     "date": "2026-12-31",
+     "source": "STAB",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQby0teFdFQ0k3WTdXVmh6VkdUUld1X001LUREVlBxbTF0ZWNSN2xfMndhUXJxbXZDek4zZFRzZzN5OElnNWNKNmhQSnZvRzRvV0loUEhHM2VDQjI1d0czRmVFb3lrOXVBVlZxTnVBTGxvUUpJQ0NRMGpOU1h0ZUM0aWctRTRSR2IwVTV6dA?oc=5"
+    },
+    {
      "title": "WSL: INSIDE PRO SURFING 2026 - Philippines",
      "date": "2026-12-28",
      "source": "ESPN",
@@ -701,7 +710,7 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFkwdFNUUExJUWp1cUxPcThkNmpkVmVvR2U2SXBqWV95M09mcUVpNGtBZF9BMll2eW8tWTY3ekY4OG94enNrbXphV3JfYVpPZ2pndXBKOWtxdjZVcVZsWnFKTU5STXp2eS00TXdZaXBDX3RhUFFIVGZ6d19ONTJ6SHUwbzUwTnpCby1pdDMtWUh4QUpCOWVUTVJLdjZSU0xFTVBrc1FoWWdUT0M1dGQ4YnRDOXM?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-meoripcurlproportugal",
@@ -723,7 +732,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-surfabudhabi",
@@ -752,19 +761,13 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRjFRQmt3U0JvUGR0SnRwOHhxM2RSdDFpYk11NWs5aWRGMDhDOXdlRUZZTmtZaC1IRFQwQThVOHlqdDBiNjBvMGROaWw0NncxUkN1MzlPZWduR05uREJYcElOb0ppOUwyWUgxTmdBYlU5MUttRkE?oc=5"
     },
     {
-     "title": "Current World #1 Tyler Wright Makes Statement Regarding Abu Dhabi Wavepool",
-     "date": "2026-12-24",
-     "source": "STAB",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmRqU1ptVkd1YjE5cW9pNGdmdDJWZ3VnWldWYTlTbUloZTVaXzN2OUxMMmdva3piUTFoYTk0MGtVcEoxc1BjWkNUZDlCYkRzbzhGelg3STdFS3ZlaUpydlhtOTlveTdGNGFaZWp0MUNaS0lDX1dKTDd6ZlE1ZGp4QlROdjlOOHZCMWtKSzdwXzdOdEUzUmFxTjBSZ2VPV3VIb3FNaW13?oc=5"
-    },
-    {
      "title": "Soak up the sun at the 10 top outdoor restaurants in Abu Dhabi",
      "date": "2026-12-17",
      "source": "Time Out Abu Dhabi",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc01NWFRFd05xSURDMXExazVZRXhTVTk0Vzc5ZU93OWFXM0NaOFpWSDY1eDRJTkh2dEkzNGRUWExQaXcyYVdna2dUQkNLMy1hVHdzeEZUaDJyZVpmOW9JcFBHOXhPTmFyZlVHalVqQ2NlWVRUek1RZ2FUbG9vQ3FWd3RhRWIzZ2M?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "wsl-ct-2027-lexuspipemasters",
@@ -811,7 +814,7 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "la28-surfing",
@@ -842,15 +845,9 @@
      "date": "2026-12-17",
      "source": "Olympics",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejRhRHJRRjM5RXJjbDFzRlFwX1lQS2RHT0NGWkNwSDFrenN6cFdidUNqMnMzQU1DRjlXVkx2YV9udUJ2XzBWV1hYazl3MUJWTFk4d1c0bGZ2dTdZUndKbHlhM1hqWTNDZjdUaGVfVnVScTdqSzN3VzdMUjlOS1RQRm1oYlgzanpENTkwRldJSU1feHo0ckxJdm9RUWNyVnFlME9DUEdzTzlfZVJEaFFfY0xGd2FHXy1COVNQdg?oc=5"
-    },
-    {
-     "title": "NBA stars reflect on the league’s global growth: “It doesn’t matter where you’re from”",
-     "date": "2026-12-17",
-     "source": "olympics.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWY3enlLOWkxeVdzUEtQb3dBbmdhTHUyTW10ZlZybTFoME5YWWU5NW9DOHpneXlsRzRKbXc0QnhPVDNJbFlPNjdzdUYtT3E0d1Q2anRWT0gxLVlEdWpMWUNXUWtYV091dzVGWVgxZFVBWERhSE5wd0pxMzFGdmRtZU8zVWFtdzFGSnZrYW1EMnNHTTZpVTlTU0phYXdqaUlGVktTTGl5ZEx1eUUtNllCdWw3c05oYzNOVWRzbjk0NFY?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1748,7 +1745,7 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
     }
    ],
-   "news_at": "2026-12-30T23:15:38+00:00"
+   "news_at": "2026-12-31T03:47:55+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -2028,5 +2025,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-30T23:42:53+00:00"
+ "checked_at": "2026-12-31T03:47:55+00:00"
 }
