@@ -1,6 +1,84 @@
 {
  "changes": [
   {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-philippinespro",
+   "text": "Event no longer listed by its source: **Philippines Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-lexustrestlespro",
+   "text": "Event no longer listed by its source: **Lexus Trestles Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-coronaceronewzealandpro",
+   "text": "Event no longer listed by its source: **Corona Cero New Zealand Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-bonsoygoldcoastpro",
+   "text": "Event no longer listed by its source: **Bonsoy Gold Coast Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-outerknowntahitipro",
+   "text": "Event no longer listed by its source: **Outerknown Tahiti Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-lexuspipemasters",
+   "text": "Event no longer listed by its source: **Lexus Pipe Masters** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-fijipro",
+   "text": "Event no longer listed by its source: **Fiji Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-vivoriopro",
+   "text": "Event no longer listed by its source: **VIVO Rio Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-surfcityelsalvadorpro",
+   "text": "Event no longer listed by its source: **Surf City El Salvador Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-surfabudhabi",
+   "text": "Event no longer listed by its source: **Surf Abu Dhabi** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-westernaustraliamargaret",
+   "text": "Event no longer listed by its source: **Western Australia Margaret River Pro** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-meoripcurlproportugal",
+   "text": "Event no longer listed by its source: **MEO Rip Curl Pro Portugal** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
+   "at": "2027-01-01T02:48:42+00:00",
+   "event": "wsl-ct-2026-ripcurlprobellsbeach",
+   "text": "Event no longer listed by its source: **Rip Curl Pro Bells Beach** (kept off the page; check if it was cancelled)",
+   "important": true
+  },
+  {
    "at": "2026-12-24T23:32:30+00:00",
    "event": "wsl-ct-2027-ripcurlprobellsbeach",
    "text": "New event added: **Rip Curl Pro Bells Beach** (2027-03-25 to 2027-04-04)",

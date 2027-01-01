@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T23:47:59+00:00",
+ "updated_at": "2027-01-01T02:49:48+00:00",
  "contests": [
   {
    "id": "qs-taiwan-2026",
@@ -3794,622 +3794,6 @@
    "draftable": false
   },
   {
-   "id": "wsl-ct-2026-lexuspipemasters",
-   "name": "Lexus Pipe Masters",
-   "org": "WSL",
-   "series": "2026 Championship Tour",
-   "location": "Banzai Pipeline, Oahu, Hawaii",
-   "start": "2026-12-08",
-   "end": "2026-12-20",
-   "status": "finished",
-   "official": "https://www.worldsurfleague.com/events",
-   "roster": {
-    "men": [
-     {
-      "key": "gabriel-medina",
-      "name": "Gabriel Medina",
-      "country": "Brazil",
-      "rank": 1
-     },
-     {
-      "key": "leonardo-fioravanti",
-      "name": "Leonardo Fioravanti",
-      "country": "Italy",
-      "rank": 2
-     },
-     {
-      "key": "griffin-colapinto",
-      "name": "Griffin Colapinto",
-      "country": "United States",
-      "rank": 3
-     },
-     {
-      "key": "yago-dora",
-      "name": "Yago Dora",
-      "country": "Brazil",
-      "rank": 4
-     },
-     {
-      "key": "italo-ferreira",
-      "name": "Italo Ferreira",
-      "country": "Brazil",
-      "rank": 5
-     },
-     {
-      "key": "miguel-pupo",
-      "name": "Miguel Pupo",
-      "country": "Brazil",
-      "rank": 6
-     },
-     {
-      "key": "ethan-ewing",
-      "name": "Ethan Ewing",
-      "country": "Australia",
-      "rank": 7
-     },
-     {
-      "key": "kanoa-igarashi",
-      "name": "Kanoa Igarashi",
-      "country": "Japan",
-      "rank": 8
-     },
-     {
-      "key": "jack-robinson",
-      "name": "Jack Robinson",
-      "country": "Australia",
-      "rank": 9
-     },
-     {
-      "key": "george-pittar",
-      "name": "George Pittar",
-      "country": "Australia",
-      "rank": 10
-     },
-     {
-      "key": "kauli-vaast",
-      "name": "Kauli Vaast",
-      "country": "France",
-      "rank": 11
-     },
-     {
-      "key": "marco-mignot",
-      "name": "Marco Mignot",
-      "country": "France",
-      "rank": 12
-     },
-     {
-      "key": "liam-o-039-brien",
-      "name": "Liam O&#039;Brien",
-      "country": "Australia",
-      "rank": 13
-     },
-     {
-      "key": "samuel-pupo",
-      "name": "Samuel Pupo",
-      "country": "Brazil",
-      "rank": 14
-     },
-     {
-      "key": "seth-moniz",
-      "name": "Seth Moniz",
-      "country": "Hawaii",
-      "rank": 15
-     },
-     {
-      "key": "connor-o-039-leary",
-      "name": "Connor O&#039;Leary",
-      "country": "Japan",
-      "rank": 16
-     },
-     {
-      "key": "cole-houshmand",
-      "name": "Cole Houshmand",
-      "country": "United States",
-      "rank": 17
-     },
-     {
-      "key": "morgan-cibilic",
-      "name": "Morgan Cibilic",
-      "country": "Australia",
-      "rank": 18
-     },
-     {
-      "key": "filipe-toledo",
-      "name": "Filipe Toledo",
-      "country": "Brazil",
-      "rank": 19
-     },
-     {
-      "key": "callum-robson",
-      "name": "Callum Robson",
-      "country": "Australia",
-      "rank": 20
-     },
-     {
-      "key": "joao-chianca",
-      "name": "Joao Chianca",
-      "country": "Brazil",
-      "rank": 21
-     },
-     {
-      "key": "jake-marshall",
-      "name": "Jake Marshall",
-      "country": "United States",
-      "rank": 22
-     },
-     {
-      "key": "barron-mamiya",
-      "name": "Barron Mamiya",
-      "country": "Hawaii",
-      "rank": 23
-     },
-     {
-      "key": "crosby-colapinto",
-      "name": "Crosby Colapinto",
-      "country": "United States",
-      "rank": 24
-     },
-     {
-      "key": "alan-cleland",
-      "name": "Alan Cleland",
-      "country": "Mexico",
-      "rank": 25,
-      "out": true,
-      "out_reason": "Suspended by the WSL; his spot goes to the Pipe Trials"
-     },
-     {
-      "key": "mateus-herdy",
-      "name": "Mateus Herdy",
-      "country": "Brazil",
-      "rank": 26
-     },
-     {
-      "key": "alejo-muniz",
-      "name": "Alejo Muniz",
-      "country": "Brazil",
-      "rank": 27
-     },
-     {
-      "key": "rio-waida",
-      "name": "Rio Waida",
-      "country": "Indonesia",
-      "rank": 28
-     },
-     {
-      "key": "ramzi-boukhiam",
-      "name": "Ramzi Boukhiam",
-      "country": "Morocco",
-      "rank": 29
-     },
-     {
-      "key": "joel-vaughan",
-      "name": "Joel Vaughan",
-      "country": "Australia",
-      "rank": 30
-     },
-     {
-      "key": "eli-hanneman",
-      "name": "Eli Hanneman",
-      "country": "Hawaii",
-      "rank": 31
-     },
-     {
-      "key": "luke-thompson",
-      "name": "Luke Thompson",
-      "country": "South Africa",
-      "rank": 32
-     },
-     {
-      "key": "jordy-smith",
-      "name": "Jordy Smith",
-      "country": "South Africa",
-      "rank": 33
-     },
-     {
-      "key": "oscar-berry",
-      "name": "Oscar Berry",
-      "country": "Australia",
-      "rank": 34
-     },
-     {
-      "key": "matthew-mcgillivray",
-      "name": "Matthew McGillivray",
-      "country": "South Africa",
-      "rank": 35
-     }
-    ],
-    "women": [
-     {
-      "key": "molly-picklum",
-      "name": "Molly Picklum",
-      "country": "Australia",
-      "rank": 1
-     },
-     {
-      "key": "carissa-moore",
-      "name": "Carissa Moore",
-      "country": "Hawaii",
-      "rank": 2
-     },
-     {
-      "key": "caitlin-simmers",
-      "name": "Caitlin Simmers",
-      "country": "United States",
-      "rank": 3
-     },
-     {
-      "key": "luana-silva",
-      "name": "Luana Silva",
-      "country": "Brazil",
-      "rank": 4
-     },
-     {
-      "key": "gabriela-bryan",
-      "name": "Gabriela Bryan",
-      "country": "Hawaii",
-      "rank": 5
-     },
-     {
-      "key": "erin-brooks",
-      "name": "Erin Brooks",
-      "country": "Canada",
-      "rank": 6
-     },
-     {
-      "key": "sawyer-lindblad",
-      "name": "Sawyer Lindblad",
-      "country": "United States",
-      "rank": 7
-     },
-     {
-      "key": "isabella-nichols",
-      "name": "Isabella Nichols",
-      "country": "Australia",
-      "rank": 8
-     },
-     {
-      "key": "lakey-peterson",
-      "name": "Lakey Peterson",
-      "country": "United States",
-      "rank": 9
-     },
-     {
-      "key": "nadia-erostarbe",
-      "name": "Nadia Erostarbe",
-      "country": "Spain",
-      "rank": 10
-     },
-     {
-      "key": "tyler-wright",
-      "name": "Tyler Wright",
-      "country": "Australia",
-      "rank": 11
-     },
-     {
-      "key": "caroline-marks",
-      "name": "Caroline Marks",
-      "country": "United States",
-      "rank": 12
-     },
-     {
-      "key": "bettylou-sakura-johnson",
-      "name": "Bettylou Sakura Johnson",
-      "country": "Hawaii",
-      "rank": 13
-     },
-     {
-      "key": "yolanda-hopkins",
-      "name": "Yolanda Hopkins",
-      "country": "Portugal",
-      "rank": 14
-     },
-     {
-      "key": "alyssa-spencer",
-      "name": "Alyssa Spencer",
-      "country": "United States",
-      "rank": 15
-     },
-     {
-      "key": "anat-lelior",
-      "name": "Anat Lelior",
-      "country": "Israel",
-      "rank": 16
-     },
-     {
-      "key": "brisa-hennessy",
-      "name": "Brisa Hennessy",
-      "country": "Costa Rica",
-      "rank": 17
-     },
-     {
-      "key": "stephanie-gilmore",
-      "name": "Stephanie Gilmore",
-      "country": "Australia",
-      "rank": 18
-     },
-     {
-      "key": "tya-zebrowski",
-      "name": "Tya Zebrowski",
-      "country": "France",
-      "rank": 19,
-      "out": true,
-      "out_reason": "Withdrew injured; her spot goes to the Pipe Trials"
-     },
-     {
-      "key": "vahine-fierro",
-      "name": "Vahine Fierro",
-      "country": "France",
-      "rank": 20
-     },
-     {
-      "key": "sally-fitzgibbons",
-      "name": "Sally Fitzgibbons",
-      "country": "Australia",
-      "rank": 21
-     },
-     {
-      "key": "bella-kenworthy",
-      "name": "Bella Kenworthy",
-      "country": "United States",
-      "rank": 22
-     },
-     {
-      "key": "francisca-veselko",
-      "name": "Francisca Veselko",
-      "country": "Portugal",
-      "rank": 23
-     }
-    ]
-   },
-   "roster_source": "WSL tour list + Wikipedia check",
-   "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
-   "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
-    "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
-    "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
-   ],
-   "results": {
-    "gabriel-medina": {
-     "place": 3,
-     "points": 6085
-    },
-    "leonardo-fioravanti": {
-     "place": 1,
-     "points": 10000
-    },
-    "griffin-colapinto": {
-     "place": 2,
-     "points": 7800
-    },
-    "yago-dora": {
-     "place": 9,
-     "points": 3320
-    },
-    "italo-ferreira": {
-     "place": 5,
-     "points": 4745
-    },
-    "miguel-pupo": {
-     "place": 5,
-     "points": 4745
-    },
-    "ethan-ewing": {
-     "place": 5,
-     "points": 4745
-    },
-    "kanoa-igarashi": {
-     "place": 9,
-     "points": 3320
-    },
-    "jack-robinson": {
-     "place": 5,
-     "points": 4745
-    },
-    "george-pittar": {
-     "place": 17,
-     "points": 1330
-    },
-    "kauli-vaast": {
-     "place": 9,
-     "points": 3320
-    },
-    "marco-mignot": {
-     "place": 3,
-     "points": 6085
-    },
-    "liam-o-brien": {
-     "place": 9,
-     "points": 3320
-    },
-    "samuel-pupo": {
-     "place": 17,
-     "points": 1330
-    },
-    "seth-moniz": {
-     "place": 9,
-     "points": 3320
-    },
-    "connor-o-leary": {
-     "place": 9,
-     "points": 3320
-    },
-    "cole-houshmand": {
-     "place": 17,
-     "points": 1330
-    },
-    "morgan-cibilic": {
-     "place": 25,
-     "points": 1330
-    },
-    "filipe-toledo": {
-     "place": 25,
-     "points": 1330
-    },
-    "callum-robson": {
-     "place": 25,
-     "points": 1330
-    },
-    "joao-chianca": {
-     "place": 9,
-     "points": 3320
-    },
-    "jake-marshall": {
-     "place": 9,
-     "points": 3320
-    },
-    "barron-mamiya": {
-     "place": 17,
-     "points": 1330
-    },
-    "crosby-colapinto": {
-     "place": 17,
-     "points": 1330
-    },
-    "mateus-herdy": {
-     "place": 25,
-     "points": 1330
-    },
-    "alejo-muniz": {
-     "place": 25,
-     "points": 1330
-    },
-    "rio-waida": {
-     "place": 25,
-     "points": 1330
-    },
-    "ramzi-boukhiam": {
-     "place": 25,
-     "points": 1330
-    },
-    "joel-vaughan": {
-     "place": 33,
-     "points": 265
-    },
-    "eli-hanneman": {
-     "place": 33,
-     "points": 265
-    },
-    "luke-thompson": {
-     "place": 33,
-     "points": 265
-    },
-    "oscar-berry": {
-     "place": 17,
-     "points": 1330
-    },
-    "matthew-mcgillivray": {
-     "place": 33,
-     "points": 265
-    },
-    "john-john-florence": {
-     "place": 25,
-     "points": 1330
-    },
-    "ian-gentil": {
-     "place": 17,
-     "points": 1330
-    },
-    "luke-tema": {
-     "place": 17,
-     "points": 1330
-    },
-    "molly-picklum": {
-     "place": 1,
-     "points": 10000
-    },
-    "carissa-moore": {
-     "place": 2,
-     "points": 7800
-    },
-    "caitlin-simmers": {
-     "place": 5,
-     "points": 4745
-    },
-    "luana-silva": {
-     "place": 3,
-     "points": 6085
-    },
-    "gabriela-bryan": {
-     "place": 9,
-     "points": 3320
-    },
-    "erin-brooks": {
-     "place": 9,
-     "points": 3320
-    },
-    "sawyer-lindblad": {
-     "place": 9,
-     "points": 3320
-    },
-    "isabella-nichols": {
-     "place": 5,
-     "points": 4745
-    },
-    "lakey-peterson": {
-     "place": 9,
-     "points": 3320
-    },
-    "nadia-erostarbe": {
-     "place": 5,
-     "points": 4745
-    },
-    "tyler-wright": {
-     "place": 3,
-     "points": 6085
-    },
-    "caroline-marks": {
-     "place": 5,
-     "points": 4745
-    },
-    "bettylou-sakura-johnson": {
-     "place": 17,
-     "points": 1330
-    },
-    "yolanda-hopkins": {
-     "place": 9,
-     "points": 3320
-    },
-    "alyssa-spencer": {
-     "place": 9,
-     "points": 3320
-    },
-    "anat-lelior": {
-     "place": 17,
-     "points": 1330
-    },
-    "brisa-hennessy": {
-     "place": 9,
-     "points": 3320
-    },
-    "stephanie-gilmore": {
-     "place": 17,
-     "points": 1330
-    },
-    "sally-fitzgibbons": {
-     "place": 17,
-     "points": 1330
-    },
-    "bella-kenworthy": {
-     "place": 17,
-     "points": 1330
-    },
-    "francisca-veselko": {
-     "place": 17,
-     "points": 1330
-    },
-    "moana-jones-wong": {
-     "place": 17,
-     "points": 1330
-    },
-    "eweleiula-wong": {
-     "place": 9,
-     "points": 3320
-    }
-   },
-   "draftable": false
-  },
-  {
    "id": "qs-pipe-2027",
    "name": "QS 6,000 Pipeline",
    "org": "WSL",
@@ -4810,10 +4194,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -5185,10 +4592,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -5560,10 +4990,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -5935,10 +5388,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -6310,10 +5786,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -6685,10 +6184,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -7060,10 +6582,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -7435,10 +6980,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -7810,10 +7378,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -8185,10 +7776,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -8560,10 +8174,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -8935,10 +8572,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true
@@ -9310,10 +8970,33 @@
    "roster_source": "WSL tour list + Wikipedia check",
    "roster_note": "Championship Tour surfers. Event wildcards and injury replacements are added when they are announced.",
    "conflicts": [
-    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Mateus Herdy (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alejo Muniz (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Rio Waida (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Crosby Colapinto (men) is on the WSL tour list but not in the Wikipedia standings",
     "Liam O&#039;Brien (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Luke Thompson (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Ramzi Boukhiam (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Joel Vaughan (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Connor O&#039;Leary (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Barron Mamiya (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Alan Cleland (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Jordy Smith (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Matthew McGillivray (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Oscar Berry (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Eli Hanneman (men) is on the WSL tour list but not in the Wikipedia standings",
+    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list",
     "Connor O'Leary (men) is in the Wikipedia standings but not on the WSL tour list",
-    "Liam O'Brien (men) is in the Wikipedia standings but not on the WSL tour list"
+    "Ryan Kainalo (men) is in the Wikipedia standings but not on the WSL tour list",
+    "Bella Kenworthy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Anat Lelior (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Tya Zebrowski (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Brisa Hennessy (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Vahine Fierro (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Stephanie Gilmore (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Alyssa Spencer (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sally Fitzgibbons (women) is on the WSL tour list but not in the Wikipedia standings",
+    "Sierra Kerr (women) is in the Wikipedia standings but not on the WSL tour list"
    ],
    "results": null,
    "draftable": true

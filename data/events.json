@@ -1,14 +1,17 @@
 {
- "updated_at": "2026-12-31T19:29:40+00:00",
- "content_hash": "c76c6d91816e",
+ "updated_at": "2027-01-01T02:48:42+00:00",
+ "content_hash": "c095c8f6a6c2",
  "sources": {
-  "wikipedia_2026": {
-   "ok": true,
-   "events": 13
-  },
   "wikipedia_2027": {
    "ok": true,
    "events": 13
+  },
+  "wikipedia_2028": {
+   "ok": true,
+   "note": "season page not published yet"
+  },
+  "news": {
+   "ok": true
   },
   "eddie": {
    "ok": true
@@ -65,7 +68,7 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -380,19 +383,19 @@
      "title": "Big wave surfing’s best gather for The Rip Curl Eddie Aikau Big Wave Invitational opening ceremony",
      "date": "2026-12-03",
      "url": "https://www.ripcurl.com/blogs/events/the-eddie-aikau-big-wave-invitational-opening-ceremony",
-     "age": 27
+     "age": 28
     },
     {
      "title": "Invitees Announced for 2026/27 Rip Curl Eddie Aikau Big Wave Invitational",
      "date": "2026-10-29",
      "url": "https://www.ripcurl.com/blogs/events/invitees-announced-for-2026-27-rip-curl-eddie-aikau-big-wave-invitational",
-     "age": 62
+     "age": 63
     },
     {
      "title": "Stories from the Eddie: Jack Soren",
      "date": "2026-02-24",
      "url": "https://www.ripcurl.com/blogs/events/stories-from-the-eddie-jack-soren",
-     "age": 309
+     "age": 310
     }
    ],
    "watch_note": "",
@@ -405,7 +408,7 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQjdiaEJjbHkwaVJ2bV9SdmdHQ3dkR1RHdmcyV0NfU0pQb3hIaGNjbmZ5bWZkNnNoZHY3OE9OYkUwMUJvWUU4WGJJdl9ONTZtTjQtNjRXUnVHUzhFT1NFUGcwbVBIcWZHZEZuNmR2QXJDUXRhMzdwRDMySS1zamxJbVhn?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -424,7 +427,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -442,7 +445,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-ripcurlprobellsbeach",
@@ -464,7 +467,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-westernaustraliamargaret",
@@ -499,7 +502,7 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDg3d21FdUtxSFFjQk9iemRLaWtXVGUwcHBTY2Y1RUFvSGYxLXNrQThWWW4wemoxTDZWQm9LVzd4RkdpMGowLWQxLXk2RENIQjVSY2k5OThnVUxjVmNHWWNJVU5xNDJDeVZ6a3Y0amg1YlVVb2RDUlhWM3BORi1ndk45Nmk4MUJvcmxv?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-bonsoygoldcoastpro",
@@ -521,7 +524,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-coronaceronewzealandpro",
@@ -543,7 +546,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-surfcityelsalvadorpro",
@@ -565,7 +568,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-vivoriopro",
@@ -587,7 +590,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-fijipro",
@@ -622,7 +625,7 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU5LQTFTeVNBU3doOTBiTlcxemRITlVDLTUzZDhKSTRDVk1VWVZXZ0dVM3VtVkhmTnh3REJKaF8xTEdpLXFONnpZbjdNZnhHckh1bzhYNnhNYXh3UXJ5eWVXQkc4aGRiV3l2LUFPNEh2WTJGMU5Qd0d3N2NEaWprSVNhQ2hodjcw?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-outerknowntahitipro",
@@ -644,7 +647,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-maresias",
@@ -666,7 +669,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-philippinespro",
@@ -695,7 +698,7 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFkwdFNUUExJUWp1cUxPcThkNmpkVmVvR2U2SXBqWV95M09mcUVpNGtBZF9BMll2eW8tWTY3ekY4OG94enNrbXphV3JfYVpPZ2pndXBKOWtxdjZVcVZsWnFKTU5STXp2eS00TXdZaXBDX3RhUFFIVGZ6d19ONTJ6SHUwbzUwTnpCby1pdDMtWUh4QUpCOWVUTVJLdjZSU0xFTVBrc1FoWWdUT0M1dGQ4YnRDOXM?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-meoripcurlproportugal",
@@ -717,7 +720,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-surfabudhabi",
@@ -744,15 +747,9 @@
      "date": "2026-12-29",
      "source": "Time Out Abu Dhabi",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRjFRQmt3U0JvUGR0SnRwOHhxM2RSdDFpYk11NWs5aWRGMDhDOXdlRUZZTmtZaC1IRFQwQThVOHlqdDBiNjBvMGROaWw0NncxUkN1MzlPZWduR05uREJYcElOb0ppOUwyWUgxTmdBYlU5MUttRkE?oc=5"
-    },
-    {
-     "title": "Current World #1 Tyler Wright Makes Statement Regarding Abu Dhabi Wavepool",
-     "date": "2026-12-24",
-     "source": "STAB",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmRqU1ptVkd1YjE5cW9pNGdmdDJWZ3VnWldWYTlTbUloZTVaXzN2OUxMMmdva3piUTFoYTk0MGtVcEoxc1BjWkNUZDlCYkRzbzhGelg3STdFS3ZlaUpydlhtOTlveTdGNGFaZWp0MUNaS0lDX1dKTDd6ZlE1ZGp4QlROdjlOOHZCMWtKSzdwXzdOdEUzUmFxTjBSZ2VPV3VIb3FNaW13?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "wsl-ct-2027-lexuspipemasters",
@@ -799,7 +796,7 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "la28-surfing",
@@ -826,7 +823,7 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVdxVkh4STNnZ1NpZFhfU2k4TDh1a3ZCR0I1RTJ1LUpyU21NWUZlRE83RE4yTy1ERFlQVzlDMVR5YkQ5YU1ZaEE0Z1dGSTZZd2tpQmk5ajA3TWVBdndJVDZRSFhHdnN5RXdQRDRROVpoQm9nbGFYV0pEOHExYlByekdBbnp1QlNhekcxbzB4VFVodWdiRHFpNnpJQQ?oc=5"
     }
    ],
-   "news_at": "2026-12-31T19:29:40+00:00"
+   "news_at": "2027-01-01T02:48:42+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -866,326 +863,6 @@
    "facts": "Surf City El Salvador's ISA partnership includes the Longboard Championship every year through 2027. Dates not announced yet.",
    "source": "https://isasurf.org/isa-and-surf-city-el-salvador-confirm-historic-partnership-through-2027/",
    "status": "tba",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-ripcurlprobellsbeach",
-   "name": "Rip Curl Pro Bells Beach",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "1",
-   "start": "2026-04-01",
-   "end": "2026-04-11",
-   "location": "Bells Beach, Victoria, Australia",
-   "country": "AUS",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Rip Curl Pro Bells Beach surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Miguel Pupo",
-     "country": "BRA"
-    },
-    "men_runner": {
-     "name": "Yago Dora",
-     "country": "BRA"
-    },
-    "women_champ": {
-     "name": "Gabriela Bryan",
-     "country": "HAW"
-    },
-    "women_runner": {
-     "name": "Molly Picklum",
-     "country": "AUS"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-westernaustraliamargaret",
-   "name": "Western Australia Margaret River Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "2",
-   "start": "2026-04-16",
-   "end": "2026-04-26",
-   "location": "Margaret River, Western Australia, Australia",
-   "country": "AUS",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Western Australia Margaret River Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "George Pittar",
-     "country": "AUS"
-    },
-    "men_runner": {
-     "name": "Gabriel Medina",
-     "country": "BRA"
-    },
-    "women_champ": {
-     "name": "Lakey Peterson",
-     "country": "USA"
-    },
-    "women_runner": {
-     "name": "Luana Silva",
-     "country": "BRA"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-bonsoygoldcoastpro",
-   "name": "Bonsoy Gold Coast Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "3",
-   "start": "2026-05-02",
-   "end": "2026-05-12",
-   "location": "Gold Coast, Queensland, Australia",
-   "country": "AUS",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Bonsoy Gold Coast Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Ethan Ewing",
-     "country": "AUS"
-    },
-    "men_runner": {
-     "name": "Connor O'Leary",
-     "country": "JPN"
-    },
-    "women_champ": {
-     "name": "Stephanie Gilmore",
-     "country": "AUS"
-    },
-    "women_runner": {
-     "name": "Luana Silva",
-     "country": "BRA"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-coronaceronewzealandpro",
-   "name": "Corona Cero New Zealand Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "4",
-   "start": "2026-05-15",
-   "end": "2026-05-25",
-   "location": "Raglan, New Zealand",
-   "country": "NZL",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Corona Cero New Zealand Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Ítalo Ferreira",
-     "country": "BRA"
-    },
-    "men_runner": {
-     "name": "Morgan Cibilic",
-     "country": "AUS"
-    },
-    "women_champ": {
-     "name": "Carissa Moore",
-     "country": "HAW"
-    },
-    "women_runner": {
-     "name": "Sawyer Lindblad",
-     "country": "USA"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-surfcityelsalvadorpro",
-   "name": "Surf City El Salvador Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "5",
-   "start": "2026-06-05",
-   "end": "2026-06-15",
-   "location": "Punta Roca, La Libertad, El Salvador",
-   "country": "ESA",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Surf City El Salvador Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Leonardo Fioravanti",
-     "country": "ITA"
-    },
-    "men_runner": {
-     "name": "Ítalo Ferreira",
-     "country": "BRA"
-    },
-    "women_champ": {
-     "name": "Carissa Moore",
-     "country": "HAW"
-    },
-    "women_runner": {
-     "name": "Tyler Wright",
-     "country": "AUS"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-vivoriopro",
-   "name": "VIVO Rio Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "6",
-   "start": "2026-06-19",
-   "end": "2026-06-27",
-   "location": "Saquarema, Rio de Janeiro, Brazil",
-   "country": "BRA",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "VIVO Rio Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Yago Dora",
-     "country": "BRA"
-    },
-    "men_runner": {
-     "name": "Leonardo Fioravanti",
-     "country": "ITA"
-    },
-    "women_champ": {
-     "name": "Sawyer Lindblad",
-     "country": "USA"
-    },
-    "women_runner": {
-     "name": "Tya Zebrowski",
-     "country": "FRA"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-outerknowntahitipro",
-   "name": "Outerknown Tahiti Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "7",
-   "start": "2026-08-08",
-   "end": "2026-08-18",
-   "location": "Teahupo'o, Tahiti, French Polynesia",
-   "country": "PYF",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Outerknown Tahiti Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Seth Moniz",
-     "country": "HAW"
-    },
-    "men_runner": {
-     "name": "Griffin Colapinto",
-     "country": "USA"
-    },
-    "women_champ": {
-     "name": "Erin Brooks",
-     "country": "CAN"
-    },
-    "women_runner": {
-     "name": "Anat Lelior",
-     "country": "ISR"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-fijipro",
-   "name": "Fiji Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "8",
-   "start": "2026-08-25",
-   "end": "2026-09-04",
-   "location": "Cloudbreak, Tavarua, Fiji",
-   "country": "FIJ",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Fiji Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Cole Houshmand",
-     "country": "USA"
-    },
-    "men_runner": {
-     "name": "Gabriel Medina",
-     "country": "BRA"
-    },
-    "women_champ": {
-     "name": "Erin Brooks",
-     "country": "CAN"
-    },
-    "women_runner": {
-     "name": "Isabella Nichols",
-     "country": "AUS"
-    }
-   },
-   "status": "completed",
    "headlines": [],
    "news_at": "2000-01-01T00:00:00+00:00"
   },
@@ -1258,86 +935,6 @@
    "news_at": "2000-01-01T00:00:00+00:00"
   },
   {
-   "id": "wsl-ct-2026-lexustrestlespro",
-   "name": "Lexus Trestles Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "9",
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "location": "Lower Trestles, San Clemente, California, United States",
-   "country": "USA",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Lexus Trestles Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Miguel Pupo",
-     "country": "BRA"
-    },
-    "men_runner": {
-     "name": "Kanoa Igarashi",
-     "country": "JPN"
-    },
-    "women_champ": {
-     "name": "Erin Brooks",
-     "country": "CAN"
-    },
-    "women_runner": {
-     "name": "Gabriela Bryan",
-     "country": "HAW"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-meoripcurlproportugal",
-   "name": "MEO Rip Curl Pro Portugal",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "10",
-   "start": "2026-10-16",
-   "end": "2026-10-25",
-   "location": "Supertubos, Peniche, Portugal",
-   "country": "POR",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "MEO Rip Curl Pro Portugal surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Griffin Colapinto",
-     "country": "USA"
-    },
-    "men_runner": {
-     "name": "Gabriel Medina",
-     "country": "BRA"
-    },
-    "women_champ": {
-     "name": "Molly Picklum",
-     "country": "AUS"
-    },
-    "women_runner": {
-     "name": "Caitlin Simmers",
-     "country": "USA"
-    }
-   },
-   "status": "completed",
-   "headlines": [],
-   "news_at": "2026-11-15T23:57:57+00:00"
-  },
-  {
    "id": "isa-wlc-2026",
    "name": "ISA World Longboard Championship",
    "org": "ISA",
@@ -1368,59 +965,6 @@
    "status": "completed",
    "headlines": [],
    "news_at": "2000-01-01T00:00:00+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-philippinespro",
-   "name": "Philippines Pro",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "11",
-   "start": "2026-10-31",
-   "end": "2026-11-10",
-   "location": "Cloud 9, General Luna, Surigao del Norte, Philippines",
-   "country": "PHI",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Draft pool: 3 men, 2 women",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Philippines Pro surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Gabriel Medina",
-     "country": "BRA"
-    },
-    "men_runner": {
-     "name": "Jack Robinson",
-     "country": "AUS"
-    },
-    "women_champ": {
-     "name": "Caitlin Simmers",
-     "country": "USA"
-    },
-    "women_runner": {
-     "name": "Isabella Nichols",
-     "country": "AUS"
-    }
-   },
-   "status": "completed",
-   "headlines": [
-    {
-     "title": "Philippines Pro Recap: Simmers and Medina's Cloud 9 dream & the Road to Pipeline | The Lineup",
-     "date": "2026-11-20",
-     "source": "World Surf League",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzV5Z0tTSU9VSlg0Mm5HS1FxZG1kUlpvU090S3A3M0ZQWFBidkdlTHFUOGhUN2w4ZTVXajN3S2Q4RDBPeTZxNVQtWGRmQWZQX1ktTGdYYml3a0ZvQTlTejRpVUJmNXFPU3dlOGQ3TWd2UnhKemdSU1FKVlFKTUdwSVNZeW9rYnRpdmI0bk1zeVlTUkJneEdTU2xyNm42R2k5TzZ4dzc4bE5zOGR0THc?oc=5"
-    },
-    {
-     "title": "Watch: They won’t be able to catch him Richie Lovett and Jesse Starling talk first-ever Philippines Pro",
-     "date": "2026-11-20",
-     "source": "Yardbarker",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXFETTR3R1ZqLUJuXzRqZ1NxQ2tFc005R0dWbnp0a1JwM2ZjZWtrYmtITkNLeWhJdzV5N3Vsd21scUhhdFJyZDlMLWxISl96ekJQQ3l5Qkw2U2dHTnNycHo4enliQy1UWUlIV0FhaElTYVVwS1pBODRWV3c3YnJjWkhSRWNzd1JRWnJ4QWtpX0cyUXRmanZOb2k4VkNrd1dmcktFcC1jc3VwcXhObFNhUzdKOUxrbGZLRHhnSXVuQ3k0ZFV2aktBeDBaNlpuNE9XRHk0cFVsQTh0SmZxdGU5dlVYS0MtSGU2VUJ4N0RiQUxiZVU1Vnc?oc=5"
-    }
-   ],
-   "news_at": "2026-12-01T21:16:13+00:00"
   },
   {
    "id": "isa-wsg-2026",
@@ -1660,71 +1204,6 @@
     }
    ],
    "news_at": "2026-12-20T22:30:43+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-lexuspipemasters",
-   "name": "Lexus Pipe Masters",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "13",
-   "start": "2026-12-08",
-   "end": "2026-12-20",
-   "location": "Banzai Pipeline, Oahu, Hawaii",
-   "country": "HAW",
-   "kind": "contest",
-   "live": "link",
-   "pool": "Best fit: same draft format as Peru. World titles decided here.",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Lexus Pipe Masters surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "results": {
-    "men_champ": {
-     "name": "Leonardo Fioravanti",
-     "country": "ITA"
-    },
-    "men_runner": {
-     "name": "Griffin Colapinto",
-     "country": "USA"
-    },
-    "women_champ": {
-     "name": "Molly Picklum",
-     "country": "AUS"
-    },
-    "women_runner": {
-     "name": "Carissa Moore",
-     "country": "HAW"
-    }
-   },
-   "status": "completed",
-   "headlines": [
-    {
-     "title": "Highlights: Lexus Pipe Masters 2026 - End of Event",
-     "date": "2026-12-21",
-     "source": "World Surf League",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTklTRWpoVzJweHJpMHBTY3dqNG9XT21rejhDUGVkRnpERXd0aWZyVGgwLTVsMXVlYmJPbVdXZVBWRkUwVk9Sc243RDR5TGdMdmJYS09JTnBHVjVuRDZXV1lqeXd2dkNOYkdia2dadFlqZHlxWnlGbm5jZ25GYlNhdDVfR2d6YjU2YVpDWlF3d2R1ZmM4ZWNr?oc=5"
-    },
-    {
-     "title": "Molly Picklum and Gabriel Medina Claim World Titles, Picklum and Leonardo Fioravanti Win Lexus Pipe Masters",
-     "date": "2026-12-20",
-     "source": "City Life Org",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS2pWMmh6SGZjZXBVMDFkVnozczBqdmVobE52T0VIYXluSGJ5TG9Nelpld2owM2c2TE1OX054SFRwMWYzNU5xQ1d2Y084VGVwOENQcUVEZ0ZnZlNUV1drUURRRlRQZFE1T3ktNnM2MGxtdGdEbC1MV29SbmZUNnVPNEZKZlFxeHNreklLNmk0emVRWlh2QkNaYnZQRWtPYTRoMDZhNGtLclkwdFBrM29tMlJTT3pQbFJsVjVhSVB0dkR2YVZtMnp5WkFRYnR4WUZIekU5ODZxaGV5Zw?oc=5"
-    },
-    {
-     "title": "Molly Picklum and Gabriel Medina Claim World Titles, Picklum and Leonardo Fioravanti Win Lexus Pipe Masters",
-     "date": "2026-12-19",
-     "source": "Surf News Network",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFRXRnd4bUFkZWQtb2RZckdUWVgtR0RVZjVjXzlfdnZERExEUWp3Z3lna0Z4Vk03UkxMZFJJSzliOXNYMkxRNDZ6M2tVV1NXc0k4Q2V2NFV6dExxWEFZQVZuUDBRSkxyLVBFSS1URE9UX2c3ajF6SFd4bW51MmlscEJkRVRJTGswa0lZRVA5ZEFJb2w1bllkR2loUHJJaDlSS18yeHNiVkZweDA?oc=5"
-    },
-    {
-     "title": "Lexus Pipe Masters Official Forecast (Fri PM Update)",
-     "date": "2026-12-18",
-     "source": "Surfline",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3dxUjlodG5EUkxTVjNsOGtOVkFRY3RhNFp2a3hyQWlfb2wyN200UGFaVW9VakhxSGV4bmxXXzY3ei15d2d6MzRQRHI3ZGxVQ0kzZm5CQkQ3Q2sxWmRSTmVuMm4xc3NJWDhTX00taFYySUpKeG1YOGxKdDNJUE5kc3BYUVhuYWwybmZmTkpBczJEUHNaWVpxQTQwbEsxbDRCcmNLUWlOT3pwc05tTWc?oc=5"
-    }
-   ],
-   "news_at": "2026-12-31T19:29:40+00:00"
   },
   {
    "id": "vans-triple-crown-2026",
@@ -1978,31 +1457,8 @@
     }
    ],
    "news_at": "2026-11-22T23:56:40+00:00"
-  },
-  {
-   "id": "wsl-ct-2026-surfabudhabi",
-   "name": "Surf Abu Dhabi",
-   "org": "WSL",
-   "host": "WSL",
-   "series": "2026 Championship Tour",
-   "round": "12",
-   "start": "2026-11-25",
-   "end": "2026-11-29",
-   "location": "Hudayriat Island, Abu Dhabi, United Arab Emirates",
-   "country": "UAE",
-   "kind": "contest",
-   "live": "link",
-   "pool": "",
-   "official": "https://www.worldsurfleague.com/events",
-   "watch": "https://www.youtube.com/@wsl/streams",
-   "news": "Surf Abu Dhabi surf",
-   "source": "https://en.wikipedia.org/wiki/2026_World_Surf_League",
-   "status_override": "cancelled",
-   "status": "cancelled",
-   "headlines": [],
-   "news_at": "2000-01-01T00:00:00+00:00"
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2026-12-31T21:54:34+00:00"
+ "checked_at": "2027-01-01T02:48:42+00:00"
 }
