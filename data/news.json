@@ -1,5 +1,5 @@
 {
-"updated_at": "2027-01-01T16:21:10+00:00",
+"updated_at": "2027-01-01T16:55:10+00:00",
 "sources": {
 "Surfer": 24,
 "ISA": 0,
@@ -9,8 +9,8 @@
 "BeachGrit": 12,
 "Tracks": 4,
 "World Surf League": 15,
-"Surfertoday": 85,
-"In the news": 17
+"Surfertoday": 86,
+"In the news": 16
 },
 "items": [
 {
@@ -23,6 +23,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IT3JWQkR0VUMtMnVXWlM1OTAxSVRDZ3N5VDFjZnEyc0dqVDFQNklKUVByVGFNZ1dRT21CLUFFUTFveUw1QlV6YWZQaEVkTUEtQmk3SlVsV0VHNnZpenJ3anVR?oc=5"
+},
+{
+"title": "history of surfing",
+"link": "https://www.surfertoday.com/tags/history-of-surfing?start=96",
+"source": "Surfertoday",
+"at": "2027-01-01T13:55+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdzRmd1E5MFVZRE5EX2JHLWkyNWp4NU5HQWFZVmU3dmR0QnVpdEtkeHFXbjI3eDRZUi04bXBhNi1vYy15dzNNQjlSbVJiS3JfdTRaalBHR0plS2pGQWRLYWlIeC1hcGV2eTJMaQ?oc=5"
 },
 {
 "title": "oceanography",
@@ -58,15 +69,15 @@
 "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVQwQ3RWLV9jdmw0QThlMW9oMXB1YUNlNmlGTUNSd3g3LWFQNGNwc2p2WF9OdEU3R05JRF9Va0k0MG5ZYTNPaUZqVnAxODBQTUFMaFc0Y285ZWtpVlpSanJrbWVYal9Qdkw4cTZId3RrakYtV05lcHR5MDA1Yi14M042S3pIcDVLcFNxejZabUJHOEtSaWlyNnRtR25fRE41OG9CNE1fNjc0RDBRRnlvZkY5YUlzaFV4eDZDUFp5ZmtoNTdyUnM1SjF1MXRmWFBqMmhZenJR0gHbAUFVX3lxTFA5eUx1U2Q0UlBYRmtsbXZtTmJmZWNMdjcyaU1EZ2lUcTlvWngyVHpqNUZoeHJQUElnZENKS3Y5YmJuakViN2tmY09QbzRxcEtjX3dBSnVOY29VVU9kS0dYU3JUcXNpUWN0RFhnbXhMblhxV2QteTE1RnBtTHg0NGZKTUNKMWhib0p5aGhjNDNXVnBrOVN0X2dtem5PWk9TZFplTUJLQ1VuNWxzWHMzREozWWhEdlQtOTVGakk0QU0wR0hEQWVVcUZyOGdoeGt2clBNbGZ4WTU4VFNjVQ?oc=5"
 },
 {
-"title": "skateboard tricks - Results from #24",
-"link": "https://www.surfertoday.com/tags/skateboard-tricks?start=24",
+"title": "wetsuits - Results from #24",
+"link": "https://www.surfertoday.com/tags/wetsuits?start=24",
 "source": "Surfertoday",
-"at": "2027-01-01T10:30+00:00",
+"at": "2027-01-01T08:43+00:00",
 "img": null,
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcXFibEFXNHhHdXAwWUt0SWlvZzJQYllvbTVfaWxGT3BfWktvNFNPMXRQbndFaklKaEd4NWR2NzNwVHhBTlh4SUthVDQxMjN3dy15bWhGV0pYVDVVbW9Xb0k4bWpIVExXQURn?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56REdDMXJMMmk2UTM2bGdBWjlNQ004VEN5TXVrTlNzVDg0V3g5SEJTcHhsRHhYQU1fY25FVEJSU0RYTnlxeTA0NWdPZlVtTDRKaUtxMFQ2UWNzSXk2dC1Z?oc=5"
 },
 {
 "title": "My fight to save a surfing rival in the wild waves of Nazaré",
@@ -91,15 +102,15 @@
 "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPclRaWmdaMU9nZWN0N1dlVDJRNkUwRFNSbWNYVDQ3Q1drbWhwbFA3V2VqRXhXaDA2TTBfaUFDOFc3dnZsVDluY1F2ck8xYkI4T1RkelhYUWwwcFVkTGxDQmRFU0kxQldXVGh2eXlMMkM0ajFqNktUNEIyeXlETGNZMkNnMXFoOXhSVXBDNXR2ZmNXMkVhNjA2UkU5NA?oc=5"
 },
 {
-"title": "wipeouts - Results from #24",
-"link": "https://www.surfertoday.com/tags/wipeouts?start=24",
+"title": "wipeouts",
+"link": "https://www.surfertoday.com/tags/wipeouts",
 "source": "Surfertoday",
-"at": "2027-01-01T07:12+00:00",
+"at": "2027-01-01T06:40+00:00",
 "img": null,
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0a0JrS0lLZ0xXSUoyNUlDTjgxLWhEcFZIam1HTGUxYXNiY0RvTGFHakNIM2U2Z2lOVUF3N2E1Y190MkZSMENSa0NQVGR1Tlh0MWNXUUpjS1Mwa0tCMUJr?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SM2g1WVlqV0t5eWNocjJPMVBhVWRHdmZybzQ1d0ozSzBRNkNZZkRWbExWdENBQnVrMVZvNVd1TTNzVUpjNnRnSDlpX1BXZmxJSkVz?oc=5"
 },
 {
 "title": "the beach boys",
@@ -148,6 +159,17 @@
 "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmhwVHM1aVJDd3BiZGw4VFJoSGxwTy1JU1hIcHVsT191WFk5WG5EQVdIbXZnRGdHdUFYSGNaTWc2QThFMlktRDNwUW11UHdVY1RlQ1ZTeFA4UWdKaE0weWd1WmxWcHIyTEpWTmVpc3Nnelo0OTYzcmFSVHZ2b2JSYlFXaEQ1Q1dLQUw5YTJmS0NFMWRNM3hHTndLN3o4Skl0MVU5NXJXZw?oc=5"
 },
 {
+"title": "billabong pro tahiti",
+"link": "https://www.surfertoday.com/tags/billabong-pro-tahiti",
+"source": "Surfertoday",
+"at": "2027-01-01T04:14+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wdHdNSks4eWZJMGFwQnYzS1pPWTdfNWpqVjZ0SFIwSERScUhHSE5MQ0Z1NlFvQXFabXRxX1lKR2xLUno4d1RPeW5xNmZLbUhOSGtETnI5WlZ1VVhjVmVmWE5tbw?oc=5"
+},
+{
 "title": "surfing life",
 "link": "https://www.surfertoday.com/tags/surfing-life",
 "source": "Surfertoday",
@@ -192,17 +214,6 @@
 "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNajZIUEgweFRxY0pIVmN4NzE0LXRtampWUEE5QzV5MmhaemVsMGNvZXRQOWVLOWJjRGFHUHlWeURZZmNDenljMjM1UkxQNV8xXzRGcjhubjByd0xGd2dnWWtHTHdNX1dadHU5RFN6UDV4MUczUWllTVgwRkU3VkZrSkJnYmViTVhXbV9HdjdUR3JNUkNhcmRXMg?oc=5"
 },
 {
-"title": "surf food",
-"link": "https://www.surfertoday.com/tags/surf-food",
-"source": "Surfertoday",
-"at": "2027-01-01T02:36+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uM2xOZ0lpbUVhaFZ2ZWg4WGdvTlVaRFZDczIwaTJ6bUZPVGlrWV9TVWJITEpLZF9hNVE1alpqOEVBb2s2bzcybi1EWWx4d0RDdkhBbA?oc=5"
-},
-{
 "title": "big wave surfing",
 "link": "https://www.surfertoday.com/tags/big-wave-surfing?start=96",
 "source": "Surfertoday",
@@ -212,6 +223,41 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEMi1sMW1qeTE4MjNreXVzUVU1b2l3eGU5Tm9td1VzM3VZMXBNcnVDNzRkNWNnMTM2TXh3cFUxUlZNTmprSi14NmtIMEdDd3lFLTRqU01pWXZmQkVTLWZETnd3X1RGRE5icXc?oc=5"
+},
+{
+"title": "wildfires",
+"link": "https://www.surfertoday.com/tags/wildfires",
+"source": "Surfertoday",
+"at": "2027-01-01T01:45+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kT3JBZkxBbGJMd1dKeGcycUlUbGhiY04weHRYY3FXampsTkY0VnZ0ZUxWa1ZJNkFSb1RuYWRNTXBYX2Rqc0xKM1RzdEVyMm5CZHpHRA?oc=5"
+},
+{
+"title": "billy kemper",
+"link": "https://www.surfertoday.com/tags/billy-kemper",
+"source": "Surfertoday",
+"at": "2027-01-01T01:41+00:00",
+"img": null,
+"desc": "",
+"surfers": [
+"billy-kemper"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tdVAxbEsyTmd0WXF3bFpSYmdPcHFOWlVVV2Z5djlzVWNWa0oybjlndGZZbnJwajQ1a054RnZrdXNaOU5VcUJuS3ZST0ZFMk5COHpFNy1sUWo?oc=5"
+},
+{
+"title": "Tower Balance – Arcade Game",
+"link": "https://www.surfertoday.com/the_games/tower-game/?1798137016",
+"source": "Surfertoday",
+"at": "2027-01-01T01:07+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjSTM0Zk9aVWpMWVc4R2dzWDh4RUw5SHQ2ckFpdTVXSFMtSzEtUnV1MG1KX3pxZ3l0SU1vTXIxX2N5aWQyZ0FIOTFKaVVWTGRseU5TaXpMTXB6WlhhVXA0LWFPUDZRdGd1OGp5VQ?oc=5"
 },
 {
 "title": "South Bay Videos: Big surf in slow motion, storm clouds over Manhattan Beach, two quakes in 14 hours and more",
@@ -225,15 +271,15 @@
 "gn": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVpDSGV3U3lBRlFIWVVXcFNhSXRyZHBld041bTVidUNpRXFGa2ktZ0lVWHliMkNWMTViMklibGxZbklxV0tBZ0tRa0lVVUZlYTRldE8yRU9SQ0pXMmVsZkhkakdOR2VBTTQwVFJ4aFBKQnRjOENNWEw3MUgyVFQ4VjZfV0l1YTEzZVc4Rnk0N2ZJcVJmS1hFa2duZzUxSkNCQkxGRFIxeG1fcWVQai1oVGZfRDZubGNfeDFiaWtFOV9HWkZ6cU9WU3RUd1VWZw?oc=5"
 },
 {
-"title": "skimboard culture",
-"link": "https://www.surfertoday.com/tags/skimboard-culture?start=72",
+"title": "foil surfing",
+"link": "https://www.surfertoday.com/tags/foil-boards",
 "source": "Surfertoday",
-"at": "2026-12-31T23:15+00:00",
+"at": "2026-12-31T22:40+00:00",
 "img": null,
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1udmNFM3d0c2IyRnRLazBLaHY0cEdJVUJ6eGJtVHdydERwekh5ZW9ERHNraUJveXlGVi1haDZhM0VnZmpKOWVMSWlCLU5yRVhOZy0waHc2T2tSaG1FS2RHdjN2d015NlNSaWh3?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qdm1uM19TY1ZyVm5zRmFhNTJrZzB3Zkx6MWU5clRFSzllZklPSWVwWVphTF9PZXpHbjFfOEU2QkI0RF9OS2FOdFhvQzVQOGkyU2lzZkZkbw?oc=5"
 },
 {
 "title": "San Diego shaper Chris Christenson details disturbing murder right outside shop hours ahead of the New Year",
@@ -358,6 +404,17 @@
 "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wcll0blUxakRCMTRuZ2dUMVhKVzRHa3pydGVDaS1rTHRjUlJxQUdRdlpja2U5a0JSY1NPNnotVldjQ0FZY09NTWVxeW1DUUhCZTZaSzNHOVpOVHZhMDdWOGpLZVFsbnc3RktZSGJ1aGRfZExIUTY2bTJIbw?oc=5"
 },
 {
+"title": "Spider Solitaire",
+"link": "https://www.surfertoday.com/games/spider-solitaire",
+"source": "Surfertoday",
+"at": "2026-12-31T16:58+00:00",
+"img": "https://www.surfertoday.com/the_games/pictures/spider-solitaire.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Ym02N3VBWl9RbGlzdEk5MkcxU1hfTU9ZRGpLTUlacFJZTEtFWmEweWxScGhadi1pdzlJejBSaHF2Q3dod1FhSVZGNTlSX1R3b1NGOFV5aElrNWJUSy1B?oc=5"
+},
+{
 "title": "The Journal",
 "link": "https://shop.tracksmag.com.au/blogs/journal/tagged/general?page=3",
 "source": "Tracks",
@@ -367,17 +424,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zYzA1WHhpRHp6LVcwQkJtSmVBdmx6YXFzSkRLcFR1WHhnWnljcThsMUNBTlJPS19LX1dsV1k2ZDVtVVdUVTBXYjk3MkFQUGgzLWVkZ2RPb3pORm5IaGVET2dYendDMGx4LTg3VXdHQ2ZDYnM?oc=5"
-},
-{
-"title": "Dice Games",
-"link": "https://www.surfertoday.com/games/dice-games",
-"source": "Surfertoday",
-"at": "2026-12-31T16:55+00:00",
-"img": "https://www.surfertoday.com/the_games/pictures/dice-games.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tZW1LZ2ZPUzlkNzVpZ1hCZzNHeGFvS2Y4UjdHNHpFb3JHcXVYZWs3dUZXcFdKREw3T3lPY0VBT1pFQXlwX2lySFRwenFWTmJSZGpEdzBnSQ?oc=5"
 },
 {
 "title": "Sueca",
@@ -467,26 +513,15 @@
 "gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Cc0pQTjNDRFFiZzN2ek81elFjOVc5SUNFRE5uVmotODF3a1BBS1ZRUC1Yamw5eGJ6Q2hKTWRoWlk5V2FPbmo2cDQ2TXRjbjdCaXVybmlzcHE?oc=5"
 },
 {
-"title": "Pizza Maker",
-"link": "https://www.surfertoday.com/games/pizza-maker",
+"title": "Magic Cube",
+"link": "https://www.surfertoday.com/games/magic-cube",
 "source": "Surfertoday",
-"at": "2026-12-31T15:04+00:00",
-"img": "https://www.surfertoday.com/the_games/pictures/pizza-maker.jpg",
+"at": "2026-12-31T15:05+00:00",
+"img": "https://www.surfertoday.com/the_games/pictures/magic-cube.jpg",
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFNVE2VE5NQVBrUHlPX1ZoQi0wUU5xNE9jcTk1TkQ3U013MHZZOHRjYVhDRGhxZzE1NThSVWNma3BtWkZWYnFhMUxJTW1SeVVhdEdoMDUzMkI?oc=5"
-},
-{
-"title": "Marble Rally",
-"link": "https://www.surfertoday.com/games/marble-rally",
-"source": "Surfertoday",
-"at": "2026-12-31T15:03+00:00",
-"img": "https://www.surfertoday.com/the_games/pictures/marble-rally.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZVRULUkzRnFtc2pqcDJPWUYyT0NSN2wyb083djBPd09IeDc5dEJaT055UDBxb2dhRkNvNklPSmtOY2ZoZ3hIYnFKeEU2dktpc3d2bGlsZUpwdw?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9USUh1VVk5VG1oZVhZem5iS2t0V0RsTFlBVTZNb3NzaU9EbXpNRTV3NXhCb01pbUp0anA3MmQyOWhTZGFsQVNhTVpEVEdCeVowMTVFS1A5cw?oc=5"
 },
 {
 "title": "Angle the Ball",
@@ -533,26 +568,15 @@
 "gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5La09vLUUyaDU0TlRzZ0g0VlJENXU0Njc0dFM1Tm03eU84bDhVaXJqZHlBb2xzbXphblM4SHpfWV96Q3FxNWZUbGtLZW5aT3BJMmZjUjV3?oc=5"
 },
 {
-"title": "Fireside: Build a Fire",
-"link": "https://www.surfertoday.com/games/fireside-build-a-fire",
+"title": "Word Puzzles",
+"link": "https://www.surfertoday.com/games/word-puzzles",
 "source": "Surfertoday",
-"at": "2026-12-31T14:21+00:00",
-"img": "https://www.surfertoday.com/the_games/pictures/fireside-build-a-fire.jpg",
+"at": "2026-12-31T14:13+00:00",
+"img": "https://www.surfertoday.com/the_games/pictures/word-puzzles.jpg",
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sbVo0SUdYWnAzX2taUTdyOGg1cGtOSno5ZklFeXRweS1lc2l6Mm1rTEVERkRqLTZoQWkta0puSXd4MklSMnhnYUhMZFJWaXRUcVM5Nm5XSndTbU1oeHE0ZnFiWF9fQQ?oc=5"
-},
-{
-"title": "Flip a Coin",
-"link": "https://www.surfertoday.com/games/flip-a-coin",
-"source": "Surfertoday",
-"at": "2026-12-31T14:15+00:00",
-"img": "https://www.surfertoday.com/the_games/pictures/flip-a-coin.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OSVhpVGZBYVFISjZyMElwUy11cGNPemZVMkxpa05sSjV3cHNNR0FVcTRjYy1OVE1WLWd6TEE4VWloZ0p1MWRIRVJ2eTM5U2ZiaWUtejZ3UWY?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JU2RhV2NFRnZRbzc1ZzhRNDBKbGltc2RpRklTZEl6SjJlVGE3bFVNU2VrR014SW5teEViRHVhd2ZLZWc3c2lkejFaMzJZc2U2dFpnb1ZuazBhZw?oc=5"
 },
 {
 "title": "“All of December has been good waves”",
@@ -566,15 +590,15 @@
 "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kbXB5UmUzQTVsUVN4THJKS1ByQlNpZlpZNkxiNWRlWm1KelZWOExsOFBqX1BiNmZ1RTFZaEt5QjNYcUV6dC1YZWZJWnQwbUo3SHFDUUw5WUtGRGhzaWFscEphbGFIM1lTeXlDMUxHTlRMRFN1SWlScl8yUQ?oc=5"
 },
 {
-"title": "Dress Up: The Fitting Room",
-"link": "https://www.surfertoday.com/games/dress-up-the-fitting-room",
+"title": "Autumn Leaf Crunch",
+"link": "https://www.surfertoday.com/games/autumn-leaf-crunch",
 "source": "Surfertoday",
-"at": "2026-12-31T13:38+00:00",
-"img": "https://www.surfertoday.com/the_games/pictures/dress-up-the-fitting-room.jpg",
+"at": "2026-12-31T13:43+00:00",
+"img": "https://www.surfertoday.com/the_games/pictures/autumn-leaf-crunch.jpg",
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wc2dxVy1oQlVGd2hKUmMwRGJaZU5VWlFJSGFzLTlab0VPLWN1ajFPZVlPNmNldTNyMXNyQ2lacHpsdVI3eHZwa0ZyamF5czRtLVhZSHl4Y3h6Y3RBWk5udTliMWQ2d3hCa000?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMdVBGQUp2V3RTZjNSaTQxOElIV2tTUlBqYUt2LVFMWmMwUTZVUTcyZzZDcTNfQ2RaZFl1UjhlUlc5RW1yM0tSa3FSejFSaDNveW5JaUZra1p1a0I0MkVNOTZB?oc=5"
 },
 {
 "title": "Did Kalani surf the biggest wave ever? Nazaré's historic Sunday",
@@ -621,15 +645,15 @@
 "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Mb3lJRUZJdVVKN2ZQTkJ5WjVBb1U3TTFOM2tMUjg2R3pISG14N3JoRDRYLWlnaG1nZXp4MFpLMnlvM29qNW9HTjV5Rm01cTRYeHBkRzdkOHQ1RlBmVThJM2dNVlNWXzJTSUE?oc=5"
 },
 {
-"title": "Lighthouse Keeper",
-"link": "https://www.surfertoday.com/games/lighthouse-keeper",
+"title": "The Black and White Game",
+"link": "https://www.surfertoday.com/games/the-black-and-white-game",
 "source": "Surfertoday",
-"at": "2026-12-31T12:35+00:00",
-"img": "https://www.surfertoday.com/the_games/pictures/lighthouse-keeper.jpg",
+"at": "2026-12-31T12:36+00:00",
+"img": "https://www.surfertoday.com/the_games/pictures/the-black-and-white-game.jpg",
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04M0I5cHp0VDFRNUNEekRZb2psaWxQamdOekxuN0pMc2wzcTNST3M3RlkwZlhMdjJ6RHBpOE85QlFLRTk2QXUtbE9ZYkwxUG1FMEt1Ujl1RDlpcDkyeE1XNQ?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NT0FWa0FVbTFZN2xQQUVGNjY5aWp6TTdmRmdVQVpHeHdkcmpQQnVBcUMxSUg5VFlBdm5OemxqeEhMel9WeTdGMmtnOFZYdERkRUFaQjRySVZoT3RpeDNVUmUyWHNiUGI1UVE?oc=5"
 },
 {
 "title": "rip curl pro bells beach",
@@ -874,14 +898,14 @@
 },
 {
 "title": "Big surf to mix in with big storms this week along the coast",
-"link": "https://www.dailynews.com/2026/12/30/big-surf-to-mix-in-with-big-storms-this-week-along-the-coast/",
-"source": "Los Angeles Daily News",
+"link": "https://www.ocregister.com/2026/12/30/big-surf-to-mix-in-with-big-storms-this-week-along-the-coast/",
+"source": "Orange County Register",
 "at": "2026-12-30T23:14+00:00",
-"img": "https://www.dailynews.com/wp-content/uploads/2026/12/OCR-L-BIGSURFSTORMS-1231-01.jpg?w=2000&h=1371",
+"img": "https://www.ocregister.com/wp-content/uploads/2026/12/OCR-L-BIGSURFSTORMS-1231-01.jpg?w=2000&h=1371",
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3BXdmJkRnBXbEFYbWk5OHdoTmIzZ1hWdmVldXdjTWptSHRHRFBRc0tvaFYzTEc2MWJ3RU8xNGpMd0N2Y3Y0V0RBS1plblc0RjdSeEtteFdEQU9vMGsyUy1SdzFtRGJIb1EwOGo1eVp6U3FPR0czTW04czRrNVpNdlV0Z2o2ZmxINlpfZVQteXpFS3BuSGMxbm52OENQTEU?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWDAybEhYNExhZ1k2eGpfM1JvLWhMR3NTaHZIZWpERlVodFpBUkpsX2lwNEd2d1V3VzFmYXVINHZXT09QbHhPVUFGMjJ4ejVsMjd1Y2d2dkVSV2xUWnU1U1pSTmVPYXp2QUVLaVd6ZndiUjdFbURHWml4bHY0QUh3dXFER090dHBxcnlFaWJ1UXFTdkxiLTh3NkVNaEloYUZj?oc=5"
 },
 {
 "title": "Vote: What 10-Point Ride Stole The Show On The Championship Tour In 2026?",
@@ -1311,31 +1335,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1ZXeURhM2hSWkhHSVdQRXF1cG9VU3R3OGdkekVHY2dzQnZVenR4bHNLS2R0T3NVOUc5NEFQM3JteS1qQnFsdnB5M0dSeE1UWEVtU0R6aUhvMmlhdVpqRkFkbDFJSzl4RmhsSTdTZEYyZ2lJemRwNHdhNWZKMUVsOTVuVUhrVkIxVjdVLWVpZG9fQ1dmdWtTTEVQb0tLUQ?oc=5"
-},
-{
-"title": "Jamie O'Brien Tows Into 50-Foot Waves on Oahu's Outer Reefs Riding a $200 Inflatable Raft, Takes Brutal Wipeouts (Video)",
-"link": "https://www.surfer.com/news/jamie-obrien-outer-reefs-raft-towing-video",
-"source": "Surfer",
-"at": "2026-12-29T19:43+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc1NDM3/jamie-obrien-raft.png?profile=rss&x=59&y=77",
-"desc": "Jamie O'Brien and friends tow a bargain-bin inflatable raft into 50-foot outer reef surf on Oahu, stacking absurd rides and even heavier wipeouts.",
-"surfers": [
-"jamie-obrien"
-],
-"kind": "outlet"
-},
-{
-"title": "Jamie O'Brien Surfs 50-Foot Waves on $200 Raft (Video)",
-"link": "https://www.surfer.com/news/jamie-obrien-outer-reefs-raft-towing-video",
-"source": "SURFER Magazine",
-"at": "2026-12-29T19:43+00:00",
-"img": null,
-"desc": "",
-"surfers": [
-"jamie-obrien"
-],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MMVFFRG9QWDZDTHBtaGFDV2dDQUdSSnItNklpckFlaTJjSmRWVVZuY3NhMUVHckpzSFE2bkpialhHZGRMZzdLRDFqWkNBQmRveDUxd1BfMnlWc2dmQmV3cmU5dTJ1STJiSmhpYzBmVk40MUxUS0M5a3hB?oc=5"
 }
 ]
 }
