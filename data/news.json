@@ -1,18 +1,74 @@
 {
-"updated_at": "2027-01-02T00:10:07+00:00",
+"updated_at": "2027-01-02T07:07:10+00:00",
 "sources": {
-"Surfer": 24,
+"Surfer": 25,
 "ISA": 0,
-"Stab": 11,
-"Surfline": 0,
-"The Inertia": 20,
-"BeachGrit": 12,
+"Stab": 10,
+"Surfline": 1,
+"The Inertia": 19,
+"BeachGrit": 13,
 "Tracks": 4,
-"World Surf League": 15,
-"Surfertoday": 96,
+"World Surf League": 16,
+"Surfertoday": 98,
 "In the news": 15
 },
 "items": [
+{
+"title": "adaptive surfing",
+"link": "https://www.surfertoday.com/tags/adaptive-surfing",
+"source": "Surfertoday",
+"at": "2027-01-02T04:34+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXb21sTTY3T3F1NE5MblNiOFJTb3BJQ0VqUmExYUd6ZVJBcEpabWtnRGM4ZTgta29QdnI4TzNoRFhWRVdkRUl6Zmlqd05EUTRlWHNFOG9oa2RyQ00ya3c?oc=5"
+},
+{
+"title": "surf destinations",
+"link": "https://www.surfertoday.com/tags/surf-destinations",
+"source": "Surfertoday",
+"at": "2027-01-02T04:04+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ySUFGZUJhSkNoMm5OSDZSMG1RTk1mSHk5eVcwbzFSVURrSWt4UmNyTlFwdDgzRzlXUjljc0wtSi1fZUFlc2Jjc2JCVnMxWnFsYVdoRHdtNUVsdU40bXBR?oc=5"
+},
+{
+"title": "Carissa Moore Severs Ties With Discount Clothing Brand Hurley Ending 13-year Relationship",
+"link": "https://beachgrit.com/2027/01/carissa-moore-severs-ties-with-discount-clothing-brand-hurley-ending-13-year-relationship/",
+"source": "BeachGrit",
+"at": "2027-01-02T03:49+00:00",
+"img": "https://beachgrit.com/wp-content/uploads/2027/01/Screenshot-2027-01-02-at-14.44.37-765x561.jpg",
+"desc": "",
+"surfers": [
+"carissa-moore"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONW9JejQ0SWxCY1BSWHFXVWdiZV9Wa2dRWUpzNFc4Tk1oNndoY1ZTLTFpTVFyTnV0aXVCTmVVS1lnVDZwZFBsVW5OaTU1aHR3dDFOUFp1UEswUUxIME5IR2RvRGhRTjBfWDdaU2lFbHl2SzB4YTZYcXFWbU1EeWRkZWpkRWdXZVdmTVRsWlYtQ1NsMDFaTlp6WngtaVByMWRFQlo0bWE0cTFnTS1FMGQ3MzJYRjBGWm8xY04wYg?oc=5"
+},
+{
+"title": "The Iconic Malibu Wall Collapses After Nearly a Century Amid Historic El Niño Storms",
+"link": "https://www.surfer.com/news/malibu-wall-collapses-surfrider-beach-el-nino-lagoon",
+"source": "Surfer",
+"at": "2027-01-02T02:40+00:00",
+"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc1NzEx/malibu-surfrider-beach.jpg?profile=rss",
+"desc": "Built in 1928, the wall collapsed during the New Year's storms—reigniting fierce backlash over years of erosion and the 2012–2013 Malibu Lagoon redesign.",
+"surfers": [],
+"kind": "outlet"
+},
+{
+"title": "triple crown of surfing",
+"link": "https://www.surfertoday.com/tags/triple-crown-of-surfing",
+"source": "Surfertoday",
+"at": "2027-01-01T23:42+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTTNKOS10QU5uMTF5bHNMNWF3R2lVZE9wX3Y4T3BYTE9rYkpwMURESU5KbjRmYjk0N0RHaWtQckkwUmU2RjM3Z29FMmt6MGdjdXNQYUhQSnBHYWctSFctVThac1B5RFk?oc=5"
+},
 {
 "title": "nazare",
 "link": "https://www.surfertoday.com/tags/nazare?start=72",
@@ -25,6 +81,19 @@
 "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01NHN5cFhqY2ZqWEJCRW9Za29HM0VENV9sc0pjMGRKbEhTeG5ndWN2bThlNk5hbGNRQ1VnNVFodThVeUczVjM5bWZFUDc0dTE0eC15djV4dTdqTEhI?oc=5"
 },
 {
+"title": "Results for Lucca Mesinas at Ballito Open presented by O'Neill 2026",
+"link": "https://www.worldsurfleague.com/athletes/4391/lucca-mesinas/eventresults?eventId=5221",
+"source": "World Surf League",
+"at": "2027-01-01T22:04+00:00",
+"img": "https://d3qf8nvav5av0u.cloudfront.net/image/8494afa3d83be7b7bc4188709bd6c15c.jpg?&x=1280&y=720&icq=74&sig=18cf8398d1cf45b24f184daba1ffb9cd",
+"desc": "",
+"surfers": [
+"lucca-mesinas"
+],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG9aZjgzOGllb3c5VjBZWENoT3cxOUxnZXNmaGRQQmNCRmpPMk1Lb0lVLXJuYkxwcV9ZUkNXUzJaaUpiRkZlYnA4QklreXRYMV9lT1lPM0V1YWE2aW5RQmdkT2R1ZFFZUE9Nd051Y0dodjNQUzFCeWh4Y0V0SUNJamZpbHNnVlprSVg4eFh3?oc=5"
+},
+{
 "title": "skateboarding competitions",
 "link": "https://www.surfertoday.com/tags/skateboarding-competitions",
 "source": "Surfertoday",
@@ -34,6 +103,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FeDcwSzEtcjl6SkNmSThDY1lsTE8xU2c0SEFHSkwwVE9KVHZVd2FCN1AtXzdLcXVOVlVSODlsdGlqczc3OUlXMVlyLVFoaF9SQnRtb0NzSXpBa19NNkpwaE5ZdnJQaWVlNWM0?oc=5"
+},
+{
+"title": "shipstern bluff",
+"link": "https://www.surfertoday.com/tags/shipstern-bluff",
+"source": "Surfertoday",
+"at": "2027-01-01T20:43+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NbG91ajhZbVhCU0R6RVVYWVdsME9FaExzVzZ2Qm1LU0xfNml5NzZfVkJJa3c1WndTLW1DcWlIUWp4bjVxZ205V0hFNUx5Vk1VQVFqRVhnRmExc2RQ?oc=5"
 },
 {
 "title": "Surfboard Designer: Create Your Own Board Online",
@@ -58,17 +138,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3ZXakY0R2lwdFNhMUlrMk1sNWZsTEs0QXpwU1VSWGtIMmt2dm9NSm51SzdIMmVGYUZZZ1lXbzYwem5sZ2ZkZTNxSUFOUXBMclc2cmFSYTZGZ2FpX29GSjVFNnN3MU1Fd291SFZFR21hM2hxdW02dktTT2xKRmRvSEd3VmxXSDFmTDZCNkFwVUM3bHpSX2NpdGRGQmF1cFd1ZVBWTlBOZWk?oc=5"
 },
 {
-"title": "surfing commercials",
-"link": "https://www.surfertoday.com/tags/surfing-commercials",
-"source": "Surfertoday",
-"at": "2027-01-01T17:14+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hMFBaOWRrcDZSeFdobU5KZ2VyekVoeU9aaDZqOVZISUNhc0V2UG54WFZkd2tBcDBiZ2VWRHdETjVjNGNnV1FpWTZzWk16em1rVEtyN1NjdDBwaVVEYTBZY3VR?oc=5"
-},
-{
 "title": "jesse richman",
 "link": "https://www.surfertoday.com/tags/jesse-richman",
 "source": "Surfertoday",
@@ -78,6 +147,28 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01ampkQWlJUlhDSGlTbzRFWl81UTdfanNsVkY2Q0NPWm1rSzhqSC16MkNJMnVsR2pCempDOUxFbU1FVUkyQXFiNmJ4SGxRRGZIdS1PVlNlZ3F5UQ?oc=5"
+},
+{
+"title": "surfboard storage",
+"link": "https://www.surfertoday.com/tags/surfboard-storage",
+"source": "Surfertoday",
+"at": "2027-01-01T15:40+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMa0NyT3N5c2V4RXc0MlRjM2VxTkg2dnJSR3EtbVJrTnd3d1BqakU5YV9MRy1GbXg4bXQ1LWlZOVdjenpDLWNYSHowMmpIRERrMS1hdFd5ei1PODVGZURr?oc=5"
+},
+{
+"title": "adriano de souza",
+"link": "https://www.surfertoday.com/tags/adriano-de-souza",
+"source": "Surfertoday",
+"at": "2027-01-01T15:10+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RbjcwVXQzenVzY2xxTGR2c0NZSWJscm9KVVZjaHAwWnBucGV3RTAwbjM0Qm5fM1NWNEl1YTZBakppWHMwOS1TOFduMDJqaFBkQUJHdS04cGpkTjgwWVE?oc=5"
 },
 {
 "title": "surfing celebrities",
@@ -111,6 +202,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VTXZSLVRIYm5qb3lmV1NxNXU2djJ1WTBaVV9uVFJjekdQOS1zbjA0Y3JtNmJfc2hmWDVfUm1rd3BYUUdEdTlkRWp0bGo4WjNqTkhVLUlraDBNMElrUlh6b04yYzY?oc=5"
+},
+{
+"title": "south africa - Results from #24",
+"link": "https://www.surfertoday.com/tags/south-africa?start=24",
+"source": "Surfertoday",
+"at": "2027-01-01T13:51+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuR1g2NzhjLXV2Mzl3VW9Rblk2QjlLWHNzVWhWWjJ3Y3E3bXB6UXlOajl6OFVISG1lNHpsV21IaENGQUJxYk9RZjNrS1V5SFlQREVqTnY2R3FjdXdHdWlrU3locl8?oc=5"
 },
 {
 "title": "kiteboard books",
@@ -190,15 +292,26 @@
 "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPclRaWmdaMU9nZWN0N1dlVDJRNkUwRFNSbWNYVDQ3Q1drbWhwbFA3V2VqRXhXaDA2TTBfaUFDOFc3dnZsVDluY1F2ck8xYkI4T1RkelhYUWwwcFVkTGxDQmRFU0kxQldXVGh2eXlMMkM0ajFqNktUNEIyeXlETGNZMkNnMXFoOXhSVXBDNXR2ZmNXMkVhNjA2UkU5NA?oc=5"
 },
 {
-"title": "wipeouts",
-"link": "https://www.surfertoday.com/tags/wipeouts",
+"title": "wipeouts - Results from #24",
+"link": "https://www.surfertoday.com/tags/wipeouts?start=24",
 "source": "Surfertoday",
-"at": "2027-01-01T06:40+00:00",
+"at": "2027-01-01T07:12+00:00",
 "img": null,
 "desc": "",
 "surfers": [],
 "kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SM2g1WVlqV0t5eWNocjJPMVBhVWRHdmZybzQ1d0ozSzBRNkNZZkRWbExWdENBQnVrMVZvNVd1TTNzVUpjNnRnSDlpX1BXZmxJSkVz?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0a0JrS0lLZ0xXSUoyNUlDTjgxLWhEcFZIam1HTGUxYXNiY0RvTGFHakNIM2U2Z2lOVUF3N2E1Y190MkZSMENSa0NQVGR1Tlh0MWNXUUpjS1Mwa0tCMUJr?oc=5"
+},
+{
+"title": "First Coral Sea Cyclone of the Season?",
+"link": "https://www.surfline.com/surf-news/first-coral-sea-cyclone-of-the-season/6MsqAPSEuxPKWlY7d3TDAe",
+"source": "Surfline",
+"at": "2027-01-01T06:16+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkN3dUk5NmIwUjJ1TzROV3oxY3ppTW9CQmJMQV85MERrbEROazJUaExDVUUzblpNMHU5bUVLU1NLNzJWQmNWdTlGMWtfTTFVMV90cmxCaldmOUVQUlI0eFYydXlkdzA4OWc3TVVUc3Q3REVuUmFhTHNNeVRjTzJVYlJacW1SOXpaZmtNVGcxdm1yem4zX0JUUVNVOA?oc=5"
 },
 {
 "title": "jack robinson",
@@ -256,28 +369,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzSzFQT3JvdlZoaUFhUi15NWtOMlJuVzI0ZWNQZ0ptOFNkRTFTN3ZWeGJBRFpyMFphbk5NMjYtTEs2bjROZzY3Rm1jaHFtWlNWV2hVUUNsZzhKTFBX?oc=5"
-},
-{
-"title": "Orcas pass within feet of surfers, who for the most part are 'chill'",
-"link": "https://ftw.usatoday.com/story/sports/outdoors/2026/12/31/surfers-calm-orcas-pass-through-lineup-new-zealand/93440125007/",
-"source": "USA Today",
-"at": "2027-01-01T04:26+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWm9zM0ZZNk1WZnJYZWpxTFZTOUU2MnVTX0JFYmtHMHpMV3hpZkRPdUZqNm0tcnNuUk1HblhleEowN0NucU9kT19HemtrZ0w0UnFWbm81TS1uRE9mX2RpeHRDdEk1X2dwSlpBWTFzcUJhMU95ZkFCTVhFSXhzWG5sZnNlb0JDSkhCVU9hYkVTekNDa0F1OC1IbEFNZDloVENGWlpxQkRrQW9hb04tRi1xYy0tbm9EYUQyZlNIYjdn?oc=5"
-},
-{
-"title": "Wing Foil Board Size Chart",
-"link": "https://www.surfertoday.com/board-size-chart/wing-foil",
-"source": "Surfertoday",
-"at": "2027-01-01T04:22+00:00",
-"img": "https://www.surfertoday.com/images/stories/wing-foil-board-size-chart.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJQW10MC1meWkzQ3FXSkNHQ1Q3dzJ0WlRmblZ2Q1V1R1NOUEV6c2ZFWTBGR21EWExQbEp3VHZzN2MtMUYtOHRQbUJ3TWFnQUJrbjdsa2ZyOEZkYTVyMFlqWl9qWXQ?oc=5"
 },
 {
 "title": "James Kusitino And Leihani Zoric Are Your 2026 Stab Junior Surfers Of The Year",
@@ -348,6 +439,17 @@
 "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNajZIUEgweFRxY0pIVmN4NzE0LXRtampWUEE5QzV5MmhaemVsMGNvZXRQOWVLOWJjRGFHUHlWeURZZmNDenljMjM1UkxQNV8xXzRGcjhubjByd0xGd2dnWWtHTHdNX1dadHU5RFN6UDV4MUczUWllTVgwRkU3VkZrSkJnYmViTVhXbV9HdjdUR3JNUkNhcmRXMg?oc=5"
 },
 {
+"title": "surf food",
+"link": "https://www.surfertoday.com/tags/surf-food",
+"source": "Surfertoday",
+"at": "2027-01-01T02:36+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uM2xOZ0lpbUVhaFZ2ZWg4WGdvTlVaRFZDczIwaTJ6bUZPVGlrWV9TVWJITEpLZF9hNVE1alpqOEVBb2s2bzcybi1EWWx4d0RDdkhBbA?oc=5"
+},
+{
 "title": "big wave surfing",
 "link": "https://www.surfertoday.com/tags/big-wave-surfing?start=96",
 "source": "Surfertoday",
@@ -383,17 +485,6 @@
 "gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tdVAxbEsyTmd0WXF3bFpSYmdPcHFOWlVVV2Z5djlzVWNWa0oybjlndGZZbnJwajQ1a054RnZrdXNaOU5VcUJuS3ZST0ZFMk5COHpFNy1sUWo?oc=5"
 },
 {
-"title": "Tower Balance – Arcade Game",
-"link": "https://www.surfertoday.com/the_games/tower-game/?1798137016",
-"source": "Surfertoday",
-"at": "2027-01-01T01:07+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjSTM0Zk9aVWpMWVc4R2dzWDh4RUw5SHQ2ckFpdTVXSFMtSzEtUnV1MG1KX3pxZ3l0SU1vTXIxX2N5aWQyZ0FIOTFKaVVWTGRseU5TaXpMTXB6WlhhVXA0LWFPUDZRdGd1OGp5VQ?oc=5"
-},
-{
 "title": "South Bay Videos: Big surf in slow motion, storm clouds over Manhattan Beach, two quakes in 14 hours and more",
 "link": "https://easyreadernews.com/south-bay-videos-big-surf-in-slow-motion-storm-clouds-over-manhattan-beach-two-quakes-in-14-hours-and-more",
 "source": "Easy Reader",
@@ -403,17 +494,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVpDSGV3U3lBRlFIWVVXcFNhSXRyZHBld041bTVidUNpRXFGa2ktZ0lVWHliMkNWMTViMklibGxZbklxV0tBZ0tRa0lVVUZlYTRldE8yRU9SQ0pXMmVsZkhkakdOR2VBTTQwVFJ4aFBKQnRjOENNWEw3MUgyVFQ4VjZfV0l1YTEzZVc4Rnk0N2ZJcVJmS1hFa2duZzUxSkNCQkxGRFIxeG1fcWVQai1oVGZfRDZubGNfeDFiaWtFOV9HWkZ6cU9WU3RUd1VWZw?oc=5"
-},
-{
-"title": "Photos | Storm surf hits Santa Cruz County coastline",
-"link": "https://www.santacruzsentinel.com/2026/12/31/photos-storm-surf-hits-santa-cruz-county-coastline/",
-"source": "Santa Cruz Sentinel",
-"at": "2026-12-31T23:52+00:00",
-"img": "https://www.santacruzsentinel.com/wp-content/uploads/2026/12/STC-L-WAVESTHURSDAY-0101-01_274403526.jpg?w=2400&h=1523",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzR1V1k3SXE4LUhWamtxVFdMSkZxX2M3VWFBMEYxQjV3bi1jQ3JqQjNmamJqbTR3SFAzN1NMTUhVS3N1dmZFZFVWeGdkeWptQlY4ZnBZMEg4Ulo1VjFheU9MWnpWcXZ0SnJzQnp6d0VlakpYOEd2Qjl1cGFLVGFjY0lkX1k1MWFSM0psWi10RVNMSUFGckdqUzhmOG0?oc=5"
 },
 {
 "title": "skimboard culture",
@@ -460,17 +540,6 @@
 ],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFNiR1hMcjNUQTNNdEw2UHdtOVNYc1pnRVloWm14MWV0cXQ5bjVITHhWMFo1MUFPVFlCd1ZxS1NPbEtTNnNRNGJ4VmtuYkJWekJnZmhjMU83WThxSEpUT0JfYWUzbWktRnVmVjJFb3k2YURUZVJfWmhSWC0zWm5xRUJ6ZWFGR21wUlZkY014OA?oc=5"
-},
-{
-"title": "World Surf League, PSC join hands to develop PH surfer",
-"link": "https://manilastandard.net/active/world-surf-league-psc-join-hands-to-develop-ph-surfer",
-"source": "Manila Standard",
-"at": "2026-12-31T21:36+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlBTX2ZMN0xfeW90ZG4ydFBOdjhtUDlyNFBjSXNlRG4tbUdLdHhUSnZkTjc0SG1OMDRJZXBsUWQ5SHhBS3oxNjI1WFJlREowd3hGdlppTERqSEttRWNuUjkwZEZWMDRkUzNvM180N0tJNHl0bHdoVzRxMTBBbUxVVlVZLVkyejdyRjVNNjhFZmE?oc=5"
 },
 {
 "title": "sand",
@@ -702,6 +771,17 @@
 "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9USUh1VVk5VG1oZVhZem5iS2t0V0RsTFlBVTZNb3NzaU9EbXpNRTV3NXhCb01pbUp0anA3MmQyOWhTZGFsQVNhTVpEVEdCeVowMTVFS1A5cw?oc=5"
 },
 {
+"title": "Pizza Maker",
+"link": "https://www.surfertoday.com/games/pizza-maker",
+"source": "Surfertoday",
+"at": "2026-12-31T15:04+00:00",
+"img": "https://www.surfertoday.com/the_games/pictures/pizza-maker.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFNVE2VE5NQVBrUHlPX1ZoQi0wUU5xNE9jcTk1TkQ3U013MHZZOHRjYVhDRGhxZzE1NThSVWNma3BtWkZWYnFhMUxJTW1SeVVhdEdoMDUzMkI?oc=5"
+},
+{
 "title": "Marble Rally",
 "link": "https://www.surfertoday.com/games/marble-rally",
 "source": "Surfertoday",
@@ -746,17 +826,6 @@
 "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjdoc1NJWGIxeFdNSkUyS0V4b3RERmRib0ZDeXROa1hnVE9FMkZQNkJfelVqNm9KQ2U0VE1kbmozRkhXMUt2bG4tdTVhQkxvb0l5NEROQXZ5WEY0VjVTc3dmZFhzNkdOT3M0Sm1BRlhaWDV6SFZITEtBdC1RNUxGM1R2NDR6ellBSTBzbE94aGJhVGMzTWJsT0ZTbTR4ajQ?oc=5"
 },
 {
-"title": "Army Ranger, surfer, becomes engine behind rugby team",
-"link": "https://www.dvidshub.net/news/printable/582314",
-"source": "DVIDS",
-"at": "2026-12-31T14:45+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzWlBKd3lLQkV6UlNMNV9sUng3dW9aamhQY0k1b0VVZThodW5qc1I5SWM4Qkpzbnd1WDZST2F2QzB0d1pnd2dFLUNHTXh4TEdPX2syTDIwZ1ZjZw?oc=5"
-},
-{
 "title": "Maze Rush",
 "link": "https://www.surfertoday.com/games/maze-rush",
 "source": "Surfertoday",
@@ -766,6 +835,17 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5La09vLUUyaDU0TlRzZ0g0VlJENXU0Njc0dFM1Tm03eU84bDhVaXJqZHlBb2xzbXphblM4SHpfWV96Q3FxNWZUbGtLZW5aT3BJMmZjUjV3?oc=5"
+},
+{
+"title": "Fireside: Build a Fire",
+"link": "https://www.surfertoday.com/games/fireside-build-a-fire",
+"source": "Surfertoday",
+"at": "2026-12-31T14:21+00:00",
+"img": "https://www.surfertoday.com/the_games/pictures/fireside-build-a-fire.jpg",
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sbVo0SUdYWnAzX2taUTdyOGg1cGtOSno5ZklFeXRweS1lc2l6Mm1rTEVERkRqLTZoQWkta0puSXd4MklSMnhnYUhMZFJWaXRUcVM5Nm5XSndTbU1oeHE0ZnFiWF9fQQ?oc=5"
 },
 {
 "title": "Flip a Coin",
@@ -799,17 +879,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kbXB5UmUzQTVsUVN4THJKS1ByQlNpZlpZNkxiNWRlWm1KelZWOExsOFBqX1BiNmZ1RTFZaEt5QjNYcUV6dC1YZWZJWnQwbUo3SHFDUUw5WUtGRGhzaWFscEphbGFIM1lTeXlDMUxHTlRMRFN1SWlScl8yUQ?oc=5"
-},
-{
-"title": "SCT digital edition, January 1",
-"link": "https://timesnewsgroup.com.au/surfcoasttimes/print-editions/sct-digital-edition-january-1/",
-"source": "Times News Group",
-"at": "2026-12-31T13:44+00:00",
-"img": "https://static.timesnewsgroup.com.au/prod/uploads/sites/2/2026/12/Featured-SCT-January-1.jpg",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdEVucUJnVmJGNzJoQmNiS2VyNW83ck1zanhKR1FxaXhnZEhOV2Q5Z2gxdGx4eU9MTjU5STlfS0hhRmljS3hwekJhZWhXMGZWVEoxZl9DUWU2RmpFVkNhQnVCZ2RqLTFmSlJvWjliYnBKNVI1RlloekRRcjhFLUc5cWdQZDIzdENzdUROaDBsWklkUnlu?oc=5"
 },
 {
 "title": "Autumn Leaf Crunch",
@@ -933,6 +1002,17 @@
 "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEJhc3lkVlpXZG9WbzVPdGsxeFRwZHl6c2N1cmN4UVdPS3RMZDlYbUpqN0hRLVJabUFVMWVOeGRYLVZWQUJSSGhqM0ZzUHpZQlNFcW5kUFJYTDFRQmVKZ1RLa3g2eTBRWUFMdUUyR2dUdHY4TkU3dUlmZDVDQUJ5cDV6YWRnMExVeVhWc2xYSzl4Mkpl?oc=5"
 },
 {
+"title": "surf camps",
+"link": "https://www.surfertoday.com/tags/surf-camps",
+"source": "Surfertoday",
+"at": "2026-12-31T09:34+00:00",
+"img": null,
+"desc": "",
+"surfers": [],
+"kind": "outlet",
+"gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1TmVqZ3U3ZkF5Wk9LWE5xMDJURFpmRG1lQk5GR1I3TmtRbXdTZ1g4bUs4U2xkWXNWTGF1YUt4Y2Y2Vjc3RE5xdkNBOFJGZ2ljUW1CbWJB?oc=5"
+},
+{
 "title": "Who was Conan Hayes? The RVCA co-founder and Momentum Generation surfer has died at 51",
 "link": "https://www.nacionale.com/en/articles/who-was-conan-hayes-rvca-co-founder-momentum-generation-surfer-dies-51",
 "source": "Nacionale",
@@ -1008,17 +1088,6 @@
 "surfers": [],
 "kind": "outlet",
 "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2lncEtUYTRrUDlIZEtKNFJoLU56emZ5dEV6TEd3dlhhak5XVWx5QXZhVkg5YVZnMTU3b19rMTZ2ZWpNWWNJNk5jdUhOWXBLYXBaeE9NbGRERXNVcmR5b1BkVmlvalg4QkNKbXlXby1fT2JBbTdnaFhKUGFSMWJ5VkVIMFBuWEpKUDI4T0ZPcWRPNmlnb1VyUjhvS3p4N1NKdTYyMA?oc=5"
-},
-{
-"title": "‘The hardest thing I have ever done’: Cornish teen completes 2026 surfing challenge",
-"link": "https://www.thepost.uk.com/news/the-hardest-thing-i-have-ever-done-cornish-teen-completes-365-day-charity-surfing-challenge-1840418",
-"source": "Cornish & Devon Post",
-"at": "2026-12-31T05:04+00:00",
-"img": "https://www.thepost.uk.com/tindle-static/image/2026/12/30/14/08/Isaac-Friend-2026-Surfing-Challenge.jpeg?trim=160,0,160,0&width=663&crop=16:9,smart&quality=75",
-"desc": "",
-"surfers": [],
-"kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVXp1OUxYUS12dzdkZUhxY0lKY2JNXzYzaW8zS3N1NmR2YVQ5QkkzUU9yLUp4aEk2YXI0RjdmdHhNckJGa2xDaDhWZnZMenFOSDhNMkxpdXl4UUdVNEtENkJYekVBV0FMM2JrangxY19vZ1o2WkpCeDFYYTdob2tfOUQwRjNEQU1KMkdPRWpocEd0bGZaUDRSbjlXeGxuNV8wNkdwWFBuR2k4M1czR1BUVUlXM3oxMHhiV2lWZDFKelZ4RTZLdmZWMGoxQQ?oc=5"
 },
 {
 "title": "history of skateboarding - Results from #24",
@@ -1153,14 +1222,14 @@
 },
 {
 "title": "Big surf to mix in with big storms this week along the coast",
-"link": "https://www.ocregister.com/2026/12/30/big-surf-to-mix-in-with-big-storms-this-week-along-the-coast/",
-"source": "Orange County Register",
+"link": "https://www.dailynews.com/2026/12/30/big-surf-to-mix-in-with-big-storms-this-week-along-the-coast/",
+"source": "Los Angeles Daily News",
 "at": "2026-12-30T23:14+00:00",
-"img": "https://www.ocregister.com/wp-content/uploads/2026/12/OCR-L-BIGSURFSTORMS-1231-01.jpg?w=2000&h=1371",
+"img": "https://www.dailynews.com/wp-content/uploads/2026/12/OCR-L-BIGSURFSTORMS-1231-01.jpg?w=2000&h=1371",
 "desc": "",
 "surfers": [],
 "kind": "media",
-"gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWDAybEhYNExhZ1k2eGpfM1JvLWhMR3NTaHZIZWpERlVodFpBUkpsX2lwNEd2d1V3VzFmYXVINHZXT09QbHhPVUFGMjJ4ejVsMjd1Y2d2dkVSV2xUWnU1U1pSTmVPYXp2QUVLaVd6ZndiUjdFbURHWml4bHY0QUh3dXFER090dHBxcnlFaWJ1UXFTdkxiLTh3NkVNaEloYUZj?oc=5"
+"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3BXdmJkRnBXbEFYbWk5OHdoTmIzZ1hWdmVldXdjTWptSHRHRFBRc0tvaFYzTEc2MWJ3RU8xNGpMd0N2Y3Y0V0RBS1plblc0RjdSeEtteFdEQU9vMGsyUy1SdzFtRGJIb1EwOGo1eVp6U3FPR0czTW04czRrNVpNdlV0Z2o2ZmxINlpfZVQteXpFS3BuSGMxbm52OENQTEU?oc=5"
 },
 {
 "title": "Vote: What 10-Point Ride Stole The Show On The Championship Tour In 2026?",
@@ -1237,17 +1306,6 @@
 "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYnlnaGYyelF5SjNoeXExN2hqYVFMZ2h2cUU3d0FialN2X19FNkozV09Oc3lwb0g2WndWdkJUd1ZWcXF1a2R6X2tnalRhUXl1SmxLZWR0NUQ4NzlackZQZnAwcW0yNHZJNHZlcnI2MlMzYThqbmhsRmZCOXNGM3dqZF9NYkNhZlE2YTZ3cg?oc=5"
 },
 {
-"title": "Nate and Mahina Florence Are Officially Parents",
-"link": "https://www.theinertia.com/surf/nate-and-mahina-florence-are-officially-parents/",
-"source": "The Inertia",
-"at": "2026-12-30T18:57+00:00",
-"img": null,
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnNOY1prNXBLQXRFZkt5NkR1aUxuOHZadTdSSWkxUXpPVTU2RkVfY0xlMWg4akh6N1gwRVYwcWR1b3pBMlZiYy1NUzh4dTFDYnZETzBhOG5iR3hqcmQzakVsNTVYWUN2OTZZaTRYa2ZIOG5ZLW5NWFJ0cjlrSlEwamkxQWlaekU?oc=5"
-},
-{
 "title": "Liveheats Rolls Out Apple Watch Scoring Across 1,000s of Surf Events",
 "link": "https://www.surfer.com/news/liveheats-apple-watch-launch-scoring-across-1000s-surf-contest",
 "source": "Surfer",
@@ -1277,65 +1335,6 @@
 "surfers": [],
 "kind": "media",
 "gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSWN6RUtPY2xWVEp5NzR6VTBGakEwVUJSbXgybEJXcXNmU1BsWTVPeUZVUEdJbFVsVlZZd2dhWWpnVFZWak9FYWJ1ekFLc2YtWHdoSFJZcUVKXzQwT3o3ZzZjM2x5X2NaQWZyQVAtZG45Rlo4cXhsQjgtTUx4bmp2UW9seFAtZGdzejBtVlVjbGEzbTlkNnlMWTV5QjRXa2JkX3p5ZE9NZk1wdjZUMXktQVlvSW5PWWcwS0ZDMU5JTHZibl9wbHYzclFR?oc=5"
-},
-{
-"title": "18-Year-Old Steve Roberson Makes a Case For Ride of the Year at Jaws (Photos)",
-"link": "https://www.surfer.com/news/18-year-old-steve-roberson-ride-of-the-year-jaws-photos",
-"source": "Surfer",
-"at": "2026-12-30T17:45+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc1NDI4/0f2a5359-jpgphoto-erik-aeder.jpg?profile=rss",
-"desc": "It was only a matter of time before the young, generational big-wave talent put his stamp on the El Niño winter of 2026/27.",
-"surfers": [
-"steve-roberson"
-],
-"kind": "outlet"
-},
-{
-"title": "Koa Rothman and Nate Florence Towed a Massive North Shore Outer Reef",
-"link": "https://www.theinertia.com/surf/koa-rothman-and-nate-florence-towed-a-massive-north-shore-outer-reef/",
-"source": "The Inertia",
-"at": "2026-12-30T17:36+00:00",
-"img": null,
-"desc": "",
-"surfers": [
-"koa-rothman"
-],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFNldW5TRmloaVA5R3E0aG9vZTdjYThwUF95YWt1WjNHa2RscWdDdEtqX2Z5QTNwb3c4NGc1TExvLUNfSF8wQmQ4X0o3U2hXZ3M1cm5URFpBM0NkZVNQWkdlUFN1TUtpeEV1UlNFVGcwX09QNTczN2ExTEVmVHhmWHJRRG1qVXl5QXFZY2FfUmJBdVFDSG1iODBpZUZTZnhxbHM0?oc=5"
-},
-{
-"title": "‘So Nuts Right Now’: 35-Foot Outer Reef Monsters Slam Oahu with Koa Rothman and Nathan Florence Charging (Video)",
-"link": "https://www.surfer.com/news/oahu-outer-reefs-koa-rothman-nathan-florence-video",
-"source": "Surfer",
-"at": "2026-12-30T17:32+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc1NTU2/koa-rothman-outer-reefs.png?profile=rss&x=54&y=59",
-"desc": "A maxed-out Pipe sends Koa Rothman and Nathan Florence hunting Oahu’s outer reefs for 35-foot liquid mountains, tow-ins, and sketchy jet ski moments.",
-"surfers": [
-"koa-rothman",
-"nathan-florence"
-],
-"kind": "outlet"
-},
-{
-"title": "Inside Taghazout, Morocco’s Reborn Surf Dream 10 Years Later",
-"link": "https://www.surfer.com/culture/taghazout-morocco-surf-10-years-later",
-"source": "Surfer",
-"at": "2026-12-30T16:31+00:00",
-"img": "https://www.surfer.com/.image/MjowMDAwMDAwMDAwMTc1NTM0/anchor-point-surfing.jpg?profile=rss",
-"desc": "A decade after an all-time Anchor Point swell, a return to Morocco to find Taghazout slicker, busier and yet somehow the same soulful Moroccan escape.",
-"surfers": [],
-"kind": "outlet"
-},
-{
-"title": "New Report Details Shocking Economic Nightmare Of Surfing Mavericks",
-"link": "https://beachgrit.com/2026/12/new-report-details-shocking-economic-nightmare-of-surfing-mavericks/",
-"source": "BeachGrit",
-"at": "2026-12-30T16:28+00:00",
-"img": "https://beachgrit.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-8.25.47-AM.jpg",
-"desc": "",
-"surfers": [],
-"kind": "outlet",
-"gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXN5SXE2aVhUSkxUNkd3dXZsazZmb01mQXZpemVPeWt5bFdSZElIR1dJYmt2Z3Y5ajN5aDBuTzVpTy1NRVhCbmxvREw3RkNpS1BwTFdGdVZfQjFfT3haUC11SUE2X0trWmRtLXRXTTZEYnZ6S0hwNGVUSTRscWpFc0pDVTVJbGFvVVlENGpibVMzSnFpX3FXTGdhVGNqMDQ?oc=5"
 }
 ]
 }
