@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T01:14:36+00:00",
- "content_hash": "56850c6b2854",
+ "updated_at": "2027-01-02T07:51:39+00:00",
+ "content_hash": "c7c0bf343a5e",
  "sources": {
   "wikipedia_2027": {
    "ok": true,
@@ -44,12 +44,6 @@
    "status": "window",
    "headlines": [
     {
-     "title": "Watch: XXL Nazare Is A Death Pit",
-     "date": "2026-12-23",
-     "source": "Wavelength Surf Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfTXFjemtuTFIyb2dkUmNQUHhhS04xSnJWQUR1NVd3WFREZnZwd3BOQTZsd0pFZERXeDViZVRXU2VyNVo0Z3IzaDJ5SmNXOW5ZMGFRanlHdzFBc3dvYTVkYmZNSFdkc2oxR3c?oc=5"
-    },
-    {
      "title": "Is the Nazaré Big Wave Challenge on during Storm Diane? No contest alert has been posted",
      "date": "2026-12-20",
      "source": "Nacionale",
@@ -66,9 +60,15 @@
      "date": "2026-12-20",
      "source": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamoyWU0wX056YUJ1Z2lER18wZWtiVmNERVZIU2JkRkNKRG4zM2F2ekdLRzVQbnlLTHZLSVFqODh6MmhaRWoyRGhrdzhUR1BnN3JQTUQwemdqdHZWbkRTZnpBSFpUSVY1c2paZm4xejgtVWpfSTVXd0paSnBzMXRUMDRLcG9kVXJ6dW1CRjJ3UkVCZUIxZmtNSnl1Um1FZw?oc=5"
+    },
+    {
+     "title": "Who is Nic von Rupp? The Portuguese surfer who rode Nazaré in Storm Diane",
+     "date": "2026-12-20",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdUVG5UM2lIamh4c0g4TGRyZGc4T1lkbDUxMHRhQWJFbXNBSjl4RXA2SGdQWloycTVVdEFzOTBpSUZhQ29jUWRJdHR2ZDlCemR0dndkOU1XVUxIY1Q1TXhqTzl4Tm9qM0tvYmNhY19TRkJJYV81T01VUW5ZTzZSV29aVU54TTdHcUR4RWpfOFlpZUREUVlSWDVvTzdRdWJo?oc=5"
     }
    ],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "eddie-2026-27",
@@ -401,7 +401,7 @@
    "watch_note": "",
    "status": "window",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "qs-pipe-2027",
@@ -420,7 +420,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "cs-newcastle-2027",
@@ -438,7 +438,7 @@
    "host": "WSL",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-ripcurlprobellsbeach",
@@ -467,7 +467,7 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DMXlfbzVxVGd2bUlDeTF6YTJVRE1ZYlhCaXR0U3hnazQ2Q0kxVnM0di13U19faEdLVDlyQ05pdXBITW1MYzhjVkktcDYzY3l5UlczYW45S0QyV0FsT1BpNE1felNhcTBj?oc=5"
     }
    ],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-westernaustraliamargaret",
@@ -496,7 +496,7 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TU0dmUU83NXNHN0NLV2hGclg4emJ3MUNHQXlvZGpETDc3QnBGWTEyRGZ1NWM1eWRiYnFKME5hZGp0aEloVzY4M0pERHFFdU1SM3dTT2xTVkE0dTUwTk1HZw?oc=5"
     }
    ],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-bonsoygoldcoastpro",
@@ -518,7 +518,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-coronaceronewzealandpro",
@@ -540,7 +540,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-surfcityelsalvadorpro",
@@ -562,7 +562,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-vivoriopro",
@@ -584,7 +584,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-fijipro",
@@ -619,7 +619,7 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU5LQTFTeVNBU3doOTBiTlcxemRITlVDLTUzZDhKSTRDVk1VWVZXZ0dVM3VtVkhmTnh3REJKaF8xTEdpLXFONnpZbjdNZnhHckh1bzhYNnhNYXh3UXJ5eWVXQkc4aGRiV3l2LUFPNEh2WTJGMU5Qd0d3N2NEaWprSVNhQ2hodjcw?oc=5"
     }
    ],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-outerknowntahitipro",
@@ -641,7 +641,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-maresias",
@@ -662,8 +662,15 @@
    "news": "Maresias surf",
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
-   "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "headlines": [
+    {
+     "title": "Gabriel Medina rides fire truck through Maresias after fourth world surfing title",
+     "date": "2026-12-24",
+     "source": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4b3htM1NRc2k2dnRkUnlVN2g2ZGFXSE9SQnRnWkFjNnA2d1VnMkVvYWdTUWFKaWtnUXVUVGdWcG1makFXN3VlVDlUT19uMDQ?oc=5"
+    }
+   ],
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-philippinespro",
@@ -685,7 +692,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-meoripcurlproportugal",
@@ -707,7 +714,7 @@
    "source": "https://en.wikipedia.org/wiki/2027_World_Surf_League",
    "status": "upcoming",
    "headlines": [],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-surfabudhabi",
@@ -736,7 +743,7 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRjFRQmt3U0JvUGR0SnRwOHhxM2RSdDFpYk11NWs5aWRGMDhDOXdlRUZZTmtZaC1IRFQwQThVOHlqdDBiNjBvMGROaWw0NncxUkN1MzlPZWduR05uREJYcElOb0ppOUwyWUgxTmdBYlU5MUttRkE?oc=5"
     }
    ],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "wsl-ct-2027-lexuspipemasters",
@@ -783,7 +790,7 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX25YQk9YMmpaTGlNVm54RWc2a1VwTUx2RjhVblJ5OXBlYUVncGdvSF9rTDVFUHBWdTg0cjNRRTVQYzViOHJxU2lsX2hEa05GU05CMmdPTW1MUDdodlQwMjVvRTAzWnUyX1VRV2FyWnhIQzVZbmNtNG1Ocy1KZ2JpZVVaVnFwVmV6NWI5WTlxckJVNzd2OU5EUFFScnRYVG5rWWdyT2dROGVQZEVBVW1tMWctT1JfTkE?oc=5"
     }
    ],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "la28-surfing",
@@ -810,7 +817,7 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVdxVkh4STNnZ1NpZFhfU2k4TDh1a3ZCR0I1RTJ1LUpyU21NWUZlRE83RE4yTy1ERFlQVzlDMVR5YkQ5YU1ZaEE0Z1dGSTZZd2tpQmk5ajA3TWVBdndJVDZRSFhHdnN5RXdQRDRROVpoQm9nbGFYV0pEOHExYlByekdBbnp1QlNhekcxbzB4VFVodWdiRHFpNnpJQQ?oc=5"
     }
    ],
-   "news_at": "2027-01-02T01:14:36+00:00"
+   "news_at": "2027-01-02T07:51:39+00:00"
   },
   {
    "id": "isa-wsg-2027",
@@ -1447,5 +1454,5 @@
   }
  ],
  "credits": "Schedules and results from Wikipedia (CC BY-SA), Rip Curl, nazarewaves.com and Google News headlines.",
- "checked_at": "2027-01-02T01:14:36+00:00"
+ "checked_at": "2027-01-02T07:51:39+00:00"
 }
